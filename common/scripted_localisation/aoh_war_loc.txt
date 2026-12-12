@@ -1,0 +1,7732 @@
+defined_text = {
+	name = AohWar_W11iR_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11iR_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11iR_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11iR_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11iR_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11iR_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iR_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11iM_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11iM_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11iM_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11iM_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W11iM_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W11iM_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iM_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11iM_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W2_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W2_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W2_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W2_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W2_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W2_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W2_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W2_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W3_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W3_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W3_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W3_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W3_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W3_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W3_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W3_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W3M_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W3M_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W3M_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W3M_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W3M_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W3M_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W3M_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W3M_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11e_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11e_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11e_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11e_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11e_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11e_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11e_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P1_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P1_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P1_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P1_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P1_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P1_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P1_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P2_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P2_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P2_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P2_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P2_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P2_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P2_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W6_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W6_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W6_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W6_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W6_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W6_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11a_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11a_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11a_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11a_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11a_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11a_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11a_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11a_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11a_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11a_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11a_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11a_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P6_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P6_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P6_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P6_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P6_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P6_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P7_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P7_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P7_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P7_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P7_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P7_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P7_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W6G_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W6G_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W6G_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W6G_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W6G_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W6G_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6G_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11d_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11d_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11d_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11d_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11d_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11d_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11d_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11d_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11d_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11d_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11d_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11d_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11d_ENG_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11d_ENG_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11d_ENG_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11d_ENG_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11d_ENG_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11d_ENG_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P3_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P3_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P3_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P3_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P3_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P3_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P3_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P5a_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P5a_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P5a_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P5a_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P5a_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P5a_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5a_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W5_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W5_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W5_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W5_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W5_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W5_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W5_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W6_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W6_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W6_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W6_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W6_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W6_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_RomeFall_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_RomeFall_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_RomeFall_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_RomeFall_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_RomeFall_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_RomeFall_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_RomeFall_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_RomeFall_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11b_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11b_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11b_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11b_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11b_EQ_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_EQ_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_EQ_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11b_EQ_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11b_EQ_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11b_EQ_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11b_UKR_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_UKR_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_UKR_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11b_UKR_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11b_UKR_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11b_UKR_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11b_USA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_USA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_USA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11b_USA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11b_USA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11b_USA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11c_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11c_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11c_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11c_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11c_EQ_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_EQ_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_EQ_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11c_EQ_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11c_EQ_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11c_EQ_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11c_UKR_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_UKR_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_UKR_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11c_UKR_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11c_UKR_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11c_UKR_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11c_USA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_USA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_USA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11c_USA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11c_USA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11c_USA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11b_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11b_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11b_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11b_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11b_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11c_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11c_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11c_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11c_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11c_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W4_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W4_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W4_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W4_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W4_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W4_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W4_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11k_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11k_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11k_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11k_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11k_USA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_USA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_USA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11k_USA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11k_USA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11k_USA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11k_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11k_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11k_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11k_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11k_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11k_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11k_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11k_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11k_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11k_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11k_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11k_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11k_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P8_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P8_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P8_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P8_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P8_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P8_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P8_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W8U_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W8U_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W8U_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W8U_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W8U_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W8U_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8U_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W8C_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W8C_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W8C_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W8C_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W8C_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W8C_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W8C_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_S_LEN_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_S_LEN_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_S_LEN_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_S_LEN_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_S_LEN_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_S_LEN_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_S_LEN_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_S_LEN_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_S_MRX_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_S_MRX_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_S_MRX_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_S_MRX_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_S_MRX_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_S_MRX_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_S_MRX_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_S_MRX_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_S_LM_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_S_LM_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_S_LM_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_S_LM_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_S_LM_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_S_LM_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_S_LM_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_S_LM_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_L_STL_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_L_STL_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_L_STL_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_L_STL_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_L_STL_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_L_STL_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_L_STL_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_L_STL_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_L_MRX_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_L_MRX_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_L_MRX_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_L_MRX_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_L_MRX_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_L_MRX_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_L_MRX_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_L_MRX_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_L_SM_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_L_SM_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_L_SM_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_L_SM_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_L_SM_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_L_SM_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_L_SM_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_L_SM_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_M_STL_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_M_STL_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_M_STL_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_M_STL_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_M_STL_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_M_STL_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_M_STL_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_M_STL_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_M_LEN_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_M_LEN_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_M_LEN_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_M_LEN_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_M_LEN_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_M_LEN_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_M_LEN_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_M_LEN_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W1_M_SL_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_M_SL_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W1_M_SL_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W1_M_SL_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_W1_M_SL_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_W1_M_SL_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_M_SL_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W1_M_SL_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11g_UKR_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11g_UKR_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11g_UKR_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11g_UKR_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11g_UKR_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11g_UKR_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11g_CHI_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11g_CHI_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11g_CHI_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11g_CHI_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11g_CHI_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11g_CHI_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11h_UKR_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11h_UKR_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11h_UKR_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11h_UKR_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11h_UKR_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11h_UKR_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11h_CHI_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11h_CHI_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11h_CHI_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11h_CHI_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11h_CHI_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11h_CHI_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11f_SOV_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_SOV_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_SOV_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11f_SOV_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11f_SOV_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11f_SOV_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11f_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11f_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11f_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11f_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11f_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11f_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11f_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11f_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11f_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11f_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11f_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11f_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11f_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P4_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P4_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P4_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P4_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P4_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P4_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P4C_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P4C_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P4C_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P4C_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P4C_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P4C_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P4C_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P5_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P5_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P5_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P5_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P5_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P5_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P5U_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P5U_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P5U_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P5U_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P5U_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P5U_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P5U_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P6a_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P6a_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P6a_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P6a_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P6a_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P6a_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6a_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_P6aU_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_P6aU_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_P6aU_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_P6aU_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_P6aU_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_P6aU_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_P6aU_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_BALK_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_BALK_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_BALK_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_BALK_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_BALK_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_BALK_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_BALK_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W7_SOV_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W7_SOV_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W7_SOV_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W7_SOV_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W7_SOV_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W7_SOV_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W9A_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W9A_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W9A_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W9A_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W9A_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W9A_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W9A_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W9A_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W9A_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W9A_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W9A_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W9A_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W9A_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W9A_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W9A_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W9A_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W9A_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W9A_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W9B_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W9B_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W9B_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W9B_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W9B_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W9B_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W9B_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W9B_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W9B_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W9B_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W9B_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W9B_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W9B_ENG_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_ENG_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W9B_ENG_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W9B_ENG_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W9B_ENG_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W9B_ENG_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11j_FRA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_FRA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_FRA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11j_FRA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11j_FRA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11j_FRA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11j_GER_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_GER_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_GER_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11j_GER_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11j_GER_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11j_GER_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11j_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11j_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11j_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11j_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_W11j_ENG_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_ENG_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_W11j_ENG_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_W11j_ENG_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_W11j_ENG_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_W11j_ENG_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_T1_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_T1_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_T1_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_T1_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_T1_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_T1_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T1_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_T2_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_T2_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_T2_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_T2_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_T2_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_T2_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T2_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_T3_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_T3_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_T3_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_T3_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_T3_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_T3_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T3_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_T4_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_T4_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_T4_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_T4_Tier
+	text = { localization_key = aoh_warloc_tier_all }
+}
+defined_text = {
+	name = AohWar_T4_Fate
+	text = { localization_key = aoh_warloc_fate_all }
+}
+defined_text = {
+	name = AohWar_T4_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T4_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T4_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_T5_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_T5_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_T5_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_T5_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_T5_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_T5_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T5_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
+	name = AohWar_T6_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_T6_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_T6_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_T6_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_T6_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_T6_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_T6_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}

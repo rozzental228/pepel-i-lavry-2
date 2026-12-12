@@ -1,0 +1,520 @@
+focus_tree = {
+	id = SOV_ch_IV
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SOV
+			check_variable = {
+				var = aoh_tree
+				value = 5
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = SOV_h_corps
+		icon = GFX_goal_generic_special_forces
+		x = 12
+		y = 0
+		cost = 5
+		allow_branch = {
+			has_country_flag = SOV_hyp_open
+			OR = {
+				has_country_flag = aoh_fd_SOV_h_key
+				AND = {
+					has_country_flag = aoh_tskip_4
+					NOT = { has_country_flag = aoh_fd_SOV_h_silence }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_hyp_key
+			OR = {
+				has_country_flag = aoh_fd_SOV_h_key
+				AND = {
+					has_country_flag = aoh_tskip_4
+					NOT = { has_country_flag = aoh_fd_SOV_h_silence }
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_hyp_corps
+			country_event = aoh_sov.760
+			country_event = aoh_sov.788
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = SOV_h_concrete
+		icon = GFX_goal_generic_construct_military
+		x = 16
+		y = 0
+		cost = 5
+		allow_branch = {
+			has_country_flag = SOV_hyp_open
+			OR = {
+				has_country_flag = aoh_fd_SOV_h_silence
+				AND = {
+					has_country_flag = aoh_tskip_4
+					NOT = { has_country_flag = aoh_fd_SOV_h_key }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_hyp_silence_done
+			OR = {
+				has_country_flag = aoh_fd_SOV_h_silence
+				AND = {
+					has_country_flag = aoh_tskip_4
+					NOT = { has_country_flag = aoh_fd_SOV_h_key }
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_hyp_concrete_done
+			country_event = aoh_sov.781
+			country_event = aoh_sov.789
+		}
+		ai_will_do = { factor = 3 }
+	}
+	focus = {
+		id = SOV_h_battle
+		icon = GFX_goal_generic_military_sphere
+		x = 12
+		y = 1
+		cost = 5
+		prerequisite = { focus = SOV_h_corps }
+		allow_branch = { has_country_flag = SOV_hyp_open }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_hyp_corps
+		}
+		completion_reward = { set_country_flag = SOV_hyp_battle_open }
+		ai_will_do = { factor = 4 }
+	}
+	focus = {
+		id = SOV_h_close
+		icon = GFX_goal_generic_construction2
+		x = 16
+		y = 1
+		cost = 5
+		prerequisite = { focus = SOV_h_concrete }
+		allow_branch = { has_country_flag = SOV_hyp_open }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_hyp_concrete_done
+		}
+		completion_reward = {
+			set_country_flag = SOV_hyp_close_done
+			set_global_flag = SOV_archive_closed
+			country_event = aoh_sov.782
+		}
+		ai_will_do = { factor = 3 }
+	}
+	focus = {
+		id = SOV_iv_sejm
+		icon = GFX_goal_generic_defence
+		x = 4
+		y = 0
+		cost = 4
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_SOV_iii_disputed_front
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_br_w7_note_received
+			OR = {
+				has_country_flag = aoh_fd_SOV_iii_disputed_front
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_s4_note_taken
+			if = {
+				limit = {
+					has_country_flag = SOV_br_w7_running
+					has_country_flag = SOV_br_ukr_path_monomakh
+				}
+				country_event = aoh_sov.803
+			}
+			else = {
+				if = {
+					limit = {
+						has_country_flag = SOV_br_w7_running
+						has_country_flag = SOV_br_ukr_path_hetman
+					}
+					country_event = aoh_sov.802
+				}
+				else = {
+					if = {
+						limit = {
+							has_country_flag = SOV_br_w7_running
+							has_country_flag = SOV_br_ukr_path_cossack
+						}
+						country_event = aoh_sov.801
+					}
+					else = {
+						if = {
+							limit = { has_country_flag = SOV_br_w7_running }
+							country_event = aoh_sov.800
+						}
+					}
+				}
+			}
+			country_event = aoh_sov.804
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_iv_st_rear
+		icon = GFX_goal_generic_defence
+		x = 0
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_iv_sejm }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_br_w7_running
+			has_country_flag = SOV_rule_stalin
+		}
+		completion_reward = {
+			add_ideas = SOV_s4_st_rear
+			set_country_flag = SOV_s4_st_done
+			country_event = aoh_sov.820
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_iv_ln_soviets
+		icon = GFX_goal_generic_defence
+		x = 6
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_iv_sejm }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_br_w7_running
+			has_country_flag = SOV_rule_lenin
+		}
+		completion_reward = {
+			add_ideas = SOV_s4_ln_soviets
+			set_country_flag = SOV_s4_ln_done
+			country_event = aoh_sov.821
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_iv_mx_brigades
+		icon = GFX_goal_generic_defence
+		x = 8
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_iv_sejm }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_br_w7_running
+			has_country_flag = SOV_rule_marx
+		}
+		completion_reward = {
+			add_ideas = SOV_s4_mx_brigades
+			set_country_flag = SOV_s4_mx_done
+			country_event = aoh_sov.822
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_iv_shapka_ashes
+		icon = GFX_focus_SOV_iv_shapka_ashes
+		x = 20
+		y = 0
+		cost = 4
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_br_w7_kremlin_won
+			OR = {
+				has_country_flag = SOV_br_ukr_path_monomakh
+				has_country_flag = SOV_br_lavra_given
+				has_country_flag = SOV_br_lavra_hidden
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_s4_ashes_done
+			if = {
+				limit = { has_country_flag = SOV_br_ukr_path_monomakh }
+				if = {
+					limit = { has_country_flag = SOV_br_w7_win_t3 }
+					country_event = aoh_sov.831
+				}
+				else = { country_event = aoh_sov.830 }
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = SOV_br_lavra_given }
+					country_event = aoh_sov.832
+				}
+				else = {
+					if = {
+						limit = { has_country_flag = SOV_br_lavra_hidden }
+						country_event = aoh_sov.833
+					}
+				}
+			}
+			country_event = aoh_sov.814
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_iv_kyiv_protocol
+		icon = GFX_focus_SOV_iv_kyiv_protocol
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = SOV_iv_sejm }
+		mutually_exclusive = { focus = SOV_iv_reserve }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_br_w7_kremlin_won
+			NOT = { has_country_flag = SOV_br_lavra_wait }
+			OR = {
+				has_country_flag = SOV_s4_ashes_done
+				NOT = {
+					OR = {
+						has_country_flag = SOV_br_ukr_path_monomakh
+						has_country_flag = SOV_br_lavra_given
+						has_country_flag = SOV_br_lavra_hidden
+					}
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = SOV_br_w7_win_t0 }
+				set_country_flag = SOV_w7_tier_0
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_win_t1 }
+				set_country_flag = SOV_w7_tier_1
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_win_t2 }
+				set_country_flag = SOV_w7_tier_2
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_win_t3 }
+				set_country_flag = SOV_w7_tier_3
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_s4_ln_done
+					check_variable = {
+						var = global.aoh_p_lenin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_lenin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_lenin
+				}
+				aoh_p_lenin_design_p5 = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_s4_mx_done
+					check_variable = {
+						var = global.aoh_p_marx_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_marx_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_marx
+				}
+				aoh_p_marx_design_p5 = yes
+			}
+			if = {
+				limit = { has_idea = SOV_s4_sejm_reserves }
+				remove_ideas = SOV_s4_sejm_reserves
+			}
+			if = {
+				limit = { has_idea = SOV_s4_st_rear }
+				remove_ideas = SOV_s4_st_rear
+			}
+			if = {
+				limit = { has_idea = SOV_s4_ln_soviets }
+				remove_ideas = SOV_s4_ln_soviets
+			}
+			if = {
+				limit = { has_idea = SOV_s4_mx_brigades }
+				remove_ideas = SOV_s4_mx_brigades
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_win_t3 }
+				country_event = aoh_sov.841
+			}
+			else = { country_event = aoh_sov.840 }
+			aoh_chapter_5_close = yes
+			country_event = aoh_sov.812
+			country_event = aoh_sov.813
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_iv_reserve
+		icon = GFX_goal_generic_dangerous_deal
+		x = 4
+		y = 1
+		cost = 5
+		prerequisite = { focus = SOV_iv_sejm }
+		mutually_exclusive = { focus = SOV_iv_kyiv_protocol }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_br_w7_kremlin_lost
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = SOV_br_w7_loss_t0 }
+				set_country_flag = SOV_w7_tier_0
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_loss_t1 }
+				set_country_flag = SOV_w7_tier_1
+				set_country_flag = SOV_s4_humiliated
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_p_lenin_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_lenin_role
+							value = 1
+							compare = equals
+						}
+						has_country_flag = aoh_hosts_lenin
+					}
+					aoh_p_lenin_drift_p5 = yes
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_p_marx_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_marx_role
+							value = 1
+							compare = equals
+						}
+						has_country_flag = aoh_hosts_marx
+					}
+					aoh_p_marx_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_loss_t2 }
+				set_country_flag = SOV_w7_tier_2
+				country_event = aoh_sov.1
+				country_event = aoh_sov.2
+				country_event = aoh_sov.851
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_loss_t3 }
+				set_country_flag = SOV_w7_tier_3
+				country_event = aoh_sov.1
+				country_event = aoh_sov.2
+				if = {
+					limit = { has_country_flag = SOV_br_w7_protectorate }
+					country_event = aoh_sov.853
+				}
+				else = { country_event = aoh_sov.852 }
+			}
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = SOV_br_w7_loss_t0
+						has_country_flag = SOV_br_w7_loss_t1
+					}
+				}
+				country_event = aoh_sov.850
+			}
+			if = {
+				limit = { has_idea = SOV_s4_sejm_reserves }
+				remove_ideas = SOV_s4_sejm_reserves
+			}
+			if = {
+				limit = { has_idea = SOV_s4_st_rear }
+				remove_ideas = SOV_s4_st_rear
+			}
+			if = {
+				limit = { has_idea = SOV_s4_ln_soviets }
+				remove_ideas = SOV_s4_ln_soviets
+			}
+			if = {
+				limit = { has_idea = SOV_s4_mx_brigades }
+				remove_ideas = SOV_s4_mx_brigades
+			}
+			aoh_chapter_5_close = yes
+			country_event = aoh_sov.811
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

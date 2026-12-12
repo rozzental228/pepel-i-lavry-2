@@ -1,0 +1,3172 @@
+add_namespace = aoh_ger
+country_event = {
+	id = aoh_ger.1000
+	title = aoh_ger.1000.t
+	desc = aoh_ger.1000.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1000.oa
+		set_country_flag = GER_ev_s1_same
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1000.ob
+		set_country_flag = GER_ev_s1_machine
+		add_political_power = -10
+		add_war_support = 0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1001
+	title = aoh_ger.1001.t
+	desc = aoh_ger.1001.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1001.oa
+		set_country_flag = GER_ev_s1_custody_civ
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1001.ob
+		set_country_flag = GER_ev_s1_custody_app
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1002
+	title = aoh_ger.1002.t
+	desc = aoh_ger.1002.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1002.oa
+		set_country_flag = GER_ev_s1_returned
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1002.ob
+		set_country_flag = GER_ev_s1_list
+		add_political_power = 10
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1002.oc
+		set_country_flag = GER_ev_s1_burnt
+		add_stability = 0.01
+		add_war_support = -0.01
+		ai_chance = { factor = 2 }
+	}
+}
+news_event = {
+	id = aoh_ger.1003
+	title = aoh_ger.1003.t
+	desc = aoh_ger.1003.d
+	picture = GFX_news_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.1003.oa
+		set_country_flag = GER_ev_s1_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1004
+	title = aoh_ger.1004.t
+	desc = aoh_ger.1004.d
+	picture = GFX_report_event_GER_hitler
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		has_country_flag = GER_path_one_order
+	}
+	option = {
+		name = aoh_ger.1004.oa
+		set_country_flag = GER_ev_s1_case_file
+		add_stability = -0.01
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1004.ob
+		set_country_flag = GER_ev_s1_clean
+		add_stability = -0.02
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1005
+	title = aoh_ger.1005.t
+	desc = aoh_ger.1005.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1005.oa
+		set_country_flag = GER_ev_s1_read_aloud
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1005.ob
+		set_country_flag = GER_ev_s1_short
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1005.oc
+		set_country_flag = GER_ev_s1_envelope
+		add_war_support = 0.01
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1020
+	title = aoh_ger.1020.t
+	desc = aoh_ger.1020.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1020.oa
+		set_country_flag = GER_ev_s2_list_all
+		add_stability = -0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1020.ob
+		set_country_flag = GER_ev_s2_list_cut
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1020.oc
+		set_country_flag = GER_ev_s2_list_notes
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1021
+	title = aoh_ger.1021.t
+	desc = aoh_ger.1021.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1021.oa
+		set_country_flag = GER_ev_s2_pay_treasury
+		add_political_power = -15
+		add_stability = 0.01
+		add_war_support = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1021.ob
+		set_country_flag = GER_ev_s2_pay_allies
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1022
+	title = aoh_ger.1022.t
+	desc = aoh_ger.1022.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1022.oa
+		set_country_flag = GER_ev_s2_calc_open
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1022.ob
+		set_country_flag = GER_ev_s2_calc_sealed
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1023
+	title = aoh_ger.1023.t
+	desc = aoh_ger.1023.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1023.oa
+		set_country_flag = GER_ev_s2_origin_open
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1023.ob
+		set_country_flag = GER_ev_s2_origin_human
+		add_war_support = 0.02
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1023.oc
+		set_country_flag = GER_ev_s2_origin_ask
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1024
+	title = aoh_ger.1024.t
+	desc = aoh_ger.1024.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		has_country_flag = GER_tbl_open
+	}
+	option = {
+		name = aoh_ger.1024.oa
+		set_country_flag = GER_ev_s2_rule_note
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1024.ob
+		set_country_flag = GER_ev_s2_rule_strike
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1040
+	title = aoh_ger.1040.t
+	desc = aoh_ger.1040.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1040.oa
+		set_country_flag = GER_ev_s2b_map_hatched
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1040.ob
+		set_country_flag = GER_ev_s2b_map_grey
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+}
+news_event = {
+	id = aoh_ger.1041
+	title = aoh_ger.1041.t
+	desc = aoh_ger.1041.d
+	picture = GFX_news_event_generic_army
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.1041.oa
+		set_country_flag = GER_ev_s2b_news_p6
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1042
+	title = aoh_ger.1042.t
+	desc = aoh_ger.1042.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1042.oa
+		set_country_flag = GER_ev_s2b_oath_three
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1042.ob
+		set_country_flag = GER_ev_s2b_oath_german
+		add_war_support = 0.02
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1043
+	title = aoh_ger.1043.t
+	desc = aoh_ger.1043.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1043.oa
+		set_country_flag = GER_ev_s2b_toll
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1043.ob
+		set_country_flag = GER_ev_s2b_free_pass
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.1044
+	title = aoh_ger.1044.t
+	desc = aoh_ger.1044.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1044.oa
+		set_country_flag = GER_ev_s2b_ledger_consent
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1044.ob
+		set_country_flag = GER_ev_s2b_ledger_talk
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.1045
+	title = aoh_ger.1045.t
+	desc = aoh_ger.1045.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1045.oa
+		set_country_flag = GER_ev_s2b_complaint_heard
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1045.ob
+		set_country_flag = GER_ev_s2b_complaint_refused
+		add_political_power = 10
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1045.oc
+		set_country_flag = GER_ev_s2b_complaint_silent
+		add_war_support = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1046
+	title = aoh_ger.1046.t
+	desc = aoh_ger.1046.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1046.oa
+		set_country_flag = GER_ev_s2b_map_final
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1046.ob
+		set_country_flag = GER_ev_s2b_map_clean
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1070
+	title = aoh_ger.1070.t
+	desc = aoh_ger.1070.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1070.oa
+		set_country_flag = GER_ev_s3_copy_staff
+		add_war_support = 0.03
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1070.ob
+		set_country_flag = GER_ev_s3_copy_letter
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1070.oc
+		set_country_flag = GER_ev_s3_copy_check
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1071
+	title = aoh_ger.1071.t
+	desc = aoh_ger.1071.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1071.oa
+		set_country_flag = GER_ev_s3_corridor_closed
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1071.ob
+		set_country_flag = GER_ev_s3_corridor_open
+		add_stability = 0.01
+		add_war_support = 0.01
+		ai_chance = { factor = 3 }
+	}
+}
+news_event = {
+	id = aoh_ger.1072
+	title = aoh_ger.1072.t
+	desc = aoh_ger.1072.d
+	picture = GFX_news_event_generic_army
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.1072.oa
+		set_country_flag = GER_ev_s3_news_three
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1073
+	title = aoh_ger.1073.t
+	desc = aoh_ger.1073.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		has_country_flag = GER_w6_win
+	}
+	option = {
+		name = aoh_ger.1073.oa
+		set_country_flag = GER_ev_s3_terms_kept
+		add_stability = 0.02
+		add_war_support = -0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1073.ob
+		set_country_flag = GER_ev_s3_terms_cut
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1074
+	title = aoh_ger.1074.t
+	desc = aoh_ger.1074.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		has_country_flag = GER_w6_loss
+	}
+	option = {
+		name = aoh_ger.1074.oa
+		set_country_flag = GER_ev_s3_loss_executor
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1074.ob
+		set_country_flag = GER_ev_s3_loss_cabinet
+		add_stability = -0.01
+		add_political_power = -10
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.1075
+	title = aoh_ger.1075.t
+	desc = aoh_ger.1075.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1075.oa
+		set_country_flag = GER_ev_s3_oversight_cond
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1075.ob
+		set_country_flag = GER_ev_s3_oversight_open
+		add_political_power = 10
+		add_war_support = 0.01
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1100
+	title = aoh_ger.1100.t
+	desc = aoh_ger.1100.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1100.oa
+		set_country_flag = GER_ev_s4_extract
+		add_political_power = -5
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1100.ob
+		set_country_flag = GER_ev_s4_telegram
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1101
+	title = aoh_ger.1101.t
+	desc = aoh_ger.1101.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1101.oa
+		set_country_flag = GER_ev_s4_names_witness
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1101.ob
+		set_country_flag = GER_ev_s4_names_sealed
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1102
+	title = aoh_ger.1102.t
+	desc = aoh_ger.1102.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1102.oa
+		set_country_flag = GER_ev_s4_resurvey
+		add_political_power = -10
+		add_war_support = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1102.ob
+		set_country_flag = GER_ev_s4_map_note
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+}
+news_event = {
+	id = aoh_ger.1103
+	title = aoh_ger.1103.t
+	desc = aoh_ger.1103.d
+	picture = GFX_news_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.1103.oa
+		set_country_flag = GER_ev_s4_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1120
+	title = aoh_ger.1120.t
+	desc = aoh_ger.1120.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1120.oa
+		set_country_flag = GER_ev_s5_name_entered
+		add_stability = -0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1120.ob
+		set_country_flag = GER_ev_s5_dash
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.1121
+	title = aoh_ger.1121.t
+	desc = aoh_ger.1121.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1121.oa
+		set_country_flag = GER_ev_s5_published
+		add_stability = 0.01
+		add_war_support = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1121.ob
+		set_country_flag = GER_ev_s5_withheld
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1122
+	title = aoh_ger.1122.t
+	desc = aoh_ger.1122.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1122.oa
+		set_country_flag = GER_ev_s5_line_kept
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1122.ob
+		set_country_flag = GER_ev_s5_line_watch
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_ger.1123
+	title = aoh_ger.1123.t
+	desc = aoh_ger.1123.d
+	picture = GFX_news_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.1123.oa
+		set_country_flag = GER_ev_s5_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1140
+	title = aoh_ger.1140.t
+	desc = aoh_ger.1140.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1140.oa
+		set_country_flag = GER_ev_s6_guarantor_bank
+		add_political_power = -10
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1140.ob
+		set_country_flag = GER_ev_s6_guarantor_staff
+		add_political_power = 5
+		add_war_support = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1140.oc
+		set_country_flag = GER_ev_s6_guarantor_own
+		add_political_power = -20
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1141
+	title = aoh_ger.1141.t
+	desc = aoh_ger.1141.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1141.oa
+		set_country_flag = GER_ev_s6_file_read
+		add_political_power = -5
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1141.ob
+		set_country_flag = GER_ev_s6_file_shelved
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1142
+	title = aoh_ger.1142.t
+	desc = aoh_ger.1142.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1142.oa
+		set_country_flag = GER_ev_s6_copy_swap
+		add_political_power = -5
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1142.ob
+		set_country_flag = GER_ev_s6_copy_refuse
+		add_political_power = 5
+		add_war_support = 0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1143
+	title = aoh_ger.1143.t
+	desc = aoh_ger.1143.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1143.oa
+		set_country_flag = GER_ev_s6_cost_inquiry
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1143.ob
+		set_country_flag = GER_ev_s6_cost_closed
+		add_political_power = 10
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.1144
+	title = aoh_ger.1144.t
+	desc = aoh_ger.1144.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1144.oa
+		set_country_flag = GER_ev_s6_unfinished_yes
+		add_stability = -0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1144.ob
+		set_country_flag = GER_ev_s6_unfinished_no
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.1145
+	title = aoh_ger.1145.t
+	desc = aoh_ger.1145.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1145.oa
+		set_country_flag = GER_ev_s6_returned_log
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1145.ob
+		set_country_flag = GER_ev_s6_returned_closed
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1180
+	title = aoh_ger.1180.t
+	desc = aoh_ger.1180.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1180.oa
+		set_country_flag = GER_ev_s7_archive_ministry
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1180.ob
+		set_country_flag = GER_ev_s7_archive_commission
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1180.oc
+		set_country_flag = GER_ev_s7_archive_home
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1181
+	title = aoh_ger.1181.t
+	desc = aoh_ger.1181.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1181.oa
+		set_country_flag = GER_ev_s7_ledgers_read
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1181.ob
+		set_country_flag = GER_ev_s7_ledgers_entered
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1182
+	title = aoh_ger.1182.t
+	desc = aoh_ger.1182.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1182.oa
+		set_country_flag = GER_ev_s7_no_date
+		add_stability = 0.01
+		add_war_support = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1182.ob
+		set_country_flag = GER_ev_s7_review
+		add_political_power = -5
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+}
+news_event = {
+	id = aoh_ger.1183
+	title = aoh_ger.1183.t
+	desc = aoh_ger.1183.d
+	picture = GFX_news_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.1183.oa
+		set_country_flag = GER_ev_s7_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.1184
+	title = aoh_ger.1184.t
+	desc = aoh_ger.1184.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.1184.oa
+		set_country_flag = GER_ev_s7_chair_stays
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1184.ob
+		set_country_flag = GER_ev_s7_chair_out
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.301
+	title = aoh_ger.301.t
+	desc = aoh_ger.301.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		GER_pw_open_table_pact = yes
+		set_country_flag = GER_k01_seen
+	}
+	option = {
+		name = aoh_ger.301.oa
+		add_to_variable = { GER_w_bis = 5 }
+		GER_pw_recalc = yes
+		set_country_flag = GER_k01_seal
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.301.ob
+		add_to_variable = { GER_w_civ = 5 }
+		GER_pw_recalc = yes
+		set_country_flag = GER_k01_record
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.301.oc
+		add_to_variable = { GER_w_hit = 3 }
+		GER_pw_recalc = yes
+		set_country_flag = GER_k01_split
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.302
+	title = aoh_ger.302.t
+	desc = aoh_ger.302.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.302.oa
+		GER_pw_k02_concede = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.302.ob
+		GER_pw_k02_bypass = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.302.oc
+		trigger = {
+			check_variable = {
+				var = GER_w_civ
+				value = 20
+				compare = greater_than_or_equals
+			}
+		}
+		GER_pw_k02_commission = yes
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.303
+	title = aoh_ger.303.t
+	desc = aoh_ger.303.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.303.oa
+		GER_pw_hand_over_overweight = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.303.ob
+		GER_pw_two_against_one = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.303.oc
+		set_country_flag = GER_restore_open
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.304
+	title = aoh_ger.304.t
+	desc = aoh_ger.304.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.304.oa
+		add_to_variable = { GER_w_bis = -10 }
+		add_to_variable = { GER_w_civ = 5 }
+		GER_pw_recalc = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_bismarck
+				has_country_flag = GER_tbl_balanced
+			}
+			aoh_p_bismarck_design_p20 = yes
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_bismarck_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_bismarck_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_bismarck
+				}
+				set_country_flag = GER_tbl_owed_304
+			}
+		}
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.304.ob
+		GER_pw_hand_over_overweight = yes
+		aoh_p_bismarck_drift_p5 = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.304.oc
+		set_country_flag = GER_restore_open
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.305
+	title = aoh_ger.305.t
+	desc = aoh_ger.305.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.305.oa
+		GER_pw_unseat_bis = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.305.ob
+		add_to_variable = { GER_w_kai = -10 }
+		GER_pw_recalc = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.306
+	title = aoh_ger.306.t
+	desc = aoh_ger.306.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.306.oa
+		GER_pw_k06_return = yes
+		GER_pw_recalc = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.306.ob
+		add_political_power = -100
+		add_stability = -0.1
+		GER_pw_k06_refuse = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.306.oc
+		GER_pw_k06_return = yes
+		if = {
+			limit = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_shadow_over_bis
+			}
+			if = {
+				limit = { has_country_flag = GER_seat_hit_in }
+				GER_pw_unseat_hit = yes
+			}
+			if = {
+				limit = { has_country_flag = GER_seat_kai_in }
+				GER_pw_unseat_kai = yes
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_shadow_over_hit
+			}
+			if = {
+				limit = { has_country_flag = GER_seat_bis_in }
+				GER_pw_unseat_bis = yes
+			}
+			if = {
+				limit = { has_country_flag = GER_seat_kai_in }
+				GER_pw_unseat_kai = yes
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_shadow_over_kai
+			}
+			if = {
+				limit = { has_country_flag = GER_seat_bis_in }
+				GER_pw_unseat_bis = yes
+			}
+			if = {
+				limit = { has_country_flag = GER_seat_hit_in }
+				GER_pw_unseat_hit = yes
+			}
+		}
+		GER_pw_recalc = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.307
+	title = aoh_ger.307.t
+	desc = aoh_ger.307.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.307.oa
+		add_stability = -0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.307.ob
+		set_country_flag = GER_forged_seal
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.308
+	title = aoh_ger.308.t
+	desc = aoh_ger.308.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.308.oa
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.308.ob
+		trigger = {
+			OR = {
+				has_country_flag = GER_hitler_testified
+				has_country_flag = GER_kaiser_doorn
+			}
+		}
+		if = {
+			limit = { has_country_flag = GER_k08_hit }
+			GER_pw_seat_gone_hit = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_k08_kai }
+			GER_pw_seat_gone_kai = yes
+		}
+		GER_pw_recalc = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.309
+	title = aoh_ger.309.t
+	desc = aoh_ger.309.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.309.oa
+		set_country_flag = GER_note_open
+		set_global_flag = GER_table_open
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.309.ob
+		set_country_flag = GER_note_closed
+		set_global_flag = GER_table_closed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.310
+	title = aoh_ger.310.t
+	desc = aoh_ger.310.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.310.oa
+		GER_pw_enter_order = yes
+		set_country_flag = GER_night_foiled
+		set_country_flag = GER_night_closed
+		aoh_se_GER_se_unawake = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.310.ob
+		GER_pw_enter_order = yes
+		set_country_flag = GER_night_foiled
+		set_country_flag = GER_inventory_civil
+		aoh_se_GER_se_unawake = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.311
+	title = aoh_ger.311.t
+	desc = aoh_ger.311.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.311.oa
+		GER_pw_k11_cancel = yes
+		add_stability = -0.05
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.311.ob
+		set_country_flag = GER_cwk_mutiny
+		country_event = aoh_ger.312
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.312
+	title = aoh_ger.312.t
+	desc = aoh_ger.312.d
+	picture = GFX_report_event_ger_civil_war
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.312.oa
+		trigger = {
+			NOT = { has_country_flag = GER_cw_target_bis }
+			NOT = { has_country_flag = GER_cwk_kai_hit }
+			OR = {
+				has_country_flag = GER_cwk_night
+				has_country_flag = GER_cwk_three
+				has_country_flag = GER_cwk_kai_bis
+				has_country_flag = GER_seat_bis_in
+			}
+		}
+		set_country_flag = GER_cw_berlin_bis
+		if = {
+			limit = { has_country_flag = GER_cwk_night }
+			GER_pw_civil_start_night = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_three }
+			GER_pw_civil_start_three = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_kai_bis }
+			GER_pw_civil_start_kai_bis = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_kai_hit }
+			GER_pw_civil_start_kai_hit = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_mutiny }
+			GER_pw_civil_start_mutiny = yes
+		}
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.312.ob
+		trigger = {
+			NOT = { has_country_flag = GER_cw_target_hit }
+			NOT = { has_country_flag = GER_cwk_kai_bis }
+			OR = {
+				has_country_flag = GER_cwk_night
+				has_country_flag = GER_cwk_three
+				has_country_flag = GER_cwk_kai_hit
+				has_country_flag = GER_seat_hit_in
+			}
+		}
+		set_country_flag = GER_cw_berlin_hit
+		if = {
+			limit = { has_country_flag = GER_cwk_night }
+			GER_pw_civil_start_night = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_three }
+			GER_pw_civil_start_three = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_kai_bis }
+			GER_pw_civil_start_kai_bis = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_kai_hit }
+			GER_pw_civil_start_kai_hit = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_mutiny }
+			GER_pw_civil_start_mutiny = yes
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.312.oc
+		trigger = {
+			NOT = { has_country_flag = GER_cw_target_kai }
+			NOT = { has_country_flag = GER_cwk_night }
+			OR = {
+				has_country_flag = GER_cwk_three
+				has_country_flag = GER_cwk_kai_bis
+				has_country_flag = GER_cwk_kai_hit
+				has_country_flag = GER_seat_kai_in
+			}
+		}
+		set_country_flag = GER_cw_berlin_kai
+		if = {
+			limit = { has_country_flag = GER_cwk_night }
+			GER_pw_civil_start_night = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_three }
+			GER_pw_civil_start_three = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_kai_bis }
+			GER_pw_civil_start_kai_bis = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_kai_hit }
+			GER_pw_civil_start_kai_hit = yes
+		}
+		if = {
+			limit = { has_country_flag = GER_cwk_mutiny }
+			GER_pw_civil_start_mutiny = yes
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.313
+	title = aoh_ger.313.t
+	desc = aoh_ger.313.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.313.oa
+		GER_pw_front_table = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.313.ob
+		set_country_flag = GER_front_refused
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.314
+	title = aoh_ger.314.t
+	desc = aoh_ger.314.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	option = {
+		name = aoh_ger.314.oa
+		set_country_flag = GER_cw_act_public
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.314.ob
+		set_country_flag = GER_cw_act_service
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.314.oc
+		trigger = {
+			has_country_flag = GER_cw_loser_hit
+			check_variable = {
+				var = GER_cw_tier
+				value = 3
+				compare = equals
+			}
+		}
+		set_country_flag = GER_cw_trial_open
+		set_country_flag = GER_hitler_testified
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.314.od
+		trigger = {
+			has_country_flag = GER_cw_loser_hit
+			check_variable = {
+				var = GER_cw_tier
+				value = 3
+				compare = equals
+			}
+		}
+		set_country_flag = GER_cw_trial_closed
+		add_to_variable = { GER_archive_cases = 1 }
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.315
+	title = aoh_ger.315.t
+	desc = aoh_ger.315.d
+	picture = GFX_report_event_regency
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = { aoh_se_GER_se_kaiser = yes }
+	option = {
+		name = aoh_ger.315.oa
+		trigger = {
+			has_country_flag = GER_seat_bis_in
+			has_country_flag = GER_seat_hit_in
+		}
+		GER_pw_kaiser_trium = yes
+		set_country_flag = GER_k15_done
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.315.ob
+		trigger = {
+			has_country_flag = GER_seat_bis_in
+			has_country_flag = GER_seat_hit_in
+		}
+		GER_pw_kaiser_trium = yes
+		GER_pw_unseat_hit = yes
+		set_country_flag = GER_k15_done
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.315.oc
+		trigger = {
+			has_country_flag = GER_seat_bis_in
+			has_country_flag = GER_seat_hit_in
+		}
+		GER_pw_kaiser_trium = yes
+		GER_pw_unseat_bis = yes
+		set_country_flag = GER_k15_done
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.315.od
+		trigger = {
+			has_country_flag = GER_seat_bis_in
+			has_country_flag = GER_seat_hit_in
+		}
+		set_country_flag = GER_cwk_three
+		set_country_flag = GER_k15_done
+		country_event = aoh_ger.312
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_ger.315.oe
+		trigger = {
+			has_country_flag = GER_seat_bis_in
+			NOT = { has_country_flag = GER_seat_hit_in }
+		}
+		GER_pw_kaiser_bk = yes
+		set_country_flag = GER_k15_done
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.315.of
+		trigger = {
+			has_country_flag = GER_seat_bis_in
+			NOT = { has_country_flag = GER_seat_hit_in }
+		}
+		set_country_flag = GER_cwk_kai_bis
+		set_country_flag = GER_k15_done
+		country_event = aoh_ger.312
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_ger.315.og
+		trigger = {
+			has_country_flag = GER_seat_hit_in
+			NOT = { has_country_flag = GER_seat_bis_in }
+		}
+		GER_pw_kaiser_hk = yes
+		set_country_flag = GER_k15_done
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.315.oh
+		trigger = {
+			has_country_flag = GER_seat_hit_in
+			NOT = { has_country_flag = GER_seat_bis_in }
+		}
+		set_country_flag = GER_cwk_kai_hit
+		set_country_flag = GER_k15_done
+		country_event = aoh_ger.312
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_ger.101
+	title = aoh_ger.101.t
+	desc = aoh_ger.101.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.101.oa
+		set_country_flag = GER_e01_copies
+		set_country_flag = GER_ev_radio
+		add_stability = -0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.101.ob
+		set_country_flag = GER_e01_staff
+		set_country_flag = GER_ev_radio
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.102
+	title = aoh_ger.102.t
+	desc = aoh_ger.102.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.102.oa
+		set_country_flag = GER_e02_split
+		set_country_flag = GER_ev_invite
+		set_country_flag = GER_ev_metal
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.102.ob
+		set_country_flag = GER_e02_whole
+		set_country_flag = GER_ev_invite
+		set_country_flag = GER_ev_metal
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.103
+	title = aoh_ger.103.t
+	desc = aoh_ger.103.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.103.oa
+		set_country_flag = GER_e03_open
+		aoh_p_bismarck_drift_m5 = yes
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.103.ob
+		set_country_flag = GER_e03_dept
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.104
+	title = aoh_ger.104.t
+	desc = aoh_ger.104.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = { aoh_se_GER_se_night = yes }
+	option = {
+		name = aoh_ger.104.oa
+		set_country_flag = GER_night_pact
+		country_event = aoh_ger.301
+		ai_chance = { factor = 4 }
+	}
+	option = {
+		name = aoh_ger.104.ob
+		set_country_flag = GER_night_civil
+		set_country_flag = GER_cwk_night
+		country_event = aoh_ger.312
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_ger.105
+	title = aoh_ger.105.t
+	desc = aoh_ger.105.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.105.oa
+		trigger = { has_country_flag = GER_doc_d }
+		set_country_flag = GER_e05_bind
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.105.ob
+		trigger = { has_country_flag = GER_doc_v }
+		set_country_flag = GER_e05_stop
+		add_war_support = 0.03
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.106
+	title = aoh_ger.106.t
+	desc = aoh_ger.106.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.106.oa
+		set_country_flag = GER_e06_open
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.106.ob
+		set_country_flag = GER_e06_closed
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.107
+	title = aoh_ger.107.t
+	desc = aoh_ger.107.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.107.oa
+		set_country_flag = GER_e07_annex
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.107.ob
+		set_country_flag = GER_e07_military
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.108
+	title = aoh_ger.108.t
+	desc = aoh_ger.108.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.108.oa
+		set_country_flag = GER_e08_witness
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.108.ob
+		set_country_flag = GER_e08_command
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.109
+	title = aoh_ger.109.t
+	desc = aoh_ger.109.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.109.oa
+		set_country_flag = GER_e09_public
+		set_global_flag = GER_pol_map_public
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.109.ob
+		set_country_flag = GER_e09_closed
+		set_global_flag = GER_pol_map_closed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.110
+	title = aoh_ger.110.t
+	desc = aoh_ger.110.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.110.oa
+		set_country_flag = GER_e10_mutual
+		set_global_flag = GER_north_mutual
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.110.ob
+		set_country_flag = GER_e10_separate
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.126
+	title = aoh_ger.126.t
+	desc = aoh_ger.126.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.126.oa
+		set_country_flag = GER_e126_commission
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.126.ob
+		set_country_flag = GER_e126_staff
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.111
+	title = aoh_ger.111.t
+	desc = aoh_ger.111.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.111.oa
+		set_country_flag = GER_e11_check
+		aoh_p_bismarck_drift_m5 = yes
+		set_country_flag = GER_ev_order
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.111.ob
+		set_country_flag = GER_e11_obey
+		aoh_p_bismarck_drift_p5 = yes
+		set_country_flag = GER_ev_order
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.112
+	title = aoh_ger.112.t
+	desc = aoh_ger.112.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.112.oa
+		trigger = {
+			NOT = { has_country_flag = GER_path_one_order }
+		}
+		set_country_flag = GER_e12_checks
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.112.ob
+		set_country_flag = GER_e12_force
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.127
+	title = aoh_ger.127.t
+	desc = aoh_ger.127.d
+	picture = GFX_report_event_monarchy_question
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.127.oa
+		set_country_flag = GER_kaiser_crowned
+		GER_pw_on_f040_crown = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.127.ob
+		set_country_flag = GER_crown_waits
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_ger.113
+	title = aoh_ger.113.t
+	desc = aoh_ger.113.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.113.oa
+		set_country_flag = GER_e13_open
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.113.ob
+		set_country_flag = GER_e13_under
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.128
+	title = aoh_ger.128.t
+	desc = aoh_ger.128.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.128.oa
+		set_country_flag = GER_hitler_given
+		GER_pw_on_hitler_given = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.128.ob
+		trigger = {
+			NOT = { has_country_flag = GER_path_one_order }
+			NOT = { has_country_flag = GER_form_sole_hit }
+		}
+		set_country_flag = GER_hitler_hidden
+		GER_pw_on_hitler_hidden = yes
+		add_stability = -0.02
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_ger.129
+	title = aoh_ger.129.t
+	desc = aoh_ger.129.d
+	picture = GFX_report_event_monarchy_question
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.129.oa
+		set_country_flag = GER_kaiser_doorn
+		GER_pw_on_kaiser_home = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.129.ob
+		set_country_flag = GER_kaiser_banner
+		GER_pw_on_kaiser_banner = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.114
+	title = aoh_ger.114.t
+	desc = aoh_ger.114.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.114.oa
+		set_country_flag = GER_e14_civil
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.114.ob
+		set_country_flag = GER_e14_staff
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.115
+	title = aoh_ger.115.t
+	desc = aoh_ger.115.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.115.oa
+		set_country_flag = GER_e15_open
+		aoh_p_bismarck_drift_m5 = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.115.ob
+		set_country_flag = GER_e15_closed
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.123
+	title = aoh_ger.123.t
+	desc = aoh_ger.123.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.123.oa
+		set_country_flag = GER_e23_talk
+		set_global_flag = GER_ruhr_talk
+		GER_pw_on_f043_talk = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.123.ob
+		set_country_flag = GER_e23_crush
+		set_global_flag = GER_ruhr_crush
+		GER_pw_on_f043_crush = yes
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.124
+	title = aoh_ger.124.t
+	desc = aoh_ger.124.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.124.oa
+		set_country_flag = GER_e24_open
+		set_global_flag = GER_note_balance_open
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.124.ob
+		set_country_flag = GER_e24_closed
+		set_global_flag = GER_note_balance_closed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.130
+	title = aoh_ger.130.t
+	desc = aoh_ger.130.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.130.oa
+		set_country_flag = GER_f053_open
+		GER_pw_on_f053_open = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.130.ob
+		set_country_flag = GER_f053_closed
+		GER_pw_on_f053_closed = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.116
+	title = aoh_ger.116.t
+	desc = aoh_ger.116.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.116.oa
+		set_country_flag = GER_e16_sign
+		GER_pw_on_f060_sign = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.116.ob
+		set_country_flag = GER_e16_condemn
+		GER_pw_on_f060_condemn = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.116.oc
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_bismarck_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_bismarck_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_bismarck
+			NOT = { has_global_flag = aoh_p_bismarck_fulfilled }
+			ROOT = { is_subject = no }
+		}
+		set_country_flag = GER_e16_abdicate
+		aoh_p_bismarck_abdicate = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_ger.117
+	title = aoh_ger.117.t
+	desc = aoh_ger.117.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.117.oa
+		set_country_flag = GER_e17_open
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.117.ob
+		set_country_flag = GER_e17_closed
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.131
+	title = aoh_ger.131.t
+	desc = aoh_ger.131.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.131.oa
+		set_country_flag = GER_w11_vs_f
+		set_country_flag = GER_w11_public
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.131.ob
+		set_country_flag = GER_w11_vs_i
+		set_country_flag = GER_w11_public
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.131.oc
+		set_country_flag = GER_w11_vs_e
+		set_country_flag = GER_w11_private
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.118
+	title = aoh_ger.118.t
+	desc = aoh_ger.118.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.118.oa
+		set_country_flag = GER_e18_mandate
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.118.ob
+		set_country_flag = GER_e18_civil
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.119
+	title = aoh_ger.119.t
+	desc = aoh_ger.119.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.119.oa
+		trigger = { has_country_flag = GER_w11d_won }
+		set_country_flag = GER_e19_public
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.119.ob
+		trigger = { has_country_flag = GER_w11d_won }
+		set_country_flag = GER_e19_service
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.119.oc
+		trigger = { has_country_flag = GER_w11d_lost }
+		set_country_flag = GER_e19_certificate
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.119.od
+		trigger = { has_country_flag = GER_w11d_lost }
+		set_country_flag = GER_e19_family
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.120
+	title = aoh_ger.120.t
+	desc = aoh_ger.120.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.120.oa
+		set_country_flag = GER_e20_demand
+		set_global_flag = GER_letter_stop
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.120.ob
+		set_country_flag = GER_e20_custody
+		set_global_flag = GER_letter_custody
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.121
+	title = aoh_ger.121.t
+	desc = aoh_ger.121.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.121.oa
+		set_country_flag = GER_e21_civil
+		GER_pw_on_f074_civil = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_bismarck
+				has_country_flag = GER_tbl_balanced
+			}
+			aoh_p_bismarck_design_p20 = yes
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_bismarck_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_bismarck_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_bismarck
+				}
+				set_country_flag = GER_tbl_owed_074
+			}
+		}
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.121.ob
+		set_country_flag = GER_e21_military
+		GER_pw_on_f074_military = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.122
+	title = aoh_ger.122.t
+	desc = aoh_ger.122.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.122.oa
+		trigger = {
+			has_global_flag = aoh_p_bismarck_fulfilled
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		set_country_flag = GER_e22_resign
+		aoh_p_bismarck_depart = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.122.ob
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_bismarck_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_bismarck_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_bismarck
+			NOT = { has_global_flag = aoh_p_bismarck_fulfilled }
+		}
+		set_country_flag = GER_e22_abdicate
+		aoh_p_bismarck_abdicate = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.122.oc
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_bismarck_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_bismarck_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_bismarck
+			NOT = { has_global_flag = aoh_p_bismarck_fulfilled }
+		}
+		set_country_flag = GER_e22_service
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.122.od
+		trigger = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_bismarck_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_bismarck_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = GER_e22_read_public
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.122.oe
+		trigger = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_bismarck_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_bismarck_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = GER_e22_read_closed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.125
+	title = aoh_ger.125.t
+	desc = aoh_ger.125.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.125.oa
+		set_country_flag = GER_e25_commission
+		set_global_flag = GER_lands_commission
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.125.ob
+		set_country_flag = GER_e25_separate
+		set_global_flag = GER_lands_separate
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.125.oc
+		trigger = { has_country_flag = GER_seat_hit_in }
+		set_country_flag = GER_hitler_given
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.125.od
+		trigger = { has_country_flag = GER_seat_hit_in }
+		set_country_flag = GER_hitler_munich
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.132
+	title = aoh_ger.132.t
+	desc = aoh_ger.132.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.132.oa
+		set_country_flag = GER_e69_civil
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.132.ob
+		set_country_flag = GER_e69_military
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.133
+	title = aoh_ger.133.t
+	desc = aoh_ger.133.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.133.oa
+		set_country_flag = GER_e71_open
+		add_stability = 0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.133.ob
+		set_country_flag = GER_e71_fortress
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.134
+	title = aoh_ger.134.t
+	desc = aoh_ger.134.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_ger.134.oa
+		set_country_flag = GER_epilogue
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.826
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w7_running
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.827
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w7_done
+		set_country_flag = GER_w7_ukr_won
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W7_SOV_tier_SOV
+					value = 1
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w7_t1
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W7_SOV_tier_SOV
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w7_t2
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W7_SOV_tier_SOV
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w7_t3
+		}
+		clr_country_flag = GER_w7_running
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.828
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w7_done
+		set_country_flag = GER_w7_ukr_lost
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W7_SOV_tier_UKR
+					value = 1
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w7_t1
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W7_SOV_tier_UKR
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w7_t2
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W7_SOV_tier_UKR
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w7_t3
+		}
+		clr_country_flag = GER_w7_running
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.829
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_p6a_done
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.830
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9a_running
+		set_country_flag = GER_w9_init_other
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.831
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9a_running
+		set_country_flag = GER_w9_init_ger
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.832
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9a_won_eu
+		clr_country_flag = GER_w9a_running
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.833
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9a_won_ukr
+		clr_country_flag = GER_w9a_running
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.836
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w6_ultimatum
+		GER_pw_war_on = yes
+		if = {
+			limit = { has_country_flag = GER_civil_war }
+			GER_pw_civil_arbitrate = yes
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.837
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w5_done
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.838
+	title = aoh_ger.838.t
+	desc = aoh_ger.838.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.838.oa
+		set_country_flag = GER_w7_watch
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.838.ob
+		set_country_flag = GER_w7_aid_kyiv
+		add_political_power = -15
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.838.oc
+		set_country_flag = GER_w7_aid_none
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_ger.839
+	title = aoh_ger.839.t
+	desc = aoh_ger.839.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.839.oa
+		set_country_flag = GER_w7_ukr_won_read
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.839.ob
+		set_country_flag = GER_w7_east_register
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.840
+	title = aoh_ger.840.t
+	desc = aoh_ger.840.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.840.oa
+		set_country_flag = GER_w7_ukr_lost_read
+		add_stability = -0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.840.ob
+		set_country_flag = GER_w7_refugee_desk
+		add_political_power = -10
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.841
+	title = aoh_ger.841.t
+	desc = aoh_ger.841.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.841.oa
+		set_country_flag = GER_p6a_sectors_noted
+		add_political_power = 10
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.841.ob
+		set_country_flag = GER_p6a_sectors_dispute
+		add_stability = -0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.842
+	title = aoh_ger.842.t
+	desc = aoh_ger.842.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.842.oa
+		set_country_flag = GER_w9a_watch_east
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.842.ob
+		set_country_flag = GER_w9a_warn_kyiv
+		add_political_power = -10
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.843
+	title = aoh_ger.843.t
+	desc = aoh_ger.843.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.843.oa
+		set_country_flag = GER_w9a_result_read
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.843.ob
+		set_country_flag = GER_w9a_result_dispute
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.960
+	title = aoh_ger.960.t
+	desc = aoh_ger.960.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		aoh_war_W9B_FRA_is_running = yes
+		NOT = { aoh_war_W9B_FRA_is_joined = yes }
+	}
+	option = {
+		name = aoh_ger.960.a
+		if = {
+			limit = {
+				aoh_war_W9B_FRA_is_running = yes
+				NOT = { aoh_war_W9B_FRA_is_joined = yes }
+			}
+			aoh_war_W9B_FRA_join = yes
+		}
+		add_war_support = 0.03
+		add_stability = -0.02
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 20
+				is_in_faction_with = FRA
+			}
+		}
+	}
+	option = {
+		name = aoh_ger.960.b
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 4 }
+	}
+}
+country_event = {
+	id = aoh_ger.961
+	title = aoh_ger.961.t
+	desc = aoh_ger.961.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		aoh_war_W9B_ITA_is_running = yes
+		NOT = { aoh_war_W9B_ITA_is_joined = yes }
+	}
+	option = {
+		name = aoh_ger.961.a
+		if = {
+			limit = {
+				aoh_war_W9B_ITA_is_running = yes
+				NOT = { aoh_war_W9B_ITA_is_joined = yes }
+			}
+			aoh_war_W9B_ITA_join = yes
+		}
+		add_war_support = 0.03
+		add_stability = -0.02
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 20
+				is_in_faction_with = ITA
+			}
+		}
+	}
+	option = {
+		name = aoh_ger.961.b
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 4 }
+	}
+}
+country_event = {
+	id = aoh_ger.800
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_p6_won
+		GER_pw_on_p6_win = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.801
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_p6_lost
+		GER_pw_on_p6_loss = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.802
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_p7_won
+		GER_pw_on_p7_win = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.803
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_p7_lost
+		GER_pw_on_p7_loss = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.804
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w6_loss
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W6_ITA_tier_GER
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w6_t2
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W6_ITA_tier_GER
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w6_t3
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.805
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w6_win
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.806
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w6_loss
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W6_FRA_tier_GER
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w6_t2
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W6_FRA_tier_GER
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w6_t3
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.807
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w6_win
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.808
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w6_win
+		aoh_se_GER_se_w6g_end = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.809
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		aoh_se_GER_se_w6g_end = yes
+		set_country_flag = GER_w6_loss
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W6G_tier_GER
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w6_t2
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W6G_tier_GER
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = GER_w6_t3
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.810
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w8c_started
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.811
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w8u_started
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.812
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9b_us_won
+		set_country_flag = GER_w9_over
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.813
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9b_us_won
+		set_country_flag = GER_w9_over
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.814
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9b_us_won
+		set_country_flag = GER_w9_over
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.815
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9b_us_won
+		set_country_flag = GER_w9_over
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.816
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9_win
+		set_country_flag = GER_w9_over
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.817
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9_win
+		set_country_flag = GER_w9_over
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.818
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w9_loss
+		set_country_flag = GER_w9_over
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.820
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w11d_won
+		GER_pw_on_w11d_win = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.821
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w11d_lost
+		GER_pw_on_w11d_loss = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.822
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w11d_won
+		GER_pw_on_w11d_win = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.823
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w11d_lost
+		GER_pw_on_w11d_loss = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.824
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w11d_won
+		GER_pw_on_w11d_win = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.825
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		set_country_flag = GER_w11d_lost
+		GER_pw_on_w11d_loss = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.380
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = GER }
+	option = {
+		GER_pw_recalc = yes
+		ai_chance = { factor = 1 }
+	}
+}

@@ -1,0 +1,89 @@
+focus_tree = {
+	id = USA_ch_II
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USA
+			check_variable = {
+				var = aoh_tree
+				value = 2
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = USA_s2_recession_ledger
+		icon = GFX_goal_generic_consumer_goods
+		x = 0
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s1_border_on_water
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_USA_s1_border_on_water
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		completion_reward = { country_event = aoh_usa.108 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_courier_from_neva
+		icon = GFX_goal_generic_dangerous_deal
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s2_recession_ledger }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.109 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_american_copy
+		icon = GFX_goal_generic_secret_weapon
+		x = 0
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_s2_courier_from_neva }
+		completion_reward = {
+			country_event = aoh_usa.110
+			set_country_flag = USA_copy_exists
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_quiet_hours
+		icon = GFX_focus_USA_s2_quiet_hours
+		x = 0
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s2_american_copy }
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = USA_thr25_seen }
+				country_event = aoh_usa.112
+			}
+			else = { country_event = aoh_usa.113 }
+			aoh_chapter_2_close = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

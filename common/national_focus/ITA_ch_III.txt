@@ -1,0 +1,794 @@
+focus_tree = {
+	id = ITA_ch_III
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ITA
+			check_variable = {
+				var = aoh_tree
+				value = 4
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = ITA_s3_ultimatum_w5
+		icon = GFX_focus_ITA_s3_ultimatum_w5
+		x = 1
+		y = 0
+		cost = 5
+		mutually_exclusive = { focus = ITA_s3_latin_joint_command }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2b_finale_spheres
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			tag = ITA
+			has_country_flag = ITA_w5_required
+			aoh_war_W5_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2b_finale_spheres
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			aoh_war_W5_start = yes
+			country_event = aoh_ita.300
+		}
+		ai_will_do = { factor = 200 }
+	}
+	focus = {
+		id = ITA_s3_latin_joint_command
+		icon = GFX_goal_generic_alliance
+		x = 4
+		y = 1
+		cost = 6
+		mutually_exclusive = { focus = ITA_s3_ultimatum_w5 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2b_finale_spheres
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = ITA_w5_alliance
+			aoh_war_W5_is_waiting = yes
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2b_finale_spheres
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			aoh_war_W5_skip = yes
+			aoh_role_eu_initiator_take = yes
+			set_country_flag = ITA_s3_joint_staff
+			army_experience = 15
+			navy_experience = 10
+			add_war_support = 0.05
+		}
+		ai_will_do = { factor = 200 }
+	}
+	focus = {
+		id = ITA_s3_w5_triumph
+		icon = GFX_goal_generic_demand_territory
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = ITA_s3_ultimatum_w5 }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_war_W5_won_A
+		}
+		completion_reward = {
+			aoh_role_eu_initiator_take = yes
+			set_country_flag = ITA_s3_w5_triumph_done
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_caesar_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_caesar_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_caesar
+				}
+				aoh_p_caesar_design_p15 = yes
+				aoh_p_caesar_drift_p5 = yes
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_augustus_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_augustus_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_augustus
+				}
+				aoh_p_augustus_design_p15 = yes
+				aoh_p_augustus_drift_p5 = yes
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W5_tier
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				set_country_flag = ITA_s3_w5_tier3
+				add_war_support = 0.1
+				add_political_power = 50
+			}
+			else = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W5_tier
+							value = 2
+							compare = greater_than_or_equals
+						}
+					}
+					set_country_flag = ITA_s3_w5_tier2
+					add_war_support = 0.06
+					add_political_power = 30
+				}
+				else = {
+					set_country_flag = ITA_s3_w5_tier1
+					add_war_support = 0.03
+					add_political_power = 15
+				}
+			}
+			country_event = aoh_ita.302
+			country_event = aoh_ita.311
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s3_w5_ides_or_capri
+		icon = GFX_focus_ITA_s3_w5_ides_or_capri
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = ITA_s3_ultimatum_w5 }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_war_W5_won_B
+		}
+		completion_reward = {
+			set_country_flag = ITA_s3_w5_lost
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W5_tier
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				set_country_flag = ITA_triumph_barred
+				set_country_flag = ITA_vassal_of_france
+				if = {
+					limit = { has_global_flag = aoh_p_caesar_captive }
+					aoh_p_caesar_die = yes
+					set_country_flag = ITA_s3_ides_caesar
+				}
+				if = {
+					limit = { has_global_flag = aoh_p_augustus_captive }
+					set_country_flag = ITA_s3_capri_augustus
+				}
+			}
+			country_event = aoh_ita.301
+			country_event = aoh_ita.313
+			country_event = aoh_ita.317
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s3_duum_crisis
+		icon = GFX_goal_generic_political_pressure
+		x = 5
+		y = 0
+		cost = 4
+		bypass = { has_country_flag = ITA_duum_resolved }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_p_caesar_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_augustus_life
+				value = 1
+				compare = equals
+			}
+			NOT = { has_country_flag = ITA_duum_resolved }
+			OR = {
+				has_country_flag = ITA_path_duum
+				has_country_flag = ITA_split
+			}
+			OR = {
+				aoh_war_W5_is_done = yes
+				has_country_flag = ITA_split
+				check_variable = {
+					var = global.aoh_p_caesar_drift
+					value = 75
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = global.aoh_p_augustus_drift
+					value = 75
+					compare = greater_than_or_equals
+				}
+			}
+		}
+		completion_reward = { country_event = aoh_ita.122 }
+		ai_will_do = { factor = 120 }
+	}
+	focus = {
+		id = ITA_s3_alien_laurels
+		icon = GFX_focus_ITA_s3_alien_laurels
+		x = 7
+		y = 0
+		cost = 3
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				check_variable = {
+					var = global.aoh_a_laurel_st
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_a_laurel_st
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_a_fasces_st
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_a_fasces_st
+					value = 3
+					compare = equals
+				}
+			}
+			NOT = {
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_a_laurel_st
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_a_laurel_st
+							value = 3
+							compare = equals
+						}
+					}
+					OR = {
+						check_variable = {
+							var = global.aoh_a_fasces_st
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_a_fasces_st
+							value = 3
+							compare = equals
+						}
+					}
+				}
+			}
+			OR = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s3_laurels_seen
+			country_event = aoh_ita.310
+		}
+		ai_will_do = { factor = 120 }
+	}
+	focus = {
+		id = ITA_s3_fall_of_rome
+		icon = GFX_focus_ITA_s3_fall_of_rome
+		x = 6
+		y = 4
+		cost = 3
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			aoh_war_RomeFall_is_waiting = yes
+			OR = {
+				check_variable = {
+					var = global.aoh_a_laurel_st
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_a_laurel_st
+					value = 3
+					compare = equals
+				}
+			}
+			OR = {
+				check_variable = {
+					var = global.aoh_a_fasces_st
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_a_fasces_st
+					value = 3
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s3_rome_fell
+			country_event = aoh_ita.123
+			country_event = aoh_ita.328
+			country_event = aoh_ita.329
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s3_ultimatum_w6
+		icon = GFX_focus_ITA_s3_ultimatum_w6
+		x = 0
+		y = 2
+		cost = 6
+		prerequisite = {
+			focus = ITA_s3_w5_triumph
+			focus = ITA_s3_w5_ides_or_capri
+			focus = ITA_s3_latin_joint_command
+		}
+		mutually_exclusive = {
+			focus = ITA_s3_x_w6_join_fra
+			focus = ITA_s3_x_w6_join_coalition
+		}
+		available = {
+			tag = ITA
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = aoh_role_eu_initiator
+			NOT = { has_global_flag = GER_path_one_order }
+			aoh_war_W6_ITA_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+		}
+		completion_reward = {
+			aoh_war_W6_ITA_start = yes
+			set_country_flag = ITA_s3_w6_initiator
+			country_event = aoh_ita.320
+		}
+		ai_will_do = { factor = 200 }
+	}
+	focus = {
+		id = ITA_s3_x_w6_join_fra
+		icon = GFX_goal_generic_alliance
+		x = 2
+		y = 2
+		cost = 4
+		prerequisite = {
+			focus = ITA_s3_w5_triumph
+			focus = ITA_s3_w5_ides_or_capri
+			focus = ITA_s3_latin_joint_command
+		}
+		mutually_exclusive = {
+			focus = ITA_s3_ultimatum_w6
+			focus = ITA_s3_x_w6_join_coalition
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = aoh_role_eu_initiator }
+			NOT = { has_global_flag = GER_path_one_order }
+			aoh_war_W6_FRA_is_running = yes
+			aoh_war_W6_ITA_is_waiting = yes
+		}
+		completion_reward = {
+			aoh_war_W6_ITA_skip = yes
+			aoh_war_W6_FRA_join = yes
+			set_country_flag = ITA_s3_w6_joined
+			country_event = aoh_ita.321
+		}
+		ai_will_do = { factor = 200 }
+	}
+	focus = {
+		id = ITA_s3_x_w6_join_coalition
+		icon = GFX_goal_generic_defence
+		x = 4
+		y = 2
+		cost = 4
+		prerequisite = {
+			focus = ITA_s3_w5_triumph
+			focus = ITA_s3_w5_ides_or_capri
+			focus = ITA_s3_latin_joint_command
+		}
+		mutually_exclusive = {
+			focus = ITA_s3_ultimatum_w6
+			focus = ITA_s3_x_w6_join_fra
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_global_flag = GER_path_one_order
+			aoh_war_W6G_is_running = yes
+			aoh_war_W6_ITA_is_waiting = yes
+		}
+		completion_reward = {
+			aoh_war_W6_ITA_skip = yes
+			set_country_flag = ITA_s3_w6_coalition
+			country_event = aoh_ita.322
+		}
+		ai_will_do = { factor = 200 }
+	}
+	focus = {
+		id = ITA_s3_w6_imperial_victory
+		icon = GFX_goal_generic_scientific_exchange
+		x = 1
+		y = 3
+		cost = 6
+		prerequisite = {
+			focus = ITA_s3_ultimatum_w6
+			focus = ITA_s3_x_w6_join_fra
+			focus = ITA_s3_x_w6_join_coalition
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = ITA_vassal_of_france }
+			OR = {
+				has_global_flag = aoh_war_W6_ITA_won_A
+				has_global_flag = aoh_war_W6_FRA_won_A
+				check_variable = {
+					var = global.aoh_war_W6G_win_ITA
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s3_w6_free_victor
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_tier_ENG
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				set_country_flag = ITA_s3_w6_suez
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_tier_GER
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				set_country_flag = ITA_s3_w6_germany_broken
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_tier_ENG
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				set_country_flag = ITA_s3_w6_britain_broken
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_tier_GER
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				add_political_power = 40
+				add_war_support = 0.08
+			}
+			else = {
+				add_political_power = 20
+				add_war_support = 0.04
+			}
+			country_event = aoh_ita.331
+			country_event = aoh_ita.316
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s3_w6_vassal_tribute
+		icon = GFX_goal_generic_neutrality_focus
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = ITA_s3_ultimatum_w6
+			focus = ITA_s3_x_w6_join_fra
+			focus = ITA_s3_x_w6_join_coalition
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = ITA_vassal_of_france
+			OR = {
+				has_global_flag = aoh_war_W6_ITA_won_A
+				has_global_flag = aoh_war_W6_FRA_won_A
+				check_variable = {
+					var = global.aoh_war_W6G_win_ITA
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s3_w6_vassal_share
+			country_event = aoh_ita.330
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s3_w6_mediterranean_front
+		icon = GFX_goal_generic_amphibious_assault
+		x = 3
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = ITA_s3_ultimatum_w6
+			focus = ITA_s3_x_w6_join_fra
+			focus = ITA_s3_x_w6_join_coalition
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				aoh_war_W6_ITA_is_running = yes
+				aoh_war_W6_FRA_is_running = yes
+				aoh_war_W6G_is_running = yes
+			}
+		}
+		completion_reward = { country_event = aoh_ita.323 }
+		ai_will_do = { factor = 60 }
+	}
+	focus = {
+		id = ITA_s3_w6_constitutional_defeat
+		icon = GFX_goal_generic_forceful_treaty
+		x = 4
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = ITA_s3_ultimatum_w6
+			focus = ITA_s3_x_w6_join_fra
+			focus = ITA_s3_x_w6_join_coalition
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_global_flag = aoh_war_W6_ITA_won_B
+				has_global_flag = aoh_war_W6_FRA_won_B
+				check_variable = {
+					var = global.aoh_war_W6G_win_ITA
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s3_w6_lost
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_W6_ITA_tier_GER
+							value = 3
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W6_ITA_tier_ENG
+							value = 3
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W6G_tier_ITA
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				set_country_flag = ITA_s3_w6_def_t3
+				add_stability = -0.08
+				add_war_support = -0.08
+			}
+			else = {
+				if = {
+					limit = {
+						OR = {
+							check_variable = {
+								var = global.aoh_war_W6_ITA_tier_GER
+								value = 2
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_W6_ITA_tier_ENG
+								value = 2
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_W6G_tier_ITA
+								value = 2
+								compare = greater_than_or_equals
+							}
+						}
+					}
+					set_country_flag = ITA_s3_w6_def_t2
+					add_stability = -0.05
+					add_war_support = -0.05
+				}
+				else = {
+					set_country_flag = ITA_s3_w6_def_t1
+					add_stability = -0.03
+					add_war_support = -0.03
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_W6_ITA_tier_GER
+							value = 3
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W6_ITA_tier_ENG
+							value = 3
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W6G_tier_ITA
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				set_country_flag = ITA_triumph_barred
+			}
+			country_event = aoh_ita.332
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s3_w6_empire_or_republic
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 4
+		cost = 6
+		prerequisite = { focus = ITA_s3_w6_imperial_victory }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = ITA_empire }
+			NOT = { has_country_flag = ITA_republic }
+		}
+		completion_reward = { country_event = aoh_ita.340 }
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s3_finale_europe_decided
+		icon = GFX_focus_ITA_s3_finale_europe_decided
+		x = 3
+		y = 5
+		cost = 5
+		prerequisite = {
+			focus = ITA_s3_w6_empire_or_republic
+			focus = ITA_s3_w6_vassal_tribute
+			focus = ITA_s3_w6_constitutional_defeat
+			focus = ITA_s3_fall_of_rome
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_global_flag = aoh_ms_w6_done
+				has_global_flag = aoh_war_W6_ITA_won_A
+				has_global_flag = aoh_war_W6_ITA_won_B
+				has_global_flag = aoh_war_W6_FRA_won_A
+				has_global_flag = aoh_war_W6_FRA_won_B
+				has_global_flag = aoh_war_W6G_won_A
+				has_global_flag = aoh_war_W6G_won_B
+			}
+		}
+		completion_reward = {
+			aoh_chapter_4_close = yes
+			set_country_flag = ITA_s3_chapter_closed
+			country_event = aoh_ita.350
+		}
+		ai_will_do = { factor = 200 }
+	}
+}

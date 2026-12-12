@@ -1,0 +1,153 @@
+focus_tree = {
+	id = USA_ch_III
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USA
+			check_variable = {
+				var = aoh_tree
+				value = 4
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = USA_s3_ocean_no_wall
+		icon = GFX_goal_generic_navy_anti_submarine
+		x = 1
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_sealed_envelope
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_sealed_envelope
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = USA_thr50_seen }
+				country_event = aoh_usa.200
+			}
+			else = { country_event = aoh_usa.201 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_two_ocean_fleet
+		icon = GFX_goal_generic_navy_carrier
+		x = 0
+		y = 1
+		cost = 8
+		prerequisite = { focus = USA_s3_ocean_no_wall }
+		mutually_exclusive = { focus = USA_s3_iron_coastline }
+		completion_reward = { country_event = aoh_usa.203 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_iron_coastline
+		icon = GFX_goal_generic_fortify_city
+		x = 2
+		y = 1
+		cost = 8
+		prerequisite = { focus = USA_s3_ocean_no_wall }
+		mutually_exclusive = { focus = USA_s3_two_ocean_fleet }
+		completion_reward = { country_event = aoh_usa.204 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_peacetime_draft
+		icon = GFX_goal_generic_army_doctrines
+		x = 1
+		y = 2
+		cost = 6
+		prerequisite = {
+			focus = USA_s3_two_ocean_fleet
+			focus = USA_s3_iron_coastline
+		}
+		completion_reward = { country_event = aoh_usa.205 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_caribbean_belt
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 2
+		y = 4
+		cost = 6
+		prerequisite = {
+			focus = USA_s3_two_ocean_fleet
+			focus = USA_s3_iron_coastline
+		}
+		completion_reward = { country_event = aoh_usa.206 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_war_cabinet_split
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s3_peacetime_draft }
+		completion_reward = { country_event = aoh_usa.207 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_lincoln_league
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 0
+		y = 4
+		cost = 5
+		prerequisite = { focus = USA_s3_war_cabinet_split }
+		completion_reward = { country_event = aoh_usa.208 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_europe_verdict
+		icon = GFX_goal_generic_demand_territory
+		x = 1
+		y = 5
+		cost = 6
+		prerequisite = { focus = USA_s3_caribbean_belt }
+		prerequisite = { focus = USA_s3_lincoln_league }
+		available = { has_global_flag = aoh_ms_w6_done }
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = USA_w6_balance }
+				country_event = aoh_usa.211
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = USA_w6_empire }
+					country_event = aoh_usa.210
+				}
+				else = { country_event = aoh_usa.212 }
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s3_two_shores
+		icon = GFX_focus_USA_s3_two_shores
+		x = 1
+		y = 6
+		cost = 8
+		prerequisite = { focus = USA_s3_europe_verdict }
+		completion_reward = {
+			country_event = aoh_usa.213
+			aoh_chapter_4_close = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

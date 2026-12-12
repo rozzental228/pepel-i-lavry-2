@@ -1,0 +1,726 @@
+aoh_pn_CHI_mandate_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_m_mandate }
+		}
+		set_variable = { CHI_m_mandate = 40 }
+	}
+	clamp_variable = {
+		var = CHI_m_mandate
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_m_measure }
+		}
+		set_variable = { CHI_m_measure = 10 }
+	}
+	clamp_variable = {
+		var = CHI_m_measure
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_m_shadow }
+		}
+		set_variable = { CHI_m_shadow = 0 }
+	}
+	clamp_variable = {
+		var = CHI_m_shadow
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = CHI
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_CHI_mandate }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_CHI_mandate }
+		log = "AOH|panel|modifier_on|mech=CHI_mandate tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_CHI_mandate }
+			NOT = {
+				AND = { tag = CHI }
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_CHI_mandate }
+		log = "AOH|panel|modifier_off|mech=CHI_mandate tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_ENG_crown_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = ENG_cm_parl }
+		}
+		set_variable = { ENG_cm_parl = 55 }
+	}
+	clamp_variable = {
+		var = ENG_cm_parl
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = ENG_cm_dom }
+		}
+		set_variable = { ENG_cm_dom = 60 }
+	}
+	clamp_variable = {
+		var = ENG_cm_dom
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = ENG_cm_sea }
+		}
+		set_variable = { ENG_cm_sea = 65 }
+	}
+	clamp_variable = {
+		var = ENG_cm_sea
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = ENG_cm_far }
+		}
+		set_variable = { ENG_cm_far = 10 }
+	}
+	clamp_variable = {
+		var = ENG_cm_far
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = ENG
+			has_country_flag = ENG_cm_live
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_ENG_crown }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_ENG_crown }
+		log = "AOH|panel|modifier_on|mech=ENG_crown tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_ENG_crown }
+			NOT = {
+				AND = {
+					tag = ENG
+					has_country_flag = ENG_cm_live
+				}
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_ENG_crown }
+		log = "AOH|panel|modifier_off|mech=ENG_crown tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_FRA_republic_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = FRA_legit }
+		}
+		set_variable = { FRA_legit = 25 }
+	}
+	clamp_variable = {
+		var = FRA_legit
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = FRA_asm }
+		}
+		set_variable = { FRA_asm = 55 }
+	}
+	clamp_variable = {
+		var = FRA_asm
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = FRA_mar }
+		}
+		set_variable = { FRA_mar = 40 }
+	}
+	clamp_variable = {
+		var = FRA_mar
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = FRA_glory }
+		}
+		set_variable = { FRA_glory = 50 }
+	}
+	clamp_variable = {
+		var = FRA_glory
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = FRA
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_FRA_republic }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_FRA_republic }
+		log = "AOH|panel|modifier_on|mech=FRA_republic tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_FRA_republic }
+			NOT = {
+				AND = {
+					tag = FRA
+					check_variable = {
+						var = global.aoh_step
+						value = 1
+						compare = greater_than_or_equals
+					}
+				}
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_FRA_republic }
+		log = "AOH|panel|modifier_off|mech=FRA_republic tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_GER_front_refresh = { }
+aoh_pn_GER_limit_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = GER_pn_peak }
+		}
+		set_variable = { GER_pn_peak = 0 }
+	}
+	clamp_variable = {
+		var = GER_pn_peak
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = GER_pn_tilt }
+		}
+		set_variable = { GER_pn_tilt = 0 }
+	}
+	clamp_variable = {
+		var = GER_pn_tilt
+		min = 0
+		max = 100
+	}
+}
+aoh_pn_GER_table_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = GER_w_bis }
+		}
+		set_variable = { GER_w_bis = 0 }
+	}
+	clamp_variable = {
+		var = GER_w_bis
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = GER_w_hit }
+		}
+		set_variable = { GER_w_hit = 0 }
+	}
+	clamp_variable = {
+		var = GER_w_hit
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = GER_w_kai }
+		}
+		set_variable = { GER_w_kai = 0 }
+	}
+	clamp_variable = {
+		var = GER_w_kai
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = GER_w_civ }
+		}
+		set_variable = { GER_w_civ = 0 }
+	}
+	clamp_variable = {
+		var = GER_w_civ
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = GER
+			OR = {
+				has_country_flag = GER_tbl_open
+				has_country_flag = GER_form_order
+			}
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_GER_table }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_GER_table }
+		log = "AOH|panel|modifier_on|mech=GER_table tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_GER_table }
+			NOT = {
+				AND = {
+					tag = GER
+					OR = {
+						has_country_flag = GER_tbl_open
+						has_country_flag = GER_form_order
+					}
+				}
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_GER_table }
+		log = "AOH|panel|modifier_off|mech=GER_table tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_ITA_senate_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = ITA_auth_caes }
+		}
+		set_variable = { ITA_auth_caes = 50 }
+	}
+	clamp_variable = {
+		var = ITA_auth_caes
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = ITA_auth_aug }
+		}
+		set_variable = { ITA_auth_aug = 50 }
+	}
+	clamp_variable = {
+		var = ITA_auth_aug
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = ITA_auspices }
+		}
+		set_variable = { ITA_auspices = 50 }
+	}
+	clamp_variable = {
+		var = ITA_auspices
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = ITA_concord }
+		}
+		set_variable = { ITA_concord = 50 }
+	}
+	clamp_variable = {
+		var = ITA_concord
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = ITA
+			has_country_flag = ITA_mech_open
+			NOT = { has_country_flag = ITA_mech_closed }
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_ITA_senate }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_ITA_senate }
+		log = "AOH|panel|modifier_on|mech=ITA_senate tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_ITA_senate }
+			NOT = {
+				AND = {
+					tag = ITA
+					has_country_flag = ITA_mech_open
+					NOT = { has_country_flag = ITA_mech_closed }
+				}
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_ITA_senate }
+		log = "AOH|panel|modifier_off|mech=ITA_senate tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_PAL_tribes_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = PAL_unity }
+		}
+		set_variable = { PAL_unity = 50 }
+	}
+	clamp_variable = {
+		var = PAL_unity
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = PAL_lands_sworn }
+		}
+		set_variable = { PAL_lands_sworn = 0 }
+	}
+	clamp_variable = {
+		var = PAL_lands_sworn
+		min = 0
+		max = 12
+	}
+	if = {
+		limit = {
+			tag = PAL
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_PAL_tribes }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_PAL_tribes }
+		log = "AOH|panel|modifier_on|mech=PAL_tribes tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_PAL_tribes }
+			NOT = {
+				AND = { tag = PAL }
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_PAL_tribes }
+		log = "AOH|panel|modifier_off|mech=PAL_tribes tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_SOV_mausoleum_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = SOV_force_stalin }
+		}
+		set_variable = { SOV_force_stalin = 50 }
+	}
+	clamp_variable = {
+		var = SOV_force_stalin
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = SOV_force_lenin }
+		}
+		set_variable = { SOV_force_lenin = 25 }
+	}
+	clamp_variable = {
+		var = SOV_force_lenin
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = SOV_force_marx }
+		}
+		set_variable = { SOV_force_marx = 25 }
+	}
+	clamp_variable = {
+		var = SOV_force_marx
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = SOV_inventory }
+		}
+		set_variable = { SOV_inventory = 50 }
+	}
+	clamp_variable = {
+		var = SOV_inventory
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = SOV_party_support }
+		}
+		set_variable = { SOV_party_support = 40 }
+	}
+	clamp_variable = {
+		var = SOV_party_support
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = SOV_nkvd_pressure }
+		}
+		set_variable = { SOV_nkvd_pressure = 60 }
+	}
+	clamp_variable = {
+		var = SOV_nkvd_pressure
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = SOV
+			has_country_flag = SOV_state_init
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_SOV_mausoleum }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_SOV_mausoleum }
+		log = "AOH|panel|modifier_on|mech=SOV_mausoleum tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_SOV_mausoleum }
+			NOT = {
+				AND = {
+					tag = SOV
+					has_country_flag = SOV_state_init
+				}
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_SOV_mausoleum }
+		log = "AOH|panel|modifier_off|mech=SOV_mausoleum tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_UKR_rada_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_mace }
+		}
+		set_variable = { UKR_mace = 50 }
+	}
+	clamp_variable = {
+		var = UKR_mace
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_cap }
+		}
+		set_variable = { UKR_cap = 10 }
+	}
+	clamp_variable = {
+		var = UKR_cap
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_unity }
+		}
+		set_variable = { UKR_unity = 50 }
+	}
+	clamp_variable = {
+		var = UKR_unity
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = UKR
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_UKR_rada }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_UKR_rada }
+		log = "AOH|panel|modifier_on|mech=UKR_rada tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_UKR_rada }
+			NOT = {
+				AND = { tag = UKR }
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_UKR_rada }
+		log = "AOH|panel|modifier_off|mech=UKR_rada tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_USA_congress_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = USA_cong_votes }
+		}
+		set_variable = { USA_cong_votes = 50 }
+	}
+	clamp_variable = {
+		var = USA_cong_votes
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = USA_cong_design }
+		}
+		set_variable = { USA_cong_design = 0 }
+	}
+	clamp_variable = {
+		var = USA_cong_design
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = USA_cong_north }
+		}
+		set_variable = { USA_cong_north = 55 }
+	}
+	clamp_variable = {
+		var = USA_cong_north
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = USA_cong_south }
+		}
+		set_variable = { USA_cong_south = 45 }
+	}
+	clamp_variable = {
+		var = USA_cong_south
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			tag = USA
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_USA_congress }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_USA_congress }
+		log = "AOH|panel|modifier_on|mech=USA_congress tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_USA_congress }
+			NOT = {
+				AND = { tag = USA }
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_USA_congress }
+		log = "AOH|panel|modifier_off|mech=USA_congress tag=[ROOT.GetTag]"
+	}
+}
+aoh_pn_refresh_all = {
+	if = {
+		limit = { country_exists = CHI }
+		CHI = { aoh_pn_CHI_mandate_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = ENG }
+		ENG = { aoh_pn_ENG_crown_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = FRA }
+		FRA = { aoh_pn_FRA_republic_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = GER }
+		GER = { aoh_pn_GER_front_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = GER }
+		GER = { aoh_pn_GER_limit_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = GER }
+		GER = { aoh_pn_GER_table_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = ITA }
+		ITA = { aoh_pn_ITA_senate_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = PAL }
+		PAL = { aoh_pn_PAL_tribes_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = SOV }
+		SOV = { aoh_pn_SOV_mausoleum_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = UKR }
+		UKR = { aoh_pn_UKR_rada_refresh = yes }
+	}
+	if = {
+		limit = { country_exists = USA }
+		USA = { aoh_pn_USA_congress_refresh = yes }
+	}
+}
+aoh_pn_snapshot = {
+	log = "AOH|state|panels|count=11"
+	if = {
+		limit = { country_exists = CHI }
+		CHI = { log = "AOH|state|panel|mech=CHI_mandate mandate=[?CHI_m_mandate] measure=[?CHI_m_measure] shadow=[?CHI_m_shadow]" }
+	}
+	if = {
+		limit = { country_exists = ENG }
+		ENG = { log = "AOH|state|panel|mech=ENG_crown parl=[?ENG_cm_parl] dom=[?ENG_cm_dom] sea=[?ENG_cm_sea] far=[?ENG_cm_far]" }
+	}
+	if = {
+		limit = { country_exists = FRA }
+		FRA = { log = "AOH|state|panel|mech=FRA_republic legit=[?FRA_legit] assembly=[?FRA_asm] marshals=[?FRA_mar] glory=[?FRA_glory]" }
+	}
+	if = {
+		limit = { country_exists = GER }
+		GER = { log = "AOH|state|panel|mech=GER_front" }
+	}
+	if = {
+		limit = { country_exists = GER }
+		GER = { log = "AOH|state|panel|mech=GER_limit peak=[?GER_pn_peak] tilt=[?GER_pn_tilt]" }
+	}
+	if = {
+		limit = { country_exists = GER }
+		GER = { log = "AOH|state|panel|mech=GER_table bis=[?GER_w_bis] hit=[?GER_w_hit] kai=[?GER_w_kai] civ=[?GER_w_civ]" }
+	}
+	if = {
+		limit = { country_exists = ITA }
+		ITA = { log = "AOH|state|panel|mech=ITA_senate auth_caes=[?ITA_auth_caes] auth_aug=[?ITA_auth_aug] auspices=[?ITA_auspices] concord=[?ITA_concord]" }
+	}
+	if = {
+		limit = { country_exists = PAL }
+		PAL = { log = "AOH|state|panel|mech=PAL_tribes unity=[?PAL_unity] lands=[?PAL_lands_sworn]" }
+	}
+	if = {
+		limit = { country_exists = SOV }
+		SOV = { log = "AOH|state|panel|mech=SOV_mausoleum stalin=[?SOV_force_stalin] lenin=[?SOV_force_lenin] marx=[?SOV_force_marx] inventory=[?SOV_inventory] support=[?SOV_party_support] nkvd=[?SOV_nkvd_pressure]" }
+	}
+	if = {
+		limit = { country_exists = UKR }
+		UKR = { log = "AOH|state|panel|mech=UKR_rada mace=[?UKR_mace] cap=[?UKR_cap] unity=[?UKR_unity]" }
+	}
+	if = {
+		limit = { country_exists = USA }
+		USA = { log = "AOH|state|panel|mech=USA_congress votes=[?USA_cong_votes] design=[?USA_cong_design] north=[?USA_cong_north] south=[?USA_cong_south]" }
+	}
+}

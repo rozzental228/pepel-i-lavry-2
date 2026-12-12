@@ -1,0 +1,30 @@
+USA_congress_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	scripted_gui = aoh_pn_USA_congress
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = USA }
+	}
+	visible = { tag = USA }
+}
+USA_cat_anchor = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = USA }
+	}
+	visible = { tag = USA }
+}
+USA_cat_shield = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = USA }
+	}
+	visible = { tag = USA }
+}
+USA_cat_union = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = USA }
+	}
+	visible = { tag = USA }
+}

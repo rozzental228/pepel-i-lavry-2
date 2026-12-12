@@ -1,0 +1,108 @@
+focus_tree = {
+	id = USA_ch_I
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USA
+			NOT = {
+				check_variable = {
+					var = aoh_tree
+					value = 1
+					compare = greater_than
+				}
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = USA_s1_neutrality_wall
+		icon = GFX_goal_generic_neutrality_focus
+		x = 3
+		y = 0
+		cost = 5
+		completion_reward = {
+			remove_ideas = USA_neutrality_act
+			remove_ideas = USA_neutrality_act_aat
+			add_ideas = USA_s1_neutrality_act
+			country_event = aoh_usa.100
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s1_rumors_across_sea
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s1_neutrality_wall }
+		completion_reward = { country_event = aoh_usa.101 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s1_court_crisis
+		icon = GFX_goal_generic_political_pressure
+		x = 5
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s1_neutrality_wall }
+		completion_reward = { country_event = aoh_usa.103 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s1_smithsonian_frost
+		icon = GFX_focus_USA_s1_smithsonian_frost
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s1_rumors_across_sea }
+		completion_reward = { country_event = aoh_usa.102 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s1_hearst_headlines
+		icon = GFX_goal_generic_propaganda
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s1_rumors_across_sea }
+		completion_reward = { country_event = aoh_usa.104 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s1_southern_caucus
+		icon = GFX_goal_generic_national_unity
+		x = 4
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s1_court_crisis }
+		completion_reward = { country_event = aoh_usa.105 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s1_industrial_census
+		icon = GFX_goal_generic_production
+		x = 6
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s1_court_crisis }
+		completion_reward = { country_event = aoh_usa.106 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s1_border_on_water
+		icon = GFX_focus_USA_s1_border_on_water
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = USA_s1_smithsonian_frost }
+		prerequisite = { focus = USA_s1_hearst_headlines }
+		prerequisite = { focus = USA_s1_southern_caucus }
+		prerequisite = { focus = USA_s1_industrial_census }
+		completion_reward = {
+			country_event = aoh_usa.107
+			aoh_chapter_1_close = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

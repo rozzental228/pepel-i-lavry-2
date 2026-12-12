@@ -1,0 +1,28 @@
+PAL_s3_oath_near = {
+	add_to_variable = { PAL_lands_sworn = 1 }
+	add_to_variable = { PAL_lands_near = 1 }
+	if = {
+		limit = {
+			check_variable = {
+				var = PAL_lands_near
+				value = 9
+				compare = greater_than
+			}
+			NOT = { has_country_flag = PAL_lands_ten }
+		}
+		set_country_flag = PAL_lands_ten
+		country_event = { id = aoh_pal.308 }
+	}
+}
+PAL_s3_oath_far = {
+	add_to_variable = { PAL_lands_sworn = 1 }
+	if = {
+		limit = {
+			has_country_flag = PAL_oath_gad
+			has_country_flag = PAL_oath_reuben
+			NOT = { has_country_flag = PAL_lands_twelve }
+		}
+		set_country_flag = PAL_lands_twelve
+		country_event = { id = aoh_pal.309 }
+	}
+}

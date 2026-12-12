@@ -1,0 +1,1801 @@
+scripted_gui = {
+	aoh_ladder_panel = {
+		context_type = decision_category
+		window_name = "aoh_ladder_window"
+		visible = { aoh_lad_any_seen = yes }
+		effects = {
+			aoh_lad_up_click = { aoh_lad_up_click = yes }
+			aoh_lad_offer_click = { aoh_lad_offer_click = yes }
+			aoh_lad_line_click = { aoh_lad_line_click = yes }
+			aoh_lad_yield_click = { aoh_lad_yield_click = yes }
+			aoh_lad_back_click = { aoh_lad_back_click = yes }
+			aoh_lad_ia_click = { aoh_lad_ia_click = yes }
+			aoh_lad_ib_click = { aoh_lad_ib_click = yes }
+			aoh_lad_prev_click = { aoh_lad_prev = yes }
+			aoh_lad_next_click = { aoh_lad_next = yes }
+		}
+		triggers = {
+			aoh_lad_up_click_enabled = {
+				OR = {
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 1
+							compare = equals
+						}
+						aoh_war_W11iR_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 6
+							compare = equals
+						}
+						aoh_war_W11e_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 7
+							compare = equals
+						}
+						aoh_war_P1_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 8
+							compare = equals
+						}
+						aoh_war_P2_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 9
+							compare = equals
+						}
+						aoh_war_W6_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 10
+							compare = equals
+						}
+						aoh_war_W11a_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 11
+							compare = equals
+						}
+						aoh_war_W11a_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 12
+							compare = equals
+						}
+						aoh_war_P6_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 13
+							compare = equals
+						}
+						aoh_war_P7_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 14
+							compare = equals
+						}
+						aoh_war_W6G_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 15
+							compare = equals
+						}
+						aoh_war_W11d_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 16
+							compare = equals
+						}
+						aoh_war_W11d_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 17
+							compare = equals
+						}
+						aoh_war_W11d_ENG_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 18
+							compare = equals
+						}
+						aoh_war_P3_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 19
+							compare = equals
+						}
+						aoh_war_P5a_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 20
+							compare = equals
+						}
+						aoh_war_W5_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 21
+							compare = equals
+						}
+						aoh_war_W6_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 23
+							compare = equals
+						}
+						aoh_war_W11b_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 24
+							compare = equals
+						}
+						aoh_war_W11b_EQ_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 25
+							compare = equals
+						}
+						aoh_war_W11b_UKR_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 26
+							compare = equals
+						}
+						aoh_war_W11b_USA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 27
+							compare = equals
+						}
+						aoh_war_W11c_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 28
+							compare = equals
+						}
+						aoh_war_W11c_EQ_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 29
+							compare = equals
+						}
+						aoh_war_W11c_UKR_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 30
+							compare = equals
+						}
+						aoh_war_W11c_USA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 31
+							compare = equals
+						}
+						aoh_war_W11b_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 32
+							compare = equals
+						}
+						aoh_war_W11c_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 33
+							compare = equals
+						}
+						aoh_war_W4_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 34
+							compare = equals
+						}
+						aoh_war_W11k_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 35
+							compare = equals
+						}
+						aoh_war_W11k_USA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 36
+							compare = equals
+						}
+						aoh_war_W11k_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 37
+							compare = equals
+						}
+						aoh_war_W11k_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 38
+							compare = equals
+						}
+						aoh_war_W11k_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 39
+							compare = equals
+						}
+						aoh_war_P8_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 40
+							compare = equals
+						}
+						aoh_war_W8U_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 41
+							compare = equals
+						}
+						aoh_war_W8C_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 51
+							compare = equals
+						}
+						aoh_war_W11g_UKR_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 52
+							compare = equals
+						}
+						aoh_war_W11g_CHI_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 53
+							compare = equals
+						}
+						aoh_war_W11h_UKR_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 54
+							compare = equals
+						}
+						aoh_war_W11h_CHI_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 55
+							compare = equals
+						}
+						aoh_war_W11f_SOV_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 56
+							compare = equals
+						}
+						aoh_war_W11f_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 57
+							compare = equals
+						}
+						aoh_war_W11f_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 58
+							compare = equals
+						}
+						aoh_war_W11f_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 59
+							compare = equals
+						}
+						aoh_war_P4_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 60
+							compare = equals
+						}
+						aoh_war_P4C_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 61
+							compare = equals
+						}
+						aoh_war_P5_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 62
+							compare = equals
+						}
+						aoh_war_P5U_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 63
+							compare = equals
+						}
+						aoh_war_P6a_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 64
+							compare = equals
+						}
+						aoh_war_P6aU_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 65
+							compare = equals
+						}
+						aoh_war_BALK_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 66
+							compare = equals
+						}
+						aoh_war_W7_SOV_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 67
+							compare = equals
+						}
+						aoh_war_W9A_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 68
+							compare = equals
+						}
+						aoh_war_W9A_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 69
+							compare = equals
+						}
+						aoh_war_W9A_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 70
+							compare = equals
+						}
+						aoh_war_W9B_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 71
+							compare = equals
+						}
+						aoh_war_W9B_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 72
+							compare = equals
+						}
+						aoh_war_W9B_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 73
+							compare = equals
+						}
+						aoh_war_W9B_ENG_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 74
+							compare = equals
+						}
+						aoh_war_W11j_FRA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 75
+							compare = equals
+						}
+						aoh_war_W11j_GER_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 76
+							compare = equals
+						}
+						aoh_war_W11j_ITA_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 77
+							compare = equals
+						}
+						aoh_war_W11j_ENG_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 78
+							compare = equals
+						}
+						aoh_war_T1_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 79
+							compare = equals
+						}
+						aoh_war_T2_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 80
+							compare = equals
+						}
+						aoh_war_T3_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 82
+							compare = equals
+						}
+						aoh_war_T5_can_rung_up = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 83
+							compare = equals
+						}
+						aoh_war_T6_can_rung_up = yes
+					}
+				}
+			}
+			aoh_lad_ia_click_enabled = {
+				OR = {
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 1
+							compare = equals
+						}
+						aoh_war_W11iR_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 6
+							compare = equals
+						}
+						aoh_war_W11e_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 7
+							compare = equals
+						}
+						aoh_war_P1_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 8
+							compare = equals
+						}
+						aoh_war_P2_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 9
+							compare = equals
+						}
+						aoh_war_W6_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 10
+							compare = equals
+						}
+						aoh_war_W11a_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 11
+							compare = equals
+						}
+						aoh_war_W11a_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 12
+							compare = equals
+						}
+						aoh_war_P6_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 13
+							compare = equals
+						}
+						aoh_war_P7_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 14
+							compare = equals
+						}
+						aoh_war_W6G_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 15
+							compare = equals
+						}
+						aoh_war_W11d_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 16
+							compare = equals
+						}
+						aoh_war_W11d_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 17
+							compare = equals
+						}
+						aoh_war_W11d_ENG_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 18
+							compare = equals
+						}
+						aoh_war_P3_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 19
+							compare = equals
+						}
+						aoh_war_P5a_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 20
+							compare = equals
+						}
+						aoh_war_W5_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 21
+							compare = equals
+						}
+						aoh_war_W6_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 23
+							compare = equals
+						}
+						aoh_war_W11b_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 24
+							compare = equals
+						}
+						aoh_war_W11b_EQ_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 25
+							compare = equals
+						}
+						aoh_war_W11b_UKR_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 26
+							compare = equals
+						}
+						aoh_war_W11b_USA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 27
+							compare = equals
+						}
+						aoh_war_W11c_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 28
+							compare = equals
+						}
+						aoh_war_W11c_EQ_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 29
+							compare = equals
+						}
+						aoh_war_W11c_UKR_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 30
+							compare = equals
+						}
+						aoh_war_W11c_USA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 31
+							compare = equals
+						}
+						aoh_war_W11b_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 32
+							compare = equals
+						}
+						aoh_war_W11c_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 33
+							compare = equals
+						}
+						aoh_war_W4_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 34
+							compare = equals
+						}
+						aoh_war_W11k_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 35
+							compare = equals
+						}
+						aoh_war_W11k_USA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 36
+							compare = equals
+						}
+						aoh_war_W11k_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 37
+							compare = equals
+						}
+						aoh_war_W11k_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 38
+							compare = equals
+						}
+						aoh_war_W11k_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 39
+							compare = equals
+						}
+						aoh_war_P8_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 40
+							compare = equals
+						}
+						aoh_war_W8U_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 41
+							compare = equals
+						}
+						aoh_war_W8C_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 51
+							compare = equals
+						}
+						aoh_war_W11g_UKR_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 52
+							compare = equals
+						}
+						aoh_war_W11g_CHI_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 53
+							compare = equals
+						}
+						aoh_war_W11h_UKR_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 54
+							compare = equals
+						}
+						aoh_war_W11h_CHI_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 55
+							compare = equals
+						}
+						aoh_war_W11f_SOV_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 56
+							compare = equals
+						}
+						aoh_war_W11f_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 57
+							compare = equals
+						}
+						aoh_war_W11f_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 58
+							compare = equals
+						}
+						aoh_war_W11f_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 59
+							compare = equals
+						}
+						aoh_war_P4_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 60
+							compare = equals
+						}
+						aoh_war_P4C_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 61
+							compare = equals
+						}
+						aoh_war_P5_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 62
+							compare = equals
+						}
+						aoh_war_P5U_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 63
+							compare = equals
+						}
+						aoh_war_P6a_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 64
+							compare = equals
+						}
+						aoh_war_P6aU_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 65
+							compare = equals
+						}
+						aoh_war_BALK_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 66
+							compare = equals
+						}
+						aoh_war_W7_SOV_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 67
+							compare = equals
+						}
+						aoh_war_W9A_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 68
+							compare = equals
+						}
+						aoh_war_W9A_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 69
+							compare = equals
+						}
+						aoh_war_W9A_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 70
+							compare = equals
+						}
+						aoh_war_W9B_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 71
+							compare = equals
+						}
+						aoh_war_W9B_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 72
+							compare = equals
+						}
+						aoh_war_W9B_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 73
+							compare = equals
+						}
+						aoh_war_W9B_ENG_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 74
+							compare = equals
+						}
+						aoh_war_W11j_FRA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 75
+							compare = equals
+						}
+						aoh_war_W11j_GER_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 76
+							compare = equals
+						}
+						aoh_war_W11j_ITA_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 77
+							compare = equals
+						}
+						aoh_war_W11j_ENG_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 78
+							compare = equals
+						}
+						aoh_war_T1_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 79
+							compare = equals
+						}
+						aoh_war_T2_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 80
+							compare = equals
+						}
+						aoh_war_T3_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 82
+							compare = equals
+						}
+						aoh_war_T5_can_intervene_A = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 83
+							compare = equals
+						}
+						aoh_war_T6_can_intervene_A = yes
+					}
+				}
+			}
+			aoh_lad_ib_click_enabled = {
+				OR = {
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 1
+							compare = equals
+						}
+						aoh_war_W11iR_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 6
+							compare = equals
+						}
+						aoh_war_W11e_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 7
+							compare = equals
+						}
+						aoh_war_P1_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 8
+							compare = equals
+						}
+						aoh_war_P2_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 9
+							compare = equals
+						}
+						aoh_war_W6_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 10
+							compare = equals
+						}
+						aoh_war_W11a_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 11
+							compare = equals
+						}
+						aoh_war_W11a_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 12
+							compare = equals
+						}
+						aoh_war_P6_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 13
+							compare = equals
+						}
+						aoh_war_P7_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 14
+							compare = equals
+						}
+						aoh_war_W6G_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 15
+							compare = equals
+						}
+						aoh_war_W11d_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 16
+							compare = equals
+						}
+						aoh_war_W11d_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 17
+							compare = equals
+						}
+						aoh_war_W11d_ENG_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 18
+							compare = equals
+						}
+						aoh_war_P3_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 19
+							compare = equals
+						}
+						aoh_war_P5a_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 20
+							compare = equals
+						}
+						aoh_war_W5_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 21
+							compare = equals
+						}
+						aoh_war_W6_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 23
+							compare = equals
+						}
+						aoh_war_W11b_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 24
+							compare = equals
+						}
+						aoh_war_W11b_EQ_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 25
+							compare = equals
+						}
+						aoh_war_W11b_UKR_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 26
+							compare = equals
+						}
+						aoh_war_W11b_USA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 27
+							compare = equals
+						}
+						aoh_war_W11c_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 28
+							compare = equals
+						}
+						aoh_war_W11c_EQ_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 29
+							compare = equals
+						}
+						aoh_war_W11c_UKR_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 30
+							compare = equals
+						}
+						aoh_war_W11c_USA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 31
+							compare = equals
+						}
+						aoh_war_W11b_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 32
+							compare = equals
+						}
+						aoh_war_W11c_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 33
+							compare = equals
+						}
+						aoh_war_W4_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 34
+							compare = equals
+						}
+						aoh_war_W11k_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 35
+							compare = equals
+						}
+						aoh_war_W11k_USA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 36
+							compare = equals
+						}
+						aoh_war_W11k_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 37
+							compare = equals
+						}
+						aoh_war_W11k_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 38
+							compare = equals
+						}
+						aoh_war_W11k_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 39
+							compare = equals
+						}
+						aoh_war_P8_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 40
+							compare = equals
+						}
+						aoh_war_W8U_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 41
+							compare = equals
+						}
+						aoh_war_W8C_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 51
+							compare = equals
+						}
+						aoh_war_W11g_UKR_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 52
+							compare = equals
+						}
+						aoh_war_W11g_CHI_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 53
+							compare = equals
+						}
+						aoh_war_W11h_UKR_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 54
+							compare = equals
+						}
+						aoh_war_W11h_CHI_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 55
+							compare = equals
+						}
+						aoh_war_W11f_SOV_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 56
+							compare = equals
+						}
+						aoh_war_W11f_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 57
+							compare = equals
+						}
+						aoh_war_W11f_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 58
+							compare = equals
+						}
+						aoh_war_W11f_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 59
+							compare = equals
+						}
+						aoh_war_P4_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 60
+							compare = equals
+						}
+						aoh_war_P4C_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 61
+							compare = equals
+						}
+						aoh_war_P5_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 62
+							compare = equals
+						}
+						aoh_war_P5U_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 63
+							compare = equals
+						}
+						aoh_war_P6a_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 64
+							compare = equals
+						}
+						aoh_war_P6aU_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 65
+							compare = equals
+						}
+						aoh_war_BALK_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 66
+							compare = equals
+						}
+						aoh_war_W7_SOV_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 67
+							compare = equals
+						}
+						aoh_war_W9A_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 68
+							compare = equals
+						}
+						aoh_war_W9A_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 69
+							compare = equals
+						}
+						aoh_war_W9A_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 70
+							compare = equals
+						}
+						aoh_war_W9B_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 71
+							compare = equals
+						}
+						aoh_war_W9B_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 72
+							compare = equals
+						}
+						aoh_war_W9B_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 73
+							compare = equals
+						}
+						aoh_war_W9B_ENG_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 74
+							compare = equals
+						}
+						aoh_war_W11j_FRA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 75
+							compare = equals
+						}
+						aoh_war_W11j_GER_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 76
+							compare = equals
+						}
+						aoh_war_W11j_ITA_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 77
+							compare = equals
+						}
+						aoh_war_W11j_ENG_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 78
+							compare = equals
+						}
+						aoh_war_T1_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 79
+							compare = equals
+						}
+						aoh_war_T2_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 80
+							compare = equals
+						}
+						aoh_war_T3_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 82
+							compare = equals
+						}
+						aoh_war_T5_can_intervene_B = yes
+					}
+					AND = {
+						check_variable = {
+							var = aoh_lad_sel
+							value = 83
+							compare = equals
+						}
+						aoh_war_T6_can_intervene_B = yes
+					}
+				}
+			}
+			aoh_lad_offer_click_enabled = { has_political_power = 25 }
+			aoh_lad_up_visible = {
+				check_variable = {
+					var = aoh_lad_v_valid
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_role
+					value = 1
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = aoh_lad_v_rung
+					value = 3
+					compare = less_than
+				}
+			}
+			aoh_lad_offer_visible = {
+				check_variable = {
+					var = aoh_lad_v_valid
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_role
+					value = 1
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = aoh_lad_v_state
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_rung
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			aoh_lad_line_visible = {
+				check_variable = {
+					var = aoh_lad_v_valid
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_role
+					value = 1
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = aoh_lad_v_role
+					value = 2
+					compare = less_than_or_equals
+				}
+				check_variable = {
+					var = aoh_lad_v_state
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_rung
+					value = 1
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = aoh_lad_v_rung
+					value = 2
+					compare = less_than_or_equals
+				}
+			}
+			aoh_lad_yield_visible = {
+				check_variable = {
+					var = aoh_lad_v_valid
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_role
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_state
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_lad_back_visible = {
+				check_variable = {
+					var = aoh_lad_v_valid
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_main
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_state
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_lad_ia_visible = {
+				check_variable = {
+					var = aoh_lad_v_valid
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_role
+					value = 0
+					compare = equals
+				}
+			}
+			aoh_lad_ib_visible = {
+				check_variable = {
+					var = aoh_lad_v_valid
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = aoh_lad_v_role
+					value = 0
+					compare = equals
+				}
+			}
+		}
+		properties = {
+			aoh_lad_row0_bar = { image = "[aoh_lad_step0_img]" }
+			aoh_lad_row1_bar = { image = "[aoh_lad_step1_img]" }
+			aoh_lad_row2_bar = { image = "[aoh_lad_step2_img]" }
+			aoh_lad_row3_bar = { image = "[aoh_lad_step3_img]" }
+		}
+		ai_enabled = { always = no }
+	}
+}

@@ -1,0 +1,88 @@
+PAL_panel_sync = {
+	PAL_unity_init = yes
+	set_variable = { PAL_seat_path = 0 }
+	if = {
+		limit = { has_country_flag = PAL_path_council }
+		set_variable = { PAL_seat_path = 1 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_path_covenant }
+		set_variable = { PAL_seat_path = 2 }
+	}
+	set_variable = { PAL_seat_law = 0 }
+	if = {
+		limit = { has_country_flag = PAL_law_all }
+		set_variable = { PAL_seat_law = 1 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_law_oath }
+		set_variable = { PAL_seat_law = 2 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_law_temp }
+		set_variable = { PAL_seat_law = 3 }
+	}
+	set_variable = { PAL_seat_sanh = 0 }
+	if = {
+		limit = { has_country_flag = PAL_sanhedrin_advisory }
+		set_variable = { PAL_seat_sanh = 1 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_sanhedrin_court }
+		set_variable = { PAL_seat_sanh = 2 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_sanhedrin_none }
+		set_variable = { PAL_seat_sanh = 3 }
+	}
+	set_variable = { PAL_seat_moriah = 0 }
+	if = {
+		limit = { has_country_flag = PAL_moriah_status }
+		set_variable = { PAL_seat_moriah = 1 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_moriah_council }
+		set_variable = { PAL_seat_moriah = 2 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_moriah_claim }
+		set_variable = { PAL_seat_moriah = 3 }
+	}
+	set_variable = { PAL_seat_heir = 0 }
+	if = {
+		limit = { has_country_flag = PAL_heir_lands }
+		set_variable = { PAL_seat_heir = 1 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_heir_elders }
+		set_variable = { PAL_seat_heir = 2 }
+	}
+	if = {
+		limit = { has_country_flag = PAL_heir_son }
+		set_variable = { PAL_seat_heir = 3 }
+	}
+	set_variable = { PAL_mech_stab = 0 }
+	set_variable = { PAL_mech_ws = 0 }
+	if = {
+		limit = {
+			check_variable = {
+				var = PAL_unity
+				value = 60
+				compare = greater_than_or_equals
+			}
+		}
+		set_variable = { PAL_mech_stab = 0.05 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = PAL_unity
+				value = 25
+				compare = less_than
+			}
+		}
+		set_variable = { PAL_mech_stab = -0.1 }
+		set_variable = { PAL_mech_ws = -0.1 }
+	}
+	country_event = { id = aoh_pal.700 }
+}

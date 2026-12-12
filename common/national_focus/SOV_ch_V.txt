@@ -1,0 +1,230 @@
+focus_tree = {
+	id = SOV_ch_V
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SOV
+			check_variable = {
+				var = aoh_tree
+				value = 6
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = SOV_v_one_russia
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_SOV_iv_kyiv_protocol
+				AND = {
+					has_country_flag = aoh_tskip_5
+					NOT = { has_country_flag = aoh_fd_SOV_iv_reserve }
+				}
+				has_country_flag = aoh_fd_SOV_iv_reserve
+				AND = {
+					has_country_flag = aoh_tskip_5
+					NOT = { has_country_flag = aoh_fd_SOV_iv_kyiv_protocol }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_iv_kyiv_protocol
+				AND = {
+					has_country_flag = aoh_tskip_5
+					NOT = { has_country_flag = aoh_fd_SOV_iv_reserve }
+				}
+				has_country_flag = aoh_fd_SOV_iv_reserve
+				AND = {
+					has_country_flag = aoh_tskip_5
+					NOT = { has_country_flag = aoh_fd_SOV_iv_kyiv_protocol }
+				}
+			}
+		}
+		completion_reward = {
+			aoh_ms_russia_united_set = yes
+			aoh_role_russia_take = yes
+			set_country_flag = SOV_russia_united
+			country_event = aoh_sov.900
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_v_amnesty
+		icon = GFX_goal_generic_improve_relations
+		x = 1
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_v_one_russia }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = SOV_name_union
+				has_country_flag = SOV_name_russia
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_amnesty_seen
+			country_event = aoh_sov.910
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_v_foreign_banner
+		icon = GFX_goal_generic_dangerous_deal
+		x = 3
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_v_one_russia }
+		allow_branch = {
+			SOV = { is_subject_of = UKR }
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			SOV = { is_subject_of = UKR }
+			OR = {
+				has_country_flag = SOV_name_union
+				has_country_flag = SOV_name_russia
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_banner_seen
+			if = {
+				limit = { has_country_flag = SOV_br_w7_protectorate }
+				country_event = aoh_sov.901
+			}
+			else = { country_event = aoh_sov.902 }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = SOV_v_dir_ukraine
+		icon = GFX_focus_SOV_v_dir_ukraine
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = { focus = SOV_v_amnesty }
+		mutually_exclusive = { focus = SOV_v_dir_china }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_dir_ukraine
+			set_global_flag = SOV_dir_ukraine_g
+			aoh_ms_russia_direction_set = yes
+			aoh_chapter_6_close = yes
+			country_event = aoh_sov.930
+			country_event = aoh_sov.932
+			country_event = aoh_sov.933
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				CHI = { exists = yes }
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 0
+				CHI = { exists = yes }
+				has_country_flag = SOV_rule_marx
+				has_country_flag = SOV_br_mao_united
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = SOV_prep_uprising
+			}
+		}
+	}
+	focus = {
+		id = SOV_v_dir_china
+		icon = GFX_focus_SOV_v_dir_china
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = SOV_v_amnesty }
+		mutually_exclusive = { focus = SOV_v_dir_ukraine }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			CHI = { exists = yes }
+		}
+		completion_reward = {
+			set_country_flag = SOV_dir_china
+			set_global_flag = SOV_dir_china_g
+			aoh_ms_russia_direction_set = yes
+			aoh_chapter_6_close = yes
+			if = {
+				limit = {
+					SOV = { is_subject_of = UKR }
+				}
+				if = {
+					limit = { is_subject = yes }
+					every_other_country = {
+						limit = {
+							PREV = { is_subject_of = PREV }
+						}
+						end_puppet = PREV
+					}
+					log = "AOH|diplo|independence|by=[THIS.GetTag]"
+				}
+				else = { log = "AOH|diplo|independence_skip|by=[THIS.GetTag]" }
+				set_country_flag = SOV_left_east
+				set_global_flag = SOV_left_east_g
+				set_country_flag = SOV_debt_kyiv
+				set_country_flag = SOV_w7_borders_fixed
+				add_ideas = SOV_s5_debt_kyiv
+				country_event = aoh_sov.920
+			}
+			else = { country_event = aoh_sov.931 }
+			country_event = aoh_sov.921
+			country_event = aoh_sov.933
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = SOV_rule_other
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = SOV_rule_marx
+				NOT = { has_country_flag = SOV_br_mao_united }
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = SOV_prep_east
+			}
+		}
+	}
+}

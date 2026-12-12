@@ -1,0 +1,174 @@
+focus_tree = {
+	id = CHI_ch_II
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = CHI
+			check_variable = {
+				var = aoh_tree
+				value = 2
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = CHI_2_1_warlord_ultimatum_prep
+		icon = GFX_goal_generic_position_armies
+		x = 2
+		y = 0
+		cost = 4
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_CHI_1_7a_qin_legalist_censorate
+				has_country_flag = aoh_tskip_1
+				has_country_flag = aoh_fd_CHI_1_7b_mao_land_and_two_hands
+				has_country_flag = aoh_tskip_1
+				has_country_flag = aoh_fd_CHI_1_7c_kmt_nanjing_balance
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_CHI_1_7a_qin_legalist_censorate
+				has_country_flag = aoh_tskip_1
+				has_country_flag = aoh_fd_CHI_1_7b_mao_land_and_two_hands
+				has_country_flag = aoh_tskip_1
+				has_country_flag = aoh_fd_CHI_1_7c_kmt_nanjing_balance
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		completion_reward = {
+			add_ideas = CHI_s2a_provincial_armies
+			country_event = aoh_chi.50
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_2_warlord_concessions_or_iron
+		icon = GFX_goal_generic_military_deal
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = CHI_2_1_warlord_ultimatum_prep }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = CHI_path_qin }
+				set_country_flag = CHI_s2a_lists_fear
+				add_stability = -0.02
+				add_war_support = 0.06
+			}
+			if = {
+				limit = { has_country_flag = CHI_path_mao }
+				set_country_flag = CHI_s2a_lists_agitation
+				add_manpower = 30000
+				add_war_support = 0.04
+			}
+			if = {
+				limit = { has_country_flag = CHI_path_kmt }
+				set_country_flag = CHI_s2a_lists_silver
+				add_political_power = -15
+				add_stability = 0.03
+			}
+			country_event = aoh_chi.55
+			country_event = aoh_chi.56
+			country_event = aoh_chi.57
+			country_event = aoh_chi.58
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_3_u_W2
+		icon = GFX_focus_CHI_2_3_u_W2
+		x = 2
+		y = 2
+		cost = 3
+		prerequisite = { focus = CHI_2_2_warlord_concessions_or_iron }
+		available = {
+			tag = CHI
+			aoh_war_W2_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			aoh_war_W2_start = yes
+			set_country_flag = CHI_s2a_w2_started
+			country_event = aoh_chi.60
+		}
+		ai_will_do = { factor = 1000 }
+	}
+	focus = {
+		id = CHI_2_4_w2_campaign_hold
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 4
+		y = 3
+		cost = 4
+		prerequisite = { focus = CHI_2_3_u_W2 }
+		bypass = { aoh_war_W2_is_done = yes }
+		available = { aoh_war_W2_is_running = yes }
+		completion_reward = { country_event = aoh_chi.54 }
+		ai_will_do = { factor = 50 }
+	}
+	focus = {
+		id = CHI_2_5a_w2_victory_integration
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 3
+		cost = 5
+		prerequisite = { focus = CHI_2_3_u_W2 }
+		mutually_exclusive = { focus = CHI_2_5b_w2_defeat_enclave }
+		allow_branch = { has_global_flag = aoh_war_W2_won_A }
+		available = {
+			aoh_war_W2_is_done = yes
+			has_global_flag = aoh_war_W2_won_A
+		}
+		completion_reward = {
+			set_country_flag = CHI_w2_won
+			remove_ideas = CHI_s2a_provincial_armies
+			add_stability = 0.04
+			add_political_power = 20
+			country_event = aoh_chi.59
+			aoh_chapter_2_close = yes
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_5b_w2_defeat_enclave
+		icon = GFX_goal_generic_fortify_city
+		x = 2
+		y = 3
+		cost = 5
+		prerequisite = { focus = CHI_2_3_u_W2 }
+		mutually_exclusive = { focus = CHI_2_5a_w2_victory_integration }
+		allow_branch = { has_global_flag = aoh_war_W2_won_B }
+		available = {
+			aoh_war_W2_is_done = yes
+			has_global_flag = aoh_war_W2_won_B
+		}
+		completion_reward = {
+			set_country_flag = CHI_w2_lost
+			remove_ideas = CHI_s2a_provincial_armies
+			add_ideas = CHI_s2a_enclave_capital
+			country_event = aoh_chi.51
+			aoh_chapter_2_close = yes
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

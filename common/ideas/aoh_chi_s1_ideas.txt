@@ -1,0 +1,40 @@
+ideas = {
+	country = {
+		CHI_s1_scattered_measures = {
+			picture = CHI_inefficient_economy
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = -0.1
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = -0.1
+			}
+		}
+		CHI_s1_one_measure = {
+			picture = CHI_baojia_system
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				production_speed_buildings_factor = 0.1
+				stability_factor = -0.1
+			}
+		}
+		CHI_s1_two_hands = {
+			picture = CHI_initiate_gung_ho_movement
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.1
+				recruitable_population_factor = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		CHI_s1_balance = {
+			picture = CHI_the_republic_restored
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				war_support_factor = -0.05
+			}
+		}
+	}
+}

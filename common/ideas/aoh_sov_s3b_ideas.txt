@@ -1,0 +1,48 @@
+ideas = {
+	country = {
+		SOV_s3b_nep_market = {
+			picture = free_trade
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+		SOV_s3b_commissar_grain = {
+			picture = war_economy
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = -0.05
+				conscription_factor = 0.05
+			}
+		}
+		SOV_s3b_factory_committees = {
+			picture = FIN_finnish_federation_of_trade_unions
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.08
+				production_factory_efficiency_gain_factor = -0.1
+			}
+		}
+		SOV_s3b_worker_brigades = {
+			picture = SOV_generic_1
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				army_defence_factor = -0.05
+				stability_factor = 0.03
+			}
+		}
+		SOV_s3b_disputed_front = {
+			picture = FRA_fortification_focus
+			allowed_civil_war = { always = no }
+			modifier = {
+				land_bunker_effectiveness_factor = 0.1
+				army_defence_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+	}
+}

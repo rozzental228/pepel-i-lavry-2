@@ -1,0 +1,322 @@
+focus_tree = {
+	id = PAL_ch_III
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PAL
+			check_variable = {
+				var = aoh_tree
+				value = 3
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = PAL_k_zion
+		icon = GFX_focus_PAL_k_zion
+		x = 4
+		y = 0
+		cost = 8
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_A
+			OR = {
+				has_country_flag = aoh_fd_PAL_II_end
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			aoh_war_W4_is_done = yes
+			OR = {
+				has_country_flag = aoh_fd_PAL_II_end
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			aoh_se_PAL_se_city = yes
+			set_cosmetic_tag = ISR
+			set_country_flag = PAL_name_israel
+			if = {
+				limit = {
+					NOT = { has_global_flag = aoh_rk_pal_capital_taken }
+				}
+				set_global_flag = aoh_rk_pal_capital_taken
+				aoh_res_p5 = yes
+			}
+			aoh_p_david_design_p15 = yes
+			add_ideas = PAL_s3_city_of_david
+			if = {
+				limit = { has_country_flag = PAL_path_covenant }
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_rk_pal_kingdom_proclaimed }
+					}
+					set_global_flag = aoh_rk_pal_kingdom_proclaimed
+					aoh_res_p3 = yes
+				}
+				if = {
+					limit = { has_country_flag = PAL_agency_ally }
+					set_temp_variable = { PAL_unity_d = -5 }
+					PAL_unity_add = yes
+				}
+			}
+			country_event = aoh_pal.300
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = PAL_d_engedi
+		icon = GFX_focus_PAL_d_engedi
+		x = 8
+		y = 0
+		cost = 6
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_B
+			OR = {
+				has_country_flag = aoh_fd_PAL_II_end
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_B
+			aoh_war_W4_is_done = yes
+			OR = {
+				has_country_flag = aoh_fd_PAL_II_end
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			add_ideas = PAL_s3_scar
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W4_tier_PAL
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				set_country_flag = PAL_david_captive
+				country_event = aoh_pal.312
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W4_tier_PAL
+						value = 2
+						compare = greater_than_or_equals
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W4_tier_PAL
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				set_country_flag = PAL_david_desert
+				country_event = aoh_pal.311
+			}
+			if = {
+				limit = {
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W4_tier_PAL
+							value = 2
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				set_country_flag = PAL_david_under_watch
+				country_event = aoh_pal.310
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = PAL_k_hebron_pact
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 1
+		cost = 7
+		prerequisite = { focus = PAL_k_zion }
+		allow_branch = { has_global_flag = aoh_war_W4_won_A }
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			NOT = { has_country_flag = PAL_split_open }
+			NOT = {
+				check_variable = { PAL_unity < 25 }
+			}
+		}
+		completion_reward = {
+			aoh_p_david_design_p10 = yes
+			set_temp_variable = { PAL_unity_d = 5 }
+			PAL_unity_add = yes
+			country_event = aoh_pal.301
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_k_lands
+		icon = GFX_goal_generic_political_pressure
+		x = 4
+		y = 2
+		cost = 8
+		prerequisite = { focus = PAL_k_zion }
+		allow_branch = { has_global_flag = aoh_war_W4_won_A }
+		available = { has_global_flag = aoh_war_W4_won_A }
+		completion_reward = {
+			set_country_flag = PAL_lands_open
+			set_variable = { PAL_lands_sworn = 0 }
+			set_variable = { PAL_lands_near = 0 }
+			country_event = aoh_pal.302
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_k_sinai
+		icon = GFX_focus_PAL_k_sinai
+		x = 6
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_k_zion }
+		allow_branch = { has_global_flag = aoh_war_W4_won_A }
+		available = { has_global_flag = aoh_war_W4_won_A }
+		completion_reward = { country_event = aoh_pal.304 }
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = PAL_d_council
+		icon = GFX_goal_generic_construct_civilian
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = PAL_d_engedi }
+		allow_branch = { has_global_flag = aoh_war_W4_won_B }
+		available = { has_global_flag = aoh_war_W4_won_B }
+		completion_reward = {
+			set_temp_variable = { PAL_unity_d = 5 }
+			PAL_unity_add = yes
+			add_stability = 0.03
+			if = {
+				limit = { has_country_flag = PAL_david_under_watch }
+				add_ideas = PAL_s3_under_watch
+			}
+			else = { add_ideas = PAL_s3_admin_lands }
+			country_event = aoh_pal.313
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_d_adullam
+		icon = GFX_focus_PAL_d_adullam
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = PAL_d_engedi }
+		allow_branch = { has_global_flag = aoh_war_W4_won_B }
+		available = { has_global_flag = aoh_war_W4_won_B }
+		completion_reward = {
+			aoh_se_PAL_se_adullam = yes
+			country_event = aoh_pal.318
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_david_desert
+			}
+		}
+	}
+	focus = {
+		id = PAL_k_neighbors
+		icon = GFX_goal_generic_improve_relations
+		x = -2
+		y = 2
+		cost = 7
+		prerequisite = { focus = PAL_k_hebron_pact }
+		mutually_exclusive = { focus = PAL_k_jordan }
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_A
+			has_country_flag = PAL_path_council
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			has_country_flag = PAL_path_council
+		}
+		completion_reward = {
+			aoh_p_david_design_p10 = yes
+			set_temp_variable = { PAL_unity_d = 10 }
+			PAL_unity_add = yes
+			country_event = aoh_pal.306
+			country_event = aoh_pal.322
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_k_jordan
+		icon = GFX_focus_PAL_k_jordan
+		x = 0
+		y = 2
+		cost = 7
+		prerequisite = { focus = PAL_k_hebron_pact }
+		mutually_exclusive = { focus = PAL_k_neighbors }
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_A
+			has_country_flag = PAL_path_covenant
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			has_country_flag = PAL_path_covenant
+		}
+		completion_reward = {
+			aoh_p_david_design_p10 = yes
+			country_event = aoh_pal.322
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_III_end_d
+		icon = GFX_focus_PAL_III_end_d
+		x = 8
+		y = 2
+		cost = 8
+		prerequisite = { focus = PAL_d_council }
+		prerequisite = { focus = PAL_d_adullam }
+		allow_branch = { has_global_flag = aoh_war_W4_won_B }
+		available = {
+			has_global_flag = aoh_war_W4_won_B
+			aoh_war_W4_is_done = yes
+		}
+		completion_reward = {
+			aoh_chapter_4_close = yes
+			country_event = aoh_pal.314
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = PAL_III_end_k
+		icon = GFX_focus_PAL_III_end_k
+		x = 3
+		y = 3
+		cost = 10
+		prerequisite = { focus = PAL_k_lands }
+		prerequisite = { focus = PAL_k_hebron_pact }
+		prerequisite = { focus = PAL_k_sinai }
+		prerequisite = {
+			focus = PAL_k_neighbors
+			focus = PAL_k_jordan
+		}
+		allow_branch = { has_global_flag = aoh_war_W4_won_A }
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			aoh_war_W4_is_done = yes
+		}
+		completion_reward = {
+			aoh_chapter_4_close = yes
+			country_event = aoh_pal.315
+		}
+		ai_will_do = { factor = 40 }
+	}
+}

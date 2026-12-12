@@ -1,0 +1,15 @@
+characters = {
+	PAL_s4_son = {
+		name = PAL_s4_son
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_PAL_s4_son
+				small = GFX_aoh_portrait_PAL_s4_son_small
+			}
+			army = {
+				large = GFX_aoh_portrait_PAL_s4_son
+				small = GFX_aoh_portrait_PAL_s4_son_small
+			}
+		}
+	}
+}

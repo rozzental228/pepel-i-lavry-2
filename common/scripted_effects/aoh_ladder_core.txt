@@ -1,0 +1,6375 @@
+aoh_war_W11iR_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11iR_is_running = yes
+				aoh_war_W11iR_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11iR act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11iR_is_incident = yes }
+		if = {
+			limit = {
+				tag = SOV
+				NOT = { has_global_flag = aoh_war_W11iR_settled_SOV }
+			}
+			set_variable = { global.aoh_war_W11iR_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11iR by=[THIS.GetTag] rung=[?global.aoh_war_W11iR_rung]"
+			aoh_war_W11iR_settle_A_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11iR act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11iR_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11iR act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = SOV
+				NOT = { has_global_flag = aoh_war_W11iR_settled_SOV }
+			}
+			log = "AOH|ladder|concede|id=W11iR by=[THIS.GetTag] rung=[?global.aoh_war_W11iR_rung]"
+			aoh_war_W11iR_settle_A_SOV = yes
+		}
+		else_if = {
+			limit = { tag = CHI }
+			log = "AOH|ladder|concede|id=W11iR by=[THIS.GetTag] rung=[?global.aoh_war_W11iR_rung]"
+			aoh_war_W11iR_settle_B_CHI = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11iR act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11iR_backdown = {
+	if = {
+		limit = { aoh_war_W11iR_is_incident = no }
+		log = "AOH|ladder|deny|id=W11iR act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = CHI }
+		}
+		log = "AOH|ladder|deny|id=W11iR act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11iR_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11iR"
+		aoh_war_W11iR_settle_B_CHI = yes
+	}
+}
+aoh_war_W11iR_incident_notice = {
+	log = "AOH|ladder|incident|id=W11iR a=CHI b=SOV"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.1 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.2 }
+		}
+	}
+}
+aoh_war_W11e_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11e_is_running = yes
+				aoh_war_W11e_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11e act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11e_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11e_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W11e_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11e by=[THIS.GetTag] rung=[?global.aoh_war_W11e_rung]"
+			aoh_war_W11e_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11e act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11e_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11e act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11e_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W11e by=[THIS.GetTag] rung=[?global.aoh_war_W11e_rung]"
+			aoh_war_W11e_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = ENG }
+			log = "AOH|ladder|concede|id=W11e by=[THIS.GetTag] rung=[?global.aoh_war_W11e_rung]"
+			aoh_war_W11e_settle_B_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11e act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11e_backdown = {
+	if = {
+		limit = { aoh_war_W11e_is_incident = no }
+		log = "AOH|ladder|deny|id=W11e act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ENG }
+		}
+		log = "AOH|ladder|deny|id=W11e act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11e_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11e"
+		aoh_war_W11e_settle_B_ENG = yes
+	}
+}
+aoh_war_W11e_incident_notice = {
+	log = "AOH|ladder|incident|id=W11e a=ENG b=FRA"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.3 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.4 }
+		}
+	}
+}
+aoh_war_P1_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P1_is_running = yes
+				aoh_war_P1_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P1 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P1_is_incident = yes }
+		if = {
+			limit = {
+				tag = SPR
+				NOT = { has_global_flag = aoh_war_P1_settled_SPR }
+			}
+			set_variable = { global.aoh_war_P1_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P1 by=[THIS.GetTag] rung=[?global.aoh_war_P1_rung]"
+			aoh_war_P1_settle_A_SPR = yes
+		}
+		else_if = {
+			limit = {
+				tag = POR
+				NOT = { has_global_flag = aoh_war_P1_settled_POR }
+			}
+			set_variable = { global.aoh_war_P1_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P1 by=[THIS.GetTag] rung=[?global.aoh_war_P1_rung]"
+			aoh_war_P1_settle_A_POR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P1 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P1_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P1 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = SPR
+				NOT = { has_global_flag = aoh_war_P1_settled_SPR }
+			}
+			log = "AOH|ladder|concede|id=P1 by=[THIS.GetTag] rung=[?global.aoh_war_P1_rung]"
+			aoh_war_P1_settle_A_SPR = yes
+		}
+		else_if = {
+			limit = {
+				tag = POR
+				NOT = { has_global_flag = aoh_war_P1_settled_POR }
+			}
+			log = "AOH|ladder|concede|id=P1 by=[THIS.GetTag] rung=[?global.aoh_war_P1_rung]"
+			aoh_war_P1_settle_A_POR = yes
+		}
+		else_if = {
+			limit = { tag = FRA }
+			log = "AOH|ladder|concede|id=P1 by=[THIS.GetTag] rung=[?global.aoh_war_P1_rung]"
+			aoh_war_P1_settle_B_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P1 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P1_backdown = {
+	if = {
+		limit = { aoh_war_P1_is_incident = no }
+		log = "AOH|ladder|deny|id=P1 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = FRA }
+		}
+		log = "AOH|ladder|deny|id=P1 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P1_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P1"
+		aoh_war_P1_settle_B_FRA = yes
+	}
+}
+aoh_war_P1_incident_notice = {
+	log = "AOH|ladder|incident|id=P1 a=FRA b=SPR"
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.5 }
+		}
+	}
+	SPR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.6 }
+		}
+	}
+}
+aoh_war_P2_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P2_is_running = yes
+				aoh_war_P2_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P2 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P2_is_incident = yes }
+		if = {
+			limit = {
+				tag = BEL
+				NOT = { has_global_flag = aoh_war_P2_settled_BEL }
+			}
+			set_variable = { global.aoh_war_P2_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_BEL = yes
+		}
+		else_if = {
+			limit = {
+				tag = HOL
+				NOT = { has_global_flag = aoh_war_P2_settled_HOL }
+			}
+			set_variable = { global.aoh_war_P2_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_HOL = yes
+		}
+		else_if = {
+			limit = {
+				tag = LUX
+				NOT = { has_global_flag = aoh_war_P2_settled_LUX }
+			}
+			set_variable = { global.aoh_war_P2_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_LUX = yes
+		}
+		else_if = {
+			limit = {
+				tag = SWI
+				NOT = { has_global_flag = aoh_war_P2_settled_SWI }
+			}
+			set_variable = { global.aoh_war_P2_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_SWI = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P2 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P2_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P2 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = BEL
+				NOT = { has_global_flag = aoh_war_P2_settled_BEL }
+			}
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_BEL = yes
+		}
+		else_if = {
+			limit = {
+				tag = HOL
+				NOT = { has_global_flag = aoh_war_P2_settled_HOL }
+			}
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_HOL = yes
+		}
+		else_if = {
+			limit = {
+				tag = LUX
+				NOT = { has_global_flag = aoh_war_P2_settled_LUX }
+			}
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_LUX = yes
+		}
+		else_if = {
+			limit = {
+				tag = SWI
+				NOT = { has_global_flag = aoh_war_P2_settled_SWI }
+			}
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_A_SWI = yes
+		}
+		else_if = {
+			limit = { tag = FRA }
+			log = "AOH|ladder|concede|id=P2 by=[THIS.GetTag] rung=[?global.aoh_war_P2_rung]"
+			aoh_war_P2_settle_B_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P2 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P2_backdown = {
+	if = {
+		limit = { aoh_war_P2_is_incident = no }
+		log = "AOH|ladder|deny|id=P2 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = FRA }
+		}
+		log = "AOH|ladder|deny|id=P2 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P2_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P2"
+		aoh_war_P2_settle_B_FRA = yes
+	}
+}
+aoh_war_P2_incident_notice = {
+	log = "AOH|ladder|incident|id=P2 a=FRA b=BEL"
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.7 }
+		}
+	}
+	BEL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.8 }
+		}
+	}
+}
+aoh_war_W6_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W6_FRA_is_running = yes
+				aoh_war_W6_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W6_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W6_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W6_FRA_settled_GER }
+			}
+			set_variable = { global.aoh_war_W6_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W6_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W6_FRA_rung]"
+			aoh_war_W6_FRA_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W6_FRA_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W6_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W6_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W6_FRA_rung]"
+			aoh_war_W6_FRA_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W6_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W6_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W6_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W6_FRA_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W6_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W6_FRA_rung]"
+			aoh_war_W6_FRA_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W6_FRA_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W6_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W6_FRA_rung]"
+			aoh_war_W6_FRA_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = FRA }
+			log = "AOH|ladder|concede|id=W6_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W6_FRA_rung]"
+			aoh_war_W6_FRA_settle_B_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W6_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W6_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W6_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W6_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = FRA }
+		}
+		log = "AOH|ladder|deny|id=W6_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W6_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W6_FRA"
+		aoh_war_W6_FRA_settle_B_FRA = yes
+	}
+}
+aoh_war_W6_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W6_FRA a=FRA b=GER"
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.9 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.10 }
+		}
+	}
+}
+aoh_war_W11a_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11a_GER_is_running = yes
+				aoh_war_W11a_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11a_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11a_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11a_GER_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11a_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11a_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11a_GER_rung]"
+			aoh_war_W11a_GER_settle_A_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11a_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11a_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11a_GER_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11a_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11a_GER_rung]"
+			aoh_war_W11a_GER_settle_A_GER = yes
+		}
+		else_if = {
+			limit = { tag = FRA }
+			log = "AOH|ladder|concede|id=W11a_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11a_GER_rung]"
+			aoh_war_W11a_GER_settle_B_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11a_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11a_GER_backdown = {
+	if = {
+		limit = { aoh_war_W11a_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W11a_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = FRA }
+		}
+		log = "AOH|ladder|deny|id=W11a_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11a_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11a_GER"
+		aoh_war_W11a_GER_settle_B_FRA = yes
+	}
+}
+aoh_war_W11a_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W11a_GER a=FRA b=GER"
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.11 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.12 }
+		}
+	}
+}
+aoh_war_W11a_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11a_ITA_is_running = yes
+				aoh_war_W11a_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11a_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11a_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11a_ITA_settled_ITA }
+			}
+			set_variable = { global.aoh_war_W11a_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11a_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11a_ITA_rung]"
+			aoh_war_W11a_ITA_settle_A_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11a_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11a_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11a_ITA_settled_ITA }
+			}
+			log = "AOH|ladder|concede|id=W11a_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11a_ITA_rung]"
+			aoh_war_W11a_ITA_settle_A_ITA = yes
+		}
+		else_if = {
+			limit = { tag = FRA }
+			log = "AOH|ladder|concede|id=W11a_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11a_ITA_rung]"
+			aoh_war_W11a_ITA_settle_B_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11a_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11a_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W11a_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11a_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = FRA }
+		}
+		log = "AOH|ladder|deny|id=W11a_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11a_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11a_ITA"
+		aoh_war_W11a_ITA_settle_B_FRA = yes
+	}
+}
+aoh_war_W11a_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11a_ITA a=FRA b=ITA"
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.13 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.14 }
+		}
+	}
+}
+aoh_war_P6_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P6_is_running = yes
+				aoh_war_P6_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P6 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P6_is_incident = yes }
+		if = {
+			limit = {
+				tag = AUS
+				NOT = { has_global_flag = aoh_war_P6_settled_AUS }
+			}
+			set_variable = { global.aoh_war_P6_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P6 by=[THIS.GetTag] rung=[?global.aoh_war_P6_rung]"
+			aoh_war_P6_settle_A_AUS = yes
+		}
+		else_if = {
+			limit = {
+				tag = CZE
+				NOT = { has_global_flag = aoh_war_P6_settled_CZE }
+			}
+			set_variable = { global.aoh_war_P6_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P6 by=[THIS.GetTag] rung=[?global.aoh_war_P6_rung]"
+			aoh_war_P6_settle_A_CZE = yes
+		}
+		else_if = {
+			limit = {
+				tag = POL
+				NOT = { has_global_flag = aoh_war_P6_settled_POL }
+			}
+			set_variable = { global.aoh_war_P6_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P6 by=[THIS.GetTag] rung=[?global.aoh_war_P6_rung]"
+			aoh_war_P6_settle_A_POL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P6 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P6 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = AUS
+				NOT = { has_global_flag = aoh_war_P6_settled_AUS }
+			}
+			log = "AOH|ladder|concede|id=P6 by=[THIS.GetTag] rung=[?global.aoh_war_P6_rung]"
+			aoh_war_P6_settle_A_AUS = yes
+		}
+		else_if = {
+			limit = {
+				tag = CZE
+				NOT = { has_global_flag = aoh_war_P6_settled_CZE }
+			}
+			log = "AOH|ladder|concede|id=P6 by=[THIS.GetTag] rung=[?global.aoh_war_P6_rung]"
+			aoh_war_P6_settle_A_CZE = yes
+		}
+		else_if = {
+			limit = {
+				tag = POL
+				NOT = { has_global_flag = aoh_war_P6_settled_POL }
+			}
+			log = "AOH|ladder|concede|id=P6 by=[THIS.GetTag] rung=[?global.aoh_war_P6_rung]"
+			aoh_war_P6_settle_A_POL = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=P6 by=[THIS.GetTag] rung=[?global.aoh_war_P6_rung]"
+			aoh_war_P6_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P6 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P6_backdown = {
+	if = {
+		limit = { aoh_war_P6_is_incident = no }
+		log = "AOH|ladder|deny|id=P6 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=P6 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P6_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P6"
+		aoh_war_P6_settle_B_GER = yes
+	}
+}
+aoh_war_P6_incident_notice = {
+	log = "AOH|ladder|incident|id=P6 a=GER b=AUS"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.15 }
+		}
+	}
+	AUS = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.16 }
+		}
+	}
+}
+aoh_war_P7_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P7_is_running = yes
+				aoh_war_P7_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P7 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P7_is_incident = yes }
+		if = {
+			limit = {
+				tag = DEN
+				NOT = { has_global_flag = aoh_war_P7_settled_DEN }
+			}
+			set_variable = { global.aoh_war_P7_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_DEN = yes
+		}
+		else_if = {
+			limit = {
+				tag = SWE
+				NOT = { has_global_flag = aoh_war_P7_settled_SWE }
+			}
+			set_variable = { global.aoh_war_P7_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_SWE = yes
+		}
+		else_if = {
+			limit = {
+				tag = NOR
+				NOT = { has_global_flag = aoh_war_P7_settled_NOR }
+			}
+			set_variable = { global.aoh_war_P7_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_NOR = yes
+		}
+		else_if = {
+			limit = {
+				tag = ICE
+				NOT = { has_global_flag = aoh_war_P7_settled_ICE }
+			}
+			set_variable = { global.aoh_war_P7_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_ICE = yes
+		}
+		else_if = {
+			limit = {
+				tag = IRE
+				NOT = { has_global_flag = aoh_war_P7_settled_IRE }
+			}
+			set_variable = { global.aoh_war_P7_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_IRE = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P7 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P7_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P7 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = DEN
+				NOT = { has_global_flag = aoh_war_P7_settled_DEN }
+			}
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_DEN = yes
+		}
+		else_if = {
+			limit = {
+				tag = SWE
+				NOT = { has_global_flag = aoh_war_P7_settled_SWE }
+			}
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_SWE = yes
+		}
+		else_if = {
+			limit = {
+				tag = NOR
+				NOT = { has_global_flag = aoh_war_P7_settled_NOR }
+			}
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_NOR = yes
+		}
+		else_if = {
+			limit = {
+				tag = ICE
+				NOT = { has_global_flag = aoh_war_P7_settled_ICE }
+			}
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_ICE = yes
+		}
+		else_if = {
+			limit = {
+				tag = IRE
+				NOT = { has_global_flag = aoh_war_P7_settled_IRE }
+			}
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_A_IRE = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=P7 by=[THIS.GetTag] rung=[?global.aoh_war_P7_rung]"
+			aoh_war_P7_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P7 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P7_backdown = {
+	if = {
+		limit = { aoh_war_P7_is_incident = no }
+		log = "AOH|ladder|deny|id=P7 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=P7 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P7_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P7"
+		aoh_war_P7_settle_B_GER = yes
+	}
+}
+aoh_war_P7_incident_notice = {
+	log = "AOH|ladder|incident|id=P7 a=GER b=DEN"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.17 }
+		}
+	}
+	DEN = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.18 }
+		}
+	}
+}
+aoh_war_W6G_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W6G_is_running = yes
+				aoh_war_W6G_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W6G act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W6G_is_incident = yes }
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W6G_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W6G_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W6G by=[THIS.GetTag] rung=[?global.aoh_war_W6G_rung]"
+			aoh_war_W6G_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W6G_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W6G_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W6G by=[THIS.GetTag] rung=[?global.aoh_war_W6G_rung]"
+			aoh_war_W6G_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W6G_settled_ITA }
+			}
+			set_variable = { global.aoh_war_W6G_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W6G by=[THIS.GetTag] rung=[?global.aoh_war_W6G_rung]"
+			aoh_war_W6G_settle_A_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W6G act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W6G_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W6G act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W6G_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W6G by=[THIS.GetTag] rung=[?global.aoh_war_W6G_rung]"
+			aoh_war_W6G_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W6G_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W6G by=[THIS.GetTag] rung=[?global.aoh_war_W6G_rung]"
+			aoh_war_W6G_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W6G_settled_ITA }
+			}
+			log = "AOH|ladder|concede|id=W6G by=[THIS.GetTag] rung=[?global.aoh_war_W6G_rung]"
+			aoh_war_W6G_settle_A_ITA = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=W6G by=[THIS.GetTag] rung=[?global.aoh_war_W6G_rung]"
+			aoh_war_W6G_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W6G act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W6G_backdown = {
+	if = {
+		limit = { aoh_war_W6G_is_incident = no }
+		log = "AOH|ladder|deny|id=W6G act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=W6G act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W6G_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W6G"
+		aoh_war_W6G_settle_B_GER = yes
+	}
+}
+aoh_war_W6G_incident_notice = {
+	log = "AOH|ladder|incident|id=W6G a=GER b=ENG"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.19 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.20 }
+		}
+	}
+}
+aoh_war_W11d_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11d_FRA_is_running = yes
+				aoh_war_W11d_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11d_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11d_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11d_FRA_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W11d_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11d_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11d_FRA_rung]"
+			aoh_war_W11d_FRA_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11d_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11d_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11d_FRA_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W11d_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11d_FRA_rung]"
+			aoh_war_W11d_FRA_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=W11d_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11d_FRA_rung]"
+			aoh_war_W11d_FRA_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11d_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11d_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W11d_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11d_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=W11d_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11d_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11d_FRA"
+		aoh_war_W11d_FRA_settle_B_GER = yes
+	}
+}
+aoh_war_W11d_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11d_FRA a=GER b=FRA"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.21 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.22 }
+		}
+	}
+}
+aoh_war_W11d_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11d_ITA_is_running = yes
+				aoh_war_W11d_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11d_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11d_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11d_ITA_settled_ITA }
+			}
+			set_variable = { global.aoh_war_W11d_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11d_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11d_ITA_rung]"
+			aoh_war_W11d_ITA_settle_A_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11d_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11d_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11d_ITA_settled_ITA }
+			}
+			log = "AOH|ladder|concede|id=W11d_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11d_ITA_rung]"
+			aoh_war_W11d_ITA_settle_A_ITA = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=W11d_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11d_ITA_rung]"
+			aoh_war_W11d_ITA_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11d_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11d_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W11d_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11d_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=W11d_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11d_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11d_ITA"
+		aoh_war_W11d_ITA_settle_B_GER = yes
+	}
+}
+aoh_war_W11d_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11d_ITA a=GER b=ITA"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.23 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.24 }
+		}
+	}
+}
+aoh_war_W11d_ENG_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11d_ENG_is_running = yes
+				aoh_war_W11d_ENG_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11d_ENG act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11d_ENG_is_incident = yes }
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11d_ENG_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W11d_ENG_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11d_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W11d_ENG_rung]"
+			aoh_war_W11d_ENG_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11d_ENG act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11d_ENG act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11d_ENG_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W11d_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W11d_ENG_rung]"
+			aoh_war_W11d_ENG_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=W11d_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W11d_ENG_rung]"
+			aoh_war_W11d_ENG_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11d_ENG act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11d_ENG_backdown = {
+	if = {
+		limit = { aoh_war_W11d_ENG_is_incident = no }
+		log = "AOH|ladder|deny|id=W11d_ENG act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=W11d_ENG act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11d_ENG_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11d_ENG"
+		aoh_war_W11d_ENG_settle_B_GER = yes
+	}
+}
+aoh_war_W11d_ENG_incident_notice = {
+	log = "AOH|ladder|incident|id=W11d_ENG a=GER b=ENG"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.25 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.26 }
+		}
+	}
+}
+aoh_war_P3_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P3_is_running = yes
+				aoh_war_P3_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P3 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P3_is_incident = yes }
+		if = {
+			limit = {
+				tag = YUG
+				NOT = { has_global_flag = aoh_war_P3_settled_YUG }
+			}
+			set_variable = { global.aoh_war_P3_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P3 by=[THIS.GetTag] rung=[?global.aoh_war_P3_rung]"
+			aoh_war_P3_settle_A_YUG = yes
+		}
+		else_if = {
+			limit = {
+				tag = ALB
+				NOT = { has_global_flag = aoh_war_P3_settled_ALB }
+			}
+			set_variable = { global.aoh_war_P3_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P3 by=[THIS.GetTag] rung=[?global.aoh_war_P3_rung]"
+			aoh_war_P3_settle_A_ALB = yes
+		}
+		else_if = {
+			limit = {
+				tag = GRE
+				NOT = { has_global_flag = aoh_war_P3_settled_GRE }
+			}
+			set_variable = { global.aoh_war_P3_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P3 by=[THIS.GetTag] rung=[?global.aoh_war_P3_rung]"
+			aoh_war_P3_settle_A_GRE = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P3 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P3_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P3 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = YUG
+				NOT = { has_global_flag = aoh_war_P3_settled_YUG }
+			}
+			log = "AOH|ladder|concede|id=P3 by=[THIS.GetTag] rung=[?global.aoh_war_P3_rung]"
+			aoh_war_P3_settle_A_YUG = yes
+		}
+		else_if = {
+			limit = {
+				tag = ALB
+				NOT = { has_global_flag = aoh_war_P3_settled_ALB }
+			}
+			log = "AOH|ladder|concede|id=P3 by=[THIS.GetTag] rung=[?global.aoh_war_P3_rung]"
+			aoh_war_P3_settle_A_ALB = yes
+		}
+		else_if = {
+			limit = {
+				tag = GRE
+				NOT = { has_global_flag = aoh_war_P3_settled_GRE }
+			}
+			log = "AOH|ladder|concede|id=P3 by=[THIS.GetTag] rung=[?global.aoh_war_P3_rung]"
+			aoh_war_P3_settle_A_GRE = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=P3 by=[THIS.GetTag] rung=[?global.aoh_war_P3_rung]"
+			aoh_war_P3_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P3 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P3_backdown = {
+	if = {
+		limit = { aoh_war_P3_is_incident = no }
+		log = "AOH|ladder|deny|id=P3 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=P3 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P3_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P3"
+		aoh_war_P3_settle_B_ITA = yes
+	}
+}
+aoh_war_P3_incident_notice = {
+	log = "AOH|ladder|incident|id=P3 a=ITA b=YUG"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.27 }
+		}
+	}
+	YUG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.28 }
+		}
+	}
+}
+aoh_war_P5a_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P5a_is_running = yes
+				aoh_war_P5a_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P5a act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P5a_is_incident = yes }
+		if = {
+			limit = {
+				tag = ROM
+				NOT = { has_global_flag = aoh_war_P5a_settled_ROM }
+			}
+			set_variable = { global.aoh_war_P5a_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P5a by=[THIS.GetTag] rung=[?global.aoh_war_P5a_rung]"
+			aoh_war_P5a_settle_A_ROM = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P5a act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5a_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P5a act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ROM
+				NOT = { has_global_flag = aoh_war_P5a_settled_ROM }
+			}
+			log = "AOH|ladder|concede|id=P5a by=[THIS.GetTag] rung=[?global.aoh_war_P5a_rung]"
+			aoh_war_P5a_settle_A_ROM = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=P5a by=[THIS.GetTag] rung=[?global.aoh_war_P5a_rung]"
+			aoh_war_P5a_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P5a act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P5a_backdown = {
+	if = {
+		limit = { aoh_war_P5a_is_incident = no }
+		log = "AOH|ladder|deny|id=P5a act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=P5a act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P5a_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P5a"
+		aoh_war_P5a_settle_B_ITA = yes
+	}
+}
+aoh_war_P5a_incident_notice = {
+	log = "AOH|ladder|incident|id=P5a a=ITA b=ROM"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.29 }
+		}
+	}
+	ROM = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.30 }
+		}
+	}
+}
+aoh_war_W5_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W5_is_running = yes
+				aoh_war_W5_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W5 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W5_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W5_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W5_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W5 by=[THIS.GetTag] rung=[?global.aoh_war_W5_rung]"
+			aoh_war_W5_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W5 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W5_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W5 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W5_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W5 by=[THIS.GetTag] rung=[?global.aoh_war_W5_rung]"
+			aoh_war_W5_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W5 by=[THIS.GetTag] rung=[?global.aoh_war_W5_rung]"
+			aoh_war_W5_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W5 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W5_backdown = {
+	if = {
+		limit = { aoh_war_W5_is_incident = no }
+		log = "AOH|ladder|deny|id=W5 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W5 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W5_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W5"
+		aoh_war_W5_settle_B_ITA = yes
+	}
+}
+aoh_war_W5_incident_notice = {
+	log = "AOH|ladder|incident|id=W5 a=ITA b=FRA"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.31 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.32 }
+		}
+	}
+}
+aoh_war_W6_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W6_ITA_is_running = yes
+				aoh_war_W6_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W6_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W6_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W6_ITA_settled_GER }
+			}
+			set_variable = { global.aoh_war_W6_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W6_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W6_ITA_rung]"
+			aoh_war_W6_ITA_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W6_ITA_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W6_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W6_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W6_ITA_rung]"
+			aoh_war_W6_ITA_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W6_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W6_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W6_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W6_ITA_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W6_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W6_ITA_rung]"
+			aoh_war_W6_ITA_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W6_ITA_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W6_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W6_ITA_rung]"
+			aoh_war_W6_ITA_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W6_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W6_ITA_rung]"
+			aoh_war_W6_ITA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W6_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W6_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W6_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W6_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W6_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W6_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W6_ITA"
+		aoh_war_W6_ITA_settle_B_ITA = yes
+	}
+}
+aoh_war_W6_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W6_ITA a=ITA b=GER"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.33 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.34 }
+		}
+	}
+}
+aoh_war_W11b_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11b_FRA_is_running = yes
+				aoh_war_W11b_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11b_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11b_FRA_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W11b_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11b_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11b_FRA_rung]"
+			aoh_war_W11b_FRA_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11b_FRA_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W11b_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11b_FRA_rung]"
+			aoh_war_W11b_FRA_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11b_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11b_FRA_rung]"
+			aoh_war_W11b_FRA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11b_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W11b_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11b_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11b_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11b_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11b_FRA"
+		aoh_war_W11b_FRA_settle_B_ITA = yes
+	}
+}
+aoh_war_W11b_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11b_FRA a=ITA b=FRA"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.35 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.36 }
+		}
+	}
+}
+aoh_war_W11b_EQ_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11b_EQ_is_running = yes
+				aoh_war_W11b_EQ_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_EQ act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11b_EQ_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11b_EQ_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11b_EQ_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11b_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11b_EQ_rung]"
+			aoh_war_W11b_EQ_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11b_EQ_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W11b_EQ_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11b_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11b_EQ_rung]"
+			aoh_war_W11b_EQ_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_EQ act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_EQ act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11b_EQ_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11b_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11b_EQ_rung]"
+			aoh_war_W11b_EQ_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11b_EQ_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W11b_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11b_EQ_rung]"
+			aoh_war_W11b_EQ_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11b_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11b_EQ_rung]"
+			aoh_war_W11b_EQ_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_EQ act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11b_EQ_backdown = {
+	if = {
+		limit = { aoh_war_W11b_EQ_is_incident = no }
+		log = "AOH|ladder|deny|id=W11b_EQ act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11b_EQ act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11b_EQ_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11b_EQ"
+		aoh_war_W11b_EQ_settle_B_ITA = yes
+	}
+}
+aoh_war_W11b_EQ_incident_notice = {
+	log = "AOH|ladder|incident|id=W11b_EQ a=ITA b=GER"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.37 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.38 }
+		}
+	}
+}
+aoh_war_W11b_UKR_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11b_UKR_is_running = yes
+				aoh_war_W11b_UKR_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_UKR act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11b_UKR_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11b_UKR_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W11b_UKR_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11b_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11b_UKR_rung]"
+			aoh_war_W11b_UKR_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_UKR act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11b_UKR_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W11b_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11b_UKR_rung]"
+			aoh_war_W11b_UKR_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11b_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11b_UKR_rung]"
+			aoh_war_W11b_UKR_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11b_UKR_backdown = {
+	if = {
+		limit = { aoh_war_W11b_UKR_is_incident = no }
+		log = "AOH|ladder|deny|id=W11b_UKR act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11b_UKR act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11b_UKR_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11b_UKR"
+		aoh_war_W11b_UKR_settle_B_ITA = yes
+	}
+}
+aoh_war_W11b_UKR_incident_notice = {
+	log = "AOH|ladder|incident|id=W11b_UKR a=ITA b=UKR"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.39 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.40 }
+		}
+	}
+}
+aoh_war_W11b_USA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11b_USA_is_running = yes
+				aoh_war_W11b_USA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_USA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11b_USA_is_incident = yes }
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W11b_USA_settled_USA }
+			}
+			set_variable = { global.aoh_war_W11b_USA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11b_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11b_USA_rung]"
+			aoh_war_W11b_USA_settle_A_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_USA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_USA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W11b_USA_settled_USA }
+			}
+			log = "AOH|ladder|concede|id=W11b_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11b_USA_rung]"
+			aoh_war_W11b_USA_settle_A_USA = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11b_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11b_USA_rung]"
+			aoh_war_W11b_USA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_USA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11b_USA_backdown = {
+	if = {
+		limit = { aoh_war_W11b_USA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11b_USA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11b_USA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11b_USA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11b_USA"
+		aoh_war_W11b_USA_settle_B_ITA = yes
+	}
+}
+aoh_war_W11b_USA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11b_USA a=ITA b=USA"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.41 }
+		}
+	}
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.42 }
+		}
+	}
+}
+aoh_war_W11c_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11c_FRA_is_running = yes
+				aoh_war_W11c_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11c_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11c_FRA_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W11c_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11c_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11c_FRA_rung]"
+			aoh_war_W11c_FRA_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11c_FRA_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W11c_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11c_FRA_rung]"
+			aoh_war_W11c_FRA_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11c_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11c_FRA_rung]"
+			aoh_war_W11c_FRA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11c_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W11c_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11c_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11c_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11c_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11c_FRA"
+		aoh_war_W11c_FRA_settle_B_ITA = yes
+	}
+}
+aoh_war_W11c_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11c_FRA a=ITA b=FRA"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.43 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.44 }
+		}
+	}
+}
+aoh_war_W11c_EQ_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11c_EQ_is_running = yes
+				aoh_war_W11c_EQ_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_EQ act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11c_EQ_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11c_EQ_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11c_EQ_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11c_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11c_EQ_rung]"
+			aoh_war_W11c_EQ_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11c_EQ_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W11c_EQ_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11c_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11c_EQ_rung]"
+			aoh_war_W11c_EQ_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_EQ act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_EQ act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11c_EQ_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11c_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11c_EQ_rung]"
+			aoh_war_W11c_EQ_settle_A_GER = yes
+		}
+		else_if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11c_EQ_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W11c_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11c_EQ_rung]"
+			aoh_war_W11c_EQ_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11c_EQ by=[THIS.GetTag] rung=[?global.aoh_war_W11c_EQ_rung]"
+			aoh_war_W11c_EQ_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_EQ act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11c_EQ_backdown = {
+	if = {
+		limit = { aoh_war_W11c_EQ_is_incident = no }
+		log = "AOH|ladder|deny|id=W11c_EQ act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11c_EQ act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11c_EQ_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11c_EQ"
+		aoh_war_W11c_EQ_settle_B_ITA = yes
+	}
+}
+aoh_war_W11c_EQ_incident_notice = {
+	log = "AOH|ladder|incident|id=W11c_EQ a=ITA b=GER"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.45 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.46 }
+		}
+	}
+}
+aoh_war_W11c_UKR_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11c_UKR_is_running = yes
+				aoh_war_W11c_UKR_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_UKR act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11c_UKR_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11c_UKR_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W11c_UKR_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11c_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11c_UKR_rung]"
+			aoh_war_W11c_UKR_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_UKR act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11c_UKR_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W11c_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11c_UKR_rung]"
+			aoh_war_W11c_UKR_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11c_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11c_UKR_rung]"
+			aoh_war_W11c_UKR_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11c_UKR_backdown = {
+	if = {
+		limit = { aoh_war_W11c_UKR_is_incident = no }
+		log = "AOH|ladder|deny|id=W11c_UKR act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11c_UKR act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11c_UKR_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11c_UKR"
+		aoh_war_W11c_UKR_settle_B_ITA = yes
+	}
+}
+aoh_war_W11c_UKR_incident_notice = {
+	log = "AOH|ladder|incident|id=W11c_UKR a=ITA b=UKR"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.47 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.48 }
+		}
+	}
+}
+aoh_war_W11c_USA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11c_USA_is_running = yes
+				aoh_war_W11c_USA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_USA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11c_USA_is_incident = yes }
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W11c_USA_settled_USA }
+			}
+			set_variable = { global.aoh_war_W11c_USA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11c_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11c_USA_rung]"
+			aoh_war_W11c_USA_settle_A_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_USA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_USA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W11c_USA_settled_USA }
+			}
+			log = "AOH|ladder|concede|id=W11c_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11c_USA_rung]"
+			aoh_war_W11c_USA_settle_A_USA = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11c_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11c_USA_rung]"
+			aoh_war_W11c_USA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_USA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11c_USA_backdown = {
+	if = {
+		limit = { aoh_war_W11c_USA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11c_USA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11c_USA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11c_USA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11c_USA"
+		aoh_war_W11c_USA_settle_B_ITA = yes
+	}
+}
+aoh_war_W11c_USA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11c_USA a=ITA b=USA"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.49 }
+		}
+	}
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.50 }
+		}
+	}
+}
+aoh_war_W11b_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11b_GER_is_running = yes
+				aoh_war_W11b_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11b_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11b_GER_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11b_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11b_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11b_GER_rung]"
+			aoh_war_W11b_GER_settle_A_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11b_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11b_GER_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11b_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11b_GER_rung]"
+			aoh_war_W11b_GER_settle_A_GER = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11b_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11b_GER_rung]"
+			aoh_war_W11b_GER_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11b_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11b_GER_backdown = {
+	if = {
+		limit = { aoh_war_W11b_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W11b_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11b_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11b_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11b_GER"
+		aoh_war_W11b_GER_settle_B_ITA = yes
+	}
+}
+aoh_war_W11b_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W11b_GER a=ITA b=GER"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.51 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.52 }
+		}
+	}
+}
+aoh_war_W11c_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11c_GER_is_running = yes
+				aoh_war_W11c_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11c_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11c_GER_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11c_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11c_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11c_GER_rung]"
+			aoh_war_W11c_GER_settle_A_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11c_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11c_GER_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11c_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11c_GER_rung]"
+			aoh_war_W11c_GER_settle_A_GER = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W11c_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11c_GER_rung]"
+			aoh_war_W11c_GER_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11c_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11c_GER_backdown = {
+	if = {
+		limit = { aoh_war_W11c_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W11c_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W11c_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11c_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11c_GER"
+		aoh_war_W11c_GER_settle_B_ITA = yes
+	}
+}
+aoh_war_W11c_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W11c_GER a=ITA b=GER"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.53 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.54 }
+		}
+	}
+}
+aoh_war_W4_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W4_is_running = yes
+				aoh_war_W4_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W4 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W4_is_incident = yes }
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W4_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W4_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W4 by=[THIS.GetTag] rung=[?global.aoh_war_W4_rung]"
+			aoh_war_W4_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W4 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W4_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W4 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W4_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W4 by=[THIS.GetTag] rung=[?global.aoh_war_W4_rung]"
+			aoh_war_W4_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = PAL }
+			log = "AOH|ladder|concede|id=W4 by=[THIS.GetTag] rung=[?global.aoh_war_W4_rung]"
+			aoh_war_W4_settle_B_PAL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W4 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W4_backdown = {
+	if = {
+		limit = { aoh_war_W4_is_incident = no }
+		log = "AOH|ladder|deny|id=W4 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = PAL }
+		}
+		log = "AOH|ladder|deny|id=W4 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W4_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W4"
+		aoh_war_W4_settle_B_PAL = yes
+	}
+}
+aoh_war_W4_incident_notice = {
+	log = "AOH|ladder|incident|id=W4 a=PAL b=ENG"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.55 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.56 }
+		}
+	}
+}
+aoh_war_W11k_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11k_is_running = yes
+				aoh_war_W11k_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11k_is_incident = yes }
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11k_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W11k_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11k by=[THIS.GetTag] rung=[?global.aoh_war_W11k_rung]"
+			aoh_war_W11k_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11k_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11k_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W11k by=[THIS.GetTag] rung=[?global.aoh_war_W11k_rung]"
+			aoh_war_W11k_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = PAL }
+			log = "AOH|ladder|concede|id=W11k by=[THIS.GetTag] rung=[?global.aoh_war_W11k_rung]"
+			aoh_war_W11k_settle_B_PAL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11k_backdown = {
+	if = {
+		limit = { aoh_war_W11k_is_incident = no }
+		log = "AOH|ladder|deny|id=W11k act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = PAL }
+		}
+		log = "AOH|ladder|deny|id=W11k act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11k_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11k"
+		aoh_war_W11k_settle_B_PAL = yes
+	}
+}
+aoh_war_W11k_incident_notice = {
+	log = "AOH|ladder|incident|id=W11k a=PAL b=ENG"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.57 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.58 }
+		}
+	}
+}
+aoh_war_W11k_USA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11k_USA_is_running = yes
+				aoh_war_W11k_USA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_USA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11k_USA_is_incident = yes }
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W11k_USA_settled_USA }
+			}
+			set_variable = { global.aoh_war_W11k_USA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11k_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_USA_rung]"
+			aoh_war_W11k_USA_settle_A_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_USA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11k_USA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_USA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W11k_USA_settled_USA }
+			}
+			log = "AOH|ladder|concede|id=W11k_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_USA_rung]"
+			aoh_war_W11k_USA_settle_A_USA = yes
+		}
+		else_if = {
+			limit = { tag = PAL }
+			log = "AOH|ladder|concede|id=W11k_USA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_USA_rung]"
+			aoh_war_W11k_USA_settle_B_PAL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_USA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11k_USA_backdown = {
+	if = {
+		limit = { aoh_war_W11k_USA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11k_USA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = PAL }
+		}
+		log = "AOH|ladder|deny|id=W11k_USA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11k_USA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11k_USA"
+		aoh_war_W11k_USA_settle_B_PAL = yes
+	}
+}
+aoh_war_W11k_USA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11k_USA a=PAL b=USA"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.59 }
+		}
+	}
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.60 }
+		}
+	}
+}
+aoh_war_W11k_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11k_FRA_is_running = yes
+				aoh_war_W11k_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11k_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11k_FRA_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W11k_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11k_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_FRA_rung]"
+			aoh_war_W11k_FRA_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11k_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11k_FRA_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W11k_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_FRA_rung]"
+			aoh_war_W11k_FRA_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = PAL }
+			log = "AOH|ladder|concede|id=W11k_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_FRA_rung]"
+			aoh_war_W11k_FRA_settle_B_PAL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11k_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W11k_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11k_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = PAL }
+		}
+		log = "AOH|ladder|deny|id=W11k_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11k_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11k_FRA"
+		aoh_war_W11k_FRA_settle_B_PAL = yes
+	}
+}
+aoh_war_W11k_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11k_FRA a=PAL b=FRA"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.61 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.62 }
+		}
+	}
+}
+aoh_war_W11k_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11k_GER_is_running = yes
+				aoh_war_W11k_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11k_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11k_GER_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11k_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11k_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11k_GER_rung]"
+			aoh_war_W11k_GER_settle_A_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11k_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11k_GER_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11k_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11k_GER_rung]"
+			aoh_war_W11k_GER_settle_A_GER = yes
+		}
+		else_if = {
+			limit = { tag = PAL }
+			log = "AOH|ladder|concede|id=W11k_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11k_GER_rung]"
+			aoh_war_W11k_GER_settle_B_PAL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11k_GER_backdown = {
+	if = {
+		limit = { aoh_war_W11k_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W11k_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = PAL }
+		}
+		log = "AOH|ladder|deny|id=W11k_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11k_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11k_GER"
+		aoh_war_W11k_GER_settle_B_PAL = yes
+	}
+}
+aoh_war_W11k_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W11k_GER a=PAL b=GER"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.63 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.64 }
+		}
+	}
+}
+aoh_war_W11k_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11k_ITA_is_running = yes
+				aoh_war_W11k_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11k_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11k_ITA_settled_ITA }
+			}
+			set_variable = { global.aoh_war_W11k_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11k_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_ITA_rung]"
+			aoh_war_W11k_ITA_settle_A_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11k_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11k_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11k_ITA_settled_ITA }
+			}
+			log = "AOH|ladder|concede|id=W11k_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_ITA_rung]"
+			aoh_war_W11k_ITA_settle_A_ITA = yes
+		}
+		else_if = {
+			limit = { tag = PAL }
+			log = "AOH|ladder|concede|id=W11k_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11k_ITA_rung]"
+			aoh_war_W11k_ITA_settle_B_PAL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11k_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11k_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W11k_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11k_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = PAL }
+		}
+		log = "AOH|ladder|deny|id=W11k_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11k_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11k_ITA"
+		aoh_war_W11k_ITA_settle_B_PAL = yes
+	}
+}
+aoh_war_W11k_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11k_ITA a=PAL b=ITA"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.65 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.66 }
+		}
+	}
+}
+aoh_war_P8_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P8_is_running = yes
+				aoh_war_P8_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P8 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P8_is_incident = yes }
+		if = {
+			limit = {
+				tag = FIN
+				NOT = { has_global_flag = aoh_war_P8_settled_FIN }
+			}
+			set_variable = { global.aoh_war_P8_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_FIN = yes
+		}
+		else_if = {
+			limit = {
+				tag = EST
+				NOT = { has_global_flag = aoh_war_P8_settled_EST }
+			}
+			set_variable = { global.aoh_war_P8_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_EST = yes
+		}
+		else_if = {
+			limit = {
+				tag = LAT
+				NOT = { has_global_flag = aoh_war_P8_settled_LAT }
+			}
+			set_variable = { global.aoh_war_P8_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_LAT = yes
+		}
+		else_if = {
+			limit = {
+				tag = LIT
+				NOT = { has_global_flag = aoh_war_P8_settled_LIT }
+			}
+			set_variable = { global.aoh_war_P8_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_LIT = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P8 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P8_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P8 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FIN
+				NOT = { has_global_flag = aoh_war_P8_settled_FIN }
+			}
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_FIN = yes
+		}
+		else_if = {
+			limit = {
+				tag = EST
+				NOT = { has_global_flag = aoh_war_P8_settled_EST }
+			}
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_EST = yes
+		}
+		else_if = {
+			limit = {
+				tag = LAT
+				NOT = { has_global_flag = aoh_war_P8_settled_LAT }
+			}
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_LAT = yes
+		}
+		else_if = {
+			limit = {
+				tag = LIT
+				NOT = { has_global_flag = aoh_war_P8_settled_LIT }
+			}
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_A_LIT = yes
+		}
+		else_if = {
+			limit = { tag = SOV }
+			log = "AOH|ladder|concede|id=P8 by=[THIS.GetTag] rung=[?global.aoh_war_P8_rung]"
+			aoh_war_P8_settle_B_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P8 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P8_backdown = {
+	if = {
+		limit = { aoh_war_P8_is_incident = no }
+		log = "AOH|ladder|deny|id=P8 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = SOV }
+		}
+		log = "AOH|ladder|deny|id=P8 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P8_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P8"
+		aoh_war_P8_settle_B_SOV = yes
+	}
+}
+aoh_war_P8_incident_notice = {
+	log = "AOH|ladder|incident|id=P8 a=SOV b=FIN"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.67 }
+		}
+	}
+	FIN = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.68 }
+		}
+	}
+}
+aoh_war_W8U_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W8U_is_running = yes
+				aoh_war_W8U_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W8U act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W8U_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W8U_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W8U_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W8U by=[THIS.GetTag] rung=[?global.aoh_war_W8U_rung]"
+			aoh_war_W8U_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W8U act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W8U_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W8U act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W8U_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W8U by=[THIS.GetTag] rung=[?global.aoh_war_W8U_rung]"
+			aoh_war_W8U_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = SOV }
+			log = "AOH|ladder|concede|id=W8U by=[THIS.GetTag] rung=[?global.aoh_war_W8U_rung]"
+			aoh_war_W8U_settle_B_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W8U act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W8U_backdown = {
+	if = {
+		limit = { aoh_war_W8U_is_incident = no }
+		log = "AOH|ladder|deny|id=W8U act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = SOV }
+		}
+		log = "AOH|ladder|deny|id=W8U act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W8U_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W8U"
+		aoh_war_W8U_settle_B_SOV = yes
+	}
+}
+aoh_war_W8U_incident_notice = {
+	log = "AOH|ladder|incident|id=W8U a=SOV b=UKR"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.69 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.70 }
+		}
+	}
+}
+aoh_war_W8C_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W8C_is_running = yes
+				aoh_war_W8C_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W8C act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W8C_is_incident = yes }
+		if = {
+			limit = {
+				tag = CHI
+				NOT = { has_global_flag = aoh_war_W8C_settled_CHI }
+			}
+			set_variable = { global.aoh_war_W8C_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W8C by=[THIS.GetTag] rung=[?global.aoh_war_W8C_rung]"
+			aoh_war_W8C_settle_A_CHI = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W8C act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W8C_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W8C act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = CHI
+				NOT = { has_global_flag = aoh_war_W8C_settled_CHI }
+			}
+			log = "AOH|ladder|concede|id=W8C by=[THIS.GetTag] rung=[?global.aoh_war_W8C_rung]"
+			aoh_war_W8C_settle_A_CHI = yes
+		}
+		else_if = {
+			limit = { tag = SOV }
+			log = "AOH|ladder|concede|id=W8C by=[THIS.GetTag] rung=[?global.aoh_war_W8C_rung]"
+			aoh_war_W8C_settle_B_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W8C act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W8C_backdown = {
+	if = {
+		limit = { aoh_war_W8C_is_incident = no }
+		log = "AOH|ladder|deny|id=W8C act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = SOV }
+		}
+		log = "AOH|ladder|deny|id=W8C act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W8C_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W8C"
+		aoh_war_W8C_settle_B_SOV = yes
+	}
+}
+aoh_war_W8C_incident_notice = {
+	log = "AOH|ladder|incident|id=W8C a=SOV b=CHI"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.71 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.72 }
+		}
+	}
+}
+aoh_war_W11g_UKR_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11g_UKR_is_running = yes
+				aoh_war_W11g_UKR_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11g_UKR act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11g_UKR_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11g_UKR_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W11g_UKR_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11g_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11g_UKR_rung]"
+			aoh_war_W11g_UKR_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11g_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11g_UKR_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11g_UKR act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11g_UKR_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W11g_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11g_UKR_rung]"
+			aoh_war_W11g_UKR_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = SOV }
+			log = "AOH|ladder|concede|id=W11g_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11g_UKR_rung]"
+			aoh_war_W11g_UKR_settle_B_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11g_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11g_UKR_backdown = {
+	if = {
+		limit = { aoh_war_W11g_UKR_is_incident = no }
+		log = "AOH|ladder|deny|id=W11g_UKR act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = SOV }
+		}
+		log = "AOH|ladder|deny|id=W11g_UKR act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11g_UKR_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11g_UKR"
+		aoh_war_W11g_UKR_settle_B_SOV = yes
+	}
+}
+aoh_war_W11g_UKR_incident_notice = {
+	log = "AOH|ladder|incident|id=W11g_UKR a=SOV b=UKR"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.73 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.74 }
+		}
+	}
+}
+aoh_war_W11g_CHI_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11g_CHI_is_running = yes
+				aoh_war_W11g_CHI_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11g_CHI act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11g_CHI_is_incident = yes }
+		if = {
+			limit = {
+				tag = CHI
+				NOT = { has_global_flag = aoh_war_W11g_CHI_settled_CHI }
+			}
+			set_variable = { global.aoh_war_W11g_CHI_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11g_CHI by=[THIS.GetTag] rung=[?global.aoh_war_W11g_CHI_rung]"
+			aoh_war_W11g_CHI_settle_A_CHI = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11g_CHI act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11g_CHI_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11g_CHI act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = CHI
+				NOT = { has_global_flag = aoh_war_W11g_CHI_settled_CHI }
+			}
+			log = "AOH|ladder|concede|id=W11g_CHI by=[THIS.GetTag] rung=[?global.aoh_war_W11g_CHI_rung]"
+			aoh_war_W11g_CHI_settle_A_CHI = yes
+		}
+		else_if = {
+			limit = { tag = SOV }
+			log = "AOH|ladder|concede|id=W11g_CHI by=[THIS.GetTag] rung=[?global.aoh_war_W11g_CHI_rung]"
+			aoh_war_W11g_CHI_settle_B_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11g_CHI act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11g_CHI_backdown = {
+	if = {
+		limit = { aoh_war_W11g_CHI_is_incident = no }
+		log = "AOH|ladder|deny|id=W11g_CHI act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = SOV }
+		}
+		log = "AOH|ladder|deny|id=W11g_CHI act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11g_CHI_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11g_CHI"
+		aoh_war_W11g_CHI_settle_B_SOV = yes
+	}
+}
+aoh_war_W11g_CHI_incident_notice = {
+	log = "AOH|ladder|incident|id=W11g_CHI a=SOV b=CHI"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.75 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.76 }
+		}
+	}
+}
+aoh_war_W11h_UKR_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11h_UKR_is_running = yes
+				aoh_war_W11h_UKR_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11h_UKR act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11h_UKR_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11h_UKR_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W11h_UKR_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11h_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11h_UKR_rung]"
+			aoh_war_W11h_UKR_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11h_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11h_UKR_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11h_UKR act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W11h_UKR_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W11h_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11h_UKR_rung]"
+			aoh_war_W11h_UKR_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = SOV }
+			log = "AOH|ladder|concede|id=W11h_UKR by=[THIS.GetTag] rung=[?global.aoh_war_W11h_UKR_rung]"
+			aoh_war_W11h_UKR_settle_B_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11h_UKR act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11h_UKR_backdown = {
+	if = {
+		limit = { aoh_war_W11h_UKR_is_incident = no }
+		log = "AOH|ladder|deny|id=W11h_UKR act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = SOV }
+		}
+		log = "AOH|ladder|deny|id=W11h_UKR act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11h_UKR_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11h_UKR"
+		aoh_war_W11h_UKR_settle_B_SOV = yes
+	}
+}
+aoh_war_W11h_UKR_incident_notice = {
+	log = "AOH|ladder|incident|id=W11h_UKR a=SOV b=UKR"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.77 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.78 }
+		}
+	}
+}
+aoh_war_W11h_CHI_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11h_CHI_is_running = yes
+				aoh_war_W11h_CHI_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11h_CHI act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11h_CHI_is_incident = yes }
+		if = {
+			limit = {
+				tag = CHI
+				NOT = { has_global_flag = aoh_war_W11h_CHI_settled_CHI }
+			}
+			set_variable = { global.aoh_war_W11h_CHI_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11h_CHI by=[THIS.GetTag] rung=[?global.aoh_war_W11h_CHI_rung]"
+			aoh_war_W11h_CHI_settle_A_CHI = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11h_CHI act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11h_CHI_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11h_CHI act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = CHI
+				NOT = { has_global_flag = aoh_war_W11h_CHI_settled_CHI }
+			}
+			log = "AOH|ladder|concede|id=W11h_CHI by=[THIS.GetTag] rung=[?global.aoh_war_W11h_CHI_rung]"
+			aoh_war_W11h_CHI_settle_A_CHI = yes
+		}
+		else_if = {
+			limit = { tag = SOV }
+			log = "AOH|ladder|concede|id=W11h_CHI by=[THIS.GetTag] rung=[?global.aoh_war_W11h_CHI_rung]"
+			aoh_war_W11h_CHI_settle_B_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11h_CHI act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11h_CHI_backdown = {
+	if = {
+		limit = { aoh_war_W11h_CHI_is_incident = no }
+		log = "AOH|ladder|deny|id=W11h_CHI act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = SOV }
+		}
+		log = "AOH|ladder|deny|id=W11h_CHI act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11h_CHI_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11h_CHI"
+		aoh_war_W11h_CHI_settle_B_SOV = yes
+	}
+}
+aoh_war_W11h_CHI_incident_notice = {
+	log = "AOH|ladder|incident|id=W11h_CHI a=SOV b=CHI"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.79 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.80 }
+		}
+	}
+}
+aoh_war_W11f_SOV_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11f_SOV_is_running = yes
+				aoh_war_W11f_SOV_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_SOV act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11f_SOV_is_incident = yes }
+		if = {
+			limit = {
+				tag = SOV
+				NOT = { has_global_flag = aoh_war_W11f_SOV_settled_SOV }
+			}
+			set_variable = { global.aoh_war_W11f_SOV_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11f_SOV by=[THIS.GetTag] rung=[?global.aoh_war_W11f_SOV_rung]"
+			aoh_war_W11f_SOV_settle_A_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_SOV act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11f_SOV_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_SOV act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = SOV
+				NOT = { has_global_flag = aoh_war_W11f_SOV_settled_SOV }
+			}
+			log = "AOH|ladder|concede|id=W11f_SOV by=[THIS.GetTag] rung=[?global.aoh_war_W11f_SOV_rung]"
+			aoh_war_W11f_SOV_settle_A_SOV = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=W11f_SOV by=[THIS.GetTag] rung=[?global.aoh_war_W11f_SOV_rung]"
+			aoh_war_W11f_SOV_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_SOV act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11f_SOV_backdown = {
+	if = {
+		limit = { aoh_war_W11f_SOV_is_incident = no }
+		log = "AOH|ladder|deny|id=W11f_SOV act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=W11f_SOV act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11f_SOV_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11f_SOV"
+		aoh_war_W11f_SOV_settle_B_UKR = yes
+	}
+}
+aoh_war_W11f_SOV_incident_notice = {
+	log = "AOH|ladder|incident|id=W11f_SOV a=UKR b=SOV"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.81 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.82 }
+		}
+	}
+}
+aoh_war_W11f_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11f_GER_is_running = yes
+				aoh_war_W11f_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11f_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11f_GER_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11f_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11f_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11f_GER_rung]"
+			aoh_war_W11f_GER_settle_A_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11f_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11f_GER_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11f_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11f_GER_rung]"
+			aoh_war_W11f_GER_settle_A_GER = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=W11f_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11f_GER_rung]"
+			aoh_war_W11f_GER_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11f_GER_backdown = {
+	if = {
+		limit = { aoh_war_W11f_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W11f_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=W11f_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11f_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11f_GER"
+		aoh_war_W11f_GER_settle_B_UKR = yes
+	}
+}
+aoh_war_W11f_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W11f_GER a=UKR b=GER"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.83 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.84 }
+		}
+	}
+}
+aoh_war_W11f_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11f_FRA_is_running = yes
+				aoh_war_W11f_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11f_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11f_FRA_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W11f_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11f_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11f_FRA_rung]"
+			aoh_war_W11f_FRA_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11f_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11f_FRA_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W11f_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11f_FRA_rung]"
+			aoh_war_W11f_FRA_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=W11f_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11f_FRA_rung]"
+			aoh_war_W11f_FRA_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11f_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W11f_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11f_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=W11f_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11f_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11f_FRA"
+		aoh_war_W11f_FRA_settle_B_UKR = yes
+	}
+}
+aoh_war_W11f_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11f_FRA a=UKR b=FRA"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.85 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.86 }
+		}
+	}
+}
+aoh_war_W11f_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11f_ITA_is_running = yes
+				aoh_war_W11f_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11f_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11f_ITA_settled_ITA }
+			}
+			set_variable = { global.aoh_war_W11f_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11f_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11f_ITA_rung]"
+			aoh_war_W11f_ITA_settle_A_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11f_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11f_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11f_ITA_settled_ITA }
+			}
+			log = "AOH|ladder|concede|id=W11f_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11f_ITA_rung]"
+			aoh_war_W11f_ITA_settle_A_ITA = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=W11f_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11f_ITA_rung]"
+			aoh_war_W11f_ITA_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11f_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11f_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W11f_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11f_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=W11f_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11f_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11f_ITA"
+		aoh_war_W11f_ITA_settle_B_UKR = yes
+	}
+}
+aoh_war_W11f_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11f_ITA a=UKR b=ITA"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.87 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.88 }
+		}
+	}
+}
+aoh_war_P4_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P4_is_running = yes
+				aoh_war_P4_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P4 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P4_is_incident = yes }
+		if = {
+			limit = {
+				tag = ROM
+				NOT = { has_global_flag = aoh_war_P4_settled_ROM }
+			}
+			set_variable = { global.aoh_war_P4_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P4 by=[THIS.GetTag] rung=[?global.aoh_war_P4_rung]"
+			aoh_war_P4_settle_A_ROM = yes
+		}
+		else_if = {
+			limit = {
+				tag = BUL
+				NOT = { has_global_flag = aoh_war_P4_settled_BUL }
+			}
+			set_variable = { global.aoh_war_P4_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P4 by=[THIS.GetTag] rung=[?global.aoh_war_P4_rung]"
+			aoh_war_P4_settle_A_BUL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P4 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P4_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P4 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ROM
+				NOT = { has_global_flag = aoh_war_P4_settled_ROM }
+			}
+			log = "AOH|ladder|concede|id=P4 by=[THIS.GetTag] rung=[?global.aoh_war_P4_rung]"
+			aoh_war_P4_settle_A_ROM = yes
+		}
+		else_if = {
+			limit = {
+				tag = BUL
+				NOT = { has_global_flag = aoh_war_P4_settled_BUL }
+			}
+			log = "AOH|ladder|concede|id=P4 by=[THIS.GetTag] rung=[?global.aoh_war_P4_rung]"
+			aoh_war_P4_settle_A_BUL = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=P4 by=[THIS.GetTag] rung=[?global.aoh_war_P4_rung]"
+			aoh_war_P4_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P4 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P4_backdown = {
+	if = {
+		limit = { aoh_war_P4_is_incident = no }
+		log = "AOH|ladder|deny|id=P4 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=P4 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P4_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P4"
+		aoh_war_P4_settle_B_UKR = yes
+	}
+}
+aoh_war_P4_incident_notice = {
+	log = "AOH|ladder|incident|id=P4 a=UKR b=ROM"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.89 }
+		}
+	}
+	ROM = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.90 }
+		}
+	}
+}
+aoh_war_P4C_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P4C_is_running = yes
+				aoh_war_P4C_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P4C act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P4C_is_incident = yes }
+		if = {
+			limit = {
+				tag = BUL
+				NOT = { has_global_flag = aoh_war_P4C_settled_BUL }
+			}
+			set_variable = { global.aoh_war_P4C_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P4C by=[THIS.GetTag] rung=[?global.aoh_war_P4C_rung]"
+			aoh_war_P4C_settle_A_BUL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P4C act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P4C_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P4C act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = BUL
+				NOT = { has_global_flag = aoh_war_P4C_settled_BUL }
+			}
+			log = "AOH|ladder|concede|id=P4C by=[THIS.GetTag] rung=[?global.aoh_war_P4C_rung]"
+			aoh_war_P4C_settle_A_BUL = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=P4C by=[THIS.GetTag] rung=[?global.aoh_war_P4C_rung]"
+			aoh_war_P4C_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P4C act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P4C_backdown = {
+	if = {
+		limit = { aoh_war_P4C_is_incident = no }
+		log = "AOH|ladder|deny|id=P4C act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=P4C act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P4C_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P4C"
+		aoh_war_P4C_settle_B_UKR = yes
+	}
+}
+aoh_war_P4C_incident_notice = {
+	log = "AOH|ladder|incident|id=P4C a=UKR b=BUL"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.91 }
+		}
+	}
+	BUL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.92 }
+		}
+	}
+}
+aoh_war_P5_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P5_is_running = yes
+				aoh_war_P5_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P5 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P5_is_incident = yes }
+		if = {
+			limit = {
+				tag = HUN
+				NOT = { has_global_flag = aoh_war_P5_settled_HUN }
+			}
+			set_variable = { global.aoh_war_P5_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P5 by=[THIS.GetTag] rung=[?global.aoh_war_P5_rung]"
+			aoh_war_P5_settle_A_HUN = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P5 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P5 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = HUN
+				NOT = { has_global_flag = aoh_war_P5_settled_HUN }
+			}
+			log = "AOH|ladder|concede|id=P5 by=[THIS.GetTag] rung=[?global.aoh_war_P5_rung]"
+			aoh_war_P5_settle_A_HUN = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=P5 by=[THIS.GetTag] rung=[?global.aoh_war_P5_rung]"
+			aoh_war_P5_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P5 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P5_backdown = {
+	if = {
+		limit = { aoh_war_P5_is_incident = no }
+		log = "AOH|ladder|deny|id=P5 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=P5 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P5_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P5"
+		aoh_war_P5_settle_B_UKR = yes
+	}
+}
+aoh_war_P5_incident_notice = {
+	log = "AOH|ladder|incident|id=P5 a=UKR b=HUN"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.93 }
+		}
+	}
+	HUN = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.94 }
+		}
+	}
+}
+aoh_war_P5U_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P5U_is_running = yes
+				aoh_war_P5U_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P5U act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P5U_is_incident = yes }
+		if = {
+			limit = {
+				tag = HUN
+				NOT = { has_global_flag = aoh_war_P5U_settled_HUN }
+			}
+			set_variable = { global.aoh_war_P5U_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P5U by=[THIS.GetTag] rung=[?global.aoh_war_P5U_rung]"
+			aoh_war_P5U_settle_A_HUN = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P5U act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5U_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P5U act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = HUN
+				NOT = { has_global_flag = aoh_war_P5U_settled_HUN }
+			}
+			log = "AOH|ladder|concede|id=P5U by=[THIS.GetTag] rung=[?global.aoh_war_P5U_rung]"
+			aoh_war_P5U_settle_A_HUN = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=P5U by=[THIS.GetTag] rung=[?global.aoh_war_P5U_rung]"
+			aoh_war_P5U_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P5U act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P5U_backdown = {
+	if = {
+		limit = { aoh_war_P5U_is_incident = no }
+		log = "AOH|ladder|deny|id=P5U act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=P5U act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P5U_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P5U"
+		aoh_war_P5U_settle_B_UKR = yes
+	}
+}
+aoh_war_P5U_incident_notice = {
+	log = "AOH|ladder|incident|id=P5U a=UKR b=HUN"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.95 }
+		}
+	}
+	HUN = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.96 }
+		}
+	}
+}
+aoh_war_P6a_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P6a_is_running = yes
+				aoh_war_P6a_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P6a act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P6a_is_incident = yes }
+		if = {
+			limit = {
+				tag = POL
+				NOT = { has_global_flag = aoh_war_P6a_settled_POL }
+			}
+			set_variable = { global.aoh_war_P6a_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P6a by=[THIS.GetTag] rung=[?global.aoh_war_P6a_rung]"
+			aoh_war_P6a_settle_A_POL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P6a act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6a_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P6a act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = POL
+				NOT = { has_global_flag = aoh_war_P6a_settled_POL }
+			}
+			log = "AOH|ladder|concede|id=P6a by=[THIS.GetTag] rung=[?global.aoh_war_P6a_rung]"
+			aoh_war_P6a_settle_A_POL = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=P6a by=[THIS.GetTag] rung=[?global.aoh_war_P6a_rung]"
+			aoh_war_P6a_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P6a act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P6a_backdown = {
+	if = {
+		limit = { aoh_war_P6a_is_incident = no }
+		log = "AOH|ladder|deny|id=P6a act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=P6a act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P6a_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P6a"
+		aoh_war_P6a_settle_B_UKR = yes
+	}
+}
+aoh_war_P6a_incident_notice = {
+	log = "AOH|ladder|incident|id=P6a a=UKR b=POL"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.97 }
+		}
+	}
+	POL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.98 }
+		}
+	}
+}
+aoh_war_P6aU_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_P6aU_is_running = yes
+				aoh_war_P6aU_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=P6aU act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_P6aU_is_incident = yes }
+		if = {
+			limit = {
+				tag = POL
+				NOT = { has_global_flag = aoh_war_P6aU_settled_POL }
+			}
+			set_variable = { global.aoh_war_P6aU_lad_t = 1 }
+			log = "AOH|ladder|concede|id=P6aU by=[THIS.GetTag] rung=[?global.aoh_war_P6aU_rung]"
+			aoh_war_P6aU_settle_A_POL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P6aU act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6aU_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=P6aU act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = POL
+				NOT = { has_global_flag = aoh_war_P6aU_settled_POL }
+			}
+			log = "AOH|ladder|concede|id=P6aU by=[THIS.GetTag] rung=[?global.aoh_war_P6aU_rung]"
+			aoh_war_P6aU_settle_A_POL = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=P6aU by=[THIS.GetTag] rung=[?global.aoh_war_P6aU_rung]"
+			aoh_war_P6aU_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=P6aU act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_P6aU_backdown = {
+	if = {
+		limit = { aoh_war_P6aU_is_incident = no }
+		log = "AOH|ladder|deny|id=P6aU act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=P6aU act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_P6aU_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=P6aU"
+		aoh_war_P6aU_settle_B_UKR = yes
+	}
+}
+aoh_war_P6aU_incident_notice = {
+	log = "AOH|ladder|incident|id=P6aU a=UKR b=POL"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.99 }
+		}
+	}
+	POL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.100 }
+		}
+	}
+}
+aoh_war_BALK_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_BALK_is_running = yes
+				aoh_war_BALK_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=BALK act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_BALK_is_incident = yes }
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_BALK_settled_ITA }
+			}
+			set_variable = { global.aoh_war_BALK_lad_t = 1 }
+			log = "AOH|ladder|concede|id=BALK by=[THIS.GetTag] rung=[?global.aoh_war_BALK_rung]"
+			aoh_war_BALK_settle_A_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=BALK act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_BALK_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=BALK act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_BALK_settled_ITA }
+			}
+			log = "AOH|ladder|concede|id=BALK by=[THIS.GetTag] rung=[?global.aoh_war_BALK_rung]"
+			aoh_war_BALK_settle_A_ITA = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=BALK by=[THIS.GetTag] rung=[?global.aoh_war_BALK_rung]"
+			aoh_war_BALK_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=BALK act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_BALK_backdown = {
+	if = {
+		limit = { aoh_war_BALK_is_incident = no }
+		log = "AOH|ladder|deny|id=BALK act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=BALK act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_BALK_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=BALK"
+		aoh_war_BALK_settle_B_UKR = yes
+	}
+}
+aoh_war_BALK_incident_notice = {
+	log = "AOH|ladder|incident|id=BALK a=UKR b=ITA"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.101 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.102 }
+		}
+	}
+}
+aoh_war_W7_SOV_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W7_SOV_is_running = yes
+				aoh_war_W7_SOV_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W7_SOV act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W7_SOV_is_incident = yes }
+		if = {
+			limit = {
+				tag = SOV
+				NOT = { has_global_flag = aoh_war_W7_SOV_settled_SOV }
+			}
+			set_variable = { global.aoh_war_W7_SOV_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W7_SOV by=[THIS.GetTag] rung=[?global.aoh_war_W7_SOV_rung]"
+			aoh_war_W7_SOV_settle_A_SOV = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W7_SOV act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W7_SOV_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W7_SOV act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = SOV
+				NOT = { has_global_flag = aoh_war_W7_SOV_settled_SOV }
+			}
+			log = "AOH|ladder|concede|id=W7_SOV by=[THIS.GetTag] rung=[?global.aoh_war_W7_SOV_rung]"
+			aoh_war_W7_SOV_settle_A_SOV = yes
+		}
+		else_if = {
+			limit = { tag = UKR }
+			log = "AOH|ladder|concede|id=W7_SOV by=[THIS.GetTag] rung=[?global.aoh_war_W7_SOV_rung]"
+			aoh_war_W7_SOV_settle_B_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W7_SOV act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W7_SOV_backdown = {
+	if = {
+		limit = { aoh_war_W7_SOV_is_incident = no }
+		log = "AOH|ladder|deny|id=W7_SOV act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = UKR }
+		}
+		log = "AOH|ladder|deny|id=W7_SOV act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W7_SOV_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W7_SOV"
+		aoh_war_W7_SOV_settle_B_UKR = yes
+	}
+}
+aoh_war_W7_SOV_incident_notice = {
+	log = "AOH|ladder|incident|id=W7_SOV a=UKR b=SOV"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.103 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.104 }
+		}
+	}
+}
+aoh_war_W9A_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W9A_GER_is_running = yes
+				aoh_war_W9A_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W9A_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W9A_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W9A_GER_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W9A_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W9A_GER by=[THIS.GetTag] rung=[?global.aoh_war_W9A_GER_rung]"
+			aoh_war_W9A_GER_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9A_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9A_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W9A_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W9A_GER_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W9A_GER by=[THIS.GetTag] rung=[?global.aoh_war_W9A_GER_rung]"
+			aoh_war_W9A_GER_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=W9A_GER by=[THIS.GetTag] rung=[?global.aoh_war_W9A_GER_rung]"
+			aoh_war_W9A_GER_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9A_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W9A_GER_backdown = {
+	if = {
+		limit = { aoh_war_W9A_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W9A_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=W9A_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W9A_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W9A_GER"
+		aoh_war_W9A_GER_settle_B_GER = yes
+	}
+}
+aoh_war_W9A_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W9A_GER a=GER b=UKR"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.105 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.106 }
+		}
+	}
+}
+aoh_war_W9A_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W9A_FRA_is_running = yes
+				aoh_war_W9A_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W9A_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W9A_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W9A_FRA_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W9A_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W9A_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W9A_FRA_rung]"
+			aoh_war_W9A_FRA_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9A_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9A_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W9A_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W9A_FRA_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W9A_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W9A_FRA_rung]"
+			aoh_war_W9A_FRA_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = FRA }
+			log = "AOH|ladder|concede|id=W9A_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W9A_FRA_rung]"
+			aoh_war_W9A_FRA_settle_B_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9A_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W9A_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W9A_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W9A_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = FRA }
+		}
+		log = "AOH|ladder|deny|id=W9A_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W9A_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W9A_FRA"
+		aoh_war_W9A_FRA_settle_B_FRA = yes
+	}
+}
+aoh_war_W9A_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W9A_FRA a=FRA b=UKR"
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.107 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.108 }
+		}
+	}
+}
+aoh_war_W9A_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W9A_ITA_is_running = yes
+				aoh_war_W9A_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W9A_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W9A_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W9A_ITA_settled_UKR }
+			}
+			set_variable = { global.aoh_war_W9A_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W9A_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W9A_ITA_rung]"
+			aoh_war_W9A_ITA_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9A_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9A_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W9A_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_W9A_ITA_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=W9A_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W9A_ITA_rung]"
+			aoh_war_W9A_ITA_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W9A_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W9A_ITA_rung]"
+			aoh_war_W9A_ITA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9A_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W9A_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W9A_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W9A_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W9A_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W9A_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W9A_ITA"
+		aoh_war_W9A_ITA_settle_B_ITA = yes
+	}
+}
+aoh_war_W9A_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W9A_ITA a=ITA b=UKR"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.109 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.110 }
+		}
+	}
+}
+aoh_war_W9B_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W9B_FRA_is_running = yes
+				aoh_war_W9B_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W9B_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_FRA_settled_USA }
+			}
+			set_variable = { global.aoh_war_W9B_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W9B_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W9B_FRA_rung]"
+			aoh_war_W9B_FRA_settle_A_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_FRA_settled_USA }
+			}
+			log = "AOH|ladder|concede|id=W9B_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W9B_FRA_rung]"
+			aoh_war_W9B_FRA_settle_A_USA = yes
+		}
+		else_if = {
+			limit = { tag = FRA }
+			log = "AOH|ladder|concede|id=W9B_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W9B_FRA_rung]"
+			aoh_war_W9B_FRA_settle_B_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W9B_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W9B_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W9B_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = FRA }
+		}
+		log = "AOH|ladder|deny|id=W9B_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W9B_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W9B_FRA"
+		aoh_war_W9B_FRA_settle_B_FRA = yes
+	}
+}
+aoh_war_W9B_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W9B_FRA a=FRA b=USA"
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.111 }
+		}
+	}
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.112 }
+		}
+	}
+}
+aoh_war_W9B_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W9B_GER_is_running = yes
+				aoh_war_W9B_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W9B_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_GER_settled_USA }
+			}
+			set_variable = { global.aoh_war_W9B_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W9B_GER by=[THIS.GetTag] rung=[?global.aoh_war_W9B_GER_rung]"
+			aoh_war_W9B_GER_settle_A_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_GER_settled_USA }
+			}
+			log = "AOH|ladder|concede|id=W9B_GER by=[THIS.GetTag] rung=[?global.aoh_war_W9B_GER_rung]"
+			aoh_war_W9B_GER_settle_A_USA = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=W9B_GER by=[THIS.GetTag] rung=[?global.aoh_war_W9B_GER_rung]"
+			aoh_war_W9B_GER_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W9B_GER_backdown = {
+	if = {
+		limit = { aoh_war_W9B_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W9B_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=W9B_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W9B_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W9B_GER"
+		aoh_war_W9B_GER_settle_B_GER = yes
+	}
+}
+aoh_war_W9B_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W9B_GER a=GER b=USA"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.113 }
+		}
+	}
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.114 }
+		}
+	}
+}
+aoh_war_W9B_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W9B_ITA_is_running = yes
+				aoh_war_W9B_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W9B_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_ITA_settled_USA }
+			}
+			set_variable = { global.aoh_war_W9B_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W9B_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W9B_ITA_rung]"
+			aoh_war_W9B_ITA_settle_A_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_ITA_settled_USA }
+			}
+			log = "AOH|ladder|concede|id=W9B_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W9B_ITA_rung]"
+			aoh_war_W9B_ITA_settle_A_USA = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=W9B_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W9B_ITA_rung]"
+			aoh_war_W9B_ITA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W9B_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W9B_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W9B_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=W9B_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W9B_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W9B_ITA"
+		aoh_war_W9B_ITA_settle_B_ITA = yes
+	}
+}
+aoh_war_W9B_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W9B_ITA a=ITA b=USA"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.115 }
+		}
+	}
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.116 }
+		}
+	}
+}
+aoh_war_W9B_ENG_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W9B_ENG_is_running = yes
+				aoh_war_W9B_ENG_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_ENG act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W9B_ENG_is_incident = yes }
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_ENG_settled_USA }
+			}
+			set_variable = { global.aoh_war_W9B_ENG_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W9B_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W9B_ENG_rung]"
+			aoh_war_W9B_ENG_settle_A_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_ENG act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W9B_ENG act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = USA
+				NOT = { has_global_flag = aoh_war_W9B_ENG_settled_USA }
+			}
+			log = "AOH|ladder|concede|id=W9B_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W9B_ENG_rung]"
+			aoh_war_W9B_ENG_settle_A_USA = yes
+		}
+		else_if = {
+			limit = { tag = ENG }
+			log = "AOH|ladder|concede|id=W9B_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W9B_ENG_rung]"
+			aoh_war_W9B_ENG_settle_B_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W9B_ENG act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W9B_ENG_backdown = {
+	if = {
+		limit = { aoh_war_W9B_ENG_is_incident = no }
+		log = "AOH|ladder|deny|id=W9B_ENG act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ENG }
+		}
+		log = "AOH|ladder|deny|id=W9B_ENG act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W9B_ENG_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W9B_ENG"
+		aoh_war_W9B_ENG_settle_B_ENG = yes
+	}
+}
+aoh_war_W9B_ENG_incident_notice = {
+	log = "AOH|ladder|incident|id=W9B_ENG a=ENG b=USA"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.117 }
+		}
+	}
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.118 }
+		}
+	}
+}
+aoh_war_W11j_FRA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11j_FRA_is_running = yes
+				aoh_war_W11j_FRA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_FRA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11j_FRA_is_incident = yes }
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11j_FRA_settled_FRA }
+			}
+			set_variable = { global.aoh_war_W11j_FRA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11j_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11j_FRA_rung]"
+			aoh_war_W11j_FRA_settle_A_FRA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11j_FRA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_FRA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = FRA
+				NOT = { has_global_flag = aoh_war_W11j_FRA_settled_FRA }
+			}
+			log = "AOH|ladder|concede|id=W11j_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11j_FRA_rung]"
+			aoh_war_W11j_FRA_settle_A_FRA = yes
+		}
+		else_if = {
+			limit = { tag = USA }
+			log = "AOH|ladder|concede|id=W11j_FRA by=[THIS.GetTag] rung=[?global.aoh_war_W11j_FRA_rung]"
+			aoh_war_W11j_FRA_settle_B_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_FRA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11j_FRA_backdown = {
+	if = {
+		limit = { aoh_war_W11j_FRA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11j_FRA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = USA }
+		}
+		log = "AOH|ladder|deny|id=W11j_FRA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11j_FRA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11j_FRA"
+		aoh_war_W11j_FRA_settle_B_USA = yes
+	}
+}
+aoh_war_W11j_FRA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11j_FRA a=USA b=FRA"
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.119 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.120 }
+		}
+	}
+}
+aoh_war_W11j_GER_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11j_GER_is_running = yes
+				aoh_war_W11j_GER_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_GER act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11j_GER_is_incident = yes }
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11j_GER_settled_GER }
+			}
+			set_variable = { global.aoh_war_W11j_GER_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11j_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11j_GER_rung]"
+			aoh_war_W11j_GER_settle_A_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11j_GER_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_GER act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = GER
+				NOT = { has_global_flag = aoh_war_W11j_GER_settled_GER }
+			}
+			log = "AOH|ladder|concede|id=W11j_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11j_GER_rung]"
+			aoh_war_W11j_GER_settle_A_GER = yes
+		}
+		else_if = {
+			limit = { tag = USA }
+			log = "AOH|ladder|concede|id=W11j_GER by=[THIS.GetTag] rung=[?global.aoh_war_W11j_GER_rung]"
+			aoh_war_W11j_GER_settle_B_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_GER act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11j_GER_backdown = {
+	if = {
+		limit = { aoh_war_W11j_GER_is_incident = no }
+		log = "AOH|ladder|deny|id=W11j_GER act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = USA }
+		}
+		log = "AOH|ladder|deny|id=W11j_GER act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11j_GER_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11j_GER"
+		aoh_war_W11j_GER_settle_B_USA = yes
+	}
+}
+aoh_war_W11j_GER_incident_notice = {
+	log = "AOH|ladder|incident|id=W11j_GER a=USA b=GER"
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.121 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.122 }
+		}
+	}
+}
+aoh_war_W11j_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11j_ITA_is_running = yes
+				aoh_war_W11j_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11j_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11j_ITA_settled_ITA }
+			}
+			set_variable = { global.aoh_war_W11j_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11j_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11j_ITA_rung]"
+			aoh_war_W11j_ITA_settle_A_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11j_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ITA
+				NOT = { has_global_flag = aoh_war_W11j_ITA_settled_ITA }
+			}
+			log = "AOH|ladder|concede|id=W11j_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11j_ITA_rung]"
+			aoh_war_W11j_ITA_settle_A_ITA = yes
+		}
+		else_if = {
+			limit = { tag = USA }
+			log = "AOH|ladder|concede|id=W11j_ITA by=[THIS.GetTag] rung=[?global.aoh_war_W11j_ITA_rung]"
+			aoh_war_W11j_ITA_settle_B_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11j_ITA_backdown = {
+	if = {
+		limit = { aoh_war_W11j_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=W11j_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = USA }
+		}
+		log = "AOH|ladder|deny|id=W11j_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11j_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11j_ITA"
+		aoh_war_W11j_ITA_settle_B_USA = yes
+	}
+}
+aoh_war_W11j_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=W11j_ITA a=USA b=ITA"
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.123 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.124 }
+		}
+	}
+}
+aoh_war_W11j_ENG_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_W11j_ENG_is_running = yes
+				aoh_war_W11j_ENG_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_ENG act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_W11j_ENG_is_incident = yes }
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11j_ENG_settled_ENG }
+			}
+			set_variable = { global.aoh_war_W11j_ENG_lad_t = 1 }
+			log = "AOH|ladder|concede|id=W11j_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W11j_ENG_rung]"
+			aoh_war_W11j_ENG_settle_A_ENG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_ENG act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11j_ENG_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=W11j_ENG act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = ENG
+				NOT = { has_global_flag = aoh_war_W11j_ENG_settled_ENG }
+			}
+			log = "AOH|ladder|concede|id=W11j_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W11j_ENG_rung]"
+			aoh_war_W11j_ENG_settle_A_ENG = yes
+		}
+		else_if = {
+			limit = { tag = USA }
+			log = "AOH|ladder|concede|id=W11j_ENG by=[THIS.GetTag] rung=[?global.aoh_war_W11j_ENG_rung]"
+			aoh_war_W11j_ENG_settle_B_USA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=W11j_ENG act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_W11j_ENG_backdown = {
+	if = {
+		limit = { aoh_war_W11j_ENG_is_incident = no }
+		log = "AOH|ladder|deny|id=W11j_ENG act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = USA }
+		}
+		log = "AOH|ladder|deny|id=W11j_ENG act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_W11j_ENG_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=W11j_ENG"
+		aoh_war_W11j_ENG_settle_B_USA = yes
+	}
+}
+aoh_war_W11j_ENG_incident_notice = {
+	log = "AOH|ladder|incident|id=W11j_ENG a=USA b=ENG"
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.125 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.126 }
+		}
+	}
+}
+aoh_war_T1_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_T1_is_running = yes
+				aoh_war_T1_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_T1_is_incident = yes }
+		if = {
+			limit = {
+				tag = CZE
+				NOT = { has_global_flag = aoh_war_T1_settled_CZE }
+			}
+			set_variable = { global.aoh_war_T1_lad_t = 1 }
+			log = "AOH|ladder|concede|id=T1 by=[THIS.GetTag] rung=[?global.aoh_war_T1_rung]"
+			aoh_war_T1_settle_A_CZE = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_T1_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = CZE
+				NOT = { has_global_flag = aoh_war_T1_settled_CZE }
+			}
+			log = "AOH|ladder|concede|id=T1 by=[THIS.GetTag] rung=[?global.aoh_war_T1_rung]"
+			aoh_war_T1_settle_A_CZE = yes
+		}
+		else_if = {
+			limit = { tag = GER }
+			log = "AOH|ladder|concede|id=T1 by=[THIS.GetTag] rung=[?global.aoh_war_T1_rung]"
+			aoh_war_T1_settle_B_GER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_T1_backdown = {
+	if = {
+		limit = { aoh_war_T1_is_incident = no }
+		log = "AOH|ladder|deny|id=T1 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = GER }
+		}
+		log = "AOH|ladder|deny|id=T1 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_T1_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=T1"
+		aoh_war_T1_settle_B_GER = yes
+	}
+}
+aoh_war_T1_incident_notice = {
+	log = "AOH|ladder|incident|id=T1 a=GER b=CZE"
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.127 }
+		}
+	}
+	CZE = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.128 }
+		}
+	}
+}
+aoh_war_T2_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_T2_is_running = yes
+				aoh_war_T2_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_T2_is_incident = yes }
+		if = {
+			limit = {
+				tag = LIT
+				NOT = { has_global_flag = aoh_war_T2_settled_LIT }
+			}
+			set_variable = { global.aoh_war_T2_lad_t = 1 }
+			log = "AOH|ladder|concede|id=T2 by=[THIS.GetTag] rung=[?global.aoh_war_T2_rung]"
+			aoh_war_T2_settle_A_LIT = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_T2_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = LIT
+				NOT = { has_global_flag = aoh_war_T2_settled_LIT }
+			}
+			log = "AOH|ladder|concede|id=T2 by=[THIS.GetTag] rung=[?global.aoh_war_T2_rung]"
+			aoh_war_T2_settle_A_LIT = yes
+		}
+		else_if = {
+			limit = { tag = POL }
+			log = "AOH|ladder|concede|id=T2 by=[THIS.GetTag] rung=[?global.aoh_war_T2_rung]"
+			aoh_war_T2_settle_B_POL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_T2_backdown = {
+	if = {
+		limit = { aoh_war_T2_is_incident = no }
+		log = "AOH|ladder|deny|id=T2 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = POL }
+		}
+		log = "AOH|ladder|deny|id=T2 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_T2_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=T2"
+		aoh_war_T2_settle_B_POL = yes
+	}
+}
+aoh_war_T2_incident_notice = {
+	log = "AOH|ladder|incident|id=T2 a=POL b=LIT"
+	POL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.129 }
+		}
+	}
+	LIT = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.130 }
+		}
+	}
+}
+aoh_war_T3_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_T3_is_running = yes
+				aoh_war_T3_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_T3_is_incident = yes }
+		if = {
+			limit = {
+				tag = YUG
+				NOT = { has_global_flag = aoh_war_T3_settled_YUG }
+			}
+			set_variable = { global.aoh_war_T3_lad_t = 1 }
+			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
+			aoh_war_T3_settle_A_YUG = yes
+		}
+		else_if = {
+			limit = {
+				tag = ALB
+				NOT = { has_global_flag = aoh_war_T3_settled_ALB }
+			}
+			set_variable = { global.aoh_war_T3_lad_t = 1 }
+			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
+			aoh_war_T3_settle_A_ALB = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_T3_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = YUG
+				NOT = { has_global_flag = aoh_war_T3_settled_YUG }
+			}
+			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
+			aoh_war_T3_settle_A_YUG = yes
+		}
+		else_if = {
+			limit = {
+				tag = ALB
+				NOT = { has_global_flag = aoh_war_T3_settled_ALB }
+			}
+			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
+			aoh_war_T3_settle_A_ALB = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
+			aoh_war_T3_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_T3_backdown = {
+	if = {
+		limit = { aoh_war_T3_is_incident = no }
+		log = "AOH|ladder|deny|id=T3 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=T3 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_T3_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=T3"
+		aoh_war_T3_settle_B_ITA = yes
+	}
+}
+aoh_war_T3_incident_notice = {
+	log = "AOH|ladder|incident|id=T3 a=ITA b=YUG"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.131 }
+		}
+	}
+	YUG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.132 }
+		}
+	}
+}
+aoh_war_T5_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_T5_is_running = yes
+				aoh_war_T5_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_T5_is_incident = yes }
+		if = {
+			limit = {
+				tag = IRQ
+				NOT = { has_global_flag = aoh_war_T5_settled_IRQ }
+			}
+			set_variable = { global.aoh_war_T5_lad_t = 1 }
+			log = "AOH|ladder|concede|id=T5 by=[THIS.GetTag] rung=[?global.aoh_war_T5_rung]"
+			aoh_war_T5_settle_A_IRQ = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_T5_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = IRQ
+				NOT = { has_global_flag = aoh_war_T5_settled_IRQ }
+			}
+			log = "AOH|ladder|concede|id=T5 by=[THIS.GetTag] rung=[?global.aoh_war_T5_rung]"
+			aoh_war_T5_settle_A_IRQ = yes
+		}
+		else_if = {
+			limit = { tag = PER }
+			log = "AOH|ladder|concede|id=T5 by=[THIS.GetTag] rung=[?global.aoh_war_T5_rung]"
+			aoh_war_T5_settle_B_PER = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_T5_backdown = {
+	if = {
+		limit = { aoh_war_T5_is_incident = no }
+		log = "AOH|ladder|deny|id=T5 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = PER }
+		}
+		log = "AOH|ladder|deny|id=T5 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_T5_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=T5"
+		aoh_war_T5_settle_B_PER = yes
+	}
+}
+aoh_war_T5_incident_notice = {
+	log = "AOH|ladder|incident|id=T5 a=PER b=IRQ"
+	PER = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.133 }
+		}
+	}
+	IRQ = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.134 }
+		}
+	}
+}
+aoh_war_T6_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_T6_is_running = yes
+				aoh_war_T6_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_T6_is_incident = yes }
+		if = {
+			limit = {
+				tag = CHL
+				NOT = { has_global_flag = aoh_war_T6_settled_CHL }
+			}
+			set_variable = { global.aoh_war_T6_lad_t = 1 }
+			log = "AOH|ladder|concede|id=T6 by=[THIS.GetTag] rung=[?global.aoh_war_T6_rung]"
+			aoh_war_T6_settle_A_CHL = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_T6_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = CHL
+				NOT = { has_global_flag = aoh_war_T6_settled_CHL }
+			}
+			log = "AOH|ladder|concede|id=T6 by=[THIS.GetTag] rung=[?global.aoh_war_T6_rung]"
+			aoh_war_T6_settle_A_CHL = yes
+		}
+		else_if = {
+			limit = { tag = ARG }
+			log = "AOH|ladder|concede|id=T6 by=[THIS.GetTag] rung=[?global.aoh_war_T6_rung]"
+			aoh_war_T6_settle_B_ARG = yes
+		}
+		else = { log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_T6_backdown = {
+	if = {
+		limit = { aoh_war_T6_is_incident = no }
+		log = "AOH|ladder|deny|id=T6 act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ARG }
+		}
+		log = "AOH|ladder|deny|id=T6 act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_T6_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=T6"
+		aoh_war_T6_settle_B_ARG = yes
+	}
+}
+aoh_war_T6_incident_notice = {
+	log = "AOH|ladder|incident|id=T6 a=ARG b=CHL"
+	ARG = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.135 }
+		}
+	}
+	CHL = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.136 }
+		}
+	}
+}

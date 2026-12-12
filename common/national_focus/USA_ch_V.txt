@@ -1,0 +1,82 @@
+focus_tree = {
+	id = USA_ch_V
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USA
+			check_variable = {
+				var = aoh_tree
+				value = 6
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = USA_s5_russian_center
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 0
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s4_shield_complete
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ms_russia_united
+			OR = {
+				has_country_flag = aoh_fd_USA_s4_shield_complete
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = { country_event = aoh_usa.220 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s5_lisbon_cables
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s5_russian_center }
+		completion_reward = { country_event = aoh_usa.221 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s5_warm_marble
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s5_lisbon_cables }
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = USA_thr75_seen }
+				country_event = aoh_usa.222
+			}
+			else = { country_event = aoh_usa.223 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s5_before_dawn
+		icon = GFX_focus_USA_s5_before_dawn
+		x = 0
+		y = 3
+		cost = 8
+		prerequisite = { focus = USA_s5_warm_marble }
+		completion_reward = {
+			country_event = aoh_usa.225
+			aoh_chapter_6_close = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

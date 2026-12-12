@@ -1,0 +1,12 @@
+add_namespace = aoh_test
+country_event = {
+	id = aoh_test.1
+	title = aoh_test.1.t
+	desc = aoh_test.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = aoh_test.1.a
+		ai_chance = { factor = 1 }
+	}
+}

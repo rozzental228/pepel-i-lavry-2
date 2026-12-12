@@ -1,0 +1,56 @@
+CHI_clear_rulers = {
+	clr_country_flag = CHI_ruler_mao
+	clr_country_flag = CHI_ruler_chiang
+	clr_country_flag = CHI_ruler_regency
+	clr_country_flag = CHI_ruler_civil
+	clr_country_flag = CHI_ruler_junta
+}
+CHI_install_mao = {
+	CHI_clear_rulers = yes
+	aoh_chr_on_CHI_mao_zedong = yes
+	promote_character = CHI_mao_zedong
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	set_country_flag = CHI_ruler_mao
+}
+CHI_install_chiang = {
+	CHI_clear_rulers = yes
+	promote_character = CHI_chiang_kaishek
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_country_flag = CHI_ruler_chiang
+}
+CHI_install_regency = {
+	CHI_clear_rulers = yes
+	aoh_chr_on_CHI_regent_council = yes
+	promote_character = CHI_regent_council
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_country_flag = CHI_ruler_regency
+}
+CHI_install_civil = {
+	CHI_clear_rulers = yes
+	aoh_chr_on_CHI_civil_government = yes
+	promote_character = CHI_civil_government
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_country_flag = CHI_ruler_civil
+}
+CHI_install_junta = {
+	CHI_clear_rulers = yes
+	aoh_chr_on_CHI_junta_marshal = yes
+	promote_character = CHI_junta_marshal
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_country_flag = CHI_ruler_junta
+}

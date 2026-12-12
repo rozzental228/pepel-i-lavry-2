@@ -1,0 +1,9 @@
+focus_tree = {
+	id = iceland_tree
+	country = { factor = 0 }
+	default = no
+	shared_focus = aoh_n_survey
+	shared_focus = aoh_n_muster
+	shared_focus = aoh_n_office
+	shared_focus = aoh_n_order
+}

@@ -1,0 +1,67 @@
+characters = {
+	GER_char_hitler_adv = {
+		name = GER_char_hitler_adv
+		advisor = {
+			slot = political_advisor
+			idea_token = GER_adv_hitler
+			allowed = { always = no }
+			traits = { }
+			cost = 0
+			can_be_fired = no
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_GER_char_hitler_adv
+				small = GFX_aoh_portrait_GER_char_hitler_adv_small
+			}
+			army = {
+				large = GFX_aoh_portrait_GER_char_hitler_adv
+				small = GFX_aoh_portrait_GER_char_hitler_adv_small
+			}
+		}
+	}
+	GER_char_kaiser = {
+		name = GER_char_kaiser
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GER_adv_kaiser
+			allowed = { always = no }
+			traits = { }
+			cost = 0
+			can_be_fired = no
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_GER_char_kaiser
+				small = GFX_aoh_portrait_GER_char_kaiser_small
+			}
+			army = {
+				large = GFX_aoh_portrait_GER_char_kaiser
+				small = GFX_aoh_portrait_GER_char_kaiser_small
+			}
+		}
+	}
+	GER_char_regent = {
+		name = GER_char_regent
+		country_leader = {
+			ideology = oligarchism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_GER_char_regent
+				small = GFX_aoh_portrait_GER_char_regent_small
+			}
+			army = {
+				large = GFX_aoh_portrait_GER_char_regent
+				small = GFX_aoh_portrait_GER_char_regent_small
+			}
+		}
+	}
+}

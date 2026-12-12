@@ -1,0 +1,198 @@
+add_namespace = aoh_cascade
+country_event = {
+	id = aoh_cascade.1
+	title = aoh_cascade.1.t
+	desc = aoh_cascade.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.1.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=napoleon as=ruler tag=[ROOT.GetTag]"
+		aoh_p_napoleon_arrive_ruler = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.2
+	title = aoh_cascade.2.t
+	desc = aoh_cascade.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.2.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=caesar as=ruler tag=[ROOT.GetTag]"
+		aoh_p_caesar_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.2.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=caesar as=witness tag=[ROOT.GetTag]"
+		aoh_p_caesar_arrive_witness = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.3
+	title = aoh_cascade.3.t
+	desc = aoh_cascade.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.3.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=augustus as=ruler tag=[ROOT.GetTag]"
+		aoh_p_augustus_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.3.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=augustus as=witness tag=[ROOT.GetTag]"
+		aoh_p_augustus_arrive_witness = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.4
+	title = aoh_cascade.4.t
+	desc = aoh_cascade.4.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.4.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=monomakh as=ruler tag=[ROOT.GetTag]"
+		aoh_p_monomakh_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.4.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=monomakh as=witness tag=[ROOT.GetTag]"
+		aoh_p_monomakh_arrive_witness = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.5
+	title = aoh_cascade.5.t
+	desc = aoh_cascade.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.5.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=david as=ruler tag=[ROOT.GetTag]"
+		aoh_p_david_arrive_ruler = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.6
+	title = aoh_cascade.6.t
+	desc = aoh_cascade.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.6.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=qin as=ruler tag=[ROOT.GetTag]"
+		aoh_p_qin_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.6.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=qin as=witness tag=[ROOT.GetTag]"
+		aoh_p_qin_arrive_witness = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.7
+	title = aoh_cascade.7.t
+	desc = aoh_cascade.7.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.7.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=bismarck as=ruler tag=[ROOT.GetTag]"
+		aoh_p_bismarck_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.7.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=bismarck as=witness tag=[ROOT.GetTag]"
+		aoh_p_bismarck_arrive_witness = yes
+	}
+	option = {
+		name = aoh_cascade.7.c
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=bismarck as=decline tag=[ROOT.GetTag]"
+		aoh_cascade_decline_bismarck = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.8
+	title = aoh_cascade.8.t
+	desc = aoh_cascade.8.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.8.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=arthur as=ruler tag=[ROOT.GetTag]"
+		aoh_p_arthur_arrive_ruler = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.9
+	title = aoh_cascade.9.t
+	desc = aoh_cascade.9.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.9.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=lenin as=ruler tag=[ROOT.GetTag]"
+		aoh_p_lenin_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.9.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=lenin as=witness tag=[ROOT.GetTag]"
+		aoh_p_lenin_arrive_witness = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.10
+	title = aoh_cascade.10.t
+	desc = aoh_cascade.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.10.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=marx as=ruler tag=[ROOT.GetTag]"
+		aoh_p_marx_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.10.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=marx as=witness tag=[ROOT.GetTag]"
+		aoh_p_marx_arrive_witness = yes
+	}
+}
+country_event = {
+	id = aoh_cascade.11
+	title = aoh_cascade.11.t
+	desc = aoh_cascade.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.11.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=lincoln as=ruler tag=[ROOT.GetTag]"
+		aoh_p_lincoln_arrive_ruler = yes
+	}
+	option = {
+		name = aoh_cascade.11.b
+		ai_chance = { factor = 0 }
+		log = "AOH|cascade|echo|p=lincoln as=witness tag=[ROOT.GetTag]"
+		aoh_p_lincoln_arrive_witness = yes
+	}
+}

@@ -1,0 +1,6 @@
+aoh_ladder = {
+	icon = GFX_decision_category_generic
+	scripted_gui = aoh_ladder_panel
+	visible_when_empty = yes
+	visible = { aoh_lad_any_seen = yes }
+}

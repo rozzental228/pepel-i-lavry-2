@@ -1,0 +1,309 @@
+ENG_cat_archive = {
+	ENG_dec_canterbury_hearing = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 20
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = ENG_path_round
+				has_country_flag = ENG_path_watch
+				has_country_flag = ENG_modern
+			}
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_canterbury
+			add_stability = 0.02
+			aoh_p_arthur_drift_m5 = yes
+			add_ideas = ENG_idea_canterbury_witness
+			aoh_chr_on_ENG_archbishop_canterbury = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	ENG_dec_seal_well_record = {
+		icon = GFX_decision_generic_confiscation
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			has_country_flag = ENG_p5_canterbury
+			NOT = { has_country_flag = ENG_p5_log_open }
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_well_sealed
+			add_stability = 0.03
+			add_war_support = -0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	ENG_dec_open_order_log = {
+		icon = GFX_decision_generic_speech
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = ENG_path_round
+				has_country_flag = ENG_modern
+			}
+			NOT = { has_country_flag = ENG_p5_well_sealed }
+			NOT = { has_country_flag = ENG_p5_closed_commission }
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_log_open
+			aoh_p_arthur_drift_m5 = yes
+			add_stability = -0.02
+			add_ideas = ENG_idea_open_archive
+		}
+		ai_will_do = { factor = 2 }
+	}
+	ENG_dec_closed_commission = {
+		icon = GFX_decision_generic_arrest
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = ENG_path_watch
+				has_country_flag = ENG_modern
+			}
+			NOT = { has_country_flag = ENG_p5_log_open }
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_closed_commission
+			add_stability = 0.02
+			add_political_power = -5
+			add_ideas = ENG_idea_closed_archive
+			aoh_chr_on_ENG_sword_archivist = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	ENG_dec_copy_to_dominions = {
+		icon = GFX_decision_generic_political_address
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = ENG_p5_log_open
+				has_country_flag = ENG_p5_canterbury
+			}
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_dominion_copy
+			aoh_p_arthur_drift_m5 = yes
+			add_war_support = -0.02
+			add_ideas = ENG_idea_dominion_inventory
+		}
+		ai_will_do = { factor = 1 }
+	}
+	ENG_dec_chamber_sitting = {
+		icon = GFX_decision_generic_political_rally
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = ENG_path_round }
+		available = {
+			has_country_flag = ENG_path_round
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_chamber
+			add_stability = 0.02
+			add_war_support = -0.02
+			add_ideas = ENG_idea_chamber_review
+			aoh_chr_on_ENG_review_chairman = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	ENG_dec_constitution_roll = {
+		icon = GFX_decision_generic_welfare
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = ENG_modern }
+		available = {
+			has_country_flag = ENG_modern
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_roll
+			add_stability = 0.02
+			add_political_power = 5
+			add_ideas = ENG_idea_constitution_record
+		}
+		ai_will_do = { factor = 2 }
+	}
+	ENG_dec_northern_care = {
+		icon = GFX_decision_generic_colonial_administration
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = ENG_p7_joined }
+		available = { has_country_flag = ENG_p7_joined }
+		complete_effect = {
+			set_country_flag = ENG_p5_north_care
+			add_stability = -0.01
+			add_ideas = ENG_idea_north_guardianship
+		}
+		ai_will_do = { factor = 2 }
+	}
+	ENG_dec_irish_inquiry = {
+		icon = GFX_decision_generic_police_action
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = ENG_p7_joined }
+		available = {
+			has_country_flag = ENG_p7_joined
+			has_country_flag = ENG_p5_north_care
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_irish_inquiry
+			add_war_support = 0.02
+			add_ideas = ENG_idea_irish_question
+		}
+		ai_will_do = { factor = 1 }
+	}
+	ENG_dec_island_accounts = {
+		icon = GFX_decision_generic_protection
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			OR = {
+				check_variable = {
+					var = global.aoh_war_W6_ITA_win_ENG
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_war_W6_FRA_win_ENG
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_war_W6G_win_ENG
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		available = {
+			OR = {
+				check_variable = {
+					var = global.aoh_war_W6_ITA_win_ENG
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_war_W6_FRA_win_ENG
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_war_W6G_win_ENG
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_accounts
+			add_stability = -0.02
+			add_political_power = 10
+			add_ideas = ENG_idea_island_after_cessions
+			aoh_chr_on_ENG_mandate_commissioner = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	ENG_dec_foreign_seal = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = ENG_p5_accounts }
+		available = {
+			has_country_flag = ENG_p5_accounts
+			check_variable = {
+				var = global.aoh_p_arthur_life
+				value = 4
+				compare = equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_seal_noted
+			add_war_support = 0.02
+			add_ideas = ENG_idea_foreign_seal
+		}
+		ai_will_do = { factor = 1 }
+	}
+	ENG_dec_sword_asleep = {
+		icon = GFX_decision_generic_protection
+		cost = 20
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_a_sword_st
+				value = 0
+				compare = equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_a_sword_st
+				value = 0
+				compare = equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = ENG_p5_sword_record
+			add_stability = 0.03
+			add_war_support = -0.02
+			add_ideas = ENG_idea_sword_sleeps
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

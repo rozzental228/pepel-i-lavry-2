@@ -1,0 +1,1430 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_focus_CHI_1_4_lishan_excavation"
+		texturefile = "gfx/interface/goals/aoh/CHI_1_4_lishan_excavation.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_1_5_jade_seal_verdict"
+		texturefile = "gfx/interface/goals/aoh/CHI_1_5_jade_seal_verdict.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_1_7a_qin_legalist_censorate"
+		texturefile = "gfx/interface/goals/aoh/CHI_1_7a_qin_legalist_censorate.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_1_7b_mao_land_and_two_hands"
+		texturefile = "gfx/interface/goals/aoh/CHI_1_7b_mao_land_and_two_hands.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_1_7c_kmt_nanjing_balance"
+		texturefile = "gfx/interface/goals/aoh/CHI_1_7c_kmt_nanjing_balance.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_2_13_china_united_seal"
+		texturefile = "gfx/interface/goals/aoh/CHI_2_13_china_united_seal.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_2_3_u_W2"
+		texturefile = "gfx/interface/goals/aoh/CHI_2_3_u_W2.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_2_9_u_W3"
+		texturefile = "gfx/interface/goals/aoh/CHI_2_9_u_W3.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_2_9_u_W3M"
+		texturefile = "gfx/interface/goals/aoh/CHI_2_9_u_W3M.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_3_7_eastern_border_watch"
+		texturefile = "gfx/interface/goals/aoh/CHI_3_7_eastern_border_watch.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_3_8_eastern_armistice_tally"
+		texturefile = "gfx/interface/goals/aoh/CHI_3_8_eastern_armistice_tally.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_4_2_barkenko_copies"
+		texturefile = "gfx/interface/goals/aoh/CHI_4_2_barkenko_copies.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_5_1_russia_chooses"
+		texturefile = "gfx/interface/goals/aoh/CHI_5_1_russia_chooses.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_6_2_u_W11i"
+		texturefile = "gfx/interface/goals/aoh/CHI_6_2_u_W11i.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_7_3a_qin_fulfilled_elixir"
+		texturefile = "gfx/interface/goals/aoh/CHI_7_3a_qin_fulfilled_elixir.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_7_4a_doors_nuclear_ash"
+		texturefile = "gfx/interface/goals/aoh/CHI_7_4a_doors_nuclear_ash.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_7_6_price_of_one_measure"
+		texturefile = "gfx/interface/goals/aoh/CHI_7_6_price_of_one_measure.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_clique_bought"
+		texturefile = "gfx/interface/goals/aoh/CHI_clique_bought.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_clique_crushed"
+		texturefile = "gfx/interface/goals/aoh/CHI_clique_crushed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_clique_free"
+		texturefile = "gfx/interface/goals/aoh/CHI_clique_free.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_clique_mao"
+		texturefile = "gfx/interface/goals/aoh/CHI_clique_mao.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_clique_qin"
+		texturefile = "gfx/interface/goals/aoh/CHI_clique_qin.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_clique_sworn"
+		texturefile = "gfx/interface/goals/aoh/CHI_clique_sworn.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_seal_barrow"
+		texturefile = "gfx/interface/goals/aoh/CHI_seal_barrow.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_seal_none"
+		texturefile = "gfx/interface/goals/aoh/CHI_seal_none.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_seal_north"
+		texturefile = "gfx/interface/goals/aoh/CHI_seal_north.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_seal_shards"
+		texturefile = "gfx/interface/goals/aoh/CHI_seal_shards.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_seal_throne"
+		texturefile = "gfx/interface/goals/aoh/CHI_seal_throne.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_seal_vault"
+		texturefile = "gfx/interface/goals/aoh/CHI_seal_vault.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_avalon"
+		texturefile = "gfx/interface/goals/aoh/ENG_avalon.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_doors"
+		texturefile = "gfx/interface/goals/aoh/ENG_doors.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_harp"
+		texturefile = "gfx/interface/goals/aoh/ENG_harp.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_lone_island"
+		texturefile = "gfx/interface/goals/aoh/ENG_lone_island.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_north_ultimatum"
+		texturefile = "gfx/interface/goals/aoh/ENG_north_ultimatum.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_oath"
+		texturefile = "gfx/interface/goals/aoh/ENG_oath.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_pact"
+		texturefile = "gfx/interface/goals/aoh/ENG_pact.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_promise"
+		texturefile = "gfx/interface/goals/aoh/ENG_promise.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_round_table"
+		texturefile = "gfx/interface/goals/aoh/ENG_round_table.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_conf_none"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_conf_none.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_conf_split"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_conf_split.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_conf_united"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_conf_united.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_crown_council"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_crown_council.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_crown_one"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_crown_one.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_crown_round"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_crown_round.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_crown_watch"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_crown_watch.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_fleet_atlantic"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_fleet_atlantic.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_fleet_channel"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_fleet_channel.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_fleet_med"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_fleet_med.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_fleet_north"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_fleet_north.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_north_command"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_north_command.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_north_foreign"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_north_foreign.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_seat_north_hear"
+		texturefile = "gfx/interface/goals/aoh/ENG_seat_north_hear.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_sleeping_king"
+		texturefile = "gfx/interface/goals/aoh/ENG_sleeping_king.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_still_water"
+		texturefile = "gfx/interface/goals/aoh/ENG_still_water.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ENG_watch_mandate"
+		texturefile = "gfx/interface/goals/aoh/ENG_watch_mandate.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_arrive"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_arrive.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_ch1"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_ch1.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_ch2b"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_ch2b.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_ch3"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_ch3.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_ch4"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_ch4.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_ch5"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_ch5.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_ch6"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_ch6.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_ch7"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_ch7.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_charter"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_charter.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_dig"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_dig.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_exile"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_exile.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_gallic"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_gallic.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_latin"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_latin.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_mech"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_mech.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_mech_r"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_mech_r.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_p1"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_p1.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_p2"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_p2.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_revanche"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_revanche.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_w11"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_w11.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_w11_i"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_w11_i.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_w5"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_w5.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_w6"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_w6.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_w9a"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_w9a.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_w9b"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_w9b.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_f_waterloo"
+		texturefile = "gfx/interface/goals/aoh/FRA_f_waterloo.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_cabinet"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_cabinet.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_consul"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_consul.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_emperor"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_emperor.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_hall_halted"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_hall_halted.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_hall_hidden"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_hall_hidden.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_hall_open"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_hall_open.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_hall_recall"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_hall_recall.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_rec_closed"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_rec_closed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_rec_fixed"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_rec_fixed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_rec_list"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_rec_list.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_rec_official"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_rec_official.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_staff_bound"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_staff_bound.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_staff_council"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_staff_council.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_staff_dissolved"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_staff_dissolved.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_staff_hq"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_staff_hq.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_staff_none"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_staff_none.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_successor"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_successor.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seat_watched"
+		texturefile = "gfx/interface/goals/aoh/FRA_seat_watched.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_doorn"
+		texturefile = "gfx/interface/goals/aoh/GER_f_doorn.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit1"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit1.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit2"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit2.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit2b"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit2b.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit3"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit3.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit4"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit4.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit5"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit5.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit6"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit6.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_exit7"
+		texturefile = "gfx/interface/goals/aoh/GER_f_exit7.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_limit"
+		texturefile = "gfx/interface/goals/aoh/GER_f_limit.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_night"
+		texturefile = "gfx/interface/goals/aoh/GER_f_night.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_order"
+		texturefile = "gfx/interface/goals/aoh/GER_f_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_p6"
+		texturefile = "gfx/interface/goals/aoh/GER_f_p6.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_p7"
+		texturefile = "gfx/interface/goals/aoh/GER_f_p7.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_return"
+		texturefile = "gfx/interface/goals/aoh/GER_f_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_seal"
+		texturefile = "gfx/interface/goals/aoh/GER_f_seal.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_second"
+		texturefile = "gfx/interface/goals/aoh/GER_f_second.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_two"
+		texturefile = "gfx/interface/goals/aoh/GER_f_two.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_w11d"
+		texturefile = "gfx/interface/goals/aoh/GER_f_w11d.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_w6g"
+		texturefile = "gfx/interface/goals/aoh/GER_f_w6g.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_w9a"
+		texturefile = "gfx/interface/goals/aoh/GER_f_w9a.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_f_w9b"
+		texturefile = "gfx/interface/goals/aoh/GER_f_w9b.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_form_1936"
+		texturefile = "gfx/interface/goals/aoh/GER_form_1936.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_form_order"
+		texturefile = "gfx/interface/goals/aoh/GER_form_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_form_three"
+		texturefile = "gfx/interface/goals/aoh/GER_form_three.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_form_two"
+		texturefile = "gfx/interface/goals/aoh/GER_form_two.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_seat_empty"
+		texturefile = "gfx/interface/goals/aoh/GER_seat_empty.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_seat_exile"
+		texturefile = "gfx/interface/goals/aoh/GER_seat_exile.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_seat_gone"
+		texturefile = "gfx/interface/goals/aoh/GER_seat_gone.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_seat_in_bis"
+		texturefile = "gfx/interface/goals/aoh/GER_seat_in_bis.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_seat_in_hit"
+		texturefile = "gfx/interface/goals/aoh/GER_seat_in_hit.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_seat_in_kai"
+		texturefile = "gfx/interface/goals/aoh/GER_seat_in_kai.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_seat_shadow"
+		texturefile = "gfx/interface/goals/aoh/GER_seat_shadow.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_war_front"
+		texturefile = "gfx/interface/goals/aoh/GER_war_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_war_peace"
+		texturefile = "gfx/interface/goals/aoh/GER_war_peace.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_war_pending"
+		texturefile = "gfx/interface/goals/aoh/GER_war_pending.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s1_augustus_principate"
+		texturefile = "gfx/interface/goals/aoh/ITA_s1_augustus_principate.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s1_caesar_rubicon"
+		texturefile = "gfx/interface/goals/aoh/ITA_s1_caesar_rubicon.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s1_call_rome"
+		texturefile = "gfx/interface/goals/aoh/ITA_s1_call_rome.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s1_duum_two_consuls"
+		texturefile = "gfx/interface/goals/aoh/ITA_s1_duum_two_consuls.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s1_finale_rome_speaks"
+		texturefile = "gfx/interface/goals/aoh/ITA_s1_finale_rome_speaks.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s1_forum_excavation"
+		texturefile = "gfx/interface/goals/aoh/ITA_s1_forum_excavation.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s1_two_relics"
+		texturefile = "gfx/interface/goals/aoh/ITA_s1_two_relics.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s2_finale_two_roads"
+		texturefile = "gfx/interface/goals/aoh/ITA_s2_finale_two_roads.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s2b_finale_spheres"
+		texturefile = "gfx/interface/goals/aoh/ITA_s2b_finale_spheres.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s2b_ultimatum_p3"
+		texturefile = "gfx/interface/goals/aoh/ITA_s2b_ultimatum_p3.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s2b_ultimatum_p5"
+		texturefile = "gfx/interface/goals/aoh/ITA_s2b_ultimatum_p5.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s2b_ultimatum_p5a"
+		texturefile = "gfx/interface/goals/aoh/ITA_s2b_ultimatum_p5a.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s3_alien_laurels"
+		texturefile = "gfx/interface/goals/aoh/ITA_s3_alien_laurels.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s3_fall_of_rome"
+		texturefile = "gfx/interface/goals/aoh/ITA_s3_fall_of_rome.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s3_finale_europe_decided"
+		texturefile = "gfx/interface/goals/aoh/ITA_s3_finale_europe_decided.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s3_ultimatum_w5"
+		texturefile = "gfx/interface/goals/aoh/ITA_s3_ultimatum_w5.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s3_ultimatum_w6"
+		texturefile = "gfx/interface/goals/aoh/ITA_s3_ultimatum_w6.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s3_w5_ides_or_capri"
+		texturefile = "gfx/interface/goals/aoh/ITA_s3_w5_ides_or_capri.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s4_finale_east_fractured"
+		texturefile = "gfx/interface/goals/aoh/ITA_s4_finale_east_fractured.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s5_finale_before_storm"
+		texturefile = "gfx/interface/goals/aoh/ITA_s5_finale_before_storm.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s6_finale_gate_unsealed"
+		texturefile = "gfx/interface/goals/aoh/ITA_s6_finale_gate_unsealed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s6_ultimatum_w9a"
+		texturefile = "gfx/interface/goals/aoh/ITA_s6_ultimatum_w9a.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s6_ultimatum_w9b"
+		texturefile = "gfx/interface/goals/aoh/ITA_s6_ultimatum_w9b.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s6_w11b_caesar_return"
+		texturefile = "gfx/interface/goals/aoh/ITA_s6_w11b_caesar_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s6_w11c_augustus_return"
+		texturefile = "gfx/interface/goals/aoh/ITA_s6_w11c_augustus_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s7_after_rome"
+		texturefile = "gfx/interface/goals/aoh/ITA_s7_after_rome.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s7_doors_threshold"
+		texturefile = "gfx/interface/goals/aoh/ITA_s7_doors_threshold.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_s7_fulfilled_departure"
+		texturefile = "gfx/interface/goals/aoh/ITA_s7_fulfilled_departure.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_cur_augustus"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_cur_augustus.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_cur_caesar"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_cur_caesar.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_cur_free"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_cur_free.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_imp_augustus"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_imp_augustus.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_imp_caesar"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_imp_caesar.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_imp_consuls"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_imp_consuls.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_imp_empty"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_imp_empty.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_pra_augustus"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_pra_augustus.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_pra_caesar"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_pra_caesar.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_pra_free"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_pra_free.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_trib_augustus"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_trib_augustus.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_trib_caesar"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_trib_caesar.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_seat_trib_free"
+		texturefile = "gfx/interface/goals/aoh/ITA_seat_trib_free.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_III_end_d"
+		texturefile = "gfx/interface/goals/aoh/PAL_III_end_d.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_III_end_k"
+		texturefile = "gfx/interface/goals/aoh/PAL_III_end_k.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_II_end"
+		texturefile = "gfx/interface/goals/aoh/PAL_II_end.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_IV_end"
+		texturefile = "gfx/interface/goals/aoh/PAL_IV_end.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_I_end"
+		texturefile = "gfx/interface/goals/aoh/PAL_I_end.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_VI_end"
+		texturefile = "gfx/interface/goals/aoh/PAL_VI_end.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_V_end"
+		texturefile = "gfx/interface/goals/aoh/PAL_V_end.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_commissioner"
+		texturefile = "gfx/interface/goals/aoh/PAL_commissioner.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_council"
+		texturefile = "gfx/interface/goals/aoh/PAL_council.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_covenant"
+		texturefile = "gfx/interface/goals/aoh/PAL_covenant.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_d_adullam"
+		texturefile = "gfx/interface/goals/aoh/PAL_d_adullam.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_d_engedi"
+		texturefile = "gfx/interface/goals/aoh/PAL_d_engedi.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_e_crown"
+		texturefile = "gfx/interface/goals/aoh/PAL_e_crown.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_e_equality"
+		texturefile = "gfx/interface/goals/aoh/PAL_e_equality.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_e_moriah"
+		texturefile = "gfx/interface/goals/aoh/PAL_e_moriah.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_e_name"
+		texturefile = "gfx/interface/goals/aoh/PAL_e_name.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_e_seventy"
+		texturefile = "gfx/interface/goals/aoh/PAL_e_seventy.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_f_census"
+		texturefile = "gfx/interface/goals/aoh/PAL_f_census.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_f_gate"
+		texturefile = "gfx/interface/goals/aoh/PAL_f_gate.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_h_ships"
+		texturefile = "gfx/interface/goals/aoh/PAL_h_ships.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_hebron"
+		texturefile = "gfx/interface/goals/aoh/PAL_hebron.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_k_jordan"
+		texturefile = "gfx/interface/goals/aoh/PAL_k_jordan.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_k_sinai"
+		texturefile = "gfx/interface/goals/aoh/PAL_k_sinai.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_k_zion"
+		texturefile = "gfx/interface/goals/aoh/PAL_k_zion.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_r_abdication"
+		texturefile = "gfx/interface/goals/aoh/PAL_r_abdication.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_r_return"
+		texturefile = "gfx/interface/goals/aoh/PAL_r_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_r_return_fra"
+		texturefile = "gfx/interface/goals/aoh/PAL_r_return_fra.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_r_return_ger"
+		texturefile = "gfx/interface/goals/aoh/PAL_r_return_ger.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_r_return_ita"
+		texturefile = "gfx/interface/goals/aoh/PAL_r_return_ita.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_r_return_usa"
+		texturefile = "gfx/interface/goals/aoh/PAL_r_return_usa.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_receiver"
+		texturefile = "gfx/interface/goals/aoh/PAL_receiver.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_assembly"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_assembly.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_blank"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_blank.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_chain"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_chain.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_crown"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_crown.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_crown_watched"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_crown_watched.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_desert"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_desert.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_elders"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_elders.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_empty_chair"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_empty_chair.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_gate"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_gate.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_grave"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_grave.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_horn"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_horn.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_key"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_key.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_oath"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_oath.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_scales"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_scales.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_seal_broken"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_seal_broken.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_seventy"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_seventy.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_seat_threshing"
+		texturefile = "gfx/interface/goals/aoh/PAL_seat_threshing.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_tomb"
+		texturefile = "gfx/interface/goals/aoh/PAL_tomb.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_v_shaft"
+		texturefile = "gfx/interface/goals/aoh/PAL_v_shaft.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_w4"
+		texturefile = "gfx/interface/goals/aoh/PAL_w4.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_w4_song"
+		texturefile = "gfx/interface/goals/aoh/PAL_w4_song.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_wells"
+		texturefile = "gfx/interface/goals/aoh/PAL_wells.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_z_absalom"
+		texturefile = "gfx/interface/goals/aoh/PAL_z_absalom.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_z_doors"
+		texturefile = "gfx/interface/goals/aoh/PAL_z_doors.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_PAL_z_end"
+		texturefile = "gfx/interface/goals/aoh/PAL_z_end.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_c_congress"
+		texturefile = "gfx/interface/goals/aoh/SOV_c_congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_h_key"
+		texturefile = "gfx/interface/goals/aoh/SOV_h_key.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_i_barkenko_diary"
+		texturefile = "gfx/interface/goals/aoh/SOV_i_barkenko_diary.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_i_extra_pages"
+		texturefile = "gfx/interface/goals/aoh/SOV_i_extra_pages.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_i_mausoleum"
+		texturefile = "gfx/interface/goals/aoh/SOV_i_mausoleum.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_i_three_forces"
+		texturefile = "gfx/interface/goals/aoh/SOV_i_three_forces.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_i_warm_tissue"
+		texturefile = "gfx/interface/goals/aoh/SOV_i_warm_tissue.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_i_whom"
+		texturefile = "gfx/interface/goals/aoh/SOV_i_whom.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_ii_underground"
+		texturefile = "gfx/interface/goals/aoh/SOV_ii_underground.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_iib_settlement"
+		texturefile = "gfx/interface/goals/aoh/SOV_iib_settlement.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_iii_disputed_front"
+		texturefile = "gfx/interface/goals/aoh/SOV_iii_disputed_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_iv_kyiv_protocol"
+		texturefile = "gfx/interface/goals/aoh/SOV_iv_kyiv_protocol.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_iv_shapka_ashes"
+		texturefile = "gfx/interface/goals/aoh/SOV_iv_shapka_ashes.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_p8_ultimatum"
+		texturefile = "gfx/interface/goals/aoh/SOV_p8_ultimatum.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_marsh_arrested"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_marsh_arrested.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_marsh_junta"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_marsh_junta.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_marsh_ranks"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_marsh_ranks.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_maus_awake"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_maus_awake.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_maus_broken"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_maus_broken.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_maus_sealed"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_maus_sealed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_maus_silent"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_maus_silent.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_ruler_heir"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_ruler_heir.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_ruler_junta"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_ruler_junta.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_ruler_lenin"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_ruler_lenin.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_ruler_marx"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_ruler_marx.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_seat_ruler_stalin"
+		texturefile = "gfx/interface/goals/aoh/SOV_seat_ruler_stalin.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_v_dir_china"
+		texturefile = "gfx/interface/goals/aoh/SOV_v_dir_china.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_v_dir_ukraine"
+		texturefile = "gfx/interface/goals/aoh/SOV_v_dir_ukraine.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_vi_manuscript_done"
+		texturefile = "gfx/interface/goals/aoh/SOV_vi_manuscript_done.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_vi_second_october"
+		texturefile = "gfx/interface/goals/aoh/SOV_vi_second_october.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_vi_u_w8c"
+		texturefile = "gfx/interface/goals/aoh/SOV_vi_u_w8c.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_vi_u_w8u"
+		texturefile = "gfx/interface/goals/aoh/SOV_vi_u_w8u.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_vii_archive"
+		texturefile = "gfx/interface/goals/aoh/SOV_vii_archive.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_w_speeches"
+		texturefile = "gfx/interface/goals/aoh/SOV_w_speeches.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_army_registry"
+		texturefile = "gfx/interface/goals/aoh/UKR_army_registry.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_civ_root"
+		texturefile = "gfx/interface/goals/aoh/UKR_civ_root.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_cos_root"
+		texturefile = "gfx/interface/goals/aoh/UKR_cos_root.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_doors"
+		texturefile = "gfx/interface/goals/aoh/UKR_doors.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_epilogue"
+		texturefile = "gfx/interface/goals/aoh/UKR_epilogue.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_great_debate"
+		texturefile = "gfx/interface/goals/aoh/UKR_great_debate.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_het_root"
+		texturefile = "gfx/interface/goals/aoh/UKR_het_root.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_lavra"
+		texturefile = "gfx/interface/goals/aoh/UKR_lavra.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_caves"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_caves.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_gather"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_gather.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_kyiv"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_kyiv.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_lavra_leave"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_lavra_leave.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_receive"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_receive.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_root"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_root.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_rus"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_rus.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_mono_two_caps"
+		texturefile = "gfx/interface/goals/aoh/UKR_mono_two_caps.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_s1_final"
+		texturefile = "gfx/interface/goals/aoh/UKR_s1_final.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_s2_final"
+		texturefile = "gfx/interface/goals/aoh/UKR_s2_final.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_s3_final"
+		texturefile = "gfx/interface/goals/aoh/UKR_s3_final.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_s4_final"
+		texturefile = "gfx/interface/goals/aoh/UKR_s4_final.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_s5_final"
+		texturefile = "gfx/interface/goals/aoh/UKR_s5_final.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_s6_final"
+		texturefile = "gfx/interface/goals/aoh/UKR_s6_final.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_circle"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_circle.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_crown_asleep"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_crown_asleep.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_crown_foreign"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_crown_foreign.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_crown_niche"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_crown_niche.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_crown_none"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_crown_none.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_crown_prince"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_crown_prince.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_crown_two"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_crown_two.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_kyiv_foreign"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_kyiv_foreign.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_kyiv_mace"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_kyiv_mace.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_kyiv_prince"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_kyiv_prince.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_kyiv_rada"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_kyiv_rada.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_kyiv_split"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_kyiv_split.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_lavra_academy"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_lavra_academy.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_lavra_closed"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_lavra_closed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_lavra_mute"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_lavra_mute.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_lavra_prince"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_lavra_prince.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_lavra_sealed"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_lavra_sealed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_lavra_silent"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_lavra_silent.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_rada_formal"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_rada_formal.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_rada_open"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_rada_open.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_seat_rada_shut"
+		texturefile = "gfx/interface/goals/aoh/UKR_seat_rada_shut.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_u_P4"
+		texturefile = "gfx/interface/goals/aoh/UKR_u_P4.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_u_P5"
+		texturefile = "gfx/interface/goals/aoh/UKR_u_P5.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_u_P6a"
+		texturefile = "gfx/interface/goals/aoh/UKR_u_P6a.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_u_W11f"
+		texturefile = "gfx/interface/goals/aoh/UKR_u_W11f.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_u_W7"
+		texturefile = "gfx/interface/goals/aoh/UKR_u_W7.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_chair_done"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_chair_done.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_chair_empty"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_chair_empty.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_chair_gone"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_chair_gone.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_chair_hearing"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_chair_hearing.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_chair_ruler"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_chair_ruler.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_chair_witness"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_chair_witness.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_court_denied"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_court_denied.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_court_free"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_court_free.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_court_mandate"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_court_mandate.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_court_open"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_court_open.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_court_packed"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_court_packed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_speaker_mediator"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_speaker_mediator.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_speaker_south"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_speaker_south.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_speaker_union"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_speaker_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_veto_desk"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_veto_desk.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_veto_held"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_veto_held.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_veto_none"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_veto_none.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_veto_over"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_veto_over.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_cong_veto_signed"
+		texturefile = "gfx/interface/goals/aoh/USA_cong_veto_signed.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s1_border_on_water"
+		texturefile = "gfx/interface/goals/aoh/USA_s1_border_on_water.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s1_smithsonian_frost"
+		texturefile = "gfx/interface/goals/aoh/USA_s1_smithsonian_frost.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s2_quiet_hours"
+		texturefile = "gfx/interface/goals/aoh/USA_s2_quiet_hours.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s2_sealed_envelope"
+		texturefile = "gfx/interface/goals/aoh/USA_s2_sealed_envelope.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s3_two_shores"
+		texturefile = "gfx/interface/goals/aoh/USA_s3_two_shores.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s4_shield_complete"
+		texturefile = "gfx/interface/goals/aoh/USA_s4_shield_complete.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s5_before_dawn"
+		texturefile = "gfx/interface/goals/aoh/USA_s5_before_dawn.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_constitutional_hearings"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_constitutional_hearings.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_dormant_anchor"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_dormant_anchor.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_empty_chair"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_empty_chair.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_freedom_crusade"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_freedom_crusade.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_peace_threshold"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_peace_threshold.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_price_of_union"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_price_of_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_second_inauguration"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_second_inauguration.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_union_indivisible"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_union_indivisible.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_w11j_return"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_w11j_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_w11j_return_ENG"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_w11j_return_ENG.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_w11j_return_FRA"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_w11j_return_FRA.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_w11j_return_GER"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_w11j_return_GER.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_w11j_return_ITA"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_w11j_return_ITA.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_w9b_end_isolation"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_w9b_end_isolation.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_w9b_port_crisis"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_w9b_port_crisis.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s6_witness_conscience"
+		texturefile = "gfx/interface/goals/aoh/USA_s6_witness_conscience.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s7_fords_theatre"
+		texturefile = "gfx/interface/goals/aoh/USA_s7_fords_theatre.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_USA_s7_union_and_excluded"
+		texturefile = "gfx/interface/goals/aoh/USA_s7_union_and_excluded.dds"
+	}
+}

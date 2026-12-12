@@ -1,0 +1,346 @@
+FRA_cat_republic = {
+	FRA_dec_archive_audit = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 20
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_audit
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_provincial_garrisons = {
+		icon = GFX_decision_generic_army_support
+		cost = 20
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_garrisons
+			add_war_support = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_veterans_register = {
+		icon = GFX_decision_generic_civil_support
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_veterans
+			add_stability = 0.02
+			add_war_support = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_colonial_inquiry = {
+		icon = GFX_decision_generic_colonial_administration
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_colonial
+			add_stability = 0.01
+			add_political_power = 10
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_frontier_forts = {
+		icon = GFX_decision_generic_fortification
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_forts
+			add_war_support = 0.02
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_press_hearing = {
+		icon = GFX_decision_generic_speech
+		cost = 20
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_press
+			add_stability = 0.02
+			add_war_support = -0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_industrial_survey = {
+		icon = GFX_decision_generic_industry
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_survey
+			add_political_power = 15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_naval_review = {
+		icon = GFX_decision_generic_naval
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_naval
+			add_war_support = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_civil_oversight = {
+		icon = GFX_decision_generic_arrest
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_oversight
+			add_stability = 0.03
+			add_war_support = -0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_witness_fund = {
+		icon = GFX_decision_generic_fundraising
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_witness
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_reserve_training = {
+		icon = GFX_decision_generic_military
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_reserve
+			add_war_support = 0.03
+			add_stability = -0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_reconstruction_loan = {
+		icon = GFX_decision_generic_construction
+		cost = 35
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_loan
+			add_political_power = 20
+			add_stability = -0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_school_reform = {
+		icon = GFX_decision_generic_brainwash
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_school
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FRA_dec_border_commission = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 30
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			set_country_flag = FRA_dec_border
+			add_stability = 0.02
+			add_war_support = -0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

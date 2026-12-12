@@ -1,0 +1,6483 @@
+add_namespace = aoh_usa
+country_event = {
+	id = aoh_usa.801
+	title = aoh_usa.801.t
+	desc = aoh_usa.801.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.801.a
+		add_to_variable = { USA_cong_north = 12 }
+		add_to_variable = { USA_cong_south = -15 }
+		add_to_variable = { USA_cong_design = 5 }
+		set_variable = { USA_seat_veto = 4 }
+		set_variable = { USA_cong_lastbill = 1 }
+		set_country_flag = USA_cong_antilynch
+		add_stability = -0.02
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.801.b
+		if = {
+			limit = {
+				check_variable = { USA_cong_votes < 34 }
+			}
+			set_variable = { USA_seat_veto = 3 }
+			add_to_variable = { USA_cong_north = -8 }
+			add_to_variable = { USA_cong_south = 5 }
+			set_country_flag = USA_cong_veto_overridden
+			add_stability = -0.03
+		}
+		else = {
+			set_variable = { USA_seat_veto = 2 }
+			add_to_variable = { USA_cong_north = -8 }
+			add_to_variable = { USA_cong_south = 10 }
+			add_political_power = 10
+			add_stability = 0.01
+		}
+		set_variable = { USA_cong_lastbill = 1 }
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.801.c
+		set_variable = { USA_seat_veto = 0 }
+		add_to_variable = { USA_cong_north = -5 }
+		add_to_variable = { USA_cong_south = 3 }
+		set_variable = { USA_cong_lastbill = 1 }
+		add_political_power = -5
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.802
+	title = aoh_usa.802.t
+	desc = aoh_usa.802.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.802.a
+		add_to_variable = { USA_cong_south = 15 }
+		add_to_variable = { USA_cong_north = -10 }
+		add_to_variable = { USA_cong_design = -10 }
+		set_variable = { USA_seat_veto = 4 }
+		set_variable = { USA_cong_lastbill = 2 }
+		set_country_flag = USA_cong_limits_signed
+		add_stability = 0.02
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.802.b
+		if = {
+			limit = {
+				check_variable = { USA_cong_votes < 34 }
+			}
+			set_variable = { USA_seat_veto = 3 }
+			add_to_variable = { USA_cong_south = 20 }
+			add_to_variable = { USA_cong_design = -5 }
+			add_stability = -0.03
+			set_country_flag = USA_cong_veto_overridden
+		}
+		else = {
+			set_variable = { USA_seat_veto = 2 }
+			add_to_variable = { USA_cong_south = -10 }
+			add_to_variable = { USA_cong_north = 5 }
+			add_political_power = -10
+		}
+		set_variable = { USA_cong_lastbill = 2 }
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.802.c
+		set_variable = { USA_seat_veto = 4 }
+		add_to_variable = { USA_cong_south = 5 }
+		add_to_variable = { USA_cong_north = 5 }
+		add_to_variable = { USA_cong_design = -3 }
+		set_variable = { USA_cong_lastbill = 2 }
+		add_political_power = -15
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.803
+	title = aoh_usa.803.t
+	desc = aoh_usa.803.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.803.a
+		if = {
+			limit = {
+				check_variable = { USA_cong_votes > 49 }
+			}
+			add_to_variable = { USA_cong_design = 20 }
+			add_to_variable = { USA_cong_north = 8 }
+			add_to_variable = { USA_cong_south = -10 }
+			set_variable = { USA_seat_veto = 4 }
+			set_country_flag = USA_cong_union_passed
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_lincoln_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_lincoln_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_lincoln
+				}
+				aoh_p_lincoln_design_p20 = yes
+			}
+			else = { add_political_power = 0 }
+		}
+		else = {
+			add_to_variable = { USA_cong_design = -5 }
+			add_to_variable = { USA_cong_north = -5 }
+			set_variable = { USA_seat_veto = 0 }
+			add_stability = -0.02
+		}
+		set_variable = { USA_cong_lastbill = 3 }
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.803.b
+		add_to_variable = { USA_cong_design = 10 }
+		add_to_variable = { USA_cong_south = 10 }
+		add_to_variable = { USA_cong_north = -5 }
+		set_variable = { USA_seat_veto = 4 }
+		set_variable = { USA_cong_lastbill = 3 }
+		set_country_flag = USA_cong_union_softened
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_lincoln
+			}
+			aoh_p_lincoln_design_p10 = yes
+		}
+		else = { add_political_power = 0 }
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.803.c
+		set_variable = { USA_seat_veto = 0 }
+		set_variable = { USA_cong_lastbill = 3 }
+		add_political_power = 10
+		add_stability = 0.01
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.804
+	title = aoh_usa.804.t
+	desc = aoh_usa.804.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.804.a
+		add_to_variable = { USA_cong_south = 5 }
+		add_to_variable = { USA_cong_north = -5 }
+		set_variable = { USA_seat_veto = 4 }
+		set_variable = { USA_cong_lastbill = 4 }
+		set_country_flag = USA_cong_neutrality_strict
+		add_stability = 0.03
+		add_war_support = -0.03
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.804.b
+		if = {
+			limit = {
+				check_variable = { USA_cong_votes < 34 }
+			}
+			set_variable = { USA_seat_veto = 3 }
+			add_to_variable = { USA_cong_north = -5 }
+			add_stability = -0.02
+			set_country_flag = USA_cong_veto_overridden
+		}
+		else = {
+			set_variable = { USA_seat_veto = 2 }
+			add_to_variable = { USA_cong_north = 5 }
+			add_to_variable = { USA_cong_south = -5 }
+			add_political_power = -10
+			set_country_flag = USA_cong_neutrality_open
+		}
+		set_variable = { USA_cong_lastbill = 4 }
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.804.c
+		set_variable = { USA_seat_veto = 4 }
+		set_variable = { USA_cong_lastbill = 4 }
+		set_country_flag = USA_cong_cashcarry
+		add_political_power = 5
+		add_stability = 0.01
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.806
+	title = aoh_usa.806.t
+	desc = aoh_usa.806.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.806.a
+		aoh_se_USA_se_house_divided = yes
+		add_to_variable = { USA_cong_south = 25 }
+		add_to_variable = { USA_cong_north = -15 }
+		add_to_variable = { USA_cong_design = -10 }
+		set_country_flag = USA_cong_south_conceded
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.806.b
+		aoh_se_USA_se_house_divided = yes
+		add_to_variable = { USA_cong_north = 10 }
+		add_to_variable = { USA_cong_design = 5 }
+		set_country_flag = USA_cong_split_held
+		add_stability = -0.05
+		add_war_support = -0.02
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.807
+	title = aoh_usa.807.t
+	desc = aoh_usa.807.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.807.a
+		add_to_variable = { USA_cong_north = 25 }
+		add_to_variable = { USA_cong_south = -15 }
+		add_to_variable = { USA_cong_design = 5 }
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.807.b
+		add_to_variable = { USA_cong_north = -5 }
+		add_stability = -0.03
+		add_war_support = -0.02
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.807.c
+		add_to_variable = { USA_cong_north = 8 }
+		add_political_power = -10
+		set_country_flag = USA_cong_commission
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		if = {
+			limit = {
+				check_variable = { USA_cong_south < 16 }
+				NOT = { has_country_flag = USA_cong_walkout }
+			}
+			set_country_flag = USA_cong_walkout
+			country_event = aoh_usa.806
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_north < 16 }
+				NOT = { has_country_flag = USA_cong_northrev }
+			}
+			set_country_flag = USA_cong_northrev
+			country_event = aoh_usa.807
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 49 }
+				NOT = { has_country_flag = USA_cong_half }
+			}
+			set_country_flag = USA_cong_half
+			country_event = aoh_usa.808
+		}
+		if = {
+			limit = {
+				check_variable = { USA_cong_design > 99 }
+				NOT = { has_country_flag = USA_cong_amended }
+			}
+			country_event = aoh_usa.809
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.808
+	title = aoh_usa.808.t
+	desc = aoh_usa.808.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.808.a
+		add_stability = 0.01
+		add_political_power = 15
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.809
+	title = aoh_usa.809.t
+	desc = aoh_usa.809.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.809.a
+		set_country_flag = USA_cong_amended
+		set_variable = { USA_seat_veto = 4 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_lincoln
+			}
+			aoh_p_lincoln_design_p50 = yes
+			aoh_p_lincoln_design_p50 = yes
+		}
+		else = { add_political_power = 0 }
+		add_to_variable = { USA_cong_south = -20 }
+		add_to_variable = { USA_cong_north = 20 }
+		add_stability = -0.03
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.809.b
+		set_country_flag = USA_cong_amended
+		set_variable = { USA_seat_veto = 4 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_lincoln
+			}
+			aoh_p_lincoln_design_p50 = yes
+			aoh_p_lincoln_design_p50 = yes
+		}
+		else = { add_political_power = 0 }
+		set_country_flag = USA_cong_amended_soft
+		add_to_variable = { USA_cong_south = 10 }
+		add_to_variable = { USA_cong_north = 5 }
+		add_stability = 0.01
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.809.c
+		set_variable = { USA_cong_design = 90 }
+		set_country_flag = USA_cong_amend_postponed
+		add_stability = 0.02
+		USA_cong_apply = yes
+		clr_country_flag = USA_cong_busy
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_usa.810
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = USA }
+	option = {
+		set_variable = { USA_seat_lincoln = 0 }
+		set_variable = { USA_seat_court = 0 }
+		set_variable = { USA_seat_speaker = 0 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { USA_seat_lincoln = 2 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 2
+					compare = equals
+				}
+				has_country_flag = USA_hearing_pending
+				NOT = { has_country_flag = USA_witness_final }
+			}
+			set_variable = { USA_seat_lincoln = 1 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_lincoln
+			}
+			set_variable = { USA_seat_lincoln = 3 }
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = {
+						var = global.aoh_p_lincoln_life
+						value = 2
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_lincoln_life
+						value = 3
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_lincoln_life
+						value = 4
+						compare = equals
+					}
+				}
+			}
+			set_variable = { USA_seat_lincoln = 4 }
+		}
+		if = {
+			limit = { has_global_flag = aoh_p_lincoln_fulfilled }
+			set_variable = { USA_seat_lincoln = 5 }
+		}
+		if = {
+			limit = { has_country_flag = USA_court_pushed }
+			set_variable = { USA_seat_court = 1 }
+		}
+		if = {
+			limit = { has_country_flag = USA_court_respected }
+			set_variable = { USA_seat_court = 2 }
+		}
+		if = {
+			limit = { has_country_flag = USA_ruler_confirmed }
+			set_variable = { USA_seat_court = 3 }
+		}
+		if = {
+			limit = {
+				has_country_flag = USA_witness_final
+				has_country_flag = USA_hearing_pending
+			}
+			set_variable = { USA_seat_court = 4 }
+		}
+		if = {
+			limit = { has_country_flag = USA_cabinet_coalition }
+			set_variable = { USA_seat_speaker = 1 }
+		}
+		if = {
+			limit = { has_country_flag = USA_ruler_confirmed }
+			set_variable = { USA_seat_speaker = 2 }
+		}
+		USA_cong_apply = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.700
+	title = aoh_usa.700.t
+	desc = aoh_usa.700.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.700.a
+		set_country_flag = USA_registry_public
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.700.b
+		set_country_flag = USA_registry_closed
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.701
+	title = aoh_usa.701.t
+	desc = aoh_usa.701.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.701.a
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.120
+	title = aoh_usa.120.t
+	desc = aoh_usa.120.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.120.a
+		set_country_flag = USA_s12_witness_guarded
+		add_political_power = -3
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.120.b
+		set_country_flag = USA_s12_witness_testified
+		add_stability = -0.02
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.120.c
+		set_country_flag = USA_s12_witness_hushed
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.121
+	title = aoh_usa.121.t
+	desc = aoh_usa.121.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.121.a
+		set_country_flag = USA_s12_leak_seen
+		add_stability = -0.02
+		add_war_support = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.122
+	title = aoh_usa.122.t
+	desc = aoh_usa.122.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.122.a
+		set_country_flag = USA_s12_oath_sworn
+		add_stability = 0.02
+		add_political_power = -3
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.122.b
+		set_country_flag = USA_s12_oath_dismissed
+		add_stability = -0.03
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.123
+	title = aoh_usa.123.t
+	desc = aoh_usa.123.d
+	picture = GFX_report_event_generic_rally2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.123.a
+		set_country_flag = USA_s12_letter_answered
+		add_war_support = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.123.b
+		set_country_flag = USA_s12_letter_ignored
+		add_stability = 0.02
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.124
+	title = aoh_usa.124.t
+	desc = aoh_usa.124.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.124.a
+		set_country_flag = USA_s12_operator_sealed
+		add_political_power = -5
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.124.b
+		set_country_flag = USA_s12_operator_public
+		add_stability = -0.04
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.125
+	title = aoh_usa.125.t
+	desc = aoh_usa.125.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.125.a
+		set_country_flag = USA_s12_plates_copied
+		add_tech_bonus = {
+			bonus = 0.15
+			uses = 1
+			category = electronics
+		}
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.125.b
+		set_country_flag = USA_s12_plates_locked
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.125.c
+		set_country_flag = USA_s12_plates_explained
+		add_stability = -0.02
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.126
+	title = aoh_usa.126.t
+	desc = aoh_usa.126.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.126.a
+		set_country_flag = USA_s12_hearing_closed
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.126.b
+		set_country_flag = USA_s12_hearing_open
+		add_stability = -0.03
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.127
+	title = aoh_usa.127.t
+	desc = aoh_usa.127.d
+	picture = GFX_report_event_generic_read_write
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.127.a
+		set_country_flag = USA_s12_front_page
+		add_stability = -0.03
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.128
+	title = aoh_usa.128.t
+	desc = aoh_usa.128.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.128.a
+		set_country_flag = USA_s12_tube_opened
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.128.b
+		set_country_flag = USA_s12_tube_archived
+		add_political_power = -3
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.129
+	title = aoh_usa.129.t
+	desc = aoh_usa.129.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.129.a
+		set_country_flag = USA_s12_quarantine
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.129.b
+		set_country_flag = USA_s12_open_gates
+		add_stability = -0.04
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = industry
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.129.c
+		set_country_flag = USA_s12_dispersal
+		add_political_power = -10
+		add_war_support = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.130
+	title = aoh_usa.130.t
+	desc = aoh_usa.130.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.130.a
+		set_country_flag = USA_s12_convoy_navy
+		navy_experience = 10
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.130.b
+		set_country_flag = USA_s12_convoy_recalled
+		add_stability = 0.03
+		add_war_support = -0.01
+		ai_chance = { factor = 2 }
+	}
+}
+news_event = {
+	id = aoh_usa.131
+	title = aoh_usa.131.t
+	desc = aoh_usa.131.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.131.a
+		set_country_flag = USA_s12_ludlow_news
+		add_war_support = -0.02
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.100
+	title = aoh_usa.100.t
+	desc = aoh_usa.100.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.100.a
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.101
+	title = aoh_usa.101.t
+	desc = aoh_usa.101.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.101.a
+		set_country_flag = USA_telegrams_kept
+		add_political_power = -5
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.101.b
+		set_country_flag = USA_telegrams_dropped
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.102
+	title = aoh_usa.102.t
+	desc = aoh_usa.102.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.102.a
+		set_country_flag = USA_frost_sealed
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.102.b
+		set_country_flag = USA_frost_probe
+		set_country_flag = USA_clue_1
+		add_political_power = -10
+		add_tech_bonus = {
+			bonus = 0.15
+			uses = 1
+			category = electronics
+		}
+		country_event = aoh_usa.120
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.103
+	title = aoh_usa.103.t
+	desc = aoh_usa.103.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.103.a
+		set_country_flag = USA_court_pushed
+		add_stability = -0.05
+		add_political_power = 10
+		country_event = aoh_usa.122
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = USA_telegrams_kept
+			}
+		}
+	}
+	option = {
+		name = aoh_usa.103.b
+		set_country_flag = USA_court_respected
+		add_stability = 0.05
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.104
+	title = aoh_usa.104.t
+	desc = aoh_usa.104.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.104.a
+		set_country_flag = USA_hearst_commission
+		add_political_power = -10
+		add_war_support = 0.02
+		country_event = aoh_usa.121
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.104.b
+		set_country_flag = USA_hearst_propaganda
+		add_stability = 0.05
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.105
+	title = aoh_usa.105.t
+	desc = aoh_usa.105.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.105.a
+		set_country_flag = USA_south_compromise
+		add_political_power = 10
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.105.b
+		set_country_flag = USA_south_rights_raised
+		add_political_power = -15
+		add_stability = -0.03
+		country_event = aoh_usa.123
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.106
+	title = aoh_usa.106.t
+	desc = aoh_usa.106.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.106.a
+		set_country_flag = USA_industry_federal
+		add_stability = -0.03
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.106.b
+		set_country_flag = USA_industry_private
+		add_stability = 0.03
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.107
+	title = aoh_usa.107.t
+	desc = aoh_usa.107.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.107.a
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.108
+	title = aoh_usa.108.t
+	desc = aoh_usa.108.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.108.a
+		add_ideas = USA_new_deal_deepened
+		set_country_flag = USA_new_deal_deepened
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.108.b
+		add_ideas = USA_austerity
+		set_country_flag = USA_austerity
+		add_stability = 0.03
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.109
+	title = aoh_usa.109.t
+	desc = aoh_usa.109.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.109.a
+		set_country_flag = USA_courier_w1
+		set_country_flag = USA_courier_filed
+		add_political_power = -5
+		country_event = aoh_usa.128
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.109.b
+		set_country_flag = USA_courier_coup
+		set_country_flag = USA_courier_filed
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.109.c
+		set_country_flag = USA_courier_closed
+		set_country_flag = USA_courier_filed
+		add_political_power = -5
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.114
+	title = aoh_usa.114.t
+	desc = aoh_usa.114.d
+	picture = GFX_report_event_generic_destroyed_vehicles
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.114.a
+		add_ideas = USA_refugee_scientists
+		set_country_flag = USA_refugees_open
+		add_stability = -0.03
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = industry
+		}
+		country_event = aoh_usa.129
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.114.b
+		set_country_flag = USA_refugees_closed
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.116
+	title = aoh_usa.116.t
+	desc = aoh_usa.116.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.116.a
+		add_ideas = USA_monroe_patrol
+		set_country_flag = USA_monroe_escort
+		navy_experience = 20
+		add_stability = -0.02
+		country_event = aoh_usa.130
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.116.b
+		set_country_flag = USA_monroe_waters
+		add_stability = 0.02
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.110
+	title = aoh_usa.110.t
+	desc = aoh_usa.110.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.110.a
+		set_country_flag = USA_copy_princeton
+		add_tech_bonus = {
+			bonus = 0.2
+			uses = 1
+			category = electronics
+		}
+		add_stability = 0.01
+		country_event = aoh_usa.125
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.110.b
+		set_country_flag = USA_copy_senate
+		add_political_power = 5
+		add_stability = -0.01
+		country_event = aoh_usa.126
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.110.c
+		set_country_flag = USA_copy_published
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_usa_publish_copy }
+			}
+			set_global_flag = aoh_rk_usa_publish_copy
+			aoh_res_p2 = yes
+		}
+		add_political_power = -15
+		add_war_support = 0.03
+		country_event = aoh_usa.127
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_usa.111
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_thr25_seen
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.112
+	title = aoh_usa.112.t
+	desc = aoh_usa.112.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.112.a
+		set_country_flag = USA_quiet_watch
+		aoh_res_suppress = yes
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.112.b
+		set_country_flag = USA_quiet_dismissed
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.113
+	title = aoh_usa.113.t
+	desc = aoh_usa.113.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.113.a
+		set_country_flag = USA_quiet_watch
+		add_political_power = -8
+		add_tech_bonus = {
+			bonus = 0.15
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.113.b
+		set_country_flag = USA_quiet_dismissed
+		add_political_power = 5
+		country_event = aoh_usa.124
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.115
+	title = aoh_usa.115.t
+	desc = aoh_usa.115.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.115.a
+		add_ideas = USA_frozen_gold_fund
+		set_country_flag = USA_gold_frozen
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.115.b
+		set_country_flag = USA_gold_circulated
+		add_political_power = 15
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.117
+	title = aoh_usa.117.t
+	desc = aoh_usa.117.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.117.a
+		set_country_flag = USA_ludlow_prerogative
+		add_political_power = 10
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.117.b
+		set_country_flag = USA_ludlow_limits
+		add_stability = 0.03
+		add_war_support = -0.03
+		country_event = aoh_usa.131
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.118
+	title = aoh_usa.118.t
+	desc = aoh_usa.118.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.118.a
+		add_ideas = USA_union_labor_pact
+		set_country_flag = USA_arm_unions
+		add_stability = 0.04
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.118.b
+		add_ideas = USA_defense_lobby
+		set_country_flag = USA_arm_corps
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.119
+	title = aoh_usa.119.t
+	desc = aoh_usa.119.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.119.a
+		add_political_power = 5
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.248
+	title = aoh_usa.248.t
+	desc = aoh_usa.248.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.248.a
+		trigger = { has_country_flag = USA_s35_convoys_ocean }
+		set_country_flag = USA_s35_w6_escort
+		add_war_support = 0.03
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.248.b
+		trigger = { has_country_flag = USA_s35_convoys_home }
+		set_country_flag = USA_s35_w6_harbors
+		add_stability = 0.02
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.248.c
+		trigger = { has_country_flag = USA_s35_archive_lost }
+		set_country_flag = USA_s35_w6_blank
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.248.d_opt
+		add_political_power = 3
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.249
+	title = aoh_usa.249.t
+	desc = aoh_usa.249.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.249.a
+		trigger = { has_country_flag = USA_s35_west_subsidy }
+		set_country_flag = USA_s35_w6_west_kept
+		add_stability = 0.02
+		add_political_power = -3
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.249.b
+		trigger = { has_country_flag = USA_s35_west_bitter }
+		set_country_flag = USA_s35_w6_west_heard
+		add_stability = 0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.249.c
+		trigger = { has_country_flag = USA_s35_coalition_posts }
+		set_country_flag = USA_s35_w6_coalition
+		add_stability = 0.02
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = industry
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.249.d_opt
+		add_political_power = 2
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.250
+	title = aoh_usa.250.t
+	desc = aoh_usa.250.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.250.a
+		trigger = { has_country_flag = USA_s35_agents_stayed }
+		set_country_flag = USA_s35_w9a_reports
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.250.b
+		trigger = { has_country_flag = USA_s35_agents_extracted }
+		set_country_flag = USA_s35_w9a_refugees
+		add_political_power = -3
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.250.c
+		trigger = { has_country_flag = USA_s35_kyiv_letter_public }
+		set_country_flag = USA_s35_w9a_letter_read
+		add_war_support = 0.03
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.250.d_opt
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.251
+	title = aoh_usa.251.t
+	desc = aoh_usa.251.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.251.a
+		trigger = { has_country_flag = USA_s35_coat_invited }
+		set_country_flag = USA_s35_w9a_coat_letter
+		add_stability = 0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.251.b
+		trigger = { has_country_flag = USA_s35_coat_ignored }
+		set_country_flag = USA_s35_w9a_line_struck
+		add_political_power = 3
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.251.c
+		trigger = { has_country_flag = USA_s35_marble_photos }
+		set_country_flag = USA_s35_w9a_photos_shown
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.251.d_opt
+		add_political_power = 2
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.230
+	title = aoh_usa.230.t
+	desc = aoh_usa.230.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.230.a
+		set_country_flag = USA_s35_archive_lost
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.231
+	title = aoh_usa.231.t
+	desc = aoh_usa.231.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.231.a
+		set_country_flag = USA_s35_convoys_ocean
+		navy_experience = 10
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.231.b
+		set_country_flag = USA_s35_convoys_home
+		add_stability = 0.02
+		add_war_support = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.232
+	title = aoh_usa.232.t
+	desc = aoh_usa.232.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.232.a
+		set_country_flag = USA_s35_west_subsidy
+		add_political_power = -8
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.232.b
+		set_country_flag = USA_s35_west_bitter
+		add_stability = -0.03
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.233
+	title = aoh_usa.233.t
+	desc = aoh_usa.233.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.233.a
+		set_country_flag = USA_s35_mandate_speech
+		add_war_support = 0.04
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.233.b
+		set_country_flag = USA_s35_mandate_silence
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.234
+	title = aoh_usa.234.t
+	desc = aoh_usa.234.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.234.a
+		set_country_flag = USA_s35_coalition_posts
+		add_stability = 0.03
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.234.b
+		set_country_flag = USA_s35_coalition_tech
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = industry
+		}
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.235
+	title = aoh_usa.235.t
+	desc = aoh_usa.235.d
+	picture = GFX_report_event_generic_usa_treaty
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.235.a
+		set_country_flag = USA_s35_news_shores
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.236
+	title = aoh_usa.236.t
+	desc = aoh_usa.236.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.236.a
+		set_country_flag = USA_s35_tax_yards
+		add_political_power = 10
+		add_stability = -0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.236.b
+		set_country_flag = USA_s35_tax_softened
+		add_political_power = 4
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.237
+	title = aoh_usa.237.t
+	desc = aoh_usa.237.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.237.a
+		set_country_flag = USA_s35_bonds_guaranteed
+		add_political_power = -5
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.237.b
+		set_country_flag = USA_s35_bonds_states
+		add_stability = -0.02
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = industry
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.238
+	title = aoh_usa.238.t
+	desc = aoh_usa.238.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.238.a
+		set_country_flag = USA_s35_port_arrests
+		add_stability = -0.03
+		add_war_support = 0.04
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.238.b
+		set_country_flag = USA_s35_port_trial
+		add_stability = 0.01
+		add_political_power = -3
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.239
+	title = aoh_usa.239.t
+	desc = aoh_usa.239.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.239.a
+		set_country_flag = USA_s35_docks_meeting
+		add_political_power = 3
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.240
+	title = aoh_usa.240.t
+	desc = aoh_usa.240.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.240.a
+		set_country_flag = USA_s35_evac_list_kept
+		add_political_power = -5
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = industry
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.240.b
+		set_country_flag = USA_s35_evac_families
+		add_stability = 0.02
+		add_war_support = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.241
+	title = aoh_usa.241.t
+	desc = aoh_usa.241.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.241.a
+		set_country_flag = USA_s35_kyiv_letter_public
+		add_war_support = 0.03
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.241.b
+		set_country_flag = USA_s35_kyiv_letter_closed
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		add_political_power = 3
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.242
+	title = aoh_usa.242.t
+	desc = aoh_usa.242.d
+	picture = GFX_report_event_generic_research_lab
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.242.a
+		set_country_flag = USA_s35_two_notes
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.243
+	title = aoh_usa.243.t
+	desc = aoh_usa.243.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.243.a
+		set_country_flag = USA_s35_senate_inquiry
+		add_stability = -0.02
+		add_war_support = 0.04
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.243.b
+		set_country_flag = USA_s35_senate_summary
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.244
+	title = aoh_usa.244.t
+	desc = aoh_usa.244.d
+	picture = GFX_report_event_generic_rifles
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.244.a
+		set_country_flag = USA_s35_agents_extracted
+		add_political_power = -5
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.244.b
+		set_country_flag = USA_s35_agents_stayed
+		add_tech_bonus = {
+			bonus = 0.15
+			uses = 1
+			category = electronics
+		}
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.245
+	title = aoh_usa.245.t
+	desc = aoh_usa.245.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.245.a
+		set_country_flag = USA_s35_cordon_open
+		add_stability = 0.02
+		add_war_support = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.245.b
+		set_country_flag = USA_s35_cordon_strict
+		add_stability = -0.02
+		add_political_power = -3
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.246
+	title = aoh_usa.246.t
+	desc = aoh_usa.246.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.246.a
+		set_country_flag = USA_s35_marble_photos
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.247
+	title = aoh_usa.247.t
+	desc = aoh_usa.247.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.247.a
+		set_country_flag = USA_s35_coat_invited
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.247.b
+		set_country_flag = USA_s35_coat_ignored
+		add_war_support = 0.02
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.202
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_thr50_seen
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.224
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_thr75_seen
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.200
+	title = aoh_usa.200.t
+	desc = aoh_usa.200.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.200.a
+		add_political_power = -5
+		add_war_support = 0.03
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		country_event = aoh_usa.230
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.200.b
+		add_stability = -0.02
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.201
+	title = aoh_usa.201.t
+	desc = aoh_usa.201.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.201.a
+		add_war_support = 0.03
+		add_political_power = -5
+		navy_experience = 15
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.201.b
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.203
+	title = aoh_usa.203.t
+	desc = aoh_usa.203.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.203.a
+		add_ideas = USA_two_ocean_fleet
+		set_country_flag = USA_doctrine_fleet
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.02
+		country_event = aoh_usa.231
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.204
+	title = aoh_usa.204.t
+	desc = aoh_usa.204.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.204.a
+		add_ideas = USA_iron_coastline
+		set_country_flag = USA_doctrine_coast
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.02
+		country_event = aoh_usa.232
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.205
+	title = aoh_usa.205.t
+	desc = aoh_usa.205.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.205.a
+		add_ideas = USA_peacetime_draft
+		set_country_flag = USA_draft_on
+		add_manpower = 60000
+		add_stability = -0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.205.b
+		add_manpower = 20000
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.206
+	title = aoh_usa.206.t
+	desc = aoh_usa.206.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.206.a
+		add_ideas = USA_caribbean_zone
+		set_country_flag = USA_caribbean_zone
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.04
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.206.b
+		add_ideas = USA_caribbean_pact
+		set_country_flag = USA_caribbean_pact
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.207
+	title = aoh_usa.207.t
+	desc = aoh_usa.207.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.207.a
+		set_country_flag = USA_cabinet_roosevelt
+		add_political_power = 15
+		add_stability = -0.03
+		country_event = aoh_usa.233
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.207.b
+		add_ideas = USA_coalition_cabinet
+		set_country_flag = USA_cabinet_coalition
+		add_stability = 0.05
+		add_political_power = -10
+		country_event = aoh_usa.234
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.208
+	title = aoh_usa.208.t
+	desc = aoh_usa.208.d
+	picture = GFX_report_event_generic_rally2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.208.a
+		set_country_flag = USA_clue_2
+		set_country_flag = USA_lincoln_society
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.208.b
+		set_country_flag = USA_clue_2
+		add_political_power = 5
+		add_stability = -0.02
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.210
+	title = aoh_usa.210.t
+	desc = aoh_usa.210.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.210.a
+		aoh_ms_w6_empire_atlantic_set = yes
+		set_country_flag = USA_verdict_rejected
+		add_war_support = 0.05
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.210.b
+		aoh_ms_w6_empire_atlantic_set = yes
+		set_country_flag = USA_verdict_stalled
+		add_political_power = 10
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.211
+	title = aoh_usa.211.t
+	desc = aoh_usa.211.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.211.a
+		set_country_flag = USA_verdict_rejected
+		add_war_support = 0.05
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.211.b
+		set_country_flag = USA_verdict_stalled
+		add_political_power = 10
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.212
+	title = aoh_usa.212.t
+	desc = aoh_usa.212.d
+	picture = GFX_report_event_generic_sign_treaty3
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.212.a
+		set_country_flag = USA_verdict_rejected
+		add_war_support = 0.04
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.212.b
+		set_country_flag = USA_verdict_stalled
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.213
+	title = aoh_usa.213.t
+	desc = aoh_usa.213.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.213.a
+		add_war_support = 0.03
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.235
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.214
+	title = aoh_usa.214.t
+	desc = aoh_usa.214.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.214.a
+		set_country_flag = USA_shield_tax
+		add_political_power = 15
+		add_stability = -0.02
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.236
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.214.b
+		set_country_flag = USA_shield_bonds
+		add_stability = 0.02
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.237
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.215
+	title = aoh_usa.215.t
+	desc = aoh_usa.215.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.215.a
+		add_ideas = USA_port_command
+		set_country_flag = USA_ports_command
+		add_stability = -0.04
+		add_war_support = 0.03
+		country_event = aoh_usa.238
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.215.b
+		add_ideas = USA_port_councils
+		set_country_flag = USA_ports_councils
+		add_stability = 0.02
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.239
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.216
+	title = aoh_usa.216.t
+	desc = aoh_usa.216.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.216.a
+		add_ideas = USA_evac_archives
+		set_country_flag = USA_evac_archives
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.03
+		country_event = aoh_usa.240
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.216.b
+		add_ideas = USA_evac_civil
+		set_country_flag = USA_evac_civil
+		add_stability = 0.03
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.217
+	title = aoh_usa.217.t
+	desc = aoh_usa.217.d
+	picture = GFX_report_event_generic_destroyed_vehicles
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.217.a
+		set_country_flag = USA_ukr_humanitarian
+		add_political_power = -8
+		add_stability = -0.01
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = industry
+		}
+		country_event = aoh_usa.241
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.217.b
+		set_country_flag = USA_ukr_isolation
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.218
+	title = aoh_usa.218.t
+	desc = aoh_usa.218.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.218.a
+		set_country_flag = USA_guard_research
+		add_tech_bonus = {
+			bonus = 0.2
+			uses = 1
+			category = electronics
+		}
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.218.b
+		set_country_flag = USA_guard_minimal
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.219
+	title = aoh_usa.219.t
+	desc = aoh_usa.219.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.219.a
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.220
+	title = aoh_usa.220.t
+	desc = aoh_usa.220.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.220.a
+		add_political_power = -5
+		add_war_support = 0.02
+		country_event = aoh_usa.242
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.221
+	title = aoh_usa.221.t
+	desc = aoh_usa.221.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.221.a
+		set_country_flag = USA_lisbon_senate
+		add_war_support = 0.06
+		add_stability = -0.02
+		add_political_power = -5
+		country_event = aoh_usa.243
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.221.b
+		set_country_flag = USA_lisbon_staff
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.244
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.222
+	title = aoh_usa.222.t
+	desc = aoh_usa.222.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.222.a
+		set_country_flag = USA_marble_cordon
+		add_political_power = -5
+		add_stability = -0.01
+		country_event = aoh_usa.245
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.222.b
+		set_country_flag = USA_marble_watch
+		add_stability = 0.01
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.223
+	title = aoh_usa.223.t
+	desc = aoh_usa.223.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.223.a
+		set_country_flag = USA_marble_cordon
+		add_political_power = -5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.223.b
+		set_country_flag = USA_marble_watch
+		add_stability = 0.01
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		country_event = aoh_usa.246
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.225
+	title = aoh_usa.225.t
+	desc = aoh_usa.225.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.225.a
+		add_war_support = 0.03
+		add_stability = 0.01
+		country_event = aoh_usa.247
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.226
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w6_empire
+		country_event = aoh_usa.248
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.227
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w6_balance
+		country_event = aoh_usa.249
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.320
+	title = aoh_usa.320.t
+	desc = aoh_usa.320.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.320.a
+		set_country_flag = USA_s6a_protocol_public
+		add_stability = 0.02
+		add_war_support = 0.02
+		country_event = aoh_usa.321
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.320.b
+		set_country_flag = USA_s6a_protocol_sealed
+		add_stability = -0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.321
+	title = aoh_usa.321.t
+	desc = aoh_usa.321.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.321.a
+		set_country_flag = USA_s6a_hearing_south
+		add_stability = -0.02
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.321.b
+		set_country_flag = USA_s6a_hearing_north
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.322
+	title = aoh_usa.322.t
+	desc = aoh_usa.322.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.322.a
+		set_country_flag = USA_s6a_oversight
+		add_stability = 0.02
+		add_political_power = -5
+		country_event = aoh_usa.323
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.322.b
+		set_country_flag = USA_s6a_congress_defied
+		add_stability = -0.04
+		add_war_support = 0.03
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.323
+	title = aoh_usa.323.t
+	desc = aoh_usa.323.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.323.a
+		set_country_flag = USA_s6a_south_assured
+		add_stability = 0.03
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.323.b
+		set_country_flag = USA_s6a_north_answer
+		add_stability = -0.02
+		add_war_support = 0.04
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.325
+	title = aoh_usa.325.t
+	desc = aoh_usa.325.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 2
+			compare = equals
+		}
+	}
+	option = {
+		name = aoh_usa.325.a
+		set_country_flag = USA_s6a_forum_open
+		add_stability = 0.02
+		add_war_support = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.325.b
+		set_country_flag = USA_s6a_forum_cordon
+		add_stability = -0.02
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.326
+	title = aoh_usa.326.t
+	desc = aoh_usa.326.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 2
+			compare = equals
+		}
+	}
+	option = {
+		name = aoh_usa.326.a
+		set_country_flag = USA_s6a_cordon_lifted
+		add_stability = 0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.326.b
+		set_country_flag = USA_s6a_cordon_held
+		add_stability = 0.02
+		add_political_power = 5
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.327
+	title = aoh_usa.327.t
+	desc = aoh_usa.327.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 2
+			compare = equals
+		}
+	}
+	option = {
+		name = aoh_usa.327.a
+		set_country_flag = USA_s6a_stops_open
+		add_stability = 0.02
+		add_war_support = 0.04
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.327.b
+		set_country_flag = USA_s6a_stops_quiet
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.328
+	title = aoh_usa.328.t
+	desc = aoh_usa.328.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.328.a
+		set_country_flag = USA_s6a_folder_archived
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.328.b
+		set_country_flag = USA_s6a_folder_sent
+		add_stability = -0.01
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.329
+	title = aoh_usa.329.t
+	desc = aoh_usa.329.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.329.a
+		set_country_flag = USA_s6a_successor_normal
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.329.b
+		set_country_flag = USA_s6a_legacy_oath
+		add_stability = -0.02
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.300
+	title = aoh_usa.300.t
+	desc = aoh_usa.300.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.300.a
+		aoh_p_lincoln_arrive_witness = yes
+		aoh_p_lincoln_soft_on = yes
+		set_country_flag = USA_hearing_pending
+		add_stability = -0.02
+		country_event = aoh_usa.320
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_usa.300.b
+		aoh_p_lincoln_arrive_witness = yes
+		aoh_p_lincoln_soft_on = yes
+		set_country_flag = USA_self_declared_impostor
+		set_country_flag = USA_witness_final
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.301
+	title = aoh_usa.301.t
+	desc = aoh_usa.301.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.301.a
+		aoh_p_lincoln_soft_off = yes
+		aoh_p_lincoln_to_ruler = yes
+		set_country_flag = USA_ruler_confirmed
+		add_stability = -0.04
+		add_political_power = -10
+		country_event = aoh_usa.322
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.301.b
+		set_country_flag = USA_witness_final
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.302
+	title = aoh_usa.302.t
+	desc = aoh_usa.302.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.302.a
+		aoh_p_lincoln_soft_off = yes
+		aoh_p_lincoln_to_ruler = yes
+		set_country_flag = USA_ruler_confirmed
+		add_stability = -0.12
+		add_political_power = -30
+		country_event = aoh_usa.322
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.302.b
+		set_country_flag = USA_witness_final
+		add_stability = 0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.306
+	title = aoh_usa.306.t
+	desc = aoh_usa.306.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.306.a
+		set_country_flag = USA_course_union
+		add_stability = -0.02
+		add_war_support = 0.05
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.306.b
+		set_country_flag = USA_course_freedom
+		add_stability = 0.02
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.306.c
+		set_country_flag = USA_course_peace
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.303
+	title = aoh_usa.303.t
+	desc = aoh_usa.303.d
+	picture = GFX_report_event_generic_rally2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.303.a
+		set_country_flag = USA_witness_open
+		add_stability = 0.03
+		add_war_support = 0.04
+		country_event = aoh_usa.325
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.303.b
+		set_country_flag = USA_witness_cold
+		add_political_power = 10
+		add_stability = -0.02
+		country_event = aoh_usa.326
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.304
+	title = aoh_usa.304.t
+	desc = aoh_usa.304.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.304.a
+		set_country_flag = USA_witness_travels
+		add_stability = 0.03
+		add_war_support = 0.03
+		country_event = aoh_usa.327
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.304.b
+		add_stability = -0.03
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.305
+	title = aoh_usa.305.t
+	desc = aoh_usa.305.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.305.a
+		add_ideas = USA_witness_voice
+		aoh_p_lincoln_drift_m5 = yes
+		add_stability = 0.05
+		add_war_support = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.305.b
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.307
+	title = aoh_usa.307.t
+	desc = aoh_usa.307.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.307.a
+		add_stability = 0.03
+		add_political_power = 10
+		country_event = aoh_usa.329
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.307.b
+		trigger = {
+			OR = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		add_stability = 0.01
+		set_country_flag = USA_lincoln_left
+		add_war_support = 0.02
+		country_event = aoh_usa.328
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.310
+	title = aoh_usa.310.t
+	desc = aoh_usa.310.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.310.a
+		aoh_p_lincoln_drift_m5 = yes
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.310.b
+		add_war_support = 0.05
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.311
+	title = aoh_usa.311.t
+	desc = aoh_usa.311.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 2
+			compare = equals
+		}
+	}
+	option = {
+		name = aoh_usa.311.a
+		aoh_p_lincoln_drift_m5 = yes
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.311.b
+		set_country_flag = USA_memory_filed
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.312
+	title = aoh_usa.312.t
+	desc = aoh_usa.312.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.312.a
+		aoh_p_lincoln_legend_accept = yes
+		set_country_flag = USA_legend_obeyed
+		add_war_support = 0.1
+		add_stability = -0.08
+		add_manpower = 50000
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_usa.312.b
+		set_country_flag = USA_legend_refused
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.313
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_step
+					value = 7
+					compare = equals
+				}
+			}
+			set_country_flag = USA_lincoln_left
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.420
+	title = aoh_usa.420.t
+	desc = aoh_usa.420.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.420.a
+		set_country_flag = USA_s6b_habeas_strict
+		add_stability = -0.04
+		add_war_support = 0.04
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.420.b
+		set_country_flag = USA_s6b_habeas_limited
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.421
+	title = aoh_usa.421.t
+	desc = aoh_usa.421.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.421.a
+		set_country_flag = USA_s6b_guard_council
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.421.b
+		set_country_flag = USA_s6b_guard_martial
+		add_stability = -0.04
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.422
+	title = aoh_usa.422.t
+	desc = aoh_usa.422.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.422.a
+		set_country_flag = USA_s6b_south_compensated
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.422.b
+		set_country_flag = USA_s6b_south_litigation
+		add_stability = -0.03
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.423
+	title = aoh_usa.423.t
+	desc = aoh_usa.423.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.423.a
+		set_country_flag = USA_s6b_equal_pay
+		add_stability = 0.02
+		add_war_support = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.423.b
+		set_country_flag = USA_s6b_wage_freeze
+		add_stability = -0.03
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.424
+	title = aoh_usa.424.t
+	desc = aoh_usa.424.d
+	picture = GFX_report_event_generic_truck
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.424.a
+		set_country_flag = USA_s6b_border_closed
+		add_stability = -0.02
+		add_manpower = 20000
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.424.b
+		set_country_flag = USA_s6b_hemisphere_open
+		add_stability = 0.02
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.425
+	title = aoh_usa.425.t
+	desc = aoh_usa.425.d
+	picture = GFX_report_event_generic_rifles
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.425.a
+		set_country_flag = USA_s6b_militia_armed
+		add_manpower = 60000
+		add_stability = -0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.425.b
+		set_country_flag = USA_s6b_militia_registered
+		add_stability = 0.02
+		add_war_support = 0.01
+		ai_chance = { factor = 2 }
+	}
+}
+news_event = {
+	id = aoh_usa.426
+	title = aoh_usa.426.t
+	desc = aoh_usa.426.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		check_variable = {
+			var = global.aoh_p_lincoln_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_lincoln_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_lincoln
+	}
+	option = {
+		name = aoh_usa.426.a
+		set_country_flag = USA_s6b_north_demands
+		add_war_support = 0.03
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.426.b
+		set_country_flag = USA_s6b_north_rebuffed
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.400
+	title = aoh_usa.400.t
+	desc = aoh_usa.400.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.400.a
+		add_stability = -0.06
+		add_war_support = 0.06
+		country_event = aoh_usa.420
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.400.b
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.401
+	title = aoh_usa.401.t
+	desc = aoh_usa.401.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.401.a
+		set_country_flag = USA_guard_federalized
+		aoh_p_lincoln_design_p15 = yes
+		add_stability = -0.05
+		add_manpower = 80000
+		country_event = aoh_usa.421
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.401.b
+		aoh_p_lincoln_design_p10 = yes
+		add_stability = -0.02
+		add_manpower = 40000
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.402
+	title = aoh_usa.402.t
+	desc = aoh_usa.402.d
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.402.a
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_manpower = 100000
+		add_stability = -0.06
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.402.b
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_manpower = 50000
+		add_stability = -0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.403
+	title = aoh_usa.403.t
+	desc = aoh_usa.403.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.403.a
+		add_war_support = 0.1
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.404
+	title = aoh_usa.404.t
+	desc = aoh_usa.404.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.404.a
+		add_ideas = USA_civil_rights_act
+		set_country_flag = USA_rights_full
+		add_stability = -0.05
+		add_political_power = -10
+		country_event = aoh_usa.422
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.404.b
+		add_ideas = USA_civil_rights_act
+		add_stability = -0.02
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.405
+	title = aoh_usa.405.t
+	desc = aoh_usa.405.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.405.a
+		set_country_flag = USA_south_marshals
+		add_stability = -0.08
+		add_political_power = -10
+		add_war_support = 0.02
+		country_event = aoh_usa.426
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.405.b
+		set_country_flag = USA_south_phased
+		add_stability = -0.02
+		add_war_support = 0.04
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.406
+	title = aoh_usa.406.t
+	desc = aoh_usa.406.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.406.a
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.02
+		add_war_support = 0.04
+		country_event = aoh_usa.423
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.406.b
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.407
+	title = aoh_usa.407.t
+	desc = aoh_usa.407.d
+	picture = GFX_report_event_generic_rally2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.407.a
+		add_war_support = 0.06
+		add_stability = 0.04
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.408
+	title = aoh_usa.408.t
+	desc = aoh_usa.408.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.408.a
+		add_ideas = USA_hemisphere_fortress
+		add_stability = 0.03
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.424
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.408.b
+		add_ideas = USA_hemisphere_fortress
+		add_war_support = 0.03
+		navy_experience = 20
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.409
+	title = aoh_usa.409.t
+	desc = aoh_usa.409.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.409.a
+		add_war_support = 0.03
+		add_political_power = -5
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.409.b
+		add_political_power = 5
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.410
+	title = aoh_usa.410.t
+	desc = aoh_usa.410.d
+	picture = GFX_report_event_generic_rifles
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.410.a
+		add_manpower = 80000
+		add_stability = -0.02
+		add_war_support = 0.03
+		country_event = aoh_usa.425
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.410.b
+		add_manpower = 40000
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.411
+	title = aoh_usa.411.t
+	desc = aoh_usa.411.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.411.a
+		add_stability = 0.03
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.540
+	title = aoh_usa.540.t
+	desc = aoh_usa.540.d
+	picture = GFX_report_event_generic_battle
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.540.a
+		set_country_flag = USA_s6c_reserves_all
+		add_political_power = -10
+		add_stability = -0.02
+		if = {
+			limit = { has_country_flag = USA_doctrine_fleet }
+			navy_experience = 10
+		}
+		country_event = aoh_usa.541
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = USA_doctrine_fleet
+			}
+		}
+	}
+	option = {
+		name = aoh_usa.540.b
+		set_country_flag = USA_s6c_shield_line
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.01
+		add_war_support = -0.02
+		country_event = aoh_usa.542
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = USA_doctrine_coast
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_usa.541
+	title = aoh_usa.541.t
+	desc = aoh_usa.541.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = USA_s6c_reserves_all
+	}
+	option = {
+		name = aoh_usa.541.a
+		set_country_flag = USA_s6c_locks_blown
+		add_political_power = -15
+		add_stability = -0.02
+		country_event = aoh_usa.542
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.541.b
+		set_country_flag = USA_s6c_locks_saved
+		add_political_power = 5
+		add_stability = -0.01
+		add_war_support = -0.02
+		country_event = aoh_usa.542
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = USA_ports_councils
+			}
+		}
+	}
+}
+news_event = {
+	id = aoh_usa.542
+	title = aoh_usa.542.t
+	desc = aoh_usa.542.d
+	picture = GFX_report_event_generic_ruins
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.542.a
+		add_war_support = -0.03
+		add_stability = -0.01
+		set_country_flag = USA_s6c_beachhead_held
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.543
+	title = aoh_usa.543.t
+	desc = aoh_usa.543.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.543.a
+		set_country_flag = USA_s6c_cells_armed
+		add_war_support = 0.03
+		add_stability = -0.01
+		country_event = aoh_usa.544
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.543.b
+		set_country_flag = USA_s6c_cells_unarmed
+		add_war_support = 0.02
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.544
+	title = aoh_usa.544.t
+	desc = aoh_usa.544.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.544.a
+		add_war_support = 0.02
+		add_stability = -0.01
+		set_country_flag = USA_s6c_cache_found
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.545
+	title = aoh_usa.545.t
+	desc = aoh_usa.545.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.545.a
+		set_country_flag = USA_s6c_bases_accepted
+		add_stability = -0.02
+		add_political_power = -5
+		add_war_support = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.545.b
+		set_country_flag = USA_s6c_bases_contested
+		add_stability = 0.01
+		add_war_support = 0.04
+		add_manpower = 20000
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.546
+	title = aoh_usa.546.t
+	desc = aoh_usa.546.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.546.a
+		set_country_flag = USA_s6c_security_signed
+		add_stability = -0.03
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.546.b
+		set_country_flag = USA_s6c_security_refused
+		add_war_support = 0.04
+		add_stability = -0.01
+		add_manpower = 30000
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.547
+	title = aoh_usa.547.t
+	desc = aoh_usa.547.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.547.a
+		set_country_flag = USA_s6c_remnant_loyal
+		add_stability = -0.02
+		add_political_power = 10
+		add_war_support = -0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.547.b
+		set_country_flag = USA_s6c_remnant_resist
+		add_war_support = 0.05
+		add_stability = -0.02
+		add_manpower = 40000
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.548
+	title = aoh_usa.548.t
+	desc = aoh_usa.548.d
+	picture = GFX_report_event_generic_lend_lease
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = USA_ukr_lendlease
+	}
+	option = {
+		name = aoh_usa.548.a
+		add_political_power = 5
+		add_war_support = -0.01
+		set_country_flag = USA_s6c_lendlease_shadow
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.500
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9b_declared
+		set_country_flag = USA_w9b_init_FRA
+		aoh_ms_w9b_started_set = yes
+		country_event = aoh_usa.520
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.501
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9b_declared
+		set_country_flag = USA_w9b_init_GER
+		aoh_ms_w9b_started_set = yes
+		country_event = aoh_usa.520
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.502
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9b_declared
+		set_country_flag = USA_w9b_init_ITA
+		aoh_ms_w9b_started_set = yes
+		country_event = aoh_usa.520
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.503
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9b_declared
+		set_country_flag = USA_w9b_init_ENG
+		aoh_ms_w9b_started_set = yes
+		country_event = aoh_usa.520
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.504
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9b_defeat
+		aoh_ms_w9_done_set = yes
+		if = {
+			limit = {
+				OR = {
+					check_variable = {
+						var = global.aoh_war_W9B_FRA_tier_USA
+						value = 1
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_GER_tier_USA
+						value = 1
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_ITA_tier_USA
+						value = 1
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_ENG_tier_USA
+						value = 1
+						compare = greater_than_or_equals
+					}
+				}
+			}
+			set_country_flag = USA_w9b_tier1
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = {
+						var = global.aoh_war_W9B_FRA_tier_USA
+						value = 2
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_GER_tier_USA
+						value = 2
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_ITA_tier_USA
+						value = 2
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_ENG_tier_USA
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+			}
+			set_country_flag = USA_w9b_tier2
+			add_ideas = USA_security_regime
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = {
+						var = global.aoh_war_W9B_FRA_tier_USA
+						value = 3
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_GER_tier_USA
+						value = 3
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_ITA_tier_USA
+						value = 3
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_W9B_ENG_tier_USA
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+			}
+			set_country_flag = USA_w9b_tier3
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.505
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9b_victory
+		aoh_ms_w9_done_set = yes
+		if = {
+			limit = {
+				101 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 101
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=101"
+		}
+		if = {
+			limit = {
+				100 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 100
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=100"
+		}
+		if = {
+			limit = {
+				337 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 337
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=337"
+		}
+		if = {
+			limit = {
+				331 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 331
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=331"
+		}
+		if = {
+			limit = {
+				698 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 698
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=698"
+		}
+		if = {
+			limit = {
+				697 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 697
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=697"
+		}
+		if = {
+			limit = {
+				178 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 178
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=178"
+		}
+		if = {
+			limit = {
+				702 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 702
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=702"
+		}
+		if = {
+			limit = {
+				696 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 696
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=696"
+		}
+		if = {
+			limit = {
+				690 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 690
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=690"
+		}
+		if = {
+			limit = {
+				693 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 693
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=693"
+		}
+		if = {
+			limit = {
+				689 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 689
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=689"
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.506
+	title = aoh_usa.506.t
+	desc = aoh_usa.506.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.506.a
+		if = {
+			limit = {
+				686 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 686
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=686"
+		}
+		if = {
+			limit = {
+				685 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 685
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=685"
+		}
+		if = {
+			limit = {
+				366 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 366
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=366"
+		}
+		if = {
+			limit = {
+				359 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 359
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=359"
+		}
+		if = {
+			limit = {
+				363 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 363
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=363"
+		}
+		if = {
+			limit = {
+				364 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 364
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=364"
+		}
+		if = {
+			limit = {
+				365 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 365
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=365"
+		}
+		if = {
+			limit = {
+				357 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 357
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=357"
+		}
+		if = {
+			limit = {
+				358 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 358
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=358"
+		}
+		if = {
+			limit = {
+				361 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 361
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=361"
+		}
+		if = {
+			limit = {
+				362 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 362
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=362"
+		}
+		if = {
+			limit = {
+				371 = {
+					owner = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 371
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=371"
+		}
+		remove_ideas = USA_security_regime
+		set_country_flag = USA_w11j_won
+		add_stability = 0.05
+		add_war_support = 0.05
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.507
+	title = aoh_usa.507.t
+	desc = aoh_usa.507.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.507.a
+		aoh_a_hat_annihilate = yes
+		set_country_flag = USA_w11j_lost
+		add_stability = -0.05
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.520
+	title = aoh_usa.520.t
+	desc = aoh_usa.520.d
+	picture = GFX_report_event_generic_battle
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.520.a
+		add_war_support = 0.08
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.521
+	title = aoh_usa.521.t
+	desc = aoh_usa.521.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.521.a
+		navy_experience = 30
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.03
+		add_war_support = 0.06
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.521.b
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = 0.01
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.522
+	title = aoh_usa.522.t
+	desc = aoh_usa.522.d
+	picture = GFX_report_event_generic_battle
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.522.a
+		aoh_se_USA_se_eastern_shore = yes
+		add_war_support = 0.04
+		add_stability = -0.04
+		if = {
+			limit = { has_country_flag = USA_doctrine_coast }
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		if = {
+			limit = { has_country_flag = USA_ports_councils }
+			add_stability = -0.02
+		}
+		country_event = aoh_usa.540
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.522.b
+		aoh_se_USA_se_eastern_shore = yes
+		add_stability = 0.02
+		add_manpower = 30000
+		if = {
+			limit = { has_country_flag = USA_doctrine_fleet }
+			navy_experience = 15
+		}
+		if = {
+			limit = { has_country_flag = USA_ports_command }
+			add_war_support = 0.02
+		}
+		country_event = aoh_usa.540
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.523
+	title = aoh_usa.523.t
+	desc = aoh_usa.523.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.523.a
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.523.b
+		add_political_power = 10
+		add_stability = -0.01
+		set_country_flag = USA_port_report_sealed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.524
+	title = aoh_usa.524.t
+	desc = aoh_usa.524.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.524.a
+		add_stability = 0.06
+		add_war_support = 0.05
+		add_political_power = 20
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.525
+	title = aoh_usa.525.t
+	desc = aoh_usa.525.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.525.a
+		add_manpower = 60000
+		add_stability = 0.03
+		add_war_support = 0.05
+		country_event = aoh_usa.543
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.525.b
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.02
+		add_war_support = 0.06
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.526
+	title = aoh_usa.526.t
+	desc = aoh_usa.526.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.526.a
+		aoh_p_lincoln_abdicate = yes
+		set_country_flag = USA_springfield_abdicated
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.526.b
+		aoh_p_lincoln_to_witness = yes
+		aoh_p_lincoln_soft_on = yes
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.527
+	title = aoh_usa.527.t
+	desc = aoh_usa.527.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.527.a
+		set_country_flag = USA_w11j_ready
+		add_war_support = 0.05
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.527.b
+		set_country_flag = USA_w11j_declined
+		add_stability = 0.02
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_usa.528
+	title = aoh_usa.528.t
+	desc = aoh_usa.528.d
+	picture = GFX_report_event_generic_lend_lease
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.528.a
+		set_country_flag = USA_ukr_lendlease
+		add_political_power = -10
+		add_stability = -0.01
+		add_war_support = 0.03
+		country_event = aoh_usa.548
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = USA_ukr_humanitarian
+			}
+		}
+	}
+	option = {
+		name = aoh_usa.528.b
+		add_stability = 0.02
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.529
+	title = aoh_usa.529.t
+	desc = aoh_usa.529.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.529.a
+		add_political_power = -5
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.529.b
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.530
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9a_declared
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.531
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = USA_w9a_done
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.532
+	title = aoh_usa.532.t
+	desc = aoh_usa.532.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.532.a
+		set_country_flag = USA_copy_moved
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.532.b
+		set_country_flag = USA_copy_guarded
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.533
+	title = aoh_usa.533.t
+	desc = aoh_usa.533.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.533.a
+		add_stability = 0.03
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.620
+	title = aoh_usa.620.t
+	desc = aoh_usa.620.d
+	picture = GFX_report_event_generic_ruins
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.620.a
+		add_stability = -0.02
+		add_war_support = -0.02
+		set_country_flag = USA_s7_first_reports
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.621
+	title = aoh_usa.621.t
+	desc = aoh_usa.621.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.621.a
+		set_country_flag = USA_s7_gates_open
+		add_manpower = 20000
+		add_stability = -0.02
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.621.b
+		set_country_flag = USA_s7_gates_closed
+		add_stability = 0.02
+		add_war_support = -0.04
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_usa.622
+	title = aoh_usa.622.t
+	desc = aoh_usa.622.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.622.a
+		set_country_flag = USA_s7_capital_public
+		add_political_power = -10
+		add_stability = 0.03
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.622.b
+		set_country_flag = USA_s7_capital_private
+		add_political_power = 15
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.623
+	title = aoh_usa.623.t
+	desc = aoh_usa.623.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.623.a
+		set_country_flag = USA_s7_names_written
+		add_stability = 0.03
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.623.b
+		set_country_flag = USA_s7_names_blank
+		add_stability = -0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_usa.624
+	title = aoh_usa.624.t
+	desc = aoh_usa.624.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.624.a
+		add_stability = 0.01
+		add_war_support = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.625
+	title = aoh_usa.625.t
+	desc = aoh_usa.625.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.625.a
+		set_country_flag = USA_s7_archive_opened
+		add_stability = 0.02
+		add_war_support = 0.03
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.625.b
+		set_country_flag = USA_s7_archive_hidden
+		add_stability = -0.01
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+}
+news_event = {
+	id = aoh_usa.626
+	title = aoh_usa.626.t
+	desc = aoh_usa.626.d
+	picture = GFX_report_event_generic_read_write
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.626.a
+		add_stability = -0.01
+		add_war_support = 0.02
+		set_country_flag = USA_s7_roll_published
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.600
+	title = aoh_usa.600.t
+	desc = aoh_usa.600.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.600.a
+		aoh_se_USA_se_fords_theatre = yes
+		add_stability = -0.03
+		add_war_support = -0.03
+		set_country_flag = USA_lincoln_buried
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.601
+	title = aoh_usa.601.t
+	desc = aoh_usa.601.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.601.a
+		set_country_flag = USA_copy_sealed
+		add_political_power = -5
+		add_stability = 0.02
+		country_event = aoh_usa.625
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_usa.601.b
+		set_country_flag = USA_copy_destroyed
+		add_stability = -0.01
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.602
+	title = aoh_usa.602.t
+	desc = aoh_usa.602.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.602.a
+		add_ideas = USA_ash_reconstruction
+		set_country_flag = USA_ash_reconstruction
+		add_political_power = -20
+		add_stability = -0.05
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.622
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.602.b
+		add_ideas = USA_ash_fortress_states
+		set_country_flag = USA_ash_fortress
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.03
+		add_manpower = 60000
+		country_event = aoh_usa.621
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.602.c
+		add_ideas = USA_ash_regional_councils
+		set_country_flag = USA_ash_regional
+		set_country_flag = USA_union_dissolved
+		add_stability = 0.03
+		add_political_power = 10
+		country_event = aoh_usa.624
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_usa.603
+	title = aoh_usa.603.t
+	desc = aoh_usa.603.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.603.a
+		add_ideas = USA_ash_reconstruction
+		set_country_flag = USA_ash_reconstruction
+		add_political_power = -20
+		add_stability = -0.05
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		country_event = aoh_usa.622
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.603.b
+		add_ideas = USA_ash_fortress_states
+		set_country_flag = USA_ash_fortress
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.03
+		add_manpower = 60000
+		country_event = aoh_usa.621
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.603.c
+		add_ideas = USA_ash_regional_councils
+		set_country_flag = USA_ash_regional
+		set_country_flag = USA_union_dissolved
+		add_stability = 0.03
+		add_political_power = 10
+		country_event = aoh_usa.624
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_usa.604
+	title = aoh_usa.604.t
+	desc = aoh_usa.604.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.604.a
+		set_country_flag = USA_age_transfer
+		add_stability = 0.06
+		add_political_power = 10
+		country_event = aoh_usa.623
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.604.b
+		set_country_flag = USA_age_memory_court
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.605
+	title = aoh_usa.605.t
+	desc = aoh_usa.605.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.605.a
+		add_stability = 0.05
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.610
+	title = aoh_usa.610.t
+	desc = aoh_usa.610.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.610.a
+		add_ideas = USA_memory_archive_open
+		set_country_flag = USA_epilogue_open
+		add_stability = 0.04
+		if = {
+			limit = { has_country_flag = USA_refugees_closed }
+			add_stability = -0.01
+		}
+		if = {
+			limit = { has_country_flag = USA_caribbean_zone }
+			add_stability = -0.01
+		}
+		if = {
+			limit = { has_country_flag = USA_south_marshals }
+			add_stability = 0.02
+		}
+		if = {
+			limit = { has_country_flag = USA_rights_full }
+			add_stability = 0.02
+		}
+		country_event = aoh_usa.626
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.610.b
+		add_ideas = USA_memory_archive_sealed
+		set_country_flag = USA_epilogue_sealed
+		add_stability = 0.02
+		add_political_power = 15
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.611
+	title = aoh_usa.611.t
+	desc = aoh_usa.611.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.611.a
+		add_ideas = USA_memory_archive_open
+		set_country_flag = USA_epilogue_open
+		add_stability = 0.04
+		if = {
+			limit = { has_country_flag = USA_refugees_closed }
+			add_stability = -0.01
+		}
+		if = {
+			limit = { has_country_flag = USA_caribbean_zone }
+			add_stability = -0.01
+		}
+		if = {
+			limit = { has_country_flag = USA_south_marshals }
+			add_stability = 0.02
+		}
+		if = {
+			limit = { has_country_flag = USA_rights_full }
+			add_stability = 0.02
+		}
+		country_event = aoh_usa.626
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.611.b
+		add_ideas = USA_memory_archive_sealed
+		set_country_flag = USA_epilogue_sealed
+		add_stability = 0.02
+		add_political_power = 15
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_usa.612
+	title = aoh_usa.612.t
+	desc = aoh_usa.612.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = USA }
+	option = {
+		name = aoh_usa.612.a
+		add_ideas = USA_memory_archive_open
+		set_country_flag = USA_epilogue_open
+		add_stability = 0.04
+		if = {
+			limit = { has_country_flag = USA_refugees_closed }
+			add_stability = -0.01
+		}
+		if = {
+			limit = { has_country_flag = USA_caribbean_zone }
+			add_stability = -0.01
+		}
+		if = {
+			limit = { has_country_flag = USA_south_marshals }
+			add_stability = 0.02
+		}
+		if = {
+			limit = { has_country_flag = USA_rights_full }
+			add_stability = 0.02
+		}
+		country_event = aoh_usa.626
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_usa.612.b
+		add_ideas = USA_memory_archive_sealed
+		set_country_flag = USA_epilogue_sealed
+		add_stability = 0.02
+		add_political_power = 15
+		ai_chance = { factor = 1 }
+	}
+}

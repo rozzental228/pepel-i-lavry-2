@@ -1,0 +1,131 @@
+ideas = {
+	country = {
+		UKR_civ_rada_voice = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				war_support_factor = -0.03
+			}
+		}
+		UKR_civ_redeem_fund = {
+			picture = generic_agrarian_reform
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				consumer_goods_factor = 0.04
+				political_power_gain = -0.03
+			}
+		}
+		UKR_civ_owners_feud = {
+			picture = generic_disjointed_gov
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = 0.06
+			}
+		}
+		UKR_civ_urban_base = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.05
+				research_speed_factor = 0.03
+				consumer_goods_factor = 0.02
+			}
+		}
+		UKR_civ_i_communes = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.05
+				stability_factor = 0.02
+				political_power_gain = -0.03
+			}
+		}
+		UKR_civ_i_one_gubernia = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.03
+			}
+		}
+		UKR_civ_i_lists = {
+			picture = generic_commission
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				justify_war_goal_time = -0.1
+			}
+		}
+		UKR_civ_i_south_lands = {
+			picture = generic_agrarian_society
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.04
+				stability_factor = 0.03
+			}
+		}
+		UKR_civ_i_south_treaty = {
+			picture = generic_conference
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = -0.03
+				war_support_factor = 0.03
+			}
+		}
+		UKR_civ_i_union = {
+			picture = generic_democratic_opposition
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.06
+				war_support_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		UKR_civ_i_union_land = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.08
+				stability_factor = -0.03
+			}
+		}
+		UKR_civ_i_new_cabinet = {
+			picture = generic_economic_recovery
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.03
+			}
+		}
+		UKR_civ_i_nonstop = {
+			picture = generic_army_problems
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.08
+				political_power_gain = -0.05
+			}
+		}
+		UKR_civ_i_exile = {
+			picture = generic_disjointed_gov
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.05
+			}
+		}
+		UKR_civ_i_quiet_lists = {
+			picture = generic_communism_banned
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = 0.03
+				consumer_goods_factor = 0.03
+			}
+		}
+	}
+}

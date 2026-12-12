@@ -1,0 +1,63 @@
+GER_tr_overweight_bis = { has_country_flag = GER_over_bis }
+GER_tr_overweight_hit = { has_country_flag = GER_over_hit }
+GER_tr_overweight_kai = { has_country_flag = GER_over_kai }
+GER_tr_shadow_overweight = {
+	OR = {
+		has_country_flag = GER_shadow_over_bis
+		has_country_flag = GER_shadow_over_hit
+		has_country_flag = GER_shadow_over_kai
+	}
+}
+GER_tr_can_unseat_hit = {
+	has_country_flag = GER_seat_hit_in
+	OR = {
+		check_variable = {
+			var = GER_w_hit
+			value = 15
+			compare = less_than_or_equals
+		}
+		check_variable = {
+			var = GER_bypass_hit
+			value = 3
+			compare = greater_than_or_equals
+		}
+	}
+}
+GER_tr_can_unseat_kai = {
+	has_country_flag = GER_seat_kai_in
+	OR = {
+		check_variable = {
+			var = GER_w_kai
+			value = 15
+			compare = less_than_or_equals
+		}
+		check_variable = {
+			var = GER_bypass_kai
+			value = 3
+			compare = greater_than_or_equals
+		}
+	}
+}
+GER_tr_cw_over = {
+	has_country_flag = GER_civil_war
+	OR = {
+		has_capitulated = yes
+		NOT = {
+			any_country = { has_country_flag = GER_cw_rebel }
+		}
+		any_country = {
+			has_country_flag = GER_cw_rebel
+			has_capitulated = yes
+		}
+	}
+}
+GER_tr_cw_can_negotiate = {
+	has_country_flag = GER_civil_war
+	has_capitulated = no
+	NOT = {
+		any_country = {
+			has_country_flag = GER_cw_rebel
+			has_capitulated = yes
+		}
+	}
+}

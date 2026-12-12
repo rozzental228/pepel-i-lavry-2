@@ -1,0 +1,54 @@
+characters = {
+	CHI_mao_zedong = {
+		name = CHI_mao_zedong
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_CHI_mao_zedong
+				small = GFX_aoh_portrait_CHI_mao_zedong_small
+			}
+			army = {
+				large = GFX_aoh_portrait_CHI_mao_zedong
+				small = GFX_aoh_portrait_CHI_mao_zedong_small
+			}
+		}
+	}
+	CHI_regent_council = {
+		name = CHI_regent_council
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_CHI_regent_council
+				small = GFX_aoh_portrait_CHI_regent_council_small
+			}
+			army = {
+				large = GFX_aoh_portrait_CHI_regent_council
+				small = GFX_aoh_portrait_CHI_regent_council_small
+			}
+		}
+	}
+	CHI_civil_government = {
+		name = CHI_civil_government
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_CHI_civil_government
+				small = GFX_aoh_portrait_CHI_civil_government_small
+			}
+			army = {
+				large = GFX_aoh_portrait_CHI_civil_government
+				small = GFX_aoh_portrait_CHI_civil_government_small
+			}
+		}
+	}
+	CHI_junta_marshal = {
+		name = CHI_junta_marshal
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_CHI_junta_marshal
+				small = GFX_aoh_portrait_CHI_junta_marshal_small
+			}
+			army = {
+				large = GFX_aoh_portrait_CHI_junta_marshal
+				small = GFX_aoh_portrait_CHI_junta_marshal_small
+			}
+		}
+	}
+}

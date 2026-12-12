@@ -1,0 +1,350 @@
+focus_tree = {
+	id = ENG_ch_I
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ENG
+			NOT = {
+				check_variable = {
+					var = aoh_tree
+					value = 1
+					compare = greater_than
+				}
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = ENG_001
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 0
+		cost = 5
+		completion_reward = {
+			set_country_flag = ENG_f001
+			country_event = aoh_eng.101
+			country_event = aoh_eng.600
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_002
+		icon = GFX_goal_generic_political_pressure
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = ENG_001 }
+		completion_reward = {
+			set_country_flag = ENG_f002
+			add_stability = -0.02
+			country_event = aoh_eng.120
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_003
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = ENG_002 }
+		completion_reward = {
+			set_global_flag = ENG_abdication
+			set_country_flag = ENG_f003
+			country_event = aoh_eng.1
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_004
+		icon = GFX_focus_ENG_avalon
+		x = 2
+		y = 3
+		cost = 7
+		prerequisite = { focus = ENG_003 }
+		available = {
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_arthur_called
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 1
+					compare = equals
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_arthur_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_arthur
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_arthur_role
+						value = 2
+						compare = equals
+					}
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 4
+					compare = equals
+				}
+				has_global_flag = aoh_p_arthur_captive
+				has_global_flag = aoh_p_arthur_fulfilled
+			}
+		}
+		completion_reward = {
+			aoh_p_arthur_arrive_ruler = yes
+			set_country_flag = ENG_f004
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 1
+						compare = equals
+					}
+				}
+				country_event = aoh_eng.2
+			}
+			else = { country_event = aoh_eng.102 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_005
+		icon = GFX_goal_generic_propaganda
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = { focus = ENG_004 }
+		completion_reward = {
+			set_country_flag = ENG_f005
+			set_country_flag = ENG_p1_canterbury
+			add_stability = 0.02
+			country_event = aoh_eng.121
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_006
+		icon = GFX_goal_generic_political_pressure
+		x = 2
+		y = 5
+		cost = 6
+		prerequisite = { focus = ENG_005 }
+		completion_reward = {
+			set_country_flag = ENG_f006
+			add_political_power = 10
+			country_event = aoh_eng.122
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_007
+		icon = GFX_focus_ENG_round_table
+		x = 0
+		y = 6
+		cost = 7
+		prerequisite = { focus = ENG_006 }
+		mutually_exclusive = { focus = ENG_008 }
+		available = {
+			check_variable = {
+				var = global.aoh_p_arthur_life
+				value = 1
+				compare = equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_path_round
+			set_country_flag = ENG_f007
+			add_ideas = ENG_idea_round_charter
+			country_event = aoh_eng.6
+			country_event = aoh_eng.123
+		}
+		ai_will_do = {
+			factor = 120
+			modifier = {
+				factor = 2
+				has_country_flag = ENG_p1_lean_round
+			}
+			modifier = {
+				factor = 0.3
+				has_country_flag = ENG_p1_lean_watch
+			}
+		}
+	}
+	focus = {
+		id = ENG_009
+		icon = GFX_goal_generic_construction
+		x = 4
+		y = 6
+		cost = 7
+		prerequisite = { focus = ENG_006 }
+		available = {
+			OR = {
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 4
+					compare = equals
+				}
+				has_global_flag = aoh_p_arthur_captive
+				AND = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_arthur_role
+						value = 2
+						compare = equals
+					}
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_modern
+			set_country_flag = ENG_f009
+			add_ideas = ENG_idea_modern_council
+			add_stability = 0.02
+			country_event = aoh_eng.125
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_008
+		icon = GFX_focus_ENG_watch_mandate
+		x = 2
+		y = 6
+		cost = 7
+		prerequisite = { focus = ENG_006 }
+		mutually_exclusive = { focus = ENG_007 }
+		available = {
+			check_variable = {
+				var = global.aoh_p_arthur_life
+				value = 1
+				compare = equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_path_watch
+			set_country_flag = ENG_f008
+			add_ideas = ENG_idea_watch_mandate
+			country_event = aoh_eng.6
+			country_event = aoh_eng.124
+		}
+		ai_will_do = {
+			factor = 60
+			modifier = {
+				factor = 4
+				has_country_flag = ENG_p1_lean_watch
+			}
+			modifier = {
+				factor = 0.3
+				has_country_flag = ENG_p1_lean_round
+			}
+		}
+	}
+	focus = {
+		id = ENG_010
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 2
+		y = 7
+		cost = 5
+		prerequisite = {
+			focus = ENG_007
+			focus = ENG_008
+			focus = ENG_009
+		}
+		completion_reward = {
+			set_country_flag = ENG_f010
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 1
+						compare = equals
+					}
+				}
+				country_event = aoh_eng.5
+			}
+			else = { country_event = aoh_eng.103 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_011
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 2
+		y = 8
+		cost = 5
+		prerequisite = { focus = ENG_010 }
+		completion_reward = {
+			set_country_flag = ENG_f011
+			country_event = aoh_eng.3
+			country_event = aoh_eng.126
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_012
+		icon = GFX_focus_ENG_oath
+		x = 2
+		y = 9
+		cost = 10
+		prerequisite = { focus = ENG_011 }
+		completion_reward = {
+			aoh_chapter_1_close = yes
+			set_country_flag = ENG_f012
+			add_ideas = ENG_idea_oath_island
+			country_event = aoh_eng.111
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

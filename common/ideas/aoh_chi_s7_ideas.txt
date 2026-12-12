@@ -1,0 +1,56 @@
+ideas = {
+	country = {
+		CHI_s7_stamped_maps = {
+			picture = generic_spy_intel
+			allowed_civil_war = { always = no }
+			modifier = {
+				decryption_factor = 0.1
+				stability_factor = -0.03
+			}
+		}
+		CHI_s7_living_measure = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				war_support_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+		CHI_s7_regency_charter = {
+			picture = CHI_the_republic_restored
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		CHI_s7_ash_survival = {
+			picture = undisturbed_isolation
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.1
+				consumer_goods_factor = 0.1
+				production_speed_buildings_factor = -0.15
+				recruitable_population_factor = -0.05
+			}
+		}
+		CHI_s7_empty_tombs = {
+			picture = CHI_corruption_armed_forces
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.05
+			}
+		}
+		CHI_s7_contained_measure = {
+			picture = closed_economy
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.1
+				research_speed_factor = -0.05
+			}
+		}
+	}
+}

@@ -1,0 +1,430 @@
+add_namespace = aoh_person
+country_event = {
+	id = aoh_person.1
+	title = aoh_person.1.t
+	desc = aoh_person.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_eagle_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_eagle_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_eagle_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.2
+	title = aoh_person.2.t
+	desc = aoh_person.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_eagle_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_eagle_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.3
+	title = aoh_person.3.t
+	desc = aoh_person.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_laurel_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_laurel_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_laurel_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.4
+	title = aoh_person.4.t
+	desc = aoh_person.4.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_laurel_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_laurel_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.5
+	title = aoh_person.5.t
+	desc = aoh_person.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_fasces_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_fasces_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_fasces_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.6
+	title = aoh_person.6.t
+	desc = aoh_person.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_fasces_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_fasces_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.7
+	title = aoh_person.7.t
+	desc = aoh_person.7.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_cap_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_cap_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_cap_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.8
+	title = aoh_person.8.t
+	desc = aoh_person.8.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_cap_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_cap_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.9
+	title = aoh_person.9.t
+	desc = aoh_person.9.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_harp_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_harp_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_harp_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.10
+	title = aoh_person.10.t
+	desc = aoh_person.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_harp_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_harp_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.11
+	title = aoh_person.11.t
+	desc = aoh_person.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_jade_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_jade_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_jade_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.12
+	title = aoh_person.12.t
+	desc = aoh_person.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_jade_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_jade_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.13
+	title = aoh_person.13.t
+	desc = aoh_person.13.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_iron_seal_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_iron_seal_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_iron_seal_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.14
+	title = aoh_person.14.t
+	desc = aoh_person.14.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_iron_seal_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_iron_seal_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.15
+	title = aoh_person.15.t
+	desc = aoh_person.15.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_sword_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_sword_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_sword_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.16
+	title = aoh_person.16.t
+	desc = aoh_person.16.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_sword_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_sword_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.17
+	title = aoh_person.17.t
+	desc = aoh_person.17.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_body_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_body_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_body_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.18
+	title = aoh_person.18.t
+	desc = aoh_person.18.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_body_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_body_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.19
+	title = aoh_person.19.t
+	desc = aoh_person.19.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_manuscripts_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_manuscripts_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_manuscripts_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.20
+	title = aoh_person.20.t
+	desc = aoh_person.20.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_manuscripts_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_manuscripts_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.21
+	title = aoh_person.21.t
+	desc = aoh_person.21.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_hat_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_hat_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_hat_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.22
+	title = aoh_person.22.t
+	desc = aoh_person.22.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_hat_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_hat_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}

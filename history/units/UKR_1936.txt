@@ -1,0 +1,259 @@
+﻿division_template = {
+	name = "Стрелковая дивизия"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+		infantry = {
+			x = 1
+			y = 2
+		}
+		infantry = {
+			x = 2
+			y = 0
+		}
+		infantry = {
+			x = 2
+			y = 1
+		}
+		infantry = {
+			x = 2
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "1-я стрелковая дивизия"
+		location = 525
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "2-я стрелковая дивизия"
+		location = 11479
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "3-я стрелковая дивизия"
+		location = 6557
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "4-я стрелковая дивизия"
+		location = 418
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "5-я стрелковая дивизия"
+		location = 3568
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "6-я стрелковая дивизия"
+		location = 476
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "7-я стрелковая дивизия"
+		location = 6474
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "8-я стрелковая дивизия"
+		location = 11670
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "9-я стрелковая дивизия"
+		location = 525
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "10-я стрелковая дивизия"
+		location = 11479
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "11-я стрелковая дивизия"
+		location = 422
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "12-я стрелковая дивизия"
+		location = 418
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "13-я стрелковая дивизия"
+		location = 3568
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "14-я стрелковая дивизия"
+		location = 476
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "15-я стрелковая дивизия"
+		location = 6474
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "16-я стрелковая дивизия"
+		location = 11670
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "17-я стрелковая дивизия"
+		location = 525
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "18-я стрелковая дивизия"
+		location = 11479
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "19-я стрелковая дивизия"
+		location = 6557
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "20-я стрелковая дивизия"
+		location = 418
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "21-я стрелковая дивизия"
+		location = 3568
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "22-я стрелковая дивизия"
+		location = 476
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "23-я стрелковая дивизия"
+		location = 6474
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "24-я стрелковая дивизия"
+		location = 11670
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "25-я стрелковая дивизия"
+		location = 525
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "26-я стрелковая дивизия"
+		location = 11479
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "27-я стрелковая дивизия"
+		location = 422
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "28-я стрелковая дивизия"
+		location = 418
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "29-я стрелковая дивизия"
+		location = 3568
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "30-я стрелковая дивизия"
+		location = 476
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}

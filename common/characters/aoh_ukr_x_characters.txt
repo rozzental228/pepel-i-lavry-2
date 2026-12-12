@@ -1,0 +1,53 @@
+characters = {
+	UKR_char_grushevsky = {
+		name = UKR_char_grushevsky
+		country_leader = {
+			ideology = liberalism
+			traits = { the_academic compassionate_gentleman }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_UKR_char_grushevsky
+				small = GFX_aoh_portrait_UKR_char_grushevsky_small
+			}
+			army = {
+				large = GFX_aoh_portrait_UKR_char_grushevsky
+				small = GFX_aoh_portrait_UKR_char_grushevsky_small
+			}
+		}
+	}
+	UKR_char_petliura = {
+		name = UKR_char_petliura
+		country_leader = {
+			ideology = populism
+			traits = { popular_figurehead smooth_talking_charmer }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_UKR_char_petliura
+				small = GFX_aoh_portrait_UKR_char_petliura_small
+			}
+			army = {
+				large = GFX_aoh_portrait_UKR_char_petliura
+				small = GFX_aoh_portrait_UKR_char_petliura_small
+			}
+		}
+	}
+	UKR_char_skoropadsky = {
+		name = UKR_char_skoropadsky
+		country_leader = {
+			ideology = oligarchism
+			traits = { silent_workhorse backroom_backstabber }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_UKR_char_skoropadsky
+				small = GFX_aoh_portrait_UKR_char_skoropadsky_small
+			}
+			army = {
+				large = GFX_aoh_portrait_UKR_char_skoropadsky
+				small = GFX_aoh_portrait_UKR_char_skoropadsky_small
+			}
+		}
+	}
+}

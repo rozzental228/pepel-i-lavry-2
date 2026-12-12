@@ -1,0 +1,43 @@
+UKR_s1_plain_ok = {
+	OR = {
+		OR = {
+			has_completed_focus = UKR_civ_s1
+			has_country_flag = aoh_fd_UKR_civ_s1
+		}
+		OR = {
+			has_completed_focus = UKR_cos_s1
+			has_country_flag = aoh_fd_UKR_cos_s1
+		}
+		OR = {
+			has_completed_focus = UKR_het_s1
+			has_country_flag = aoh_fd_UKR_het_s1
+		}
+	}
+}
+UKR_s1_form_ok = {
+	OR = {
+		AND = {
+			has_country_flag = UKR_mono_form_coup
+			OR = {
+				has_completed_focus = UKR_mono_kyiv
+				has_country_flag = aoh_fd_UKR_mono_kyiv
+			}
+		}
+		AND = {
+			has_country_flag = UKR_mono_form_banner
+			OR = {
+				has_completed_focus = UKR_mono_banner
+				has_country_flag = aoh_fd_UKR_mono_banner
+			}
+			UKR_s1_plain_ok = yes
+		}
+		AND = {
+			has_country_flag = UKR_mono_form_charter
+			OR = {
+				has_completed_focus = UKR_mono_charter
+				has_country_flag = aoh_fd_UKR_mono_charter
+			}
+			UKR_s1_plain_ok = yes
+		}
+	}
+}

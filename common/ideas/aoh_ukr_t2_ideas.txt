@@ -1,0 +1,131 @@
+ideas = {
+	country = {
+		UKR_t2_east_wall = {
+			picture = generic_wall_line
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.05
+				dig_in_speed_factor = 0.1
+				stability_factor = -0.02
+			}
+		}
+		UKR_t2_west_channel = {
+			picture = generic_flexible_foreign_policy
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				send_volunteer_size = 1
+				war_support_factor = -0.02
+			}
+		}
+		UKR_t2_moscow_letter = {
+			picture = generic_conference
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				war_support_factor = -0.03
+			}
+		}
+		UKR_t2_uprising_stores = {
+			picture = generic_stockpile_preparation
+			allowed_civil_war = { always = no }
+			modifier = {
+				land_reinforce_rate = 0.05
+				supply_consumption_factor = -0.05
+				stability_factor = -0.02
+			}
+		}
+		UKR_t2_oath_lord = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		UKR_t2_europe_link = {
+			picture = generic_spy_political
+			allowed_civil_war = { always = no }
+			modifier = {
+				decryption_factor = 0.1
+				political_power_gain = 0.03
+			}
+		}
+		UKR_t2_two_lines = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.03
+				dig_in_speed_factor = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		UKR_t2_second_line = {
+			picture = generic_reserve_divisions
+			allowed_civil_war = { always = no }
+			modifier = {
+				land_reinforce_rate = 0.05
+				conscription_factor = 0.05
+			}
+		}
+		UKR_t2_forest_front = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				resistance_damage_to_garrison = 0.1
+				org_loss_when_moving = -0.05
+				army_speed_factor = -0.05
+			}
+		}
+		UKR_t2_public_alarm = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.07
+				stability_factor = -0.03
+			}
+		}
+		UKR_t2_quiet_prep = {
+			picture = generic_war_preparation
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.04
+				supply_consumption_factor = -0.03
+			}
+		}
+		UKR_t2_west_defense = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.06
+				army_core_defence_factor = 0.05
+				political_power_gain = -0.03
+			}
+		}
+		UKR_t2_time_for_land = {
+			picture = generic_supply_lines
+			allowed_civil_war = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.08
+				stability_factor = -0.04
+				org_loss_when_moving = -0.05
+			}
+		}
+		UKR_t2_archive_open = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+		UKR_t2_archive_sealed = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				research_speed_factor = -0.03
+			}
+		}
+	}
+}

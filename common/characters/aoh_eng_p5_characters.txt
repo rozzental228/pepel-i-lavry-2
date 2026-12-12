@@ -1,0 +1,86 @@
+characters = {
+	ENG_archbishop_canterbury = {
+		name = ENG_archbishop_canterbury
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_archbishop_canterbury
+			allowed = { original_tag = ENG }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_ENG_archbishop_canterbury }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_ENG_archbishop_canterbury
+				small = GFX_aoh_portrait_ENG_archbishop_canterbury_small
+			}
+			army = {
+				large = GFX_aoh_portrait_ENG_archbishop_canterbury
+				small = GFX_aoh_portrait_ENG_archbishop_canterbury_small
+			}
+		}
+	}
+	ENG_mandate_commissioner = {
+		name = ENG_mandate_commissioner
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_mandate_commissioner
+			allowed = { original_tag = ENG }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_ENG_mandate_commissioner }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_ENG_mandate_commissioner
+				small = GFX_aoh_portrait_ENG_mandate_commissioner_small
+			}
+			army = {
+				large = GFX_aoh_portrait_ENG_mandate_commissioner
+				small = GFX_aoh_portrait_ENG_mandate_commissioner_small
+			}
+		}
+	}
+	ENG_sword_archivist = {
+		name = ENG_sword_archivist
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_sword_archivist
+			allowed = { original_tag = ENG }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_ENG_sword_archivist }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_ENG_sword_archivist
+				small = GFX_aoh_portrait_ENG_sword_archivist_small
+			}
+			army = {
+				large = GFX_aoh_portrait_ENG_sword_archivist
+				small = GFX_aoh_portrait_ENG_sword_archivist_small
+			}
+		}
+	}
+	ENG_review_chairman = {
+		name = ENG_review_chairman
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_review_chairman
+			allowed = { original_tag = ENG }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_ENG_review_chairman }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_ENG_review_chairman
+				small = GFX_aoh_portrait_ENG_review_chairman_small
+			}
+			army = {
+				large = GFX_aoh_portrait_ENG_review_chairman
+				small = GFX_aoh_portrait_ENG_review_chairman_small
+			}
+		}
+	}
+}

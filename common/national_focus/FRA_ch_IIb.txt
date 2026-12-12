@@ -1,0 +1,565 @@
+focus_tree = {
+	id = FRA_ch_IIb
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FRA
+			check_variable = {
+				var = aoh_tree
+				value = 3
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = FRA_19
+		icon = GFX_goal_generic_territory_or_war
+		x = 1
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_17
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_FRA_18 }
+				}
+				has_country_flag = aoh_fd_FRA_18
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_FRA_17 }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_17
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_FRA_18 }
+				}
+				has_country_flag = aoh_fd_FRA_18
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_FRA_17 }
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.201
+			set_country_flag = FRA_sphere_mapped
+			if = {
+				limit = { has_country_flag = FRA_charter }
+				set_country_flag = FRA_order_client
+			}
+			else = { set_country_flag = FRA_order_direct }
+			country_event = aoh_fra.220
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_20
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = FRA_19 }
+		completion_reward = {
+			country_event = aoh_fra.8
+			if = {
+				limit = {
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.aoh_p_napoleon_life
+								value = 1
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_p_napoleon_role
+								value = 1
+								compare = equals
+							}
+						}
+					}
+				}
+				set_country_flag = FRA_p1_transfer_filed
+			}
+			country_event = aoh_fra.221
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_21
+		icon = GFX_focus_FRA_f_p1
+		x = 1
+		y = 2
+		cost = 5
+		prerequisite = { focus = FRA_20 }
+		bypass = { has_country_flag = FRA_p1_transfer_filed }
+		available = {
+			tag = FRA
+			aoh_war_P1_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_p_napoleon_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_napoleon_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_napoleon
+		}
+		completion_reward = {
+			aoh_war_P1_start = yes
+			set_country_flag = FRA_p1_started
+			country_event = aoh_fra.222
+		}
+		ai_will_do = { factor = 50 }
+	}
+	focus = {
+		id = FRA_22
+		icon = GFX_goal_generic_scientific_exchange
+		x = 1
+		y = 3
+		cost = 5
+		prerequisite = { focus = FRA_21 }
+		available = {
+			OR = {
+				aoh_war_P1_is_done = yes
+				has_country_flag = FRA_p1_transfer_filed
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.9
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_P1_win_SPR
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P1_win_POR
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P1_win_SPR
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P1_win_POR
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = { has_country_flag = FRA_p1_paid }
+				}
+				FRA_glory_p15 = yes
+				set_country_flag = FRA_p1_paid
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_P1_win_SPR
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P1_win_POR
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P1_win_SPR
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P1_win_POR
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = { has_country_flag = FRA_p1_paid }
+				}
+				FRA_glory_m20 = yes
+				set_country_flag = FRA_p1_paid
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_P1_win_SPR
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P1_win_POR
+							value = 2
+							compare = equals
+						}
+					}
+				}
+				set_country_flag = FRA_p1_lost
+			}
+			country_event = aoh_fra.223
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_24_H
+		icon = GFX_goal_generic_improve_relations
+		x = 0
+		y = 4
+		cost = 5
+		prerequisite = { focus = FRA_22 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = FRA_clients_charters
+			add_ideas = FRA_s2b_client_charters
+			if = {
+				limit = { has_country_flag = FRA_p1_lost }
+				set_country_flag = FRA_archive_handover_public
+			}
+			FRA_mech_init = yes
+			FRA_asm_p5 = yes
+			set_country_flag = FRA_mechflag_FRA_24_H
+			country_event = aoh_fra.225
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = FRA_24_R
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = { focus = FRA_22 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = FRA_direct_admin
+			add_ideas = FRA_s2b_direct_admin
+			if = {
+				limit = { has_country_flag = FRA_p1_lost }
+				set_country_flag = FRA_commission_evacuated
+			}
+			FRA_mech_init = yes
+			FRA_mar_p5 = yes
+			set_country_flag = FRA_mechflag_FRA_24_R
+			country_event = aoh_fra.226
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = FRA_25
+		icon = GFX_goal_generic_territory_or_war
+		x = 1
+		y = 5
+		cost = 5
+		prerequisite = {
+			focus = FRA_24_H
+			focus = FRA_24_R
+		}
+		completion_reward = {
+			set_country_flag = FRA_p2_mapped
+			if = {
+				limit = { has_country_flag = FRA_p1_lost }
+				set_country_flag = FRA_p2_transfer
+			}
+			if = {
+				limit = {
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.aoh_p_napoleon_life
+								value = 1
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_p_napoleon_role
+								value = 1
+								compare = equals
+							}
+						}
+					}
+				}
+				set_country_flag = FRA_p2_transfer
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_26
+		icon = GFX_focus_FRA_f_p2
+		x = 1
+		y = 6
+		cost = 5
+		prerequisite = { focus = FRA_25 }
+		bypass = { has_country_flag = FRA_p2_transfer }
+		available = {
+			tag = FRA
+			aoh_war_P2_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P1_is_done = yes
+			NOT = { has_country_flag = FRA_p2_transfer }
+			check_variable = {
+				var = global.aoh_p_napoleon_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_napoleon_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_napoleon
+		}
+		completion_reward = {
+			aoh_war_P2_start = yes
+			set_country_flag = FRA_p2_started
+			country_event = aoh_fra.224
+		}
+		ai_will_do = { factor = 50 }
+	}
+	focus = {
+		id = FRA_27
+		icon = GFX_goal_generic_scientific_exchange
+		x = 1
+		y = 7
+		cost = 5
+		prerequisite = { focus = FRA_26 }
+		available = {
+			OR = {
+				aoh_war_P2_is_done = yes
+				has_country_flag = FRA_p2_transfer
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.10
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_P2_win_BEL
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P2_win_HOL
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P2_win_LUX
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P2_win_SWI
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_BEL
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_HOL
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_LUX
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_SWI
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = { has_country_flag = FRA_p2_paid }
+				}
+				FRA_glory_p15 = yes
+				set_country_flag = FRA_p2_paid
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_P2_win_BEL
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P2_win_HOL
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P2_win_LUX
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P2_win_SWI
+							value = 2
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_BEL
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_HOL
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_LUX
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_P2_win_SWI
+							value = 1
+							compare = equals
+						}
+					}
+					NOT = { has_country_flag = FRA_p2_paid }
+				}
+				FRA_glory_m20 = yes
+				set_country_flag = FRA_p2_paid
+			}
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_29
+		icon = GFX_goal_generic_forceful_treaty
+		x = 1
+		y = 8
+		cost = 5
+		prerequisite = { focus = FRA_27 }
+		completion_reward = { country_event = aoh_fra.11 }
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_30
+		icon = GFX_focus_FRA_f_ch2b
+		x = 1
+		y = 9
+		cost = 5
+		prerequisite = { focus = FRA_29 }
+		available = {
+			OR = {
+				aoh_war_P1_is_done = yes
+				has_country_flag = FRA_p1_transfer_filed
+			}
+			OR = {
+				aoh_war_P2_is_done = yes
+				has_country_flag = FRA_p2_transfer
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { aoh_war_P1_is_waiting = yes }
+				aoh_war_P1_skip = yes
+			}
+			if = {
+				limit = { aoh_war_P2_is_waiting = yes }
+				aoh_war_P2_skip = yes
+			}
+			aoh_chapter_3_close = yes
+			set_country_flag = FRA_ch2b_done
+			add_political_power = 20
+		}
+		ai_will_do = { factor = 40 }
+	}
+}

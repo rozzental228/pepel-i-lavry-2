@@ -1,0 +1,476 @@
+aoh_war_W11iR_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11iR_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11e_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11e_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P1_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P1_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P2_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P2_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W6_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W6_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11a_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11a_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11a_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P6_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P6_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P7_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P7_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W6G_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W6G_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11d_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11d_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11d_ENG_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P3_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P3_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P5a_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P5a_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W5_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W5_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W6_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W6_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11b_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11b_EQ_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11b_UKR_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11b_USA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11b_USA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11c_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11c_EQ_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11c_UKR_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11c_USA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11c_USA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11b_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11b_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11c_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11c_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W4_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W4_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11k_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11k_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11k_USA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11k_USA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11k_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11k_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11k_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11k_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P8_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P8_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W8U_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W8U_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W8C_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W8C_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11g_UKR_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11g_UKR_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11g_CHI_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11g_CHI_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11h_UKR_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11h_UKR_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11h_CHI_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11h_CHI_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11f_SOV_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11f_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11f_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11f_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11f_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P4_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P4_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P4C_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P4C_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P5_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P5_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P5U_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P5U_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P6a_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P6a_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_P6aU_is_incident = {
+	check_variable = {
+		var = global.aoh_war_P6aU_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_BALK_is_incident = {
+	check_variable = {
+		var = global.aoh_war_BALK_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W7_SOV_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W7_SOV_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W9A_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W9A_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W9A_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W9A_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W9A_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W9B_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W9B_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W9B_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W9B_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W9B_ENG_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11j_FRA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11j_GER_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11j_GER_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11j_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_W11j_ENG_is_incident = {
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_T1_is_incident = {
+	check_variable = {
+		var = global.aoh_war_T1_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_T2_is_incident = {
+	check_variable = {
+		var = global.aoh_war_T2_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_T3_is_incident = {
+	check_variable = {
+		var = global.aoh_war_T3_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_T5_is_incident = {
+	check_variable = {
+		var = global.aoh_war_T5_state
+		value = 1
+		compare = equals
+	}
+}
+aoh_war_T6_is_incident = {
+	check_variable = {
+		var = global.aoh_war_T6_state
+		value = 1
+		compare = equals
+	}
+}

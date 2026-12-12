@@ -1,0 +1,65 @@
+characters = {
+	USA_char_atlantic_admiral = {
+		name = USA_char_atlantic_admiral
+		advisor = {
+			slot = political_advisor
+			idea_token = USA_char_atlantic_admiral
+			allowed = { original_tag = USA }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_USA_char_atlantic_admiral }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_USA_char_atlantic_admiral
+				small = GFX_aoh_portrait_USA_char_atlantic_admiral_small
+			}
+			army = {
+				large = GFX_aoh_portrait_USA_char_atlantic_admiral
+				small = GFX_aoh_portrait_USA_char_atlantic_admiral_small
+			}
+		}
+	}
+	USA_char_archive_curator = {
+		name = USA_char_archive_curator
+		advisor = {
+			slot = political_advisor
+			idea_token = USA_char_archive_curator
+			allowed = { original_tag = USA }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_USA_char_archive_curator }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_USA_char_archive_curator
+				small = GFX_aoh_portrait_USA_char_archive_curator_small
+			}
+			army = {
+				large = GFX_aoh_portrait_USA_char_archive_curator
+				small = GFX_aoh_portrait_USA_char_archive_curator_small
+			}
+		}
+	}
+	USA_char_senate_envoy = {
+		name = USA_char_senate_envoy
+		advisor = {
+			slot = political_advisor
+			idea_token = USA_char_senate_envoy
+			allowed = { original_tag = USA }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_USA_char_senate_envoy }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_USA_char_senate_envoy
+				small = GFX_aoh_portrait_USA_char_senate_envoy_small
+			}
+			army = {
+				large = GFX_aoh_portrait_USA_char_senate_envoy
+				small = GFX_aoh_portrait_USA_char_senate_envoy_small
+			}
+		}
+	}
+}

@@ -1,0 +1,50 @@
+bookmarks = {
+	bookmark = {
+		name = "AOH_BOOKMARK_1936_NAME"
+		desc = "AOH_BOOKMARK_1936_DESC"
+		date = 1936.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "UKR"
+		default = yes
+		UKR = {
+			history = "AOH_BM_UKR_DESC"
+			ideology = democratic
+		}
+		SOV = {
+			history = "AOH_BM_SOV_DESC"
+			ideology = communism
+		}
+		GER = {
+			history = "AOH_BM_GER_DESC"
+			ideology = fascism
+		}
+		FRA = {
+			history = "AOH_BM_FRA_DESC"
+			ideology = democratic
+		}
+		ENG = {
+			history = "AOH_BM_ENG_DESC"
+			ideology = democratic
+		}
+		ITA = {
+			history = "AOH_BM_ITA_DESC"
+			ideology = fascism
+		}
+		USA = {
+			history = "AOH_BM_USA_DESC"
+			ideology = democratic
+		}
+		"---" = { history = "AOH_BM_OTHER_DESC" }
+		CHI = {
+			minor = yes
+			history = "AOH_BM_CHI_DESC"
+			ideology = neutrality
+		}
+		PAL = {
+			minor = yes
+			history = "AOH_BM_PAL_DESC"
+			ideology = neutrality
+		}
+		effect = { randomize_weather = 22345 }
+	}
+}

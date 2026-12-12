@@ -1,0 +1,64 @@
+PAL_cat_tribes = {
+	icon = GFX_decision_category_generic_political_actions
+	scripted_gui = aoh_pn_PAL_tribes
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = { tag = PAL }
+}
+PAL_s1x_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = { tag = PAL }
+}
+PAL_s2_cat_war = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = {
+		tag = PAL
+		aoh_war_W4_is_running = yes
+	}
+}
+PAL_s2x_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = { tag = PAL }
+}
+PAL_cat_lands = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = {
+		tag = PAL
+		has_country_flag = PAL_lands_open
+	}
+}
+PAL_s3x_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = { tag = PAL }
+}
+PAL_s4x_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = { tag = PAL }
+}
+PAL_s6x_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = { tag = PAL }
+}

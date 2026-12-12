@@ -1,0 +1,14 @@
+ideas = {
+	country = {
+		FRA_misc_open_register = {
+			picture = FRA_generic_1
+			removal_cost = -1
+			modifier = { stability_factor = 0.03 }
+		}
+		FRA_misc_army_voice = {
+			picture = FRA_generic_land_1
+			removal_cost = -1
+			modifier = { war_support_factor = 0.03 }
+		}
+	}
+}

@@ -1,0 +1,337 @@
+focus_tree = {
+	id = FRA_ch_VII
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FRA
+			check_variable = {
+				var = aoh_tree
+				value = 8
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = FRA_71_H
+		icon = GFX_goal_generic_improve_relations
+		x = 1
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_70
+				has_country_flag = aoh_tskip_7
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_70
+				has_country_flag = aoh_tskip_7
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.701
+			FRA_mech_init = yes
+			FRA_asm_p5 = yes
+			set_country_flag = FRA_mechflag_FRA_71_H
+			country_event = aoh_fra.730
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = FRA_71_R
+		icon = GFX_goal_generic_military_deal
+		x = 3
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_70
+				has_country_flag = aoh_tskip_7
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_70
+				has_country_flag = aoh_tskip_7
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.702
+			FRA_mech_init = yes
+			FRA_mar_p5 = yes
+			set_country_flag = FRA_mechflag_FRA_71_R
+			country_event = aoh_fra.731
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = FRA_72
+		icon = GFX_goal_generic_secret_weapon
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = FRA_71_H
+			focus = FRA_71_R
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			has_country_flag = aoh_role_contour
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.23
+			set_country_flag = FRA_is_holder
+			FRA_mech_init = yes
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_napoleon_life
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_napoleon_life
+							value = 3
+							compare = equals
+						}
+					}
+				}
+				set_variable = { FRA_seat_head = 4 }
+			}
+			set_country_flag = FRA_mechflag_FRA_72
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_73
+		icon = GFX_goal_generic_neutrality_focus
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = FRA_71_H
+			focus = FRA_71_R
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = aoh_role_contour }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.23
+			set_country_flag = FRA_not_holder
+			country_event = aoh_fra.732
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_74
+		icon = GFX_goal_generic_construct_civilian
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = FRA_72
+			focus = FRA_73
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ending_ash
+		}
+		completion_reward = { country_event = aoh_fra.703 }
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_75
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = FRA_72
+			focus = FRA_73
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ending_age
+		}
+		completion_reward = {
+			country_event = aoh_fra.704
+			country_event = aoh_fra.733
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_76
+		icon = GFX_goal_generic_defence
+		x = 4
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = FRA_71_H
+			focus = FRA_71_R
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				has_global_flag = aoh_ending_ash
+				has_global_flag = aoh_ending_age
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.705
+			country_event = aoh_fra.734
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = FRA_77
+		icon = GFX_focus_FRA_f_exile
+		x = 2
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = FRA_74
+			focus = FRA_75
+			focus = FRA_76
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = aoh_p_napoleon_fulfilled }
+				country_event = aoh_fra.24
+			}
+			else = { country_event = aoh_fra.706 }
+			country_event = aoh_fra.735
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_78
+		icon = GFX_focus_FRA_f_ch7
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = { focus = FRA_77 }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					FRA = { is_subject = no }
+				}
+				country_event = aoh_fra.710
+			}
+			else = { country_event = aoh_fra.711 }
+			if = {
+				limit = { has_global_flag = aoh_ending_ash }
+				country_event = aoh_fra.712
+			}
+			else = {
+				if = {
+					limit = { has_global_flag = aoh_ending_age }
+					country_event = aoh_fra.713
+				}
+				else = { country_event = aoh_fra.714 }
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = FRA_e25_seen }
+				}
+				country_event = aoh_fra.25
+			}
+			else = { country_event = aoh_fra.715 }
+			aoh_chapter_8_close = yes
+			set_country_flag = FRA_ch7_done
+			country_event = aoh_fra.736
+		}
+		ai_will_do = { factor = 40 }
+	}
+}

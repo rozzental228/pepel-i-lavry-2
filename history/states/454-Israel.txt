@@ -1,0 +1,19 @@
+state = {
+	id = 454
+	name = "STATE_454"
+	manpower = 279945
+	state_category = town
+	history = {
+		owner = PAL
+		add_core_of = PAL
+		add_core_of = ISR
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+		}
+		victory_points = { 1086 3 }
+		victory_points = { 7176 1 }
+	}
+	provinces = { 1 1086 7176 }
+	local_supplies = 0
+}

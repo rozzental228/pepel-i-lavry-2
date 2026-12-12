@@ -1,0 +1,12 @@
+ideas = {
+	country = {
+		SOV_s3a_ural_evac = {
+			picture = generic_industrial_concern_1
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				production_speed_buildings_factor = -0.1
+			}
+		}
+	}
+}

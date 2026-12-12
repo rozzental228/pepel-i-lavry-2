@@ -1,0 +1,145 @@
+ideas = {
+	country = {
+		GER_idea_form_order = {
+			picture = GER_adolf_hitler
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				conscription = 0.02
+				industrial_capacity_factory = 0.05
+				stability_factor = -0.1
+			}
+		}
+		GER_idea_form_duum_bh = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = -0.05
+			}
+		}
+		GER_idea_form_trium = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = -0.2
+			}
+		}
+		GER_idea_form_duum_bk = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				war_support_factor = 0.05
+			}
+		}
+		GER_idea_form_duum_hk = {
+			picture = GER_adolf_hitler
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.1
+				conscription = 0.01
+				mobilization_speed = 0.1
+				stability_factor = -0.05
+			}
+		}
+		GER_idea_form_sole_bis = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { political_power_factor = 0.15 }
+		}
+		GER_idea_form_sole_hit = {
+			picture = GER_adolf_hitler
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				conscription = 0.02
+				industrial_capacity_factory = 0.05
+				stability_factor = -0.1
+			}
+		}
+		GER_idea_form_sole_kai = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				war_support_factor = 0.1
+				stability_factor = 0.05
+				industrial_capacity_factory = -0.05
+			}
+		}
+		GER_idea_form_cabinet = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { stability_factor = 0.05 }
+		}
+		GER_idea_civil_war = {
+			picture = GER_army
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = 0.1
+			}
+		}
+		GER_idea_hit_shadow = {
+			picture = GER_adolf_hitler
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.05
+				stability_factor = -0.05
+			}
+		}
+		GER_idea_hit_exile = {
+			picture = GER_adolf_hitler
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.025
+				stability_factor = -0.025
+			}
+		}
+		GER_idea_kai_shadow = {
+			picture = GER_army
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.05
+				command_power_gain_mult = -0.1
+			}
+		}
+		GER_idea_kai_exile = {
+			picture = GER_army
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.025
+				command_power_gain_mult = -0.05
+			}
+		}
+		GER_idea_bis_shadow = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { political_power_factor = -0.1 }
+		}
+		GER_idea_bis_exile = {
+			picture = GER_bismarckjugend
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = { political_power_factor = -0.05 }
+		}
+	}
+}

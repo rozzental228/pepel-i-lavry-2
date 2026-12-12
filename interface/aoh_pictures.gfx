@@ -1,0 +1,866 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_capri"
+		texturefile = "gfx/aoh/pictures/ITA_capri.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_capri_event"
+		texturefile = "gfx/event_pictures/aoh/ITA_capri.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_capri_news"
+		texturefile = "gfx/event_pictures/aoh/ITA_capri_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_ides"
+		texturefile = "gfx/aoh/pictures/ITA_ides.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_ides_event"
+		texturefile = "gfx/event_pictures/aoh/ITA_ides.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_ides_news"
+		texturefile = "gfx/event_pictures/aoh/ITA_ides_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_return"
+		texturefile = "gfx/aoh/pictures/ITA_return.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_return_event"
+		texturefile = "gfx/event_pictures/aoh/ITA_return.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_return_news"
+		texturefile = "gfx/event_pictures/aoh/ITA_return_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_rome_fall"
+		texturefile = "gfx/aoh/pictures/ITA_rome_fall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_rome_fall_event"
+		texturefile = "gfx/event_pictures/aoh/ITA_rome_fall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_rome_fall_news"
+		texturefile = "gfx/event_pictures/aoh/ITA_rome_fall_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_senate_hall"
+		texturefile = "gfx/aoh/pictures/ITA_senate_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_senate_hall_event"
+		texturefile = "gfx/event_pictures/aoh/ITA_senate_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ITA_senate_hall_news"
+		texturefile = "gfx/event_pictures/aoh/ITA_senate_hall_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_empty_chamber"
+		texturefile = "gfx/aoh/pictures/USA_empty_chamber.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_empty_chamber_event"
+		texturefile = "gfx/event_pictures/aoh/USA_empty_chamber.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_empty_chamber_news"
+		texturefile = "gfx/event_pictures/aoh/USA_empty_chamber_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_hat_ash"
+		texturefile = "gfx/aoh/pictures/USA_hat_ash.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_hat_ash_event"
+		texturefile = "gfx/event_pictures/aoh/USA_hat_ash.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_hat_ash_news"
+		texturefile = "gfx/event_pictures/aoh/USA_hat_ash_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_port_landing"
+		texturefile = "gfx/aoh/pictures/USA_port_landing.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_port_landing_event"
+		texturefile = "gfx/event_pictures/aoh/USA_port_landing.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_port_landing_news"
+		texturefile = "gfx/event_pictures/aoh/USA_port_landing_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_theatre_box"
+		texturefile = "gfx/aoh/pictures/USA_theatre_box.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_theatre_box_event"
+		texturefile = "gfx/event_pictures/aoh/USA_theatre_box.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_USA_theatre_box_news"
+		texturefile = "gfx/event_pictures/aoh/USA_theatre_box_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_capitol_dusk"
+		texturefile = "gfx/aoh/pictures/capitol_dusk.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_capitol_dusk_event"
+		texturefile = "gfx/event_pictures/aoh/capitol_dusk.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_capitol_dusk_news"
+		texturefile = "gfx/event_pictures/aoh/capitol_dusk_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_cave_adullam"
+		texturefile = "gfx/aoh/pictures/cave_adullam.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_cave_adullam_event"
+		texturefile = "gfx/event_pictures/aoh/cave_adullam.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_cave_adullam_news"
+		texturefile = "gfx/event_pictures/aoh/cave_adullam_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_cinnabar_cup"
+		texturefile = "gfx/aoh/pictures/cinnabar_cup.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_cinnabar_cup_event"
+		texturefile = "gfx/event_pictures/aoh/cinnabar_cup.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_cinnabar_cup_news"
+		texturefile = "gfx/event_pictures/aoh/cinnabar_cup_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_doors_xian"
+		texturefile = "gfx/aoh/pictures/doors_xian.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_doors_xian_event"
+		texturefile = "gfx/event_pictures/aoh/doors_xian.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_doors_xian_news"
+		texturefile = "gfx/event_pictures/aoh/doors_xian_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_panel_crown"
+		texturefile = "gfx/aoh/pictures/eng_panel_crown.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_panel_crown_event"
+		texturefile = "gfx/event_pictures/aoh/eng_panel_crown.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_panel_crown_news"
+		texturefile = "gfx/event_pictures/aoh/eng_panel_crown_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_far_shore"
+		texturefile = "gfx/aoh/pictures/eng_se_far_shore.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_far_shore_event"
+		texturefile = "gfx/event_pictures/aoh/eng_se_far_shore.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_far_shore_news"
+		texturefile = "gfx/event_pictures/aoh/eng_se_far_shore_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_mandate"
+		texturefile = "gfx/aoh/pictures/eng_se_mandate.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_mandate_event"
+		texturefile = "gfx/event_pictures/aoh/eng_se_mandate.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_mandate_news"
+		texturefile = "gfx/event_pictures/aoh/eng_se_mandate_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_promise"
+		texturefile = "gfx/aoh/pictures/eng_se_promise.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_promise_event"
+		texturefile = "gfx/event_pictures/aoh/eng_se_promise.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_promise_news"
+		texturefile = "gfx/event_pictures/aoh/eng_se_promise_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_still_water"
+		texturefile = "gfx/aoh/pictures/eng_se_still_water.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_still_water_event"
+		texturefile = "gfx/event_pictures/aoh/eng_se_still_water.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_eng_se_still_water_news"
+		texturefile = "gfx/event_pictures/aoh/eng_se_still_water_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ephraim_wood"
+		texturefile = "gfx/aoh/pictures/ephraim_wood.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ephraim_wood_event"
+		texturefile = "gfx/event_pictures/aoh/ephraim_wood.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ephraim_wood_news"
+		texturefile = "gfx/event_pictures/aoh/ephraim_wood_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_panel"
+		texturefile = "gfx/aoh/pictures/fra_panel.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_panel_event"
+		texturefile = "gfx/event_pictures/aoh/fra_panel.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_panel_news"
+		texturefile = "gfx/event_pictures/aoh/fra_panel_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_hundred"
+		texturefile = "gfx/aoh/pictures/fra_se_hundred.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_hundred_event"
+		texturefile = "gfx/event_pictures/aoh/fra_se_hundred.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_hundred_news"
+		texturefile = "gfx/event_pictures/aoh/fra_se_hundred_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_oath"
+		texturefile = "gfx/aoh/pictures/fra_se_oath.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_oath_event"
+		texturefile = "gfx/event_pictures/aoh/fra_se_oath.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_oath_news"
+		texturefile = "gfx/event_pictures/aoh/fra_se_oath_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_shatter"
+		texturefile = "gfx/aoh/pictures/fra_se_shatter.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_shatter_event"
+		texturefile = "gfx/event_pictures/aoh/fra_se_shatter.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_shatter_news"
+		texturefile = "gfx/event_pictures/aoh/fra_se_shatter_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_w6"
+		texturefile = "gfx/aoh/pictures/fra_se_w6.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_w6_event"
+		texturefile = "gfx/event_pictures/aoh/fra_se_w6.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_fra_se_w6_news"
+		texturefile = "gfx/event_pictures/aoh/fra_se_w6_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_ashes"
+		texturefile = "gfx/aoh/pictures/ger_ashes.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_ashes_event"
+		texturefile = "gfx/event_pictures/aoh/ger_ashes.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_ashes_news"
+		texturefile = "gfx/event_pictures/aoh/ger_ashes_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_doorn"
+		texturefile = "gfx/aoh/pictures/ger_doorn.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_doorn_event"
+		texturefile = "gfx/event_pictures/aoh/ger_doorn.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_doorn_news"
+		texturefile = "gfx/event_pictures/aoh/ger_doorn_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_front"
+		texturefile = "gfx/aoh/pictures/ger_front.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_front_event"
+		texturefile = "gfx/event_pictures/aoh/ger_front.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_front_news"
+		texturefile = "gfx/event_pictures/aoh/ger_front_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_limit"
+		texturefile = "gfx/aoh/pictures/ger_limit.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_limit_event"
+		texturefile = "gfx/event_pictures/aoh/ger_limit.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_limit_news"
+		texturefile = "gfx/event_pictures/aoh/ger_limit_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_night"
+		texturefile = "gfx/aoh/pictures/ger_night.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_night_event"
+		texturefile = "gfx/event_pictures/aoh/ger_night.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_night_news"
+		texturefile = "gfx/event_pictures/aoh/ger_night_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_table"
+		texturefile = "gfx/aoh/pictures/ger_table.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_table_event"
+		texturefile = "gfx/event_pictures/aoh/ger_table.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_table_news"
+		texturefile = "gfx/event_pictures/aoh/ger_table_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_ultimatum"
+		texturefile = "gfx/aoh/pictures/ger_ultimatum.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_ultimatum_event"
+		texturefile = "gfx/event_pictures/aoh/ger_ultimatum.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_ultimatum_news"
+		texturefile = "gfx/event_pictures/aoh/ger_ultimatum_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_unawake"
+		texturefile = "gfx/aoh/pictures/ger_unawake.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_unawake_event"
+		texturefile = "gfx/event_pictures/aoh/ger_unawake.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ger_unawake_news"
+		texturefile = "gfx/event_pictures/aoh/ger_unawake_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_harp_cistern"
+		texturefile = "gfx/aoh/pictures/harp_cistern.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_harp_cistern_event"
+		texturefile = "gfx/event_pictures/aoh/harp_cistern.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_harp_cistern_news"
+		texturefile = "gfx/event_pictures/aoh/harp_cistern_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_jerusalem_gate"
+		texturefile = "gfx/aoh/pictures/jerusalem_gate.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_jerusalem_gate_event"
+		texturefile = "gfx/event_pictures/aoh/jerusalem_gate.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_jerusalem_gate_news"
+		texturefile = "gfx/event_pictures/aoh/jerusalem_gate_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_king_returns"
+		texturefile = "gfx/aoh/pictures/king_returns.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_king_returns_event"
+		texturefile = "gfx/event_pictures/aoh/king_returns.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_king_returns_news"
+		texturefile = "gfx/event_pictures/aoh/king_returns_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_mandate_hall"
+		texturefile = "gfx/aoh/pictures/mandate_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_mandate_hall_event"
+		texturefile = "gfx/event_pictures/aoh/mandate_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_mandate_hall_news"
+		texturefile = "gfx/event_pictures/aoh/mandate_hall_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_one_land"
+		texturefile = "gfx/aoh/pictures/one_land.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_one_land_event"
+		texturefile = "gfx/event_pictures/aoh/one_land.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_one_land_news"
+		texturefile = "gfx/event_pictures/aoh/one_land_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_doors"
+		texturefile = "gfx/aoh/pictures/se_doors.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_doors_event"
+		texturefile = "gfx/event_pictures/aoh/se_doors.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_doors_news"
+		texturefile = "gfx/event_pictures/aoh/se_doors_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_ending_age"
+		texturefile = "gfx/aoh/pictures/se_ending_age.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_ending_age_event"
+		texturefile = "gfx/event_pictures/aoh/se_ending_age.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_ending_age_news"
+		texturefile = "gfx/event_pictures/aoh/se_ending_age_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_ending_ash"
+		texturefile = "gfx/aoh/pictures/se_ending_ash.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_ending_ash_event"
+		texturefile = "gfx/event_pictures/aoh/se_ending_ash.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_ending_ash_news"
+		texturefile = "gfx/event_pictures/aoh/se_ending_ash_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_europe_shattered"
+		texturefile = "gfx/aoh/pictures/se_europe_shattered.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_europe_shattered_event"
+		texturefile = "gfx/event_pictures/aoh/se_europe_shattered.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_europe_shattered_news"
+		texturefile = "gfx/event_pictures/aoh/se_europe_shattered_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_arthur"
+		texturefile = "gfx/aoh/pictures/se_return_arthur.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_arthur_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_arthur.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_arthur_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_arthur_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_augustus"
+		texturefile = "gfx/aoh/pictures/se_return_augustus.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_augustus_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_augustus.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_augustus_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_augustus_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_bismarck"
+		texturefile = "gfx/aoh/pictures/se_return_bismarck.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_bismarck_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_bismarck.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_bismarck_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_bismarck_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_caesar"
+		texturefile = "gfx/aoh/pictures/se_return_caesar.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_caesar_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_caesar.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_caesar_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_caesar_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_david"
+		texturefile = "gfx/aoh/pictures/se_return_david.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_david_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_david.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_david_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_david_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_lenin"
+		texturefile = "gfx/aoh/pictures/se_return_lenin.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_lenin_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_lenin.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_lenin_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_lenin_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_lincoln"
+		texturefile = "gfx/aoh/pictures/se_return_lincoln.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_lincoln_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_lincoln.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_lincoln_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_lincoln_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_marx"
+		texturefile = "gfx/aoh/pictures/se_return_marx.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_marx_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_marx.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_marx_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_marx_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_monomakh"
+		texturefile = "gfx/aoh/pictures/se_return_monomakh.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_monomakh_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_monomakh.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_monomakh_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_monomakh_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_napoleon"
+		texturefile = "gfx/aoh/pictures/se_return_napoleon.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_napoleon_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_napoleon.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_napoleon_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_napoleon_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_qin"
+		texturefile = "gfx/aoh/pictures/se_return_qin.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_qin_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_qin.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_qin_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_qin_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6"
+		texturefile = "gfx/aoh/pictures/se_w6.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6_event"
+		texturefile = "gfx/event_pictures/aoh/se_w6.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6_news"
+		texturefile = "gfx/event_pictures/aoh/se_w6_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6_end"
+		texturefile = "gfx/aoh/pictures/se_w6_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6_end_event"
+		texturefile = "gfx/event_pictures/aoh/se_w6_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6_end_news"
+		texturefile = "gfx/event_pictures/aoh/se_w6_end_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6g"
+		texturefile = "gfx/aoh/pictures/se_w6g.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6g_event"
+		texturefile = "gfx/event_pictures/aoh/se_w6g.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6g_news"
+		texturefile = "gfx/event_pictures/aoh/se_w6g_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6g_end"
+		texturefile = "gfx/aoh/pictures/se_w6g_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6g_end_event"
+		texturefile = "gfx/event_pictures/aoh/se_w6g_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w6g_end_news"
+		texturefile = "gfx/event_pictures/aoh/se_w6g_end_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w7"
+		texturefile = "gfx/aoh/pictures/se_w7.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w7_event"
+		texturefile = "gfx/event_pictures/aoh/se_w7.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w7_news"
+		texturefile = "gfx/event_pictures/aoh/se_w7_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w7_end"
+		texturefile = "gfx/aoh/pictures/se_w7_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w7_end_event"
+		texturefile = "gfx/event_pictures/aoh/se_w7_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w7_end_news"
+		texturefile = "gfx/event_pictures/aoh/se_w7_end_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w9"
+		texturefile = "gfx/aoh/pictures/se_w9.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w9_event"
+		texturefile = "gfx/event_pictures/aoh/se_w9.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w9_news"
+		texturefile = "gfx/event_pictures/aoh/se_w9_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w9_end"
+		texturefile = "gfx/aoh/pictures/se_w9_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w9_end_event"
+		texturefile = "gfx/event_pictures/aoh/se_w9_end.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_w9_end_news"
+		texturefile = "gfx/event_pictures/aoh/se_w9_end_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_mausoleum_hall"
+		texturefile = "gfx/aoh/pictures/sov_mausoleum_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_mausoleum_hall_event"
+		texturefile = "gfx/event_pictures/aoh/sov_mausoleum_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_mausoleum_hall_news"
+		texturefile = "gfx/event_pictures/aoh/sov_mausoleum_hall_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_empty_tribune"
+		texturefile = "gfx/aoh/pictures/sov_se_empty_tribune.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_empty_tribune_event"
+		texturefile = "gfx/event_pictures/aoh/sov_se_empty_tribune.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_empty_tribune_news"
+		texturefile = "gfx/event_pictures/aoh/sov_se_empty_tribune_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_inventory"
+		texturefile = "gfx/aoh/pictures/sov_se_inventory.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_inventory_event"
+		texturefile = "gfx/event_pictures/aoh/sov_se_inventory.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_inventory_news"
+		texturefile = "gfx/event_pictures/aoh/sov_se_inventory_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_three_speeches"
+		texturefile = "gfx/aoh/pictures/sov_se_three_speeches.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_three_speeches_event"
+		texturefile = "gfx/event_pictures/aoh/sov_se_three_speeches.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_sov_se_three_speeches_news"
+		texturefile = "gfx/event_pictures/aoh/sov_se_three_speeches_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tribes_hall"
+		texturefile = "gfx/aoh/pictures/tribes_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tribes_hall_event"
+		texturefile = "gfx/event_pictures/aoh/tribes_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tribes_hall_news"
+		texturefile = "gfx/event_pictures/aoh/tribes_hall_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_two_measures"
+		texturefile = "gfx/aoh/pictures/two_measures.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_two_measures_event"
+		texturefile = "gfx/event_pictures/aoh/two_measures.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_two_measures_news"
+		texturefile = "gfx/event_pictures/aoh/two_measures_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_guest"
+		texturefile = "gfx/aoh/pictures/ukr_guest.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_guest_event"
+		texturefile = "gfx/event_pictures/aoh/ukr_guest.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_guest_news"
+		texturefile = "gfx/event_pictures/aoh/ukr_guest_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_lavra_night"
+		texturefile = "gfx/aoh/pictures/ukr_lavra_night.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_lavra_night_event"
+		texturefile = "gfx/event_pictures/aoh/ukr_lavra_night.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_lavra_night_news"
+		texturefile = "gfx/event_pictures/aoh/ukr_lavra_night_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_name"
+		texturefile = "gfx/aoh/pictures/ukr_name.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_name_event"
+		texturefile = "gfx/event_pictures/aoh/ukr_name.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_name_news"
+		texturefile = "gfx/event_pictures/aoh/ukr_name_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_panel_rada"
+		texturefile = "gfx/aoh/pictures/ukr_panel_rada.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_panel_rada_event"
+		texturefile = "gfx/event_pictures/aoh/ukr_panel_rada.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_panel_rada_news"
+		texturefile = "gfx/event_pictures/aoh/ukr_panel_rada_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_seym"
+		texturefile = "gfx/aoh/pictures/ukr_seym.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_seym_event"
+		texturefile = "gfx/event_pictures/aoh/ukr_seym.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_seym_news"
+		texturefile = "gfx/event_pictures/aoh/ukr_seym_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_two_caps"
+		texturefile = "gfx/aoh/pictures/ukr_two_caps.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_two_caps_event"
+		texturefile = "gfx/event_pictures/aoh/ukr_two_caps.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_ukr_two_caps_news"
+		texturefile = "gfx/event_pictures/aoh/ukr_two_caps_news.dds"
+	}
+}

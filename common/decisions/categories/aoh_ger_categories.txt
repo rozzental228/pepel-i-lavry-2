@@ -1,0 +1,37 @@
+GER_cat_table = {
+	icon = GFX_decision_category_generic
+	scripted_gui = aoh_pn_GER_table
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = GER }
+	}
+	visible = {
+		OR = {
+			has_country_flag = GER_tbl_open
+			has_country_flag = GER_form_order
+		}
+	}
+}
+GER_cat_limit = {
+	icon = GFX_decision_category_generic
+	scripted_gui = aoh_pn_GER_limit
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = GER }
+	}
+	visible = { has_country_flag = GER_tbl_open }
+}
+GER_cat_front = {
+	icon = GFX_decision_category_generic
+	scripted_gui = aoh_pn_GER_front
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = GER }
+	}
+	visible = {
+		OR = {
+			has_country_flag = GER_civil_war
+			has_country_flag = GER_mutiny_pending
+		}
+	}
+}

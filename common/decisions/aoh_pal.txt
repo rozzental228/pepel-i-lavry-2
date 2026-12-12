@@ -1,0 +1,639 @@
+PAL_s1x_cat = {
+	PAL_s1x_dec_witnesses = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_hebron
+				has_country_flag = aoh_fd_PAL_hebron
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_hebron
+				has_country_flag = aoh_fd_PAL_hebron
+			}
+		}
+		complete_effect = { country_event = aoh_pal.130 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s1x_dec_market = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 15
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_receiver
+				has_country_flag = aoh_fd_PAL_receiver
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_receiver
+				has_country_flag = aoh_fd_PAL_receiver
+			}
+		}
+		complete_effect = { country_event = aoh_pal.133 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s1x_dec_holy = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 15
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_tomb
+				has_country_flag = aoh_fd_PAL_tomb
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_tomb
+				has_country_flag = aoh_fd_PAL_tomb
+			}
+		}
+		complete_effect = { country_event = aoh_pal.135 }
+		ai_will_do = { factor = 2 }
+	}
+}
+PAL_s2_cat_war = {
+	PAL_s2_dec_gate_keys = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			has_country_flag = PAL_s2_open_declared
+			aoh_war_W4_is_running = yes
+		}
+		available = {
+			has_country_flag = PAL_s2_open_declared
+			aoh_war_W4_is_running = yes
+			1083 = { is_controlled_by = ROOT }
+			controls_province = 7176
+		}
+		complete_effect = {
+			set_province_controller = 1086
+			country_event = aoh_pal.206
+		}
+		ai_will_do = { factor = 3 }
+	}
+}
+PAL_s2x_cat = {
+	PAL_s2x_dec_letter = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 15
+		fire_only_once = yes
+		visible = { aoh_war_W4_is_running = yes }
+		available = { aoh_war_W4_is_running = yes }
+		complete_effect = { country_event = aoh_pal.232 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s2x_dec_graves = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = { aoh_war_W4_is_done = yes }
+		available = { aoh_war_W4_is_done = yes }
+		complete_effect = { country_event = aoh_pal.235 }
+		ai_will_do = { factor = 2 }
+	}
+}
+PAL_cat_lands = {
+	PAL_dec_oath_judah = {
+		icon = GFX_decision_generic_political_rally
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_judah
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_dec_oath_benjamin = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_benjamin
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_dec_oath_simeon = {
+		icon = GFX_decision_generic_construction
+		cost = 0
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		available = {
+			OR = {
+				has_country_flag = PAL_s2_wells_done
+				NOT = { has_political_power < 20 }
+			}
+		}
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_simeon
+			if = {
+				limit = {
+					NOT = { has_country_flag = PAL_s2_wells_done }
+				}
+				add_political_power = -20
+			}
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_dec_oath_dan = {
+		icon = GFX_decision_generic_naval
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_dan
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_dec_oath_ephraim = {
+		icon = GFX_decision_generic_political_address
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_ephraim
+			if = {
+				limit = {
+					NOT = {
+						NOT = {
+							check_variable = { PAL_unity < 40 }
+						}
+					}
+				}
+				set_temp_variable = { PAL_unity_d = -3 }
+				PAL_unity_add = yes
+			}
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				NOT = {
+					NOT = {
+						check_variable = { PAL_unity < 40 }
+					}
+				}
+			}
+		}
+	}
+	PAL_dec_oath_manasseh = {
+		icon = GFX_decision_generic_political_address
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_manasseh
+			if = {
+				limit = {
+					NOT = {
+						NOT = {
+							check_variable = { PAL_unity < 40 }
+						}
+					}
+				}
+				set_temp_variable = { PAL_unity_d = -3 }
+				PAL_unity_add = yes
+			}
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				NOT = {
+					NOT = {
+						check_variable = { PAL_unity < 40 }
+					}
+				}
+			}
+		}
+	}
+	PAL_dec_oath_issachar = {
+		icon = GFX_decision_generic_civil_support
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_issachar
+			if = {
+				limit = {
+					NOT = {
+						NOT = {
+							check_variable = { PAL_unity < 40 }
+						}
+					}
+				}
+				set_temp_variable = { PAL_unity_d = -3 }
+				PAL_unity_add = yes
+			}
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				NOT = {
+					NOT = {
+						check_variable = { PAL_unity < 40 }
+					}
+				}
+			}
+		}
+	}
+	PAL_dec_oath_zebulun = {
+		icon = GFX_decision_generic_industry
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_zebulun
+			if = {
+				limit = {
+					NOT = {
+						NOT = {
+							check_variable = { PAL_unity < 40 }
+						}
+					}
+				}
+				set_temp_variable = { PAL_unity_d = -3 }
+				PAL_unity_add = yes
+			}
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				NOT = {
+					NOT = {
+						check_variable = { PAL_unity < 40 }
+					}
+				}
+			}
+		}
+	}
+	PAL_dec_oath_asher = {
+		icon = GFX_decision_generic_protection
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_asher
+			if = {
+				limit = {
+					NOT = {
+						NOT = {
+							check_variable = { PAL_unity < 40 }
+						}
+					}
+				}
+				set_temp_variable = { PAL_unity_d = -3 }
+				PAL_unity_add = yes
+			}
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				NOT = {
+					NOT = {
+						check_variable = { PAL_unity < 40 }
+					}
+				}
+			}
+		}
+	}
+	PAL_dec_oath_naphtali = {
+		icon = GFX_decision_generic_fortification
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_naphtali
+			if = {
+				limit = {
+					NOT = {
+						NOT = {
+							check_variable = { PAL_unity < 40 }
+						}
+					}
+				}
+				set_temp_variable = { PAL_unity_d = -3 }
+				PAL_unity_add = yes
+			}
+			PAL_s3_oath_near = yes
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.2
+				NOT = {
+					NOT = {
+						check_variable = { PAL_unity < 40 }
+					}
+				}
+			}
+		}
+	}
+	PAL_dec_oath_gad = {
+		icon = GFX_decision_generic_independence
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		available = { has_country_flag = PAL_jordan_oath_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_gad
+			PAL_s3_oath_far = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_dec_oath_reuben = {
+		icon = GFX_decision_generic_independence
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_lands_open }
+		available = { has_country_flag = PAL_jordan_oath_open }
+		complete_effect = {
+			aoh_p_david_design_p2 = yes
+			set_country_flag = PAL_oath_reuben
+			PAL_s3_oath_far = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+}
+PAL_s3x_cat = {
+	PAL_s3x_dec_gate = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			has_global_flag = aoh_war_W4_won_A
+			has_country_flag = PAL_name_israel
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			has_country_flag = PAL_name_israel
+		}
+		complete_effect = { country_event = aoh_pal.331 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s3x_dec_oath = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			has_country_flag = PAL_lands_open
+			has_global_flag = aoh_war_W4_won_A
+		}
+		available = {
+			has_country_flag = PAL_lands_open
+			has_global_flag = aoh_war_W4_won_A
+		}
+		complete_effect = { country_event = aoh_pal.332 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s3x_dec_resident = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			has_global_flag = aoh_war_W4_won_B
+			aoh_war_W4_is_done = yes
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_B
+			aoh_war_W4_is_done = yes
+		}
+		complete_effect = { country_event = aoh_pal.334 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s3x_dec_adullam_list = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 5
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_d_adullam
+				has_country_flag = aoh_fd_PAL_d_adullam
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_d_adullam
+				has_country_flag = aoh_fd_PAL_d_adullam
+			}
+		}
+		complete_effect = { country_event = aoh_pal.335 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s3x_dec_egypt = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_k_sinai
+				has_country_flag = aoh_fd_PAL_k_sinai
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_k_sinai
+				has_country_flag = aoh_fd_PAL_k_sinai
+			}
+		}
+		complete_effect = { country_event = aoh_pal.336 }
+		ai_will_do = { factor = 2 }
+	}
+}
+PAL_s4x_cat = {
+	PAL_s4x_dec_trial = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_e_equality
+				has_country_flag = aoh_fd_PAL_e_equality
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_e_equality
+				has_country_flag = aoh_fd_PAL_e_equality
+			}
+		}
+		complete_effect = { country_event = aoh_pal.461 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s4x_dec_keys = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_e_moriah
+				has_country_flag = aoh_fd_PAL_e_moriah
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_e_moriah
+				has_country_flag = aoh_fd_PAL_e_moriah
+			}
+		}
+		complete_effect = {
+			country_event = aoh_pal.462
+			country_event = aoh_pal.463
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s4x_dec_gate_son = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_f_gate
+				has_country_flag = aoh_fd_PAL_f_gate
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_f_gate
+				has_country_flag = aoh_fd_PAL_f_gate
+			}
+		}
+		complete_effect = { country_event = aoh_pal.501 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s4x_dec_counters = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_completed_focus = PAL_f_census
+				has_country_flag = aoh_fd_PAL_f_census
+			}
+		}
+		available = {
+			OR = {
+				has_completed_focus = PAL_f_census
+				has_country_flag = aoh_fd_PAL_f_census
+			}
+		}
+		complete_effect = {
+			country_event = aoh_pal.502
+			country_event = aoh_pal.503
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s4x_dec_crown = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 5
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_s4_abdicated }
+		available = { has_country_flag = PAL_s4_abdicated }
+		complete_effect = { country_event = aoh_pal.504 }
+		ai_will_do = { factor = 2 }
+	}
+}
+PAL_s6x_cat = {
+	PAL_s6x_dec_grain = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = { country_event = aoh_pal.661 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s6x_dec_refugee = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 5
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = { country_event = aoh_pal.660 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s6x_dec_names = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 10
+		fire_only_once = yes
+		visible = { has_global_flag = aoh_war_W11k_won_A }
+		available = { has_global_flag = aoh_war_W11k_won_A }
+		complete_effect = { country_event = aoh_pal.663 }
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s6x_dec_chest = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 5
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_s6_doors_routed }
+		available = { has_country_flag = PAL_s6_doors_routed }
+		complete_effect = {
+			country_event = aoh_pal.681
+			country_event = aoh_pal.683
+		}
+		ai_will_do = { factor = 2 }
+	}
+	PAL_s6x_dec_chronicle = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 5
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_s6_absalom_done }
+		available = { has_country_flag = PAL_s6_absalom_done }
+		complete_effect = { country_event = aoh_pal.682 }
+		ai_will_do = { factor = 2 }
+	}
+}

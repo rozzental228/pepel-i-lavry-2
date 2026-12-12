@@ -1,0 +1,31 @@
+ideas = {
+	country = {
+		CHI_s2a_provincial_armies = {
+			picture = CHI_corruption_armed_forces
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_org_factor = -0.05
+				supply_consumption_factor = 0.05
+				political_power_gain = -0.1
+			}
+		}
+		CHI_s2a_nanjing_compromise = {
+			picture = CHI_bank_of_china
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.1
+				army_org_factor = -0.03
+			}
+		}
+		CHI_s2a_enclave_capital = {
+			picture = CHI_jinling
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_buildings_factor = -0.1
+				war_support_factor = -0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+	}
+}

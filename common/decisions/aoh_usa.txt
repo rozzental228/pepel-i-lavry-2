@@ -1,0 +1,321 @@
+USA_cat_anchor = {
+	USA_dec_inspect_case = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			has_country_flag = USA_frost_sealed
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = less_than
+			}
+		}
+		available = { has_country_flag = USA_frost_sealed }
+		complete_effect = {
+			add_tech_bonus = {
+				bonus = 0.1
+				uses = 1
+				category = electronics
+			}
+			add_stability = -0.01
+			country_event = aoh_usa.701
+		}
+		ai_will_do = { factor = 2 }
+	}
+	USA_dec_audit_archive = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = USA_copy_exists }
+		available = { has_country_flag = USA_copy_exists }
+		complete_effect = {
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = electronics
+			}
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	USA_dec_guard_rotation = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 15
+		fire_only_once = yes
+		visible = { has_country_flag = USA_marble_cordon }
+		available = { has_country_flag = USA_marble_cordon }
+		complete_effect = {
+			add_war_support = 0.02
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+USA_cat_shield = {
+	USA_dec_battery_refit = {
+		icon = GFX_decision_generic_construction
+		cost = 40
+		fire_only_once = yes
+		visible = { has_country_flag = USA_doctrine_coast }
+		available = {
+			has_country_flag = USA_doctrine_coast
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	USA_dec_convoy_drill = {
+		icon = GFX_decision_generic_naval
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = USA_doctrine_fleet }
+		available = {
+			has_country_flag = USA_doctrine_fleet
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			navy_experience = 25
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	USA_dec_port_inspection = {
+		icon = GFX_decision_generic_construction
+		cost = 20
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_country_flag = USA_ports_command
+				has_country_flag = USA_ports_councils
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = USA_ports_command
+				has_country_flag = USA_ports_councils
+			}
+		}
+		complete_effect = {
+			add_stability = 0.01
+			add_war_support = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	USA_dec_evac_drill = {
+		icon = GFX_decision_generic_construction
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_country_flag = USA_evac_archives
+				has_country_flag = USA_evac_civil
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = USA_evac_archives
+				has_country_flag = USA_evac_civil
+			}
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			add_manpower = 20000
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+USA_cat_union = {
+	USA_dec_governors_council = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = USA_course_union }
+		available = {
+			has_country_flag = USA_course_union
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+		}
+		complete_effect = {
+			add_stability = 0.02
+			add_political_power = -5
+		}
+		ai_will_do = { factor = 1 }
+	}
+	USA_dec_rights_hearings = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = USA_course_freedom }
+		available = {
+			has_country_flag = USA_course_freedom
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+		}
+		complete_effect = {
+			add_stability = 0.03
+			add_political_power = -10
+		}
+		ai_will_do = { factor = 1 }
+	}
+	USA_dec_hemisphere_review = {
+		icon = GFX_decision_generic_naval
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = USA_course_peace }
+		available = {
+			has_country_flag = USA_course_peace
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+		}
+		complete_effect = {
+			add_war_support = 0.02
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	USA_dec_refugee_registry = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = USA_refugees_open }
+		available = { has_country_flag = USA_refugees_open }
+		complete_effect = {
+			add_tech_bonus = {
+				bonus = 0.1
+				uses = 1
+				category = industry
+			}
+			add_stability = -0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	USA_dec_excluded_registry = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 35
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = USA_refugees_closed
+				has_country_flag = USA_caribbean_zone
+				has_country_flag = USA_south_marshals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = {
+			add_stability = 0.02
+			add_political_power = -5
+			country_event = aoh_usa.700
+		}
+		ai_will_do = { factor = 1 }
+	}
+	USA_dec_convene_advisors = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 30
+		fire_only_once = yes
+		visible = { tag = USA }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		complete_effect = { USA_meta_recruit_advisors = yes }
+		ai_will_do = { factor = 1 }
+	}
+}

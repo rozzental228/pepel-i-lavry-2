@@ -1,0 +1,93 @@
+characters = {
+	SOV_char_bukharin = {
+		name = SOV_char_bukharin
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_SOV_char_bukharin
+				small = GFX_aoh_portrait_SOV_char_bukharin_small
+			}
+			army = {
+				large = GFX_aoh_portrait_SOV_char_bukharin
+				small = GFX_aoh_portrait_SOV_char_bukharin_small
+			}
+		}
+	}
+	SOV_char_ryazanov = {
+		name = SOV_char_ryazanov
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_SOV_char_ryazanov
+				small = GFX_aoh_portrait_SOV_char_ryazanov_small
+			}
+			army = {
+				large = GFX_aoh_portrait_SOV_char_ryazanov
+				small = GFX_aoh_portrait_SOV_char_ryazanov_small
+			}
+		}
+	}
+	SOV_char_varga = {
+		name = SOV_char_varga
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_SOV_char_varga
+				small = GFX_aoh_portrait_SOV_char_varga_small
+			}
+			army = {
+				large = GFX_aoh_portrait_SOV_char_varga
+				small = GFX_aoh_portrait_SOV_char_varga_small
+			}
+		}
+	}
+	SOV_char_molotov = {
+		name = SOV_char_molotov
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_SOV_char_molotov
+				small = GFX_aoh_portrait_SOV_char_molotov_small
+			}
+			army = {
+				large = GFX_aoh_portrait_SOV_char_molotov
+				small = GFX_aoh_portrait_SOV_char_molotov_small
+			}
+		}
+	}
+	SOV_char_council = {
+		name = SOV_char_council
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_SOV_char_council
+				small = GFX_aoh_portrait_SOV_char_council_small
+			}
+			army = {
+				large = GFX_aoh_portrait_SOV_char_council
+				small = GFX_aoh_portrait_SOV_char_council_small
+			}
+		}
+	}
+	SOV_char_tukhachevsky = {
+		name = SOV_char_tukhachevsky
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_SOV_char_tukhachevsky
+				small = GFX_aoh_portrait_SOV_char_tukhachevsky_small
+			}
+			army = {
+				large = GFX_aoh_portrait_SOV_char_tukhachevsky
+				small = GFX_aoh_portrait_SOV_char_tukhachevsky_small
+			}
+		}
+	}
+	SOV_char_voroshilov = {
+		name = SOV_char_voroshilov
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_SOV_char_voroshilov
+				small = GFX_aoh_portrait_SOV_char_voroshilov_small
+			}
+			army = {
+				large = GFX_aoh_portrait_SOV_char_voroshilov
+				small = GFX_aoh_portrait_SOV_char_voroshilov_small
+			}
+		}
+	}
+}

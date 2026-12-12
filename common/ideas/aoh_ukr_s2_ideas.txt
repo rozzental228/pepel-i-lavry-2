@@ -1,0 +1,46 @@
+ideas = {
+	country = {
+		UKR_s2_grain = {
+			picture = generic_agrarian_society
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				consumer_goods_factor = -0.03
+				industrial_capacity_factory = -0.05
+			}
+		}
+		UKR_s2_steel = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+		UKR_s2_gubernia = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = -0.03
+			}
+		}
+		UKR_s2_lands = {
+			picture = generic_agrarian_reform
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		UKR_s2_principality = {
+			picture = generic_king_handled
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.1
+				political_power_gain = -0.05
+			}
+		}
+	}
+}

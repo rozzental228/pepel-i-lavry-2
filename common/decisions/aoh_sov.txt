@@ -1,0 +1,176 @@
+SOV_contour_cat = {
+	SOV_contour_apply = {
+		icon = GFX_decision_generic_military
+		cost = 30
+		fire_only_once = no
+		visible = { has_country_flag = SOV_hyp_battle_open }
+		available = {
+			has_country_flag = SOV_hyp_battle_open
+			OR = {
+				aoh_war_W8U_is_running = yes
+				aoh_war_W8C_is_running = yes
+				aoh_war_W11g_UKR_is_running = yes
+				aoh_war_W11g_CHI_is_running = yes
+				aoh_war_W11h_UKR_is_running = yes
+				aoh_war_W11h_CHI_is_running = yes
+				has_country_flag = SOV_br_w7_running
+			}
+		}
+		complete_effect = {
+			if = {
+				limit = { aoh_war_W8U_is_running = yes }
+				if = {
+					limit = {
+						NOT = { has_country_flag = aoh_cu_W8U }
+					}
+					set_country_flag = aoh_cu_W8U
+					aoh_res_p8 = yes
+					aoh_p_here_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = { aoh_war_W8C_is_running = yes }
+				if = {
+					limit = {
+						NOT = { has_country_flag = aoh_cu_W8C }
+					}
+					set_country_flag = aoh_cu_W8C
+					aoh_res_p8 = yes
+					aoh_p_here_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = { aoh_war_W11g_UKR_is_running = yes }
+				if = {
+					limit = {
+						NOT = { has_country_flag = aoh_cu_W11g_UKR }
+					}
+					set_country_flag = aoh_cu_W11g_UKR
+					aoh_res_p8 = yes
+					aoh_p_here_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = { aoh_war_W11g_CHI_is_running = yes }
+				if = {
+					limit = {
+						NOT = { has_country_flag = aoh_cu_W11g_CHI }
+					}
+					set_country_flag = aoh_cu_W11g_CHI
+					aoh_res_p8 = yes
+					aoh_p_here_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = { aoh_war_W11h_UKR_is_running = yes }
+				if = {
+					limit = {
+						NOT = { has_country_flag = aoh_cu_W11h_UKR }
+					}
+					set_country_flag = aoh_cu_W11h_UKR
+					aoh_res_p8 = yes
+					aoh_p_here_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = { aoh_war_W11h_CHI_is_running = yes }
+				if = {
+					limit = {
+						NOT = { has_country_flag = aoh_cu_W11h_CHI }
+					}
+					set_country_flag = aoh_cu_W11h_CHI
+					aoh_res_p8 = yes
+					aoh_p_here_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = { has_country_flag = SOV_br_w7_running }
+				if = {
+					limit = {
+						NOT = { has_country_flag = aoh_cu_W7_SOV }
+					}
+					set_country_flag = aoh_cu_W7_SOV
+					aoh_res_p8 = yes
+					aoh_p_here_drift_p5 = yes
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = aoh_hosts_lenin
+						has_country_flag = aoh_hosts_marx
+					}
+				}
+				country_event = aoh_sov.770
+			}
+			else = {
+				add_to_variable = { SOV_nkvd_pressure = 10 }
+				SOV_clamp_state = yes
+				country_event = aoh_sov.771
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+}
+SOV_s3a_cat = {
+	SOV_s3a_dec_break_body = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 100
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_sarc_open
+			has_country_flag = SOV_ug_lenin
+		}
+		available = {
+			has_country_flag = SOV_sarc_open
+			has_country_flag = SOV_ug_lenin
+			has_country_flag = aoh_keeps_body
+			check_variable = {
+				var = global.aoh_a_body_st
+				value = 1
+				compare = equals
+			}
+		}
+		complete_effect = {
+			aoh_a_body_break = yes
+			add_stability = -0.15
+			add_to_variable = { SOV_party_support = -10 }
+			SOV_clamp_state = yes
+			country_event = aoh_sov.541
+		}
+		ai_will_do = { factor = 0 }
+	}
+	SOV_s3a_dec_burn_manuscripts = {
+		icon = GFX_decision_generic_construction
+		cost = 100
+		fire_only_once = yes
+		visible = {
+			has_country_flag = SOV_sarc_open
+			has_country_flag = SOV_ug_marx
+		}
+		available = {
+			has_country_flag = SOV_sarc_open
+			has_country_flag = SOV_ug_marx
+			has_country_flag = aoh_keeps_manuscripts
+			check_variable = {
+				var = global.aoh_a_manuscripts_st
+				value = 1
+				compare = equals
+			}
+		}
+		complete_effect = {
+			aoh_a_manuscripts_break = yes
+			add_stability = -0.15
+			add_to_variable = { SOV_party_support = -10 }
+			SOV_clamp_state = yes
+			country_event = aoh_sov.542
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

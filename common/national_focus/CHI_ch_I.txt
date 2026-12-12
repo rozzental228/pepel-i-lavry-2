@@ -1,0 +1,263 @@
+focus_tree = {
+	id = CHI_ch_I
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = CHI
+			NOT = {
+				check_variable = {
+					var = aoh_tree
+					value = 1
+					compare = greater_than
+				}
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = CHI_1_1_nanjing_ledger
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 2
+		y = 0
+		cost = 3
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			add_ideas = CHI_s1_scattered_measures
+			country_event = aoh_chi.3
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_2_northern_rumors
+		icon = GFX_goal_generic_political_pressure
+		x = 2
+		y = 1
+		cost = 3
+		prerequisite = { focus = CHI_1_1_nanjing_ledger }
+		completion_reward = {
+			country_event = aoh_chi.4
+			country_event = aoh_chi.9
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_3_xian_crisis
+		icon = GFX_goal_generic_dangerous_deal
+		x = 2
+		y = 2
+		cost = 4
+		prerequisite = { focus = CHI_1_2_northern_rumors }
+		completion_reward = { country_event = aoh_chi.2 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_4_lishan_excavation
+		icon = GFX_focus_CHI_1_4_lishan_excavation
+		x = 2
+		y = 3
+		cost = 5
+		prerequisite = { focus = CHI_1_3_xian_crisis }
+		available = {
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_qin_called
+				}
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+			}
+			OR = {
+				has_country_flag = CHI_s1_xian_talks
+				has_country_flag = CHI_s1_xian_martial
+			}
+		}
+		completion_reward = {
+			set_country_flag = CHI_s1_lishan_opened
+			add_political_power = -10
+			country_event = aoh_chi.5
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_5_jade_seal_verdict
+		icon = GFX_focus_CHI_1_5_jade_seal_verdict
+		x = 2
+		y = 4
+		cost = 4
+		prerequisite = { focus = CHI_1_4_lishan_excavation }
+		completion_reward = { country_event = aoh_chi.1 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_6a_qin_edict_of_measures
+		icon = GFX_goal_generic_forceful_treaty
+		x = 0
+		y = 5
+		cost = 6
+		prerequisite = { focus = CHI_1_5_jade_seal_verdict }
+		mutually_exclusive = {
+			focus = CHI_1_6b_mao_yanan_mandate
+			focus = CHI_1_6c_kmt_silver_and_seals
+		}
+		allow_branch = { has_country_flag = CHI_path_qin }
+		available = { has_country_flag = CHI_path_qin }
+		completion_reward = {
+			set_country_flag = CHI_s1_edict_of_measures
+			add_stability = -0.03
+			add_political_power = 20
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+				}
+				aoh_p_qin_design_p5 = yes
+			}
+			country_event = aoh_chi.6
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_6b_mao_yanan_mandate
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 5
+		cost = 6
+		prerequisite = { focus = CHI_1_5_jade_seal_verdict }
+		mutually_exclusive = {
+			focus = CHI_1_6a_qin_edict_of_measures
+			focus = CHI_1_6c_kmt_silver_and_seals
+		}
+		allow_branch = { has_country_flag = CHI_path_mao }
+		available = { has_country_flag = CHI_path_mao }
+		completion_reward = {
+			set_country_flag = CHI_s1_yanan_mandate
+			set_country_flag = CHI_s1_qin_held_in_xian
+			add_war_support = 0.05
+			add_stability = 0.02
+			country_event = aoh_chi.7
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_6c_kmt_silver_and_seals
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 4
+		y = 5
+		cost = 6
+		prerequisite = { focus = CHI_1_5_jade_seal_verdict }
+		mutually_exclusive = {
+			focus = CHI_1_6a_qin_edict_of_measures
+			focus = CHI_1_6b_mao_yanan_mandate
+		}
+		allow_branch = { has_country_flag = CHI_path_kmt }
+		available = { has_country_flag = CHI_path_kmt }
+		completion_reward = {
+			set_country_flag = CHI_s1_silver_to_provinces
+			set_country_flag = CHI_s1_qin_under_watch
+			add_political_power = -15
+			add_stability = 0.03
+			country_event = aoh_chi.8
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_7a_qin_legalist_censorate
+		icon = GFX_focus_CHI_1_7a_qin_legalist_censorate
+		x = 0
+		y = 6
+		cost = 8
+		prerequisite = { focus = CHI_1_6a_qin_edict_of_measures }
+		allow_branch = { has_country_flag = CHI_path_qin }
+		available = { has_country_flag = CHI_path_qin }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = CHI_s1_scattered_measures
+				add_idea = CHI_s1_one_measure
+			}
+			add_stability = -0.05
+			set_country_flag = CHI_s1_censorate
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+				}
+				aoh_p_qin_design_p5 = yes
+			}
+			aoh_chapter_1_close = yes
+			country_event = aoh_chi.10
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_7b_mao_land_and_two_hands
+		icon = GFX_focus_CHI_1_7b_mao_land_and_two_hands
+		x = 2
+		y = 6
+		cost = 8
+		prerequisite = { focus = CHI_1_6b_mao_yanan_mandate }
+		allow_branch = { has_country_flag = CHI_path_mao }
+		available = { has_country_flag = CHI_path_mao }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = CHI_s1_scattered_measures
+				add_idea = CHI_s1_two_hands
+			}
+			set_country_flag = CHI_s1_land_redistribution
+			add_manpower = 20000
+			aoh_chapter_1_close = yes
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_1_7c_kmt_nanjing_balance
+		icon = GFX_focus_CHI_1_7c_kmt_nanjing_balance
+		x = 4
+		y = 6
+		cost = 8
+		prerequisite = { focus = CHI_1_6c_kmt_silver_and_seals }
+		allow_branch = { has_country_flag = CHI_path_kmt }
+		available = { has_country_flag = CHI_path_kmt }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = CHI_s1_scattered_measures
+				add_idea = CHI_s1_balance
+			}
+			set_country_flag = CHI_s1_balance_struck
+			add_political_power = 15
+			aoh_chapter_1_close = yes
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

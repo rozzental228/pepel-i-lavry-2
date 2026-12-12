@@ -1,0 +1,52 @@
+ideas = {
+	country = {
+		UKR_s1_peace_stood = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+			}
+		}
+		UKR_s1_grain_debt = {
+			picture = generic_agrarian_society
+			allowed_civil_war = { always = no }
+			modifier = {
+				consumer_goods_factor = 0.03
+				stability_factor = 0.03
+			}
+		}
+		UKR_s1_cold_berlin = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = -0.05
+				war_support_factor = 0.05
+			}
+		}
+		UKR_s1_lavra_seal = {
+			picture = generic_king_handled
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.02
+				political_power_factor = -0.05
+			}
+		}
+		UKR_s1_lavra_commission = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		UKR_s1_three_names = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+	}
+}

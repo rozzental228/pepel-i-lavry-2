@@ -1,0 +1,196 @@
+SOV_init_state = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = SOV_state_init }
+		}
+		set_country_flag = SOV_state_init
+		set_country_flag = SOV_rule_stalin
+		set_variable = { SOV_party_support = 40 }
+		set_variable = { SOV_nkvd_pressure = 60 }
+		set_variable = { SOV_force_stalin = 50 }
+		set_variable = { SOV_force_lenin = 25 }
+		set_variable = { SOV_force_marx = 25 }
+		set_variable = { SOV_inventory = 50 }
+		set_variable = { SOV_seat_ruler = 0 }
+		set_variable = { SOV_seat_mausoleum = 0 }
+		set_variable = { SOV_seat_marshal = 0 }
+	}
+}
+SOV_clamp_state = {
+	clamp_variable = {
+		var = SOV_party_support
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = SOV_nkvd_pressure
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = SOV_force_stalin
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = SOV_force_lenin
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = SOV_force_marx
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = SOV_inventory
+		min = 0
+		max = 100
+	}
+	SOV_mech_refresh = yes
+}
+SOV_clear_rule = {
+	clr_country_flag = SOV_rule_stalin
+	clr_country_flag = SOV_rule_lenin
+	clr_country_flag = SOV_rule_marx
+	clr_country_flag = SOV_rule_other
+	clr_country_flag = SOV_succ_bukharin
+	clr_country_flag = SOV_succ_ryazanov
+	clr_country_flag = SOV_succ_varga
+	clr_country_flag = SOV_succ_molotov
+	clr_country_flag = SOV_succ_council
+	clr_country_flag = SOV_succ_marshal
+	clr_global_flag = SOV_rule_stalin
+	clr_global_flag = SOV_rule_lenin
+	clr_global_flag = SOV_rule_marx
+}
+SOV_set_rule_lenin = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_lenin
+	set_global_flag = SOV_rule_lenin
+	set_variable = { SOV_seat_ruler = 1 }
+}
+SOV_set_rule_marx = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_marx
+	set_global_flag = SOV_rule_marx
+	set_variable = { SOV_seat_ruler = 2 }
+}
+SOV_crown_stalin = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_stalin
+	set_global_flag = SOV_rule_stalin
+	set_variable = { SOV_seat_ruler = 0 }
+	log = "AOH|chr|already|c=SOV_iosif_stalin tag=[ROOT.GetTag]"
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	promote_character = {
+		character = SOV_iosif_stalin
+		ideology = stalinism
+	}
+}
+SOV_crown_bukharin = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_other
+	set_country_flag = SOV_succ_bukharin
+	set_variable = { SOV_seat_ruler = 3 }
+	aoh_chr_on_SOV_char_bukharin = yes
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	promote_character = {
+		character = SOV_char_bukharin
+		ideology = leninism
+	}
+}
+SOV_crown_ryazanov = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_other
+	set_country_flag = SOV_succ_ryazanov
+	set_variable = { SOV_seat_ruler = 3 }
+	aoh_chr_on_SOV_char_ryazanov = yes
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	promote_character = {
+		character = SOV_char_ryazanov
+		ideology = marxism
+	}
+}
+SOV_crown_varga = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_other
+	set_country_flag = SOV_succ_varga
+	set_variable = { SOV_seat_ruler = 3 }
+	aoh_chr_on_SOV_char_varga = yes
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	promote_character = {
+		character = SOV_char_varga
+		ideology = marxism
+	}
+}
+SOV_crown_molotov = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_other
+	set_country_flag = SOV_succ_molotov
+	set_variable = { SOV_seat_ruler = 3 }
+	aoh_chr_on_SOV_char_molotov = yes
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	promote_character = {
+		character = SOV_char_molotov
+		ideology = stalinism
+	}
+}
+SOV_crown_council = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_other
+	set_country_flag = SOV_succ_council
+	set_variable = { SOV_seat_ruler = 3 }
+	aoh_chr_on_SOV_char_council = yes
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	promote_character = {
+		character = SOV_char_council
+		ideology = leninism
+	}
+}
+SOV_crown_marshal = {
+	SOV_clear_rule = yes
+	set_country_flag = SOV_rule_other
+	set_country_flag = SOV_succ_marshal
+	set_variable = { SOV_seat_ruler = 4 }
+	set_variable = { SOV_seat_marshal = 2 }
+	set_politics = {
+		ruling_party = communism
+		elections_allowed = no
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = SOV_marshal_arrested }
+		}
+		aoh_chr_on_SOV_char_tukhachevsky = yes
+		promote_character = {
+			character = SOV_char_tukhachevsky
+			ideology = stalinism
+		}
+	}
+	else = {
+		aoh_chr_on_SOV_char_voroshilov = yes
+		promote_character = {
+			character = SOV_char_voroshilov
+			ideology = stalinism
+		}
+	}
+}

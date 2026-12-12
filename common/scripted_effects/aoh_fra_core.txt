@@ -1,0 +1,75 @@
+FRA_glory_init = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = FRA_glory_ready }
+		}
+		set_country_flag = FRA_glory_ready
+		set_variable = { FRA_glory = 50 }
+	}
+}
+FRA_glory_check = {
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_glory
+				value = 75
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_glory_hi_seen }
+		}
+		set_country_flag = FRA_glory_hi_seen
+		country_event = aoh_fra.6
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_glory
+				value = 25
+				compare = less_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_glory_lo_seen }
+		}
+		set_country_flag = FRA_glory_lo_seen
+		country_event = aoh_fra.26
+	}
+}
+FRA_glory_p5 = {
+	FRA_glory_init = yes
+	add_to_variable = { FRA_glory = 5 }
+	clamp_variable = {
+		var = FRA_glory
+		min = 0
+		max = 100
+	}
+	FRA_glory_check = yes
+}
+FRA_glory_p15 = {
+	FRA_glory_init = yes
+	add_to_variable = { FRA_glory = 15 }
+	clamp_variable = {
+		var = FRA_glory
+		min = 0
+		max = 100
+	}
+	FRA_glory_check = yes
+}
+FRA_glory_m10 = {
+	FRA_glory_init = yes
+	add_to_variable = { FRA_glory = -10 }
+	clamp_variable = {
+		var = FRA_glory
+		min = 0
+		max = 100
+	}
+	FRA_glory_check = yes
+}
+FRA_glory_m20 = {
+	FRA_glory_init = yes
+	add_to_variable = { FRA_glory = -20 }
+	clamp_variable = {
+		var = FRA_glory
+		min = 0
+		max = 100
+	}
+	FRA_glory_check = yes
+}

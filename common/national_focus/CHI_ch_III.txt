@@ -1,0 +1,338 @@
+focus_tree = {
+	id = CHI_ch_III
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = CHI
+			check_variable = {
+				var = aoh_tree
+				value = 4
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = CHI_3_1a_qin_great_roads
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 1
+		y = 0
+		cost = 8
+		mutually_exclusive = { focus = CHI_3_1b_mao_agrarian_republic }
+		allow_branch = {
+			NOT = { has_country_flag = CHI_ruler_mao }
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_13_china_united_seal
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = CHI_ruler_mao }
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_13_china_united_seal
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = { country_event = aoh_chi.150 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_1b_mao_agrarian_republic
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 5
+		y = 0
+		cost = 8
+		mutually_exclusive = { focus = CHI_3_1a_qin_great_roads }
+		allow_branch = {
+			has_country_flag = CHI_ruler_mao
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_13_china_united_seal
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_ruler_mao
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_13_china_united_seal
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = { country_event = aoh_chi.156 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_2a_qin_new_wall
+		icon = GFX_goal_generic_fortify_city
+		x = 0
+		y = 1
+		cost = 8
+		prerequisite = { focus = CHI_3_1a_qin_great_roads }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_chi.151 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_3a_qin_bureau_of_weights
+		icon = GFX_goal_generic_scientific_exchange
+		x = 2
+		y = 1
+		cost = 7
+		prerequisite = { focus = CHI_3_1a_qin_great_roads }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.152
+			country_event = aoh_chi.167
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_6_watching_europe_burn
+		icon = GFX_goal_generic_political_pressure
+		x = 7
+		y = 2
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_13_china_united_seal
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ms_w6_done
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_13_china_united_seal
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.163
+			country_event = aoh_chi.168
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_2b_mao_peoples_militia
+		icon = GFX_goal_generic_defence
+		x = 4
+		y = 1
+		cost = 7
+		prerequisite = { focus = CHI_3_1b_mao_agrarian_republic }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_chi.157 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_3b_mao_rectification
+		icon = GFX_goal_generic_scientific_exchange
+		x = 6
+		y = 1
+		cost = 7
+		prerequisite = { focus = CHI_3_1b_mao_agrarian_republic }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.158
+			country_event = aoh_chi.167
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_4a_qin_drift_census
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 1
+		y = 2
+		cost = 6
+		prerequisite = { focus = CHI_3_2a_qin_new_wall }
+		prerequisite = { focus = CHI_3_3a_qin_bureau_of_weights }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+					NOT = { has_global_flag = aoh_p_qin_soft }
+					check_variable = {
+						var = global.aoh_p_qin_drift
+						value = 75
+						compare = greater_than_or_equals
+					}
+				}
+				country_event = aoh_chi.153
+			}
+			else = { country_event = aoh_chi.154 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_7_eastern_border_watch
+		icon = GFX_focus_CHI_3_7_eastern_border_watch
+		x = 7
+		y = 3
+		cost = 5
+		prerequisite = { focus = CHI_3_6_watching_europe_burn }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_chi.164 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_4b_mao_ghosts_of_xian
+		icon = GFX_goal_generic_secret_weapon
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = CHI_3_2b_mao_peoples_militia }
+		prerequisite = { focus = CHI_3_3b_mao_rectification }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = CHI_res25_passed }
+				country_event = aoh_chi.159
+			}
+			else = { country_event = aoh_chi.160 }
+			if = {
+				limit = { has_country_flag = CHI_seal_adviser }
+				country_event = aoh_chi.161
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_5a_qin_price_of_terror
+		icon = GFX_goal_generic_political_pressure
+		x = 1
+		y = 3
+		cost = 7
+		prerequisite = { focus = CHI_3_4a_qin_drift_census }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.155
+			set_country_flag = CHI_s3_inner_line_done
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_5b_mao_red_industry
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 5
+		y = 3
+		cost = 8
+		prerequisite = { focus = CHI_3_4b_mao_ghosts_of_xian }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.162
+			set_country_flag = CHI_s3_inner_line_done
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_3_8_eastern_armistice_tally
+		icon = GFX_focus_CHI_3_8_eastern_armistice_tally
+		x = 4
+		y = 4
+		cost = 5
+		prerequisite = { focus = CHI_3_7_eastern_border_watch }
+		prerequisite = {
+			focus = CHI_3_5a_qin_price_of_terror
+			focus = CHI_3_5b_mao_red_industry
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_jap_border_done
+		}
+		completion_reward = {
+			aoh_chapter_4_close = yes
+			set_country_flag = CHI_s3_tally_done
+			country_event = aoh_chi.169
+			country_event = aoh_chi.170
+			if = {
+				limit = { has_country_flag = CHI_jap_border_won }
+				add_war_support = 0.03
+				add_political_power = 10
+			}
+			else = { add_stability = 0.02 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

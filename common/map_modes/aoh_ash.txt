@@ -1,0 +1,2493 @@
+scripted_map_modes = {
+	aoh_ash_map_mode = {
+		top = {
+			type = state
+			color = {
+				set_temp_variable = { red = 0.07 }
+				set_temp_variable = { green = 0.07 }
+				set_temp_variable = { blue = 0.08 }
+				set_temp_variable = { alpha = 0 }
+				if = {
+					limit = {
+						FROM = { state = 16 }
+						check_variable = {
+							var = global.aoh_a_eagle_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 16 }
+						check_variable = {
+							var = global.aoh_a_eagle_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 2 }
+						check_variable = {
+							var = global.aoh_a_laurel_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 2 }
+						check_variable = {
+							var = global.aoh_a_laurel_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 2 }
+						check_variable = {
+							var = global.aoh_a_fasces_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 2 }
+						check_variable = {
+							var = global.aoh_a_fasces_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 202 }
+						check_variable = {
+							var = global.aoh_a_cap_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 202 }
+						check_variable = {
+							var = global.aoh_a_cap_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 454 }
+						check_variable = {
+							var = global.aoh_a_harp_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 454 }
+						check_variable = {
+							var = global.aoh_a_harp_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 744 }
+						check_variable = {
+							var = global.aoh_a_jade_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 744 }
+						check_variable = {
+							var = global.aoh_a_jade_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 64 }
+						check_variable = {
+							var = global.aoh_a_iron_seal_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 64 }
+						check_variable = {
+							var = global.aoh_a_iron_seal_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 123 }
+						check_variable = {
+							var = global.aoh_a_sword_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 123 }
+						check_variable = {
+							var = global.aoh_a_sword_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 219 }
+						check_variable = {
+							var = global.aoh_a_body_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 219 }
+						check_variable = {
+							var = global.aoh_a_body_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 219 }
+						check_variable = {
+							var = global.aoh_a_manuscripts_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 219 }
+						check_variable = {
+							var = global.aoh_a_manuscripts_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 361 }
+						check_variable = {
+							var = global.aoh_a_hat_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 361 }
+						check_variable = {
+							var = global.aoh_a_hat_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11iR_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = CHI
+								is_controlled_by = SOV
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11iM_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = CHI
+								is_controlled_by = PRC
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W2_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = CHI
+								is_controlled_by = SHX
+								is_controlled_by = GXC
+								is_controlled_by = YUN
+								is_controlled_by = SIK
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W3_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = CHI
+								is_controlled_by = SHX
+								is_controlled_by = SIK
+								is_controlled_by = PRC
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W3M_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = CHI
+								is_controlled_by = GXC
+								is_controlled_by = YUN
+								is_controlled_by = XSM
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11e_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ENG
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P1_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = FRA
+								is_controlled_by = SPR
+								is_controlled_by = POR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P2_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = FRA
+								is_controlled_by = BEL
+								is_controlled_by = HOL
+								is_controlled_by = LUX
+								is_controlled_by = SWI
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W6_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = FRA
+								is_controlled_by = ITA
+								is_controlled_by = GER
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11a_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = FRA
+								is_controlled_by = GER
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11a_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = FRA
+								is_controlled_by = ITA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P6_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = AUS
+								is_controlled_by = CZE
+								is_controlled_by = POL
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P7_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = ENG
+								is_controlled_by = DEN
+								is_controlled_by = SWE
+								is_controlled_by = NOR
+								is_controlled_by = ICE
+								is_controlled_by = IRE
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W6G_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = ENG
+								is_controlled_by = FRA
+								is_controlled_by = ITA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11d_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11d_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = ITA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11d_ENG_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P3_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = YUG
+								is_controlled_by = ALB
+								is_controlled_by = GRE
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P5a_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = ROM
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W5_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W6_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = FRA
+								is_controlled_by = GER
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_RomeFall_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = SPM
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11b_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11b_EQ_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = GER
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11b_UKR_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11b_USA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = USA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11c_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11c_EQ_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = GER
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11c_UKR_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11c_USA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = USA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11b_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = GER
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11c_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = GER
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W4_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = PAL
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11k_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = PAL
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11k_USA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = PAL
+								is_controlled_by = USA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11k_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = PAL
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11k_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = PAL
+								is_controlled_by = GER
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11k_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = PAL
+								is_controlled_by = ITA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P8_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = FIN
+								is_controlled_by = EST
+								is_controlled_by = LAT
+								is_controlled_by = LIT
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W8U_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W8C_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = CHI
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_S_LEN_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = LEN
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_S_MRX_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = MRX
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_S_LM_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = LEN
+								is_controlled_by = MRX
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_L_STL_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = STL
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_L_MRX_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = MRX
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_L_SM_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = STL
+								is_controlled_by = MRX
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_M_STL_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = STL
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_M_LEN_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = LEN
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W1_M_SL_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = STL
+								is_controlled_by = LEN
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11g_UKR_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11g_CHI_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = CHI
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11h_UKR_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11h_CHI_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = SOV
+								is_controlled_by = CHI
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11f_SOV_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = SOV
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11f_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = GER
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11f_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11f_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = ITA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P4_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = ROM
+								is_controlled_by = BUL
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P4C_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = BUL
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P5_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = ITA
+								is_controlled_by = HUN
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P5U_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = HUN
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P6a_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = SOV
+								is_controlled_by = POL
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_P6aU_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = POL
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_BALK_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = ITA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W7_SOV_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = UKR
+								is_controlled_by = SOV
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W9A_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = ENG
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W9A_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = FRA
+								is_controlled_by = ENG
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W9A_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = ENG
+								is_controlled_by = UKR
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W9B_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = FRA
+								is_controlled_by = GER
+								is_controlled_by = ITA
+								is_controlled_by = ENG
+								is_controlled_by = USA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W9B_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = GER
+								is_controlled_by = FRA
+								is_controlled_by = ITA
+								is_controlled_by = ENG
+								is_controlled_by = USA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W9B_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = FRA
+								is_controlled_by = GER
+								is_controlled_by = ENG
+								is_controlled_by = USA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W9B_ENG_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ENG
+								is_controlled_by = FRA
+								is_controlled_by = GER
+								is_controlled_by = ITA
+								is_controlled_by = USA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11j_FRA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = USA
+								is_controlled_by = FRA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11j_GER_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = USA
+								is_controlled_by = GER
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11j_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = USA
+								is_controlled_by = ITA
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_W11j_ENG_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = USA
+								is_controlled_by = ENG
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+			}
+		}
+		bottom = {
+			type = country
+			color = {
+				set_temp_variable = { red = 0.6 }
+				set_temp_variable = { green = 0.6 }
+				set_temp_variable = { blue = 0.62 }
+				set_temp_variable = { stage = global.AOH_stage }
+				if = {
+					limit = {
+						check_variable = {
+							var = stage
+							value = 1
+							compare = less_than
+						}
+					}
+					set_temp_variable = { stage = 1 }
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = stage
+							value = 7
+							compare = greater_than
+						}
+					}
+					set_temp_variable = { stage = 7 }
+				}
+				set_temp_variable = { alpha = stage }
+				multiply_temp_variable = { alpha = 0.04 }
+				add_to_temp_variable = { alpha = 0.04 }
+				set_temp_variable = { res = global.AOH_resonance }
+				if = {
+					limit = {
+						check_variable = {
+							var = res
+							value = 25
+							compare = greater_than_or_equals
+						}
+					}
+					add_to_temp_variable = { alpha = 0.06 }
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = res
+							value = 50
+							compare = greater_than_or_equals
+						}
+					}
+					add_to_temp_variable = { alpha = 0.06 }
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = res
+							value = 75
+							compare = greater_than_or_equals
+						}
+					}
+					add_to_temp_variable = { alpha = 0.08 }
+				}
+			}
+		}
+		far_text = none
+		near_text = state
+		update_daily = yes
+	}
+}

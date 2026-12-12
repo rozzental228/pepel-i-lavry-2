@@ -1,0 +1,227 @@
+focus_tree = {
+	id = PAL_ch_I
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PAL
+			NOT = {
+				check_variable = {
+					var = aoh_tree
+					value = 1
+					compare = greater_than
+				}
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = PAL_hebron
+		icon = GFX_focus_PAL_hebron
+		x = 3
+		y = 0
+		cost = 4
+		completion_reward = {
+			PAL_unity_init = yes
+			country_event = aoh_pal.101
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = PAL_receiver
+		icon = GFX_focus_PAL_receiver
+		x = 3
+		y = 1
+		cost = 3
+		prerequisite = { focus = PAL_hebron }
+		available = {
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_david_called
+				}
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			aoh_se_PAL_se_harp = yes
+			country_event = aoh_pal.103
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = PAL_commissioner
+		icon = GFX_focus_PAL_commissioner
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = { focus = PAL_receiver }
+		available = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+		}
+		completion_reward = { country_event = aoh_pal.110 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = PAL_agency
+		icon = GFX_goal_generic_alliance
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = PAL_receiver }
+		available = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+		}
+		completion_reward = { country_event = aoh_pal.111 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = PAL_committee
+		icon = GFX_goal_generic_dangerous_deal
+		x = 4
+		y = 2
+		cost = 5
+		prerequisite = { focus = PAL_receiver }
+		available = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+		}
+		completion_reward = { country_event = aoh_pal.104 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = PAL_tomb
+		icon = GFX_focus_PAL_tomb
+		x = 6
+		y = 2
+		cost = 5
+		prerequisite = { focus = PAL_receiver }
+		available = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_david_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_david
+		}
+		completion_reward = { country_event = aoh_pal.105 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = PAL_whose_city
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 3
+		cost = 6
+		prerequisite = { focus = PAL_commissioner }
+		prerequisite = { focus = PAL_agency }
+		prerequisite = { focus = PAL_committee }
+		prerequisite = { focus = PAL_tomb }
+		available = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_david_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_david
+		}
+		completion_reward = { country_event = aoh_pal.106 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = PAL_council
+		icon = GFX_focus_PAL_council
+		x = 2
+		y = 4
+		cost = 8
+		prerequisite = { focus = PAL_whose_city }
+		mutually_exclusive = { focus = PAL_covenant }
+		allow_branch = { has_country_flag = PAL_leaning_council }
+		available = { has_country_flag = PAL_leaning_council }
+		completion_reward = {
+			set_country_flag = PAL_path_council
+			aoh_p_david_design_p10 = yes
+			set_temp_variable = { PAL_unity_d = 5 }
+			PAL_unity_add = yes
+			add_ideas = PAL_s1_first_among_equals
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = PAL_covenant
+		icon = GFX_focus_PAL_covenant
+		x = 4
+		y = 4
+		cost = 8
+		prerequisite = { focus = PAL_whose_city }
+		mutually_exclusive = { focus = PAL_council }
+		allow_branch = { has_country_flag = PAL_leaning_covenant }
+		available = { has_country_flag = PAL_leaning_covenant }
+		completion_reward = {
+			set_country_flag = PAL_path_covenant
+			aoh_p_david_design_p10 = yes
+			set_temp_variable = { PAL_unity_d = -5 }
+			PAL_unity_add = yes
+			add_ideas = PAL_s1_horn_and_oath
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = PAL_I_end
+		icon = GFX_focus_PAL_I_end
+		x = 3
+		y = 5
+		cost = 6
+		prerequisite = {
+			focus = PAL_council
+			focus = PAL_covenant
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_david_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_david
+		}
+		completion_reward = {
+			country_event = aoh_pal.107
+			aoh_chapter_1_close = yes
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

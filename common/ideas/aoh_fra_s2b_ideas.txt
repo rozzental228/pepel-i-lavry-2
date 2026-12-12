@@ -1,0 +1,20 @@
+ideas = {
+	country = {
+		FRA_s2b_client_charters = {
+			picture = FRA_generic_1
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		FRA_s2b_direct_admin = {
+			picture = FRA_generic_2
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = -0.03
+			}
+		}
+	}
+}

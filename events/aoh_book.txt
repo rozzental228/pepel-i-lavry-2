@@ -1,0 +1,274 @@
+add_namespace = aoh_book
+country_event = {
+	id = aoh_book.1
+	title = aoh_book.1.t
+	desc = aoh_book.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=1 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.2 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.2
+	title = aoh_book.2.t
+	desc = aoh_book.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=2 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.3 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.3
+	title = aoh_book.3.t
+	desc = aoh_book.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=3 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.4 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.4
+	title = aoh_book.4.t
+	desc = aoh_book.4.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=4 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.5 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.5
+	title = aoh_book.5.t
+	desc = aoh_book.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=5 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.6 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.6
+	title = aoh_book.6.t
+	desc = aoh_book.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=6 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.7 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.7
+	title = aoh_book.7.t
+	desc = aoh_book.7.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=7 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.8 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.8
+	title = aoh_book.8.t
+	desc = aoh_book.8.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=8 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.9 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.9
+	title = aoh_book.9.t
+	desc = aoh_book.9.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=9 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.10 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.10
+	title = aoh_book.10.t
+	desc = aoh_book.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=10 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.11 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.11
+	title = aoh_book.11.t
+	desc = aoh_book.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=11 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.12 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.12
+	title = aoh_book.12.t
+	desc = aoh_book.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=12 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.13 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.13
+	title = aoh_book.13.t
+	desc = aoh_book.13.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=13 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.14 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.14
+	title = aoh_book.14.t
+	desc = aoh_book.14.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=14 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.15 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.15
+	title = aoh_book.15.t
+	desc = aoh_book.15.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=15 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.16 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.16
+	title = aoh_book.16.t
+	desc = aoh_book.16.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=16 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.17 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.17
+	title = aoh_book.17.t
+	desc = aoh_book.17.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=17 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.18 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.18
+	title = aoh_book.18.t
+	desc = aoh_book.18.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=18 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.19 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.19
+	title = aoh_book.19.t
+	desc = aoh_book.19.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=19 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.20 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.20
+	title = aoh_book.20.t
+	desc = aoh_book.20.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=20 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_next
+		country_event = { id = aoh_book.21 }
+	}
+	option = { name = aoh_book_close }
+}
+country_event = {
+	id = aoh_book.21
+	title = aoh_book.21.t
+	desc = aoh_book.21.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	immediate = { log = "AOH|book|page|n=21 tag=[ROOT.GetTag]" }
+	option = {
+		name = aoh_book_home
+		country_event = { id = aoh_book.1 }
+	}
+	option = { name = aoh_book_close }
+}

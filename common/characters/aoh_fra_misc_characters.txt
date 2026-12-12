@@ -1,0 +1,104 @@
+characters = {
+	FRA_minister_audit = {
+		name = FRA_minister_audit
+		country_leader = {
+			ideology = moderatism
+			traits = { }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_FRA_minister_audit
+				small = GFX_aoh_portrait_FRA_minister_audit_small
+			}
+			army = {
+				large = GFX_aoh_portrait_FRA_minister_audit
+				small = GFX_aoh_portrait_FRA_minister_audit_small
+			}
+		}
+	}
+	FRA_chief_of_staff = {
+		name = FRA_chief_of_staff
+		country_leader = {
+			ideology = despotism
+			traits = { }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_FRA_chief_of_staff
+				small = GFX_aoh_portrait_FRA_chief_of_staff_small
+			}
+			army = {
+				large = GFX_aoh_portrait_FRA_chief_of_staff
+				small = GFX_aoh_portrait_FRA_chief_of_staff_small
+			}
+		}
+	}
+	FRA_chamber_speaker = {
+		name = FRA_chamber_speaker
+		country_leader = {
+			ideology = moderatism
+			traits = { }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_FRA_chamber_speaker
+				small = GFX_aoh_portrait_FRA_chamber_speaker_small
+			}
+			army = {
+				large = GFX_aoh_portrait_FRA_chamber_speaker
+				small = GFX_aoh_portrait_FRA_chamber_speaker_small
+			}
+		}
+	}
+	FRA_labour_delegate = {
+		name = FRA_labour_delegate
+		country_leader = {
+			ideology = marxism
+			traits = { }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_FRA_labour_delegate
+				small = GFX_aoh_portrait_FRA_labour_delegate_small
+			}
+			army = {
+				large = GFX_aoh_portrait_FRA_labour_delegate
+				small = GFX_aoh_portrait_FRA_labour_delegate_small
+			}
+		}
+	}
+	FRA_keeper_of_corrections = {
+		name = FRA_keeper_of_corrections
+		country_leader = {
+			ideology = moderatism
+			traits = { }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_FRA_keeper_of_corrections
+				small = GFX_aoh_portrait_FRA_keeper_of_corrections_small
+			}
+			army = {
+				large = GFX_aoh_portrait_FRA_keeper_of_corrections
+				small = GFX_aoh_portrait_FRA_keeper_of_corrections_small
+			}
+		}
+	}
+	FRA_army_envoy = {
+		name = FRA_army_envoy
+		country_leader = {
+			ideology = despotism
+			traits = { }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_FRA_army_envoy
+				small = GFX_aoh_portrait_FRA_army_envoy_small
+			}
+			army = {
+				large = GFX_aoh_portrait_FRA_army_envoy
+				small = GFX_aoh_portrait_FRA_army_envoy_small
+			}
+		}
+	}
+}

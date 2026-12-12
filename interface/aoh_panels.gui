@@ -1,0 +1,4647 @@
+guiTypes = {
+	containerWindowType = {
+		name = "aoh_pn_CHI_mandate_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_bg"
+			spriteType = "GFX_aoh_pn_CHI_mandate_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "CHI_mandate"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "CHI_mandate_desc"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_mandate_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_mandate_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_mandate"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "CHI_m_t_mandate_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_mandate_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_CHI_mandate_mandate_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "CHI_m_t_mandate_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_mandate_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "CHI_m_t_mandate_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_measure_m_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_measure_m_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_measure"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "CHI_m_t_measure_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_measure_m_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_CHI_mandate_measure_m_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "CHI_m_t_measure_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_measure_m_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "CHI_m_t_measure_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_shadow_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_shadow_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_shadow"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "CHI_m_t_shadow_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_shadow_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_CHI_mandate_shadow_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "CHI_m_t_shadow_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_shadow_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "CHI_m_t_shadow_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_seal_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_seal_icon"
+			spriteType = "GFX_focus_CHI_seal_none"
+			position = {
+				x = 292
+				y = 118
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_seal_t"
+			position = {
+				x = 348
+				y = 120
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_seal"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_seal_s"
+			position = {
+				x = 348
+				y = 142
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_CHI_mandate_seal_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_shx_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_shx_icon"
+			spriteType = "GFX_focus_CHI_clique_free"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_shx_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_shx"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_shx_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_CHI_mandate_shx_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_gxc_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_gxc_icon"
+			spriteType = "GFX_focus_CHI_clique_free"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_gxc_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_gxc"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_gxc_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_CHI_mandate_gxc_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_yun_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_yun_icon"
+			spriteType = "GFX_focus_CHI_clique_free"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_yun_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_yun"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_yun_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_CHI_mandate_yun_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_xsm_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_xsm_icon"
+			spriteType = "GFX_focus_CHI_clique_free"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_xsm_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_xsm"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_xsm_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_CHI_mandate_xsm_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_sik_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_sik_icon"
+			spriteType = "GFX_focus_CHI_clique_free"
+			position = {
+				x = 14
+				y = 310
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_sik_t"
+			position = {
+				x = 70
+				y = 312
+			}
+			font = "hoi_16mbs"
+			text = "CHI_m_t_sik"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_mandate_sik_s"
+			position = {
+				x = 70
+				y = 334
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_CHI_mandate_sik_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_silver_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_mandate_silver"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_m_b_silver"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_m_b_silver_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_measure_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_mandate_measure"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_m_b_measure"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_m_b_measure_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_CHI_mandate_ritual_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_mandate_ritual"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_m_b_ritual"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_m_b_ritual_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_ENG_crown_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_bg"
+			spriteType = "GFX_aoh_pn_ENG_crown_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "ENG_crown"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "ENG_crown_desc"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_parl_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_parl_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_parl"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ENG_crown_parl_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_parl_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ENG_crown_parl_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ENG_crown_parl_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_parl_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "ENG_crown_parl_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_dom_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_dom_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_dom"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ENG_crown_dom_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_dom_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ENG_crown_dom_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ENG_crown_dom_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_dom_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "ENG_crown_dom_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_sea_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_sea_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_sea"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ENG_crown_sea_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_sea_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ENG_crown_sea_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ENG_crown_sea_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_sea_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "ENG_crown_sea_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_far_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_far_t"
+			position = {
+				x = 292
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_far"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ENG_crown_far_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_far_v"
+			position = {
+				x = 486
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ENG_crown_far_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ENG_crown_far_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_far_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 142
+			}
+			pdx_tooltip = "ENG_crown_far_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_crown_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_crown_icon"
+			spriteType = "GFX_focus_ENG_seat_crown_one"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_crown_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_seat_crown"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_crown_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ENG_crown_crown_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_fleet_s_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_fleet_s_icon"
+			spriteType = "GFX_focus_ENG_seat_fleet_channel"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_fleet_s_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_seat_fleet"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_fleet_s_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ENG_crown_fleet_s_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_conf_s_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_conf_s_icon"
+			spriteType = "GFX_focus_ENG_seat_conf_none"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_conf_s_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_seat_conf"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_conf_s_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ENG_crown_conf_s_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_north_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_north_icon"
+			spriteType = "GFX_focus_ENG_seat_north_foreign"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_north_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "ENG_crown_seat_north"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ENG_crown_north_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ENG_crown_north_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_house_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ENG_crown_house"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ENG_crown_house"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ENG_crown_house_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_conf_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ENG_crown_conf"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ENG_crown_conf"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ENG_crown_conf_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_fleet_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ENG_crown_fleet"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ENG_crown_fleet"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ENG_crown_fleet_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_ENG_crown_inventory_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ENG_crown_inventory"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ENG_crown_inventory"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ENG_crown_inventory_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_FRA_republic_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_bg"
+			spriteType = "GFX_aoh_pn_FRA_republic_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "FRA_republic"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "FRA_republic_desc"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_legit_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_legit_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_legit"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "FRA_rep_legit_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_legit_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_FRA_republic_legit_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "FRA_rep_legit_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_legit_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "FRA_rep_legit_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_assembly_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_assembly_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_asm"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "FRA_rep_asm_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_assembly_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_FRA_republic_assembly_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "FRA_rep_asm_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_assembly_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "FRA_rep_asm_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_marshals_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_marshals_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_mar"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "FRA_rep_mar_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_marshals_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_FRA_republic_marshals_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "FRA_rep_mar_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_marshals_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "FRA_rep_mar_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_glory_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_glory_t"
+			position = {
+				x = 292
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_glory"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "FRA_rep_glory_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_glory_v"
+			position = {
+				x = 486
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_FRA_republic_glory_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "FRA_rep_glory_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_glory_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 142
+			}
+			pdx_tooltip = "FRA_rep_glory_tip"
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_head_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_head_icon"
+			spriteType = "GFX_focus_FRA_seat_cabinet"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_head_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_seat_head"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_head_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_FRA_republic_head_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_chamber_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_chamber_icon"
+			spriteType = "GFX_focus_FRA_seat_hall_open"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_chamber_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_seat_chamber"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_chamber_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_FRA_republic_chamber_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_council_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_council_icon"
+			spriteType = "GFX_focus_FRA_seat_staff_none"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_council_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_seat_council"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_council_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_FRA_republic_council_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_record_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_record_icon"
+			spriteType = "GFX_focus_FRA_seat_rec_list"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_record_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "FRA_rep_seat_record"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_FRA_republic_record_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_FRA_republic_record_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_convene_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_FRA_republic_convene"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "FRA_rep_convene"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "FRA_rep_convene_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_review_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_FRA_republic_review"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "FRA_rep_review"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "FRA_rep_review_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_correct_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_FRA_republic_correct"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "FRA_rep_correct"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "FRA_rep_correct_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_FRA_republic_official_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_FRA_republic_official"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "FRA_rep_official"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "FRA_rep_official_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_GER_front_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 186
+		}
+		iconType = {
+			name = "aoh_pn_GER_front_bg"
+			spriteType = "GFX_aoh_pn_GER_front_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_front_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "GER_front"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "GER_front_desc"
+		}
+		iconType = {
+			name = "aoh_pn_GER_front_war_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_GER_front_war_icon"
+			spriteType = "GFX_focus_GER_war_peace"
+			position = {
+				x = 14
+				y = 54
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_front_war_t"
+			position = {
+				x = 70
+				y = 56
+			}
+			font = "hoi_16mbs"
+			text = "GER_war_s"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_front_war_s"
+			position = {
+				x = 70
+				y = 78
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_GER_front_war_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_GER_front_berlin_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_GER_front_berlin_icon"
+			spriteType = "GFX_focus_GER_seat_empty"
+			position = {
+				x = 292
+				y = 54
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_front_berlin_t"
+			position = {
+				x = 348
+				y = 56
+			}
+			font = "hoi_16mbs"
+			text = "GER_berlin_s"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_front_berlin_s"
+			position = {
+				x = 348
+				y = 78
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_GER_front_berlin_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_GER_front_front_table_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_front_front_table"
+			position = {
+				x = 30
+				y = 126
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_front_table"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_front_table_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_front_arbitrate_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_front_arbitrate"
+			position = {
+				x = 308
+				y = 126
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_arbitrate"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_arbitrate_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_GER_limit_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_bg"
+			spriteType = "GFX_aoh_pn_GER_limit_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_limit_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "GER_limit"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "GER_limit_desc"
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_peak_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_limit_peak_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "GER_lim_peak"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "GER_lim_peak_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_limit_peak_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_GER_limit_peak_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "GER_lim_peak_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_peak_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "GER_lim_peak_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_tilt_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_limit_tilt_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "GER_lim_tilt"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "GER_lim_tilt_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_limit_tilt_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_GER_limit_tilt_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "GER_lim_tilt_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_tilt_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "GER_lim_tilt_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_check_self_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_check_self"
+			position = {
+				x = 30
+				y = 126
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_check_self"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_check_self_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_check_commission_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_check_commission"
+			position = {
+				x = 308
+				y = 126
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_check_commission"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_check_commission_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_check_oath_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_check_oath"
+			position = {
+				x = 30
+				y = 190
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_check_oath"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_check_oath_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_restore_table_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_restore_table"
+			position = {
+				x = 308
+				y = 190
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_restore_table"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_restore_table_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_shift_staff_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_shift_staff"
+			position = {
+				x = 30
+				y = 254
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_shift_staff"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_shift_staff_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_shift_party_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_shift_party"
+			position = {
+				x = 308
+				y = 254
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_shift_party"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_shift_party_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_unseat_hitler_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_unseat_hitler"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_unseat_hitler"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_unseat_hitler_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_unseat_kaiser_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_unseat_kaiser"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_unseat_kaiser"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_unseat_kaiser_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_unseat_bismarck_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_unseat_bismarck"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_unseat_bismarck"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_unseat_bismarck_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_limit_reseat_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_limit_reseat"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_reseat"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_reseat_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_GER_table_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_bg"
+			spriteType = "GFX_aoh_pn_GER_table_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "GER_table"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "GER_table_desc"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_bis_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_bis_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_m_bis"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "GER_tbl_m_bis_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_bis_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_GER_table_bis_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "GER_tbl_m_bis_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_bis_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "GER_tbl_m_bis_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_hit_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_hit_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_m_hit"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "GER_tbl_m_hit_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_hit_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_GER_table_hit_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "GER_tbl_m_hit_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_hit_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "GER_tbl_m_hit_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_kai_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_kai_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_m_kai"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "GER_tbl_m_kai_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_kai_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_GER_table_kai_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "GER_tbl_m_kai_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_kai_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "GER_tbl_m_kai_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_civ_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_civ_t"
+			position = {
+				x = 292
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_m_civ"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "GER_tbl_m_civ_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_civ_v"
+			position = {
+				x = 486
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_GER_table_civ_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "GER_tbl_m_civ_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_civ_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 142
+			}
+			pdx_tooltip = "GER_tbl_m_civ_tip"
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_bis_s_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_bis_s_icon"
+			spriteType = "GFX_focus_GER_seat_empty"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_bis_s_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_s_bis"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_bis_s_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_GER_table_bis_s_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_hit_s_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_hit_s_icon"
+			spriteType = "GFX_focus_GER_seat_empty"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_hit_s_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_s_hit"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_hit_s_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_GER_table_hit_s_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_kai_s_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_kai_s_icon"
+			spriteType = "GFX_focus_GER_seat_empty"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_kai_s_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_s_kai"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_kai_s_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_GER_table_kai_s_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_form_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_form_icon"
+			spriteType = "GFX_focus_GER_form_1936"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_form_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "GER_tbl_s_form"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_GER_table_form_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_GER_table_form_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_lever_seal_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_table_lever_seal"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_lever_seal"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_lever_seal_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_lever_apparatus_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_table_lever_apparatus"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_lever_apparatus"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_lever_apparatus_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_lever_oath_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_table_lever_oath"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_lever_oath"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_lever_oath_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_GER_table_present_limit_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_GER_table_present_limit"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "GER_b_present_limit"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "GER_b_present_limit_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_ITA_senate_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_bg"
+			spriteType = "GFX_aoh_pn_ITA_senate_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "ITA_senate"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "ITA_senate_desc"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_auth_caes_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_auth_caes_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_auth_caes"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ITA_senate_auth_caes_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_auth_caes_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ITA_senate_auth_caes_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ITA_senate_auth_caes_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_auth_caes_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "ITA_senate_auth_caes_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_auth_aug_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_auth_aug_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_auth_aug"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ITA_senate_auth_aug_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_auth_aug_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ITA_senate_auth_aug_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ITA_senate_auth_aug_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_auth_aug_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "ITA_senate_auth_aug_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_auspices_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_auspices_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_auspices"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ITA_senate_auspices_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_auspices_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ITA_senate_auspices_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ITA_senate_auspices_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_auspices_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "ITA_senate_auspices_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_concord_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_concord_t"
+			position = {
+				x = 292
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_concord"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "ITA_senate_concord_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_concord_v"
+			position = {
+				x = 486
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_ITA_senate_concord_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "ITA_senate_concord_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_concord_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 142
+			}
+			pdx_tooltip = "ITA_senate_concord_tip"
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_imperium_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_imperium_icon"
+			spriteType = "GFX_focus_ITA_seat_imp_empty"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_imperium_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_seat_imp"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_imperium_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ITA_senate_imperium_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_tribunate_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_tribunate_icon"
+			spriteType = "GFX_focus_ITA_seat_trib_free"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_tribunate_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_seat_trib"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_tribunate_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ITA_senate_tribunate_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_curia_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_curia_icon"
+			spriteType = "GFX_focus_ITA_seat_cur_free"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_curia_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_seat_cur"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_curia_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ITA_senate_curia_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_praetors_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_praetors_icon"
+			spriteType = "GFX_focus_ITA_seat_pra_free"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_praetors_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "ITA_senate_seat_pra"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_ITA_senate_praetors_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_ITA_senate_praetors_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_sacrifice_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ITA_senate_sacrifice"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ITA_senate_btn_sacrifice"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ITA_senate_btn_sacrifice_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_convene_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ITA_senate_convene"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ITA_senate_btn_convene"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ITA_senate_btn_convene_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_demote_caesar_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ITA_senate_demote_caesar"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ITA_senate_btn_demote_caesar"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ITA_senate_btn_demote_caesar_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_ITA_senate_demote_augustus_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_ITA_senate_demote_augustus"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "ITA_senate_btn_demote_augustus"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "ITA_senate_btn_demote_augustus_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_PAL_tribes_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_bg"
+			spriteType = "GFX_aoh_pn_PAL_tribes_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "PAL_tribes"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "PAL_tribes_desc"
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_unity_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_unity_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_unity"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "PAL_tribes_unity_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_unity_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_PAL_tribes_unity_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "PAL_tribes_unity_tip"
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_unity_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "PAL_tribes_unity_tip"
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_lands_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_lands_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_lands"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "PAL_tribes_lands_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_lands_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_PAL_tribes_lands_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "PAL_tribes_lands_tip"
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_lands_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "PAL_tribes_lands_tip"
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_path_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_path_icon"
+			spriteType = "GFX_focus_PAL_seat_blank"
+			position = {
+				x = 14
+				y = 118
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_path_t"
+			position = {
+				x = 70
+				y = 120
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_seat_path"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_path_s"
+			position = {
+				x = 70
+				y = 142
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_PAL_tribes_path_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_throne_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_throne_icon"
+			spriteType = "GFX_focus_PAL_seat_blank"
+			position = {
+				x = 292
+				y = 118
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_throne_t"
+			position = {
+				x = 348
+				y = 120
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_seat_throne"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_throne_s"
+			position = {
+				x = 348
+				y = 142
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_PAL_tribes_throne_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_law_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_law_icon"
+			spriteType = "GFX_focus_PAL_seat_blank"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_law_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_seat_law"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_law_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_PAL_tribes_law_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_heir_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_heir_icon"
+			spriteType = "GFX_focus_PAL_seat_blank"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_heir_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_seat_heir"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_heir_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_PAL_tribes_heir_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_sanh_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_sanh_icon"
+			spriteType = "GFX_focus_PAL_seat_blank"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_sanh_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_seat_sanh"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_sanh_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_PAL_tribes_sanh_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_moriah_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_moriah_icon"
+			spriteType = "GFX_focus_PAL_seat_blank"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_moriah_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "PAL_tribes_seat_moriah"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_PAL_tribes_moriah_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_PAL_tribes_moriah_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_assembly_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_PAL_tribes_assembly"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "PAL_tribes_assembly"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "PAL_tribes_assembly_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_horn_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_PAL_tribes_horn"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "PAL_tribes_horn"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "PAL_tribes_horn_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_gate_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_PAL_tribes_gate"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "PAL_tribes_gate"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "PAL_tribes_gate_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_PAL_tribes_shechem_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_PAL_tribes_shechem"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "PAL_tribes_shechem"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "PAL_tribes_shechem_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_SOV_mausoleum_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_bg"
+			spriteType = "GFX_aoh_pn_SOV_mausoleum_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "SOV_mausoleum"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "SOV_mausoleum_desc"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_stalin_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_stalin_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_stalin"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "SOV_mausoleum_stalin_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_stalin_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_SOV_mausoleum_stalin_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "SOV_mausoleum_stalin_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_stalin_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "SOV_mausoleum_stalin_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_lenin_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_lenin_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_lenin"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "SOV_mausoleum_lenin_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_lenin_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_SOV_mausoleum_lenin_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "SOV_mausoleum_lenin_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_lenin_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "SOV_mausoleum_lenin_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_marx_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_marx_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_marx"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "SOV_mausoleum_marx_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_marx_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_SOV_mausoleum_marx_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "SOV_mausoleum_marx_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_marx_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "SOV_mausoleum_marx_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_inventory_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_inventory_t"
+			position = {
+				x = 292
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_inventory"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "SOV_mausoleum_inventory_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_inventory_v"
+			position = {
+				x = 486
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_SOV_mausoleum_inventory_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "SOV_mausoleum_inventory_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_inventory_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 142
+			}
+			pdx_tooltip = "SOV_mausoleum_inventory_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_support_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_support_t"
+			position = {
+				x = 14
+				y = 180
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_support"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "SOV_mausoleum_support_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_support_v"
+			position = {
+				x = 208
+				y = 180
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_SOV_mausoleum_support_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "SOV_mausoleum_support_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_support_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 206
+			}
+			pdx_tooltip = "SOV_mausoleum_support_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_nkvd_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_nkvd_t"
+			position = {
+				x = 292
+				y = 180
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_nkvd"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "SOV_mausoleum_nkvd_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_nkvd_v"
+			position = {
+				x = 486
+				y = 180
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_SOV_mausoleum_nkvd_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "SOV_mausoleum_nkvd_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_nkvd_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 206
+			}
+			pdx_tooltip = "SOV_mausoleum_nkvd_tip"
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_ruler_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_ruler_icon"
+			spriteType = "GFX_focus_SOV_seat_ruler_stalin"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_ruler_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_seat_ruler"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_ruler_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_SOV_mausoleum_ruler_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_mausoleum_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_mausoleum_icon"
+			spriteType = "GFX_focus_SOV_seat_maus_silent"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_mausoleum_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_seat_mausoleum"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_mausoleum_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_SOV_mausoleum_mausoleum_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_marshal_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_marshal_icon"
+			spriteType = "GFX_focus_SOV_seat_marsh_ranks"
+			position = {
+				x = 14
+				y = 310
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_marshal_t"
+			position = {
+				x = 70
+				y = 312
+			}
+			font = "hoi_16mbs"
+			text = "SOV_mausoleum_seat_marshal"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_SOV_mausoleum_marshal_s"
+			position = {
+				x = 70
+				y = 334
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_SOV_mausoleum_marshal_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_check_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_SOV_mausoleum_check"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "SOV_mausoleum_check"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "SOV_mausoleum_check_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_protocol_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_SOV_mausoleum_protocol"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "SOV_mausoleum_protocol"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "SOV_mausoleum_protocol_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_SOV_mausoleum_session_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_SOV_mausoleum_session"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "SOV_mausoleum_session"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "SOV_mausoleum_session_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_UKR_rada_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_bg"
+			spriteType = "GFX_aoh_pn_UKR_rada_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "UKR_rada"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "UKR_rada_desc"
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_mace_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_mace_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "UKR_rada_mace"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "UKR_rada_mace_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_mace_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_UKR_rada_mace_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "UKR_rada_mace_tip"
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_mace_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "UKR_rada_mace_tip"
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_cap_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_cap_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "UKR_rada_cap"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "UKR_rada_cap_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_cap_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_UKR_rada_cap_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "UKR_rada_cap_tip"
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_cap_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "UKR_rada_cap_tip"
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_unity_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_unity_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "UKR_rada_unity"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "UKR_rada_unity_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_unity_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_UKR_rada_unity_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "UKR_rada_unity_tip"
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_unity_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "UKR_rada_unity_tip"
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_rada_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_rada_icon"
+			spriteType = "GFX_focus_UKR_seat_rada_open"
+			position = {
+				x = 292
+				y = 118
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_rada_t"
+			position = {
+				x = 348
+				y = 120
+			}
+			font = "hoi_16mbs"
+			text = "UKR_rada_seat_rada"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_rada_s"
+			position = {
+				x = 348
+				y = 142
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_UKR_rada_rada_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_kyiv_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_kyiv_icon"
+			spriteType = "GFX_focus_UKR_seat_kyiv_rada"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_kyiv_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "UKR_rada_seat_kyiv"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_kyiv_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_UKR_rada_kyiv_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_lavra_s_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_lavra_s_icon"
+			spriteType = "GFX_focus_UKR_seat_lavra_mute"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_lavra_s_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "UKR_rada_seat_lavra"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_lavra_s_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_UKR_rada_lavra_s_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_crown_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_crown_icon"
+			spriteType = "GFX_focus_UKR_seat_crown_none"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_crown_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "UKR_rada_seat_crown"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_UKR_rada_crown_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_UKR_rada_crown_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_abdicate_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_UKR_rada_abdicate"
+			position = {
+				x = 308
+				y = 254
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "UKR_rada_abdicate"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "UKR_rada_abdicate_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_session_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_UKR_rada_session"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "UKR_rada_session"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "UKR_rada_session_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_circle_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_UKR_rada_circle"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "UKR_rada_circle"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "UKR_rada_circle_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_lavra_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_UKR_rada_lavra"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "UKR_rada_lavra"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "UKR_rada_lavra_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_UKR_rada_reconcile_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_UKR_rada_reconcile"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "UKR_rada_reconcile"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "UKR_rada_reconcile_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
+		name = "aoh_pn_USA_congress_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 442
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_bg"
+			spriteType = "GFX_aoh_pn_USA_congress_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "USA_congress"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "USA_congress_desc"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_votes_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_votes_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_m_votes"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "USA_congress_m_votes_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_votes_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_USA_congress_votes_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "USA_congress_m_votes_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_votes_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "USA_congress_m_votes_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_design_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_design_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_m_design"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "USA_congress_m_design_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_design_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_USA_congress_design_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "USA_congress_m_design_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_design_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "USA_congress_m_design_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_north_m_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_north_m_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_m_north"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "USA_congress_m_north_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_north_m_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_USA_congress_north_m_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "USA_congress_m_north_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_north_m_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "USA_congress_m_north_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_south_m_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_south_m_t"
+			position = {
+				x = 292
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_m_south"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "USA_congress_m_south_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_south_m_v"
+			position = {
+				x = 486
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_USA_congress_south_m_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "USA_congress_m_south_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_south_m_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 142
+			}
+			pdx_tooltip = "USA_congress_m_south_tip"
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_speaker_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_speaker_icon"
+			spriteType = "GFX_focus_USA_cong_speaker_south"
+			position = {
+				x = 14
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_speaker_t"
+			position = {
+				x = 70
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_seat_speaker"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_speaker_s"
+			position = {
+				x = 70
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_USA_congress_speaker_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_court_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_court_icon"
+			spriteType = "GFX_focus_USA_cong_court_open"
+			position = {
+				x = 292
+				y = 182
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_court_t"
+			position = {
+				x = 348
+				y = 184
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_seat_court"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_court_s"
+			position = {
+				x = 348
+				y = 206
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_USA_congress_court_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_lincoln_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_lincoln_icon"
+			spriteType = "GFX_focus_USA_cong_chair_gone"
+			position = {
+				x = 14
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_lincoln_t"
+			position = {
+				x = 70
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_seat_lincoln"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_lincoln_s"
+			position = {
+				x = 70
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_USA_congress_lincoln_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_veto_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_veto_icon"
+			spriteType = "GFX_focus_USA_cong_veto_desk"
+			position = {
+				x = 292
+				y = 246
+			}
+			scale = 0.55
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_veto_t"
+			position = {
+				x = 348
+				y = 248
+			}
+			font = "hoi_16mbs"
+			text = "USA_congress_seat_veto"
+			maxWidth = 198
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_USA_congress_veto_s"
+			position = {
+				x = 348
+				y = 270
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_USA_congress_veto_stx"
+			maxWidth = 198
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_north_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_USA_congress_north"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "USA_congress_btn_north"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "USA_congress_btn_north_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_south_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_USA_congress_south"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "USA_congress_btn_south"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "USA_congress_btn_south_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_whip_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_USA_congress_whip"
+			position = {
+				x = 30
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "USA_congress_btn_whip"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "USA_congress_btn_whip_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_USA_congress_session_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 366
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_USA_congress_session"
+			position = {
+				x = 308
+				y = 382
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "USA_congress_btn_session"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "USA_congress_btn_session_tip"
+			clicksound = click_default
+		}
+	}
+}

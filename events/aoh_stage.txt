@@ -1,0 +1,57 @@
+add_namespace = aoh_stage
+country_event = {
+	id = aoh_stage.2
+	title = aoh_stage.2.t
+	desc = aoh_stage.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_stage.a }
+}
+country_event = {
+	id = aoh_stage.3
+	title = aoh_stage.3.t
+	desc = aoh_stage.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_stage.a }
+}
+country_event = {
+	id = aoh_stage.4
+	title = aoh_stage.4.t
+	desc = aoh_stage.4.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_stage.a }
+}
+country_event = {
+	id = aoh_stage.5
+	title = aoh_stage.5.t
+	desc = aoh_stage.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_stage.a }
+}
+country_event = {
+	id = aoh_stage.6
+	title = aoh_stage.6.t
+	desc = aoh_stage.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_stage.a }
+}
+country_event = {
+	id = aoh_stage.7
+	title = aoh_stage.7.t
+	desc = aoh_stage.7.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_stage.a }
+}
+country_event = {
+	id = aoh_stage.8
+	title = aoh_stage.8.t
+	desc = aoh_stage.8.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_stage.a }
+}

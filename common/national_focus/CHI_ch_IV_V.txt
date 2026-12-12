@@ -1,0 +1,307 @@
+focus_tree = {
+	id = CHI_ch_IV_V
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = CHI
+			check_variable = {
+				var = aoh_tree
+				value = 5
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = CHI_4_1_echo_of_w7
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 3
+		y = 0
+		cost = 3
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_CHI_3_8_eastern_armistice_tally
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_CHI_3_8_eastern_armistice_tally
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.200
+			country_event = aoh_chi.215
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_4_2_barkenko_copies
+		icon = GFX_focus_CHI_4_2_barkenko_copies
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = CHI_4_1_echo_of_w7 }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.201
+			if = {
+				limit = { has_country_flag = CHI_path_kmt }
+				country_event = aoh_chi.214
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_4_3_northern_railways
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 4
+		y = 3
+		cost = 8
+		prerequisite = { focus = CHI_4_1_echo_of_w7 }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_chi.211
+			if = {
+				limit = { has_country_flag = CHI_ruler_mao }
+				country_event = aoh_chi.212
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_4_4a_qin_legend_command
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = { focus = CHI_4_2_barkenko_copies }
+		mutually_exclusive = { focus = CHI_4_4b_mao_comintern_schism }
+		allow_branch = {
+			NOT = { has_country_flag = CHI_ruler_mao }
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = CHI_ruler_mao }
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+					NOT = { has_global_flag = aoh_p_qin_soft }
+					check_variable = {
+						var = global.aoh_p_qin_drift
+						value = 75
+						compare = greater_than_or_equals
+					}
+					NOT = { has_country_flag = CHI_s4_legend_seen }
+				}
+				country_event = aoh_chi.202
+			}
+			else = { country_event = aoh_chi.206 }
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = CHI_barkenko_secret
+						has_country_flag = CHI_barkenko_read
+					}
+				}
+				country_event = aoh_chi.213
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_4_4b_mao_comintern_schism
+		icon = GFX_goal_generic_war_with_comintern
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = CHI_4_2_barkenko_copies }
+		mutually_exclusive = { focus = CHI_4_4a_qin_legend_command }
+		allow_branch = { has_country_flag = CHI_ruler_mao }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_ruler_mao
+		}
+		completion_reward = { country_event = aoh_chi.204 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_4_5a_qin_search_for_elixir
+		icon = GFX_goal_generic_scientific_exchange
+		x = 0
+		y = 3
+		cost = 6
+		prerequisite = { focus = CHI_4_4a_qin_legend_command }
+		allow_branch = {
+			NOT = { has_country_flag = CHI_ruler_mao }
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = CHI_ruler_mao }
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+				}
+				country_event = aoh_chi.207
+			}
+			else = { country_event = aoh_chi.208 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_4_5b_mao_destroy_or_guard_shards
+		icon = GFX_goal_generic_fortify_city
+		x = 2
+		y = 3
+		cost = 8
+		prerequisite = { focus = CHI_4_4b_mao_comintern_schism }
+		allow_branch = { has_country_flag = CHI_ruler_mao }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_ruler_mao
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = CHI_seal_adviser }
+				country_event = aoh_chi.210
+			}
+			else = { country_event = aoh_chi.209 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_4_6_ready_for_north
+		icon = GFX_goal_generic_defence
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = { focus = CHI_4_3_northern_railways }
+		prerequisite = {
+			focus = CHI_4_5a_qin_search_for_elixir
+			focus = CHI_4_5b_mao_destroy_or_guard_shards
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			aoh_chapter_5_close = yes
+			set_country_flag = CHI_s4_north_ready
+			if = {
+				limit = {
+					NOT = { has_country_flag = CHI_ruler_mao }
+				}
+				country_event = aoh_chi.205
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_5_1_russia_chooses
+		icon = GFX_focus_CHI_5_1_russia_chooses
+		x = 2
+		y = 5
+		cost = 3
+		prerequisite = { focus = CHI_4_6_ready_for_north }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ms_russia_united
+			has_global_flag = aoh_ms_russia_direction
+		}
+		completion_reward = {
+			set_country_flag = CHI_s5_north_wind_read
+			country_event = aoh_chi.267
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+				}
+				country_event = aoh_chi.266
+			}
+			aoh_chapter_6_close = yes
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

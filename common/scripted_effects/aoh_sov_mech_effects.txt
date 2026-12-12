@@ -1,0 +1,54 @@
+SOV_mech_refresh = {
+	if = {
+		limit = { has_country_flag = SOV_state_init }
+		set_variable = { SOV_mech_stab = SOV_inventory }
+		subtract_from_variable = { SOV_mech_stab = 50 }
+		divide_variable = { SOV_mech_stab = 1000 }
+		set_variable = { SOV_mech_ppg = SOV_party_support }
+		subtract_from_variable = { SOV_mech_ppg = SOV_nkvd_pressure }
+		divide_variable = { SOV_mech_ppg = 500 }
+		set_variable = { SOV_mech_war = SOV_force_stalin }
+		subtract_from_variable = { SOV_mech_war = 50 }
+		divide_variable = { SOV_mech_war = 1000 }
+		if = {
+			limit = {
+				check_variable = { SOV_inventory < 16 }
+				NOT = { has_country_flag = SOV_mech_inv_low }
+			}
+			set_country_flag = SOV_mech_inv_low
+			country_event = { id = aoh_sov.1410 }
+		}
+		if = {
+			limit = {
+				check_variable = { SOV_inventory > 84 }
+				NOT = { has_country_flag = SOV_mech_inv_high }
+			}
+			set_country_flag = SOV_mech_inv_high
+			country_event = { id = aoh_sov.1411 }
+		}
+		if = {
+			limit = {
+				check_variable = { SOV_force_stalin > 79 }
+				NOT = { has_country_flag = SOV_mech_heir_stalin }
+			}
+			set_country_flag = SOV_mech_heir_stalin
+			country_event = { id = aoh_sov.1412 }
+		}
+		if = {
+			limit = {
+				check_variable = { SOV_force_lenin > 79 }
+				NOT = { has_country_flag = SOV_mech_heir_lenin }
+			}
+			set_country_flag = SOV_mech_heir_lenin
+			country_event = { id = aoh_sov.1413 }
+		}
+		if = {
+			limit = {
+				check_variable = { SOV_force_marx > 79 }
+				NOT = { has_country_flag = SOV_mech_heir_marx }
+			}
+			set_country_flag = SOV_mech_heir_marx
+			country_event = { id = aoh_sov.1414 }
+		}
+	}
+}

@@ -1,0 +1,592 @@
+focus_tree = {
+	id = UKR_ch_IIb
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = UKR
+			check_variable = {
+				var = aoh_tree
+				value = 3
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = UKR_cos_tavria
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 10
+		y = 0
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_cos_march
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_cos_march
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = { country_event = aoh_ukr.355 }
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = UKR_bucharest
+		icon = GFX_goal_generic_demand_territory
+		x = 6
+		y = 0
+		cost = 4
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_army_registry
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_UKR_army_registry
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = { country_event = aoh_ukr.204 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_s2_u_P4c
+		icon = GFX_goal_generic_dangerous_deal
+		x = 5
+		y = 2
+		cost = 3
+		prerequisite = { focus = UKR_bucharest }
+		prerequisite = { focus = UKR_civ_plebs }
+		mutually_exclusive = { focus = UKR_u_P4 }
+		available = {
+			tag = UKR
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P4_is_waiting = yes
+			aoh_war_P4C_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = UKR_p4_plebiscite
+		}
+		completion_reward = {
+			aoh_war_P4_skip = yes
+			aoh_war_P4C_start = yes
+			set_country_flag = UKR_p4_started
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = UKR_u_P4
+		icon = GFX_focus_UKR_u_P4
+		x = 7
+		y = 2
+		cost = 3
+		prerequisite = { focus = UKR_bucharest }
+		mutually_exclusive = { focus = UKR_s2_u_P4c }
+		available = {
+			tag = UKR
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P4_is_waiting = yes
+			aoh_war_P4C_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			NOT = { has_country_flag = UKR_p4_plebiscite }
+		}
+		completion_reward = {
+			aoh_war_P4C_skip = yes
+			aoh_war_P4_start = yes
+			set_country_flag = UKR_p4_started
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = UKR_p4_terms
+		icon = GFX_goal_generic_forceful_treaty
+		x = 5
+		y = 3
+		cost = 3
+		prerequisite = {
+			focus = UKR_u_P4
+			focus = UKR_s2_u_P4c
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P4_is_done = yes
+			aoh_war_P4C_is_done = yes
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_P4_tier_ROM
+							value = 1
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_P4_tier_BUL
+							value = 1
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_P4C_tier_BUL
+							value = 1
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				country_event = aoh_ukr.205
+			}
+			else = {
+				set_country_flag = UKR_p4_closed
+				country_event = aoh_ukr.206
+			}
+			if = {
+				limit = { has_country_flag = UKR_p4_plebiscite }
+				ROM = { country_event = aoh_ukr.341 }
+				set_country_flag = UKR_p4_plebiscite2
+			}
+			if = {
+				limit = {
+					OR = {
+						NOT = {
+							ITA = { exists = yes }
+						}
+						has_global_flag = aoh_war_P3_won_B
+					}
+				}
+				set_country_flag = UKR_balkan_alone
+				set_global_flag = UKR_balkan_alone
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_u_P5
+		icon = GFX_focus_UKR_u_P5
+		x = 4
+		y = 4
+		cost = 3
+		prerequisite = { focus = UKR_p4_terms }
+		mutually_exclusive = { focus = UKR_s2_u_P5u }
+		available = {
+			tag = UKR
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P5_is_waiting = yes
+			aoh_war_P5U_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			NOT = { has_country_flag = UKR_balkan_alone }
+		}
+		completion_reward = {
+			aoh_war_P5U_skip = yes
+			aoh_war_P5_start = yes
+			set_country_flag = UKR_p5_started
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = UKR_s2_u_P5u
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 6
+		y = 4
+		cost = 3
+		prerequisite = { focus = UKR_p4_terms }
+		mutually_exclusive = { focus = UKR_u_P5 }
+		available = {
+			tag = UKR
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P5_is_waiting = yes
+			aoh_war_P5U_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = UKR_balkan_alone
+		}
+		completion_reward = {
+			aoh_war_P5_skip = yes
+			aoh_war_P5U_start = yes
+			set_country_flag = UKR_p5_started
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = UKR_rome_protocol
+		icon = GFX_goal_generic_military_deal
+		x = 5
+		y = 5
+		cost = 3
+		prerequisite = {
+			focus = UKR_u_P5
+			focus = UKR_s2_u_P5u
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P5_is_done = yes
+			aoh_war_P5U_is_done = yes
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = UKR_balkan_alone }
+				country_event = aoh_ukr.208
+			}
+			else = { country_event = aoh_ukr.207 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_s2_u_balk
+		icon = GFX_goal_generic_territory_or_war
+		x = 6
+		y = 6
+		cost = 2
+		prerequisite = { focus = UKR_rome_protocol }
+		available = {
+			tag = UKR
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_BALK_is_waiting = yes
+			has_country_flag = UKR_balkan_dispute
+			NOT = { has_country_flag = aoh_slot_busy }
+		}
+		completion_reward = { aoh_war_BALK_start = yes }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = UKR_het_bessar
+		icon = GFX_goal_generic_demand_territory
+		x = 0
+		y = 0
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_s1_final
+				has_country_flag = aoh_tskip_1
+			}
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_s1
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_s1_final
+				has_country_flag = aoh_tskip_1
+			}
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_s1
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		completion_reward = {
+			country_event = aoh_ukr.403
+			if = {
+				limit = { has_country_flag = UKR_het_peasant_revolt }
+				country_event = aoh_ukr.406
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_warsaw
+		icon = GFX_goal_generic_political_pressure
+		x = 4
+		y = 6
+		cost = 4
+		prerequisite = { focus = UKR_rome_protocol }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_BALK_is_done = yes
+		}
+		completion_reward = {
+			country_event = aoh_ukr.209
+			if = {
+				limit = {
+					73 = { is_owned_by = GER }
+					has_global_flag = aoh_war_P6_settled_CZE
+				}
+				country_event = aoh_ukr.210
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_u_P6a
+		icon = GFX_focus_UKR_u_P6a
+		x = 2
+		y = 7
+		cost = 3
+		prerequisite = { focus = UKR_warsaw }
+		mutually_exclusive = { focus = UKR_s2_u_P6u }
+		bypass = {
+			NOT = {
+				POL = { exists = yes }
+			}
+		}
+		available = {
+			tag = UKR
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P6a_is_waiting = yes
+			aoh_war_P6aU_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = UKR_p6a_partner
+		}
+		completion_reward = {
+			aoh_war_P6aU_skip = yes
+			aoh_war_P6a_start = yes
+			set_country_flag = UKR_p6a_started
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = UKR_s2_u_P6u
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 4
+		y = 7
+		cost = 3
+		prerequisite = { focus = UKR_warsaw }
+		mutually_exclusive = { focus = UKR_u_P6a }
+		bypass = {
+			NOT = {
+				POL = { exists = yes }
+			}
+		}
+		available = {
+			tag = UKR
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P6a_is_waiting = yes
+			aoh_war_P6aU_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = UKR_p6a_alone
+		}
+		completion_reward = {
+			aoh_war_P6a_skip = yes
+			aoh_war_P6aU_start = yes
+			set_country_flag = UKR_p6a_started
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = UKR_het_polissia
+		icon = GFX_goal_generic_fortify_city
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = UKR_het_bessar }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = {
+			country_event = aoh_ukr.404
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = UKR_mono_form_banner
+						has_country_flag = UKR_mono_form_charter
+					}
+				}
+				country_event = aoh_ukr.405
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_civ_plebs
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 4
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_bucharest }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_civ_s1
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		bypass = { has_country_flag = UKR_p4_ultimatum }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			has_country_flag = UKR_p4_plebiscite
+			NOT = { has_country_flag = UKR_mono_form_coup }
+			OR = {
+				has_country_flag = aoh_fd_UKR_civ_s1
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					ROM = { exists = yes }
+				}
+				ROM = { country_event = aoh_ukr.340 }
+			}
+			country_event = aoh_ukr.303
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = UKR_mono_form_banner
+						has_country_flag = UKR_mono_form_charter
+					}
+				}
+				country_event = aoh_ukr.304
+			}
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = UKR_s2_final
+		icon = GFX_focus_UKR_s2_final
+		x = 6
+		y = 7
+		cost = 4
+		prerequisite = { focus = UKR_warsaw }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			NOT = { aoh_war_P4_is_running = yes }
+			NOT = { aoh_war_P4C_is_running = yes }
+			NOT = { aoh_war_P5_is_running = yes }
+			NOT = { aoh_war_P5U_is_running = yes }
+			NOT = { aoh_war_P6a_is_running = yes }
+			NOT = { aoh_war_P6aU_is_running = yes }
+			NOT = { aoh_war_BALK_is_running = yes }
+		}
+		completion_reward = {
+			if = {
+				limit = { aoh_war_P4_is_waiting = yes }
+				aoh_war_P4_skip = yes
+			}
+			if = {
+				limit = { aoh_war_P4C_is_waiting = yes }
+				aoh_war_P4C_skip = yes
+			}
+			if = {
+				limit = { aoh_war_P5_is_waiting = yes }
+				aoh_war_P5_skip = yes
+			}
+			if = {
+				limit = { aoh_war_P5U_is_waiting = yes }
+				aoh_war_P5U_skip = yes
+			}
+			if = {
+				limit = { aoh_war_P6a_is_waiting = yes }
+				aoh_war_P6a_skip = yes
+			}
+			if = {
+				limit = { aoh_war_P6aU_is_waiting = yes }
+				aoh_war_P6aU_skip = yes
+			}
+			if = {
+				limit = { aoh_war_BALK_is_waiting = yes }
+				aoh_war_BALK_skip = yes
+			}
+			country_event = aoh_ukr.211
+			aoh_chapter_3_close = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_civ_minor
+		icon = GFX_goal_generic_scientific_exchange
+		x = 3
+		y = 2
+		cost = 5
+		prerequisite = { focus = UKR_civ_plebs }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				aoh_war_P6a_is_running = yes
+				aoh_war_P6a_is_done = yes
+				aoh_war_P6aU_is_running = yes
+				aoh_war_P6aU_is_done = yes
+				NOT = {
+					POL = { exists = yes }
+				}
+			}
+			NOT = { has_country_flag = UKR_mono_form_coup }
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					92 = { is_owned_by = ROOT }
+					94 = { is_owned_by = ROOT }
+				}
+				country_event = aoh_ukr.305
+			}
+			else = { country_event = aoh_ukr.306 }
+		}
+		ai_will_do = { factor = 20 }
+	}
+}

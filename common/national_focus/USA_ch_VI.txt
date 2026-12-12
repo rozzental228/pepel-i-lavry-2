@@ -1,0 +1,1091 @@
+focus_tree = {
+	id = USA_ch_VI
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USA
+			check_variable = {
+				var = aoh_tree
+				value = 7
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = USA_s6_dormant_anchor
+		icon = GFX_focus_USA_s6_dormant_anchor
+		x = 9
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s5_before_dawn
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 0
+				compare = equals
+			}
+			has_global_flag = aoh_p_lincoln_called
+			OR = {
+				has_country_flag = aoh_fd_USA_s5_before_dawn
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		completion_reward = { country_event = aoh_usa.300 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_constitutional_hearings
+		icon = GFX_focus_USA_s6_constitutional_hearings
+		x = 4
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s6_dormant_anchor }
+		available = {
+			has_country_flag = USA_hearing_pending
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 2
+				compare = equals
+			}
+			NOT = { has_country_flag = USA_witness_final }
+			NOT = { has_country_flag = USA_ruler_confirmed }
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = USA_court_pushed }
+				country_event = aoh_usa.301
+			}
+			else = { country_event = aoh_usa.302 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_empty_chair
+		icon = GFX_focus_USA_s6_empty_chair
+		x = 11
+		y = 0
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s5_before_dawn
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			OR = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 4
+					compare = equals
+				}
+				NOT = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_lincoln_life
+							value = 1
+							compare = equals
+						}
+						AND = {
+							check_variable = {
+								var = global.aoh_p_lincoln_life
+								value = 0
+								compare = equals
+							}
+							has_global_flag = aoh_p_lincoln_called
+						}
+					}
+				}
+			}
+			OR = {
+				has_country_flag = aoh_fd_USA_s5_before_dawn
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		completion_reward = {
+			country_event = aoh_usa.307
+			set_country_flag = USA_chair_empty
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_second_inauguration
+		icon = GFX_focus_USA_s6_second_inauguration
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s6_constitutional_hearings }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_ruler_confirmed
+		}
+		completion_reward = { country_event = aoh_usa.306 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_witness_steps
+		icon = GFX_goal_generic_propaganda
+		x = 6
+		y = 2
+		cost = 6
+		prerequisite = {
+			focus = USA_s6_constitutional_hearings
+			focus = USA_s6_dormant_anchor
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 2
+				compare = equals
+			}
+			has_country_flag = USA_witness_final
+		}
+		completion_reward = { country_event = aoh_usa.303 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_witness_train
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 6
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s6_witness_steps }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 2
+				compare = equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.304 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_witness_conscience
+		icon = GFX_focus_USA_s6_witness_conscience
+		x = 6
+		y = 4
+		cost = 6
+		prerequisite = { focus = USA_s6_witness_train }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 2
+				compare = equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.305 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_union_emergency
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s6_second_inauguration }
+		mutually_exclusive = {
+			focus = USA_s6_freedom_rights
+			focus = USA_s6_peace_hemisphere
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_union
+			NOT = { has_country_flag = USA_w9b_defeat }
+		}
+		completion_reward = {
+			add_ideas = USA_union_emergency
+			add_to_variable = { USA_cong_design = 20 }
+			USA_cong_apply = yes
+			aoh_p_lincoln_design_p20 = yes
+			aoh_p_lincoln_drift_p10 = yes
+			country_event = aoh_usa.400
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_freedom_rights
+		icon = GFX_goal_generic_improve_relations
+		x = 2
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s6_second_inauguration }
+		mutually_exclusive = {
+			focus = USA_s6_union_emergency
+			focus = USA_s6_peace_hemisphere
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_freedom
+		}
+		completion_reward = { country_event = aoh_usa.404 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_peace_hemisphere
+		icon = GFX_goal_generic_fortify_city
+		x = 4
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s6_second_inauguration }
+		mutually_exclusive = {
+			focus = USA_s6_union_emergency
+			focus = USA_s6_freedom_rights
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_peace
+		}
+		completion_reward = { country_event = aoh_usa.408 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_union_guard
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 4
+		cost = 6
+		prerequisite = { focus = USA_s6_union_emergency }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_union
+			NOT = { has_country_flag = USA_w9b_defeat }
+		}
+		completion_reward = {
+			add_ideas = USA_union_guard
+			country_event = aoh_usa.401
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_freedom_south
+		icon = GFX_goal_generic_demand_territory
+		x = 2
+		y = 4
+		cost = 6
+		prerequisite = { focus = USA_s6_freedom_rights }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_freedom
+		}
+		completion_reward = { country_event = aoh_usa.405 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_peace_mediation
+		icon = GFX_goal_generic_improve_relations
+		x = 4
+		y = 4
+		cost = 6
+		prerequisite = { focus = USA_s6_peace_hemisphere }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_peace
+		}
+		completion_reward = {
+			aoh_res_suppress = yes
+			country_event = aoh_usa.409
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_union_mobilize
+		icon = GFX_goal_generic_production2_shine
+		x = 0
+		y = 5
+		cost = 6
+		prerequisite = { focus = USA_s6_union_guard }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_union
+			NOT = { has_country_flag = USA_w9b_defeat }
+		}
+		completion_reward = {
+			add_ideas = USA_total_mobilization
+			aoh_p_lincoln_drift_p10 = yes
+			country_event = aoh_usa.402
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_freedom_new_deal
+		icon = GFX_goal_generic_consumer_goods
+		x = 2
+		y = 5
+		cost = 6
+		prerequisite = { focus = USA_s6_freedom_south }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_freedom
+		}
+		completion_reward = {
+			add_ideas = USA_wartime_new_deal
+			country_event = aoh_usa.406
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_peace_minutemen
+		icon = GFX_goal_generic_cavalry
+		x = 4
+		y = 5
+		cost = 6
+		prerequisite = { focus = USA_s6_peace_mediation }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_peace
+		}
+		completion_reward = {
+			add_ideas = USA_state_militias
+			country_event = aoh_usa.410
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_union_indivisible
+		icon = GFX_focus_USA_s6_union_indivisible
+		x = 0
+		y = 6
+		cost = 6
+		prerequisite = { focus = USA_s6_union_mobilize }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_union
+			NOT = { has_country_flag = USA_w9b_defeat }
+		}
+		completion_reward = {
+			add_ideas = USA_union_indivisible
+			add_to_variable = { USA_cong_design = 25 }
+			USA_cong_apply = yes
+			aoh_p_lincoln_design_p25 = yes
+			set_country_flag = USA_union_done
+			country_event = aoh_usa.403
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_freedom_crusade
+		icon = GFX_focus_USA_s6_freedom_crusade
+		x = 2
+		y = 6
+		cost = 6
+		prerequisite = { focus = USA_s6_freedom_new_deal }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_freedom
+		}
+		completion_reward = {
+			add_ideas = USA_new_birth
+			add_to_variable = { USA_cong_design = 20 }
+			USA_cong_apply = yes
+			aoh_p_lincoln_design_p20 = yes
+			aoh_p_lincoln_drift_m5 = yes
+			set_country_flag = USA_freedom_done
+			country_event = aoh_usa.407
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_peace_threshold
+		icon = GFX_focus_USA_s6_peace_threshold
+		x = 4
+		y = 6
+		cost = 6
+		prerequisite = { focus = USA_s6_peace_minutemen }
+		available = {
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lincoln
+			has_country_flag = USA_course_peace
+		}
+		completion_reward = {
+			add_ideas = USA_threshold_doctrine
+			set_country_flag = USA_peace_done
+			if = {
+				limit = { has_country_flag = USA_w9b_defeat }
+				set_country_flag = USA_peace_resistance
+				add_stability = 0.05
+				add_war_support = 0.05
+			}
+			country_event = aoh_usa.411
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w9b_end_isolation
+		icon = GFX_focus_USA_s6_w9b_end_isolation
+		x = 8
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = USA_s6_dormant_anchor
+			focus = USA_s6_empty_chair
+		}
+		available = { has_country_flag = USA_w9b_declared }
+		completion_reward = {
+			remove_ideas = USA_s1_neutrality_act
+			remove_ideas = USA_neutrality_act
+			remove_ideas = USA_neutrality_act_aat
+			add_ideas = USA_war_economy
+			set_country_flag = USA_isolation_ended
+			country_event = aoh_usa.521
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w9a_shadow_kyiv
+		icon = GFX_goal_generic_military_deal
+		x = 10
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = USA_s6_dormant_anchor
+			focus = USA_s6_empty_chair
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			has_country_flag = USA_w9a_declared
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = USA_w9a_done }
+				country_event = aoh_usa.529
+			}
+			else = { country_event = aoh_usa.528 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w9b_port_crisis
+		icon = GFX_focus_USA_s6_w9b_port_crisis
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_s6_w9b_end_isolation }
+		completion_reward = {
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = USA_w9b_victory
+						has_country_flag = USA_w9b_defeat
+					}
+				}
+				country_event = aoh_usa.523
+			}
+			else = { country_event = aoh_usa.522 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w9a_vault_contour
+		icon = GFX_goal_generic_scientific_exchange
+		x = 10
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s6_w9a_shadow_kyiv }
+		completion_reward = {
+			aoh_res_suppress = yes
+			country_event = aoh_usa.532
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w9b_victory_shore
+		icon = GFX_goal_generic_alliance
+		x = 8
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_s6_w9b_port_crisis }
+		available = { has_country_flag = USA_w9b_victory }
+		completion_reward = {
+			add_ideas = USA_atlantic_peace
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_lincoln_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_lincoln_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_lincoln
+					NOT = { has_global_flag = aoh_p_lincoln_soft }
+				}
+				aoh_p_lincoln_design_p25 = yes
+				aoh_p_lincoln_design_p5 = yes
+				add_to_variable = { USA_cong_design = 30 }
+				USA_cong_apply = yes
+			}
+			country_event = aoh_usa.524
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w9b_appalachian_net
+		icon = GFX_goal_generic_special_forces
+		x = 13
+		y = 1
+		cost = 6
+		prerequisite = {
+			focus = USA_s6_dormant_anchor
+			focus = USA_s6_empty_chair
+		}
+		available = { has_country_flag = USA_w9b_defeat }
+		completion_reward = {
+			add_ideas = USA_underground_net
+			country_event = aoh_usa.525
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_W9B_FRA_tier_USA
+							value = 1
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_GER_tier_USA
+							value = 1
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_ITA_tier_USA
+							value = 1
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_ENG_tier_USA
+							value = 1
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_FRA_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_GER_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_ITA_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_ENG_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				country_event = aoh_usa.545
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_W9B_FRA_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_GER_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_ITA_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_ENG_tier_USA
+							value = 2
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_FRA_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_GER_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_ITA_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_W9B_ENG_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				country_event = aoh_usa.546
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_war_W9B_FRA_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_GER_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_ITA_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_W9B_ENG_tier_USA
+							value = 3
+							compare = greater_than_or_equals
+						}
+					}
+				}
+				country_event = aoh_usa.547
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w9b_springfield_abdication
+		icon = GFX_goal_generic_improve_relations
+		x = 12
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_s6_w9b_appalachian_net }
+		available = {
+			has_country_flag = USA_w9b_defeat
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.526 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w11j_return
+		icon = GFX_focus_USA_s6_w11j_return
+		x = 15
+		y = 2
+		cost = 10
+		prerequisite = { focus = USA_s6_w9b_appalachian_net }
+		available = {
+			has_country_flag = USA_w9b_defeat
+			OR = {
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 3
+					compare = equals
+				}
+			}
+			OR = {
+				check_variable = {
+					var = global.aoh_a_hat_st
+					value = 0
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_a_hat_st
+					value = 2
+					compare = equals
+				}
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			NOT = { has_political_power < 150 }
+			NOT = { has_war_support < 0.5 }
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.527 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w11j_return_FRA
+		icon = GFX_focus_USA_s6_w11j_return_FRA
+		x = 12
+		y = 3
+		cost = 26
+		prerequisite = { focus = USA_s6_w11j_return }
+		mutually_exclusive = {
+			focus = USA_s6_w11j_return_GER
+			focus = USA_s6_w11j_return_ITA
+			focus = USA_s6_w11j_return_ENG
+		}
+		available = {
+			tag = USA
+			has_country_flag = USA_w11j_ready
+			has_country_flag = USA_w9b_defeat
+			has_country_flag = USA_w9b_init_FRA
+			aoh_war_W11j_FRA_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+		}
+		completion_reward = {
+			aoh_se_USA_se_second_return = yes
+			aoh_p_lincoln_return_again = yes
+			aoh_war_W11j_FRA_start = yes
+			aoh_war_W11j_GER_skip = yes
+			aoh_war_W11j_ITA_skip = yes
+			aoh_war_W11j_ENG_skip = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w11j_return_GER
+		icon = GFX_focus_USA_s6_w11j_return_GER
+		x = 16
+		y = 3
+		cost = 26
+		prerequisite = { focus = USA_s6_w11j_return }
+		mutually_exclusive = {
+			focus = USA_s6_w11j_return_FRA
+			focus = USA_s6_w11j_return_ITA
+			focus = USA_s6_w11j_return_ENG
+		}
+		available = {
+			tag = USA
+			has_country_flag = USA_w11j_ready
+			has_country_flag = USA_w9b_defeat
+			has_country_flag = USA_w9b_init_GER
+			aoh_war_W11j_GER_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+		}
+		completion_reward = {
+			aoh_se_USA_se_second_return = yes
+			aoh_p_lincoln_return_again = yes
+			aoh_war_W11j_GER_start = yes
+			aoh_war_W11j_FRA_skip = yes
+			aoh_war_W11j_ITA_skip = yes
+			aoh_war_W11j_ENG_skip = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w11j_return_ITA
+		icon = GFX_focus_USA_s6_w11j_return_ITA
+		x = 14
+		y = 3
+		cost = 26
+		prerequisite = { focus = USA_s6_w11j_return }
+		mutually_exclusive = {
+			focus = USA_s6_w11j_return_FRA
+			focus = USA_s6_w11j_return_GER
+			focus = USA_s6_w11j_return_ENG
+		}
+		available = {
+			tag = USA
+			has_country_flag = USA_w11j_ready
+			has_country_flag = USA_w9b_defeat
+			has_country_flag = USA_w9b_init_ITA
+			aoh_war_W11j_ITA_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+		}
+		completion_reward = {
+			aoh_se_USA_se_second_return = yes
+			aoh_p_lincoln_return_again = yes
+			aoh_war_W11j_ITA_start = yes
+			aoh_war_W11j_FRA_skip = yes
+			aoh_war_W11j_GER_skip = yes
+			aoh_war_W11j_ENG_skip = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_w11j_return_ENG
+		icon = GFX_focus_USA_s6_w11j_return_ENG
+		x = 18
+		y = 3
+		cost = 26
+		prerequisite = { focus = USA_s6_w11j_return }
+		mutually_exclusive = {
+			focus = USA_s6_w11j_return_FRA
+			focus = USA_s6_w11j_return_GER
+			focus = USA_s6_w11j_return_ITA
+		}
+		available = {
+			tag = USA
+			has_country_flag = USA_w11j_ready
+			has_country_flag = USA_w9b_defeat
+			has_country_flag = USA_w9b_init_ENG
+			aoh_war_W11j_ENG_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+		}
+		completion_reward = {
+			aoh_se_USA_se_second_return = yes
+			aoh_p_lincoln_return_again = yes
+			aoh_war_W11j_ENG_start = yes
+			aoh_war_W11j_FRA_skip = yes
+			aoh_war_W11j_GER_skip = yes
+			aoh_war_W11j_ITA_skip = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s6_price_of_union
+		icon = GFX_focus_USA_s6_price_of_union
+		x = 10
+		y = 4
+		cost = 10
+		prerequisite = {
+			focus = USA_s6_w9b_victory_shore
+			focus = USA_s6_w9b_appalachian_net
+			focus = USA_s6_w9a_vault_contour
+		}
+		available = {
+			has_global_flag = aoh_ms_w9_done
+			OR = {
+				OR = {
+					has_completed_focus = USA_s6_union_indivisible
+					has_country_flag = aoh_fd_USA_s6_union_indivisible
+				}
+				OR = {
+					has_completed_focus = USA_s6_freedom_crusade
+					has_country_flag = aoh_fd_USA_s6_freedom_crusade
+				}
+				OR = {
+					has_completed_focus = USA_s6_peace_threshold
+					has_country_flag = aoh_fd_USA_s6_peace_threshold
+				}
+				OR = {
+					has_completed_focus = USA_s6_witness_conscience
+					has_country_flag = aoh_fd_USA_s6_witness_conscience
+				}
+				OR = {
+					has_completed_focus = USA_s6_empty_chair
+					has_country_flag = aoh_fd_USA_s6_empty_chair
+				}
+				OR = {
+					has_completed_focus = USA_s6_w9b_appalachian_net
+					has_country_flag = aoh_fd_USA_s6_w9b_appalachian_net
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_usa.533
+			aoh_chapter_7_close = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

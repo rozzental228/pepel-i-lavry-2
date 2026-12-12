@@ -1,0 +1,378 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_arthur"
+		texturefile = "gfx/leaders/aoh/AOH_arthur.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_arthur_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_arthur_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_augustus"
+		texturefile = "gfx/leaders/aoh/AOH_augustus.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_augustus_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_augustus_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_bismarck"
+		texturefile = "gfx/leaders/aoh/AOH_bismarck.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_bismarck_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_bismarck_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_caesar"
+		texturefile = "gfx/leaders/aoh/AOH_caesar.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_caesar_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_caesar_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_david"
+		texturefile = "gfx/leaders/aoh/AOH_david.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_david_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_david_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_lenin"
+		texturefile = "gfx/leaders/aoh/AOH_lenin.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_lenin_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_lenin_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_lincoln"
+		texturefile = "gfx/leaders/aoh/AOH_lincoln.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_lincoln_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_lincoln_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_marx"
+		texturefile = "gfx/leaders/aoh/AOH_marx.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_marx_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_marx_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_monomakh"
+		texturefile = "gfx/leaders/aoh/AOH_monomakh.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_monomakh_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_monomakh_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_napoleon"
+		texturefile = "gfx/leaders/aoh/AOH_napoleon.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_napoleon_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_napoleon_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_qin"
+		texturefile = "gfx/leaders/aoh/AOH_qin.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_qin_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_qin_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_civil_government"
+		texturefile = "gfx/leaders/aoh/CHI_civil_government.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_civil_government_small"
+		texturefile = "gfx/interface/ideas/aoh/CHI_civil_government_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_junta_marshal"
+		texturefile = "gfx/leaders/aoh/CHI_junta_marshal.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_junta_marshal_small"
+		texturefile = "gfx/interface/ideas/aoh/CHI_junta_marshal_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_mao_zedong"
+		texturefile = "gfx/leaders/aoh/CHI_mao_zedong.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_mao_zedong_small"
+		texturefile = "gfx/interface/ideas/aoh/CHI_mao_zedong_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_regent_council"
+		texturefile = "gfx/leaders/aoh/CHI_regent_council.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_CHI_regent_council_small"
+		texturefile = "gfx/interface/ideas/aoh/CHI_regent_council_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_archbishop_canterbury"
+		texturefile = "gfx/leaders/aoh/ENG_archbishop_canterbury.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_archbishop_canterbury_small"
+		texturefile = "gfx/interface/ideas/aoh/ENG_archbishop_canterbury_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_mandate_commissioner"
+		texturefile = "gfx/leaders/aoh/ENG_mandate_commissioner.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_mandate_commissioner_small"
+		texturefile = "gfx/interface/ideas/aoh/ENG_mandate_commissioner_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_review_chairman"
+		texturefile = "gfx/leaders/aoh/ENG_review_chairman.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_review_chairman_small"
+		texturefile = "gfx/interface/ideas/aoh/ENG_review_chairman_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_sword_archivist"
+		texturefile = "gfx/leaders/aoh/ENG_sword_archivist.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ENG_sword_archivist_small"
+		texturefile = "gfx/interface/ideas/aoh/ENG_sword_archivist_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_army_envoy"
+		texturefile = "gfx/leaders/aoh/FRA_army_envoy.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_army_envoy_small"
+		texturefile = "gfx/interface/ideas/aoh/FRA_army_envoy_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_chamber_speaker"
+		texturefile = "gfx/leaders/aoh/FRA_chamber_speaker.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_chamber_speaker_small"
+		texturefile = "gfx/interface/ideas/aoh/FRA_chamber_speaker_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_chief_of_staff"
+		texturefile = "gfx/leaders/aoh/FRA_chief_of_staff.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_chief_of_staff_small"
+		texturefile = "gfx/interface/ideas/aoh/FRA_chief_of_staff_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_keeper_of_corrections"
+		texturefile = "gfx/leaders/aoh/FRA_keeper_of_corrections.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_keeper_of_corrections_small"
+		texturefile = "gfx/interface/ideas/aoh/FRA_keeper_of_corrections_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_labour_delegate"
+		texturefile = "gfx/leaders/aoh/FRA_labour_delegate.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_labour_delegate_small"
+		texturefile = "gfx/interface/ideas/aoh/FRA_labour_delegate_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_minister_audit"
+		texturefile = "gfx/leaders/aoh/FRA_minister_audit.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_FRA_minister_audit_small"
+		texturefile = "gfx/interface/ideas/aoh/FRA_minister_audit_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_GER_char_hitler_adv"
+		texturefile = "gfx/leaders/aoh/GER_char_hitler_adv.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_GER_char_hitler_adv_small"
+		texturefile = "gfx/interface/ideas/aoh/GER_char_hitler_adv_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_GER_char_kaiser"
+		texturefile = "gfx/leaders/aoh/GER_char_kaiser.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_GER_char_kaiser_small"
+		texturefile = "gfx/interface/ideas/aoh/GER_char_kaiser_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_GER_char_regent"
+		texturefile = "gfx/leaders/aoh/GER_char_regent.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_GER_char_regent_small"
+		texturefile = "gfx/interface/ideas/aoh/GER_char_regent_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ITA_char_king_counsel"
+		texturefile = "gfx/leaders/aoh/ITA_char_king_counsel.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ITA_char_king_counsel_small"
+		texturefile = "gfx/interface/ideas/aoh/ITA_char_king_counsel_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ITA_char_mussolini_counsel"
+		texturefile = "gfx/leaders/aoh/ITA_char_mussolini_counsel.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ITA_char_mussolini_counsel_small"
+		texturefile = "gfx/interface/ideas/aoh/ITA_char_mussolini_counsel_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ITA_char_nuncio"
+		texturefile = "gfx/leaders/aoh/ITA_char_nuncio.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_ITA_char_nuncio_small"
+		texturefile = "gfx/interface/ideas/aoh/ITA_char_nuncio_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_PAL_s2_commander_thirty"
+		texturefile = "gfx/leaders/aoh/PAL_s2_commander_thirty.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_PAL_s2_commander_thirty_small"
+		texturefile = "gfx/interface/ideas/aoh/PAL_s2_commander_thirty_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_PAL_s3_adullam_captain"
+		texturefile = "gfx/leaders/aoh/PAL_s3_adullam_captain.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_PAL_s3_adullam_captain_small"
+		texturefile = "gfx/interface/ideas/aoh/PAL_s3_adullam_captain_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_PAL_s4_son"
+		texturefile = "gfx/leaders/aoh/PAL_s4_son.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_PAL_s4_son_small"
+		texturefile = "gfx/interface/ideas/aoh/PAL_s4_son_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_bukharin"
+		texturefile = "gfx/leaders/aoh/SOV_char_bukharin.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_bukharin_small"
+		texturefile = "gfx/interface/ideas/aoh/SOV_char_bukharin_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_council"
+		texturefile = "gfx/leaders/aoh/SOV_char_council.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_council_small"
+		texturefile = "gfx/interface/ideas/aoh/SOV_char_council_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_molotov"
+		texturefile = "gfx/leaders/aoh/SOV_char_molotov.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_molotov_small"
+		texturefile = "gfx/interface/ideas/aoh/SOV_char_molotov_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_ryazanov"
+		texturefile = "gfx/leaders/aoh/SOV_char_ryazanov.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_ryazanov_small"
+		texturefile = "gfx/interface/ideas/aoh/SOV_char_ryazanov_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_tukhachevsky"
+		texturefile = "gfx/leaders/aoh/SOV_char_tukhachevsky.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_tukhachevsky_small"
+		texturefile = "gfx/interface/ideas/aoh/SOV_char_tukhachevsky_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_varga"
+		texturefile = "gfx/leaders/aoh/SOV_char_varga.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_varga_small"
+		texturefile = "gfx/interface/ideas/aoh/SOV_char_varga_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_voroshilov"
+		texturefile = "gfx/leaders/aoh/SOV_char_voroshilov.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_SOV_char_voroshilov_small"
+		texturefile = "gfx/interface/ideas/aoh/SOV_char_voroshilov_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_UKR_char_grushevsky"
+		texturefile = "gfx/leaders/aoh/UKR_char_grushevsky.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_UKR_char_grushevsky_small"
+		texturefile = "gfx/interface/ideas/aoh/UKR_char_grushevsky_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_UKR_char_petliura"
+		texturefile = "gfx/leaders/aoh/UKR_char_petliura.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_UKR_char_petliura_small"
+		texturefile = "gfx/interface/ideas/aoh/UKR_char_petliura_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_UKR_char_skoropadsky"
+		texturefile = "gfx/leaders/aoh/UKR_char_skoropadsky.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_UKR_char_skoropadsky_small"
+		texturefile = "gfx/interface/ideas/aoh/UKR_char_skoropadsky_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_USA_char_archive_curator"
+		texturefile = "gfx/leaders/aoh/USA_char_archive_curator.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_USA_char_archive_curator_small"
+		texturefile = "gfx/interface/ideas/aoh/USA_char_archive_curator_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_USA_char_atlantic_admiral"
+		texturefile = "gfx/leaders/aoh/USA_char_atlantic_admiral.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_USA_char_atlantic_admiral_small"
+		texturefile = "gfx/interface/ideas/aoh/USA_char_atlantic_admiral_small.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_USA_char_senate_envoy"
+		texturefile = "gfx/leaders/aoh/USA_char_senate_envoy.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_USA_char_senate_envoy_small"
+		texturefile = "gfx/interface/ideas/aoh/USA_char_senate_envoy_small.dds"
+	}
+}

@@ -1,0 +1,848 @@
+aoh_chapter_1_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_1 }
+		log = "AOH|stage|chapter_skip|step=1 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_1
+		log = "AOH|stage|chapter|step=1 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_chapter_2_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_2 }
+		log = "AOH|stage|chapter_skip|step=2 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_2
+		log = "AOH|stage|chapter|step=2 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_chapter_3_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_3 }
+		log = "AOH|stage|chapter_skip|step=3 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_3
+		log = "AOH|stage|chapter|step=3 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_chapter_4_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_4 }
+		log = "AOH|stage|chapter_skip|step=4 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_4
+		log = "AOH|stage|chapter|step=4 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_chapter_5_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_5 }
+		log = "AOH|stage|chapter_skip|step=5 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_5
+		log = "AOH|stage|chapter|step=5 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_chapter_6_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_6 }
+		log = "AOH|stage|chapter_skip|step=6 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_6
+		log = "AOH|stage|chapter|step=6 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_chapter_7_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_7 }
+		log = "AOH|stage|chapter_skip|step=7 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_7
+		log = "AOH|stage|chapter|step=7 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_chapter_8_close = {
+	if = {
+		limit = { has_country_flag = aoh_chapter_8 }
+		log = "AOH|stage|chapter_skip|step=8 tag=[THIS.GetTag]"
+	}
+	else = {
+		set_country_flag = aoh_chapter_8
+		log = "AOH|stage|chapter|step=8 tag=[THIS.GetTag]"
+		aoh_stage_try = yes
+		aoh_tree_sync = yes
+	}
+}
+aoh_stage_try = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_ai = no
+						aoh_is_story = yes
+						NOT = { has_country_flag = aoh_chapter_1 }
+					}
+				}
+			}
+			set_variable = { global.aoh_stage_humans_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_humans_ok = 0 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_wave_2
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_wave_3
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_stage_world_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_world_ok = 0 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_stage_humans_ok
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_stage_world_ok
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_stage_advance = yes
+		}
+		else = { log = "AOH|stage|hold|step=1 humans_ok=[?global.aoh_stage_humans_ok] world_ok=[?global.aoh_stage_world_ok]" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_ai = no
+						aoh_is_story = yes
+						NOT = { has_country_flag = aoh_chapter_2 }
+					}
+				}
+			}
+			set_variable = { global.aoh_stage_humans_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_humans_ok = 0 }
+		}
+		set_variable = { global.aoh_stage_world_ok = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_stage_humans_ok
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_stage_world_ok
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_stage_advance = yes
+		}
+		else = { log = "AOH|stage|hold|step=2 humans_ok=[?global.aoh_stage_humans_ok] world_ok=[?global.aoh_stage_world_ok]" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_ai = no
+						aoh_is_story = yes
+						NOT = { has_country_flag = aoh_chapter_3 }
+					}
+				}
+			}
+			set_variable = { global.aoh_stage_humans_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_humans_ok = 0 }
+		}
+		if = {
+			limit = { has_global_flag = aoh_ms_spheres_settled }
+			set_variable = { global.aoh_stage_world_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_world_ok = 0 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_stage_humans_ok
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_stage_world_ok
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_stage_advance = yes
+		}
+		else = { log = "AOH|stage|hold|step=3 humans_ok=[?global.aoh_stage_humans_ok] world_ok=[?global.aoh_stage_world_ok]" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_ai = no
+						aoh_is_story = yes
+						NOT = { has_country_flag = aoh_chapter_4 }
+					}
+				}
+			}
+			set_variable = { global.aoh_stage_humans_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_humans_ok = 0 }
+		}
+		if = {
+			limit = { has_global_flag = aoh_ms_w6_done }
+			set_variable = { global.aoh_stage_world_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_world_ok = 0 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_stage_humans_ok
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_stage_world_ok
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_stage_advance = yes
+		}
+		else = { log = "AOH|stage|hold|step=4 humans_ok=[?global.aoh_stage_humans_ok] world_ok=[?global.aoh_stage_world_ok]" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_ai = no
+						aoh_is_story = yes
+						NOT = { has_country_flag = aoh_chapter_5 }
+					}
+				}
+			}
+			set_variable = { global.aoh_stage_humans_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_humans_ok = 0 }
+		}
+		if = {
+			limit = { has_global_flag = aoh_ms_w7_done }
+			set_variable = { global.aoh_stage_world_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_world_ok = 0 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_stage_humans_ok
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_stage_world_ok
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_stage_advance = yes
+		}
+		else = { log = "AOH|stage|hold|step=5 humans_ok=[?global.aoh_stage_humans_ok] world_ok=[?global.aoh_stage_world_ok]" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_ai = no
+						aoh_is_story = yes
+						NOT = { has_country_flag = aoh_chapter_6 }
+					}
+				}
+			}
+			set_variable = { global.aoh_stage_humans_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_humans_ok = 0 }
+		}
+		if = {
+			limit = {
+				has_global_flag = aoh_ms_russia_united
+				has_global_flag = aoh_ms_russia_direction
+			}
+			set_variable = { global.aoh_stage_world_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_world_ok = 0 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_stage_humans_ok
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_stage_world_ok
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_stage_advance = yes
+		}
+		else = { log = "AOH|stage|hold|step=6 humans_ok=[?global.aoh_stage_humans_ok] world_ok=[?global.aoh_stage_world_ok]" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_ai = no
+						aoh_is_story = yes
+						NOT = { has_country_flag = aoh_chapter_7 }
+					}
+				}
+			}
+			set_variable = { global.aoh_stage_humans_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_humans_ok = 0 }
+		}
+		if = {
+			limit = { has_global_flag = aoh_ms_w9_done }
+			set_variable = { global.aoh_stage_world_ok = 1 }
+		}
+		else = {
+			set_variable = { global.aoh_stage_world_ok = 0 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_stage_humans_ok
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_stage_world_ok
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_stage_advance = yes
+		}
+		else = { log = "AOH|stage|hold|step=7 humans_ok=[?global.aoh_stage_humans_ok] world_ok=[?global.aoh_stage_world_ok]" }
+	}
+}
+aoh_stage_advance = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_step = 2 }
+		set_variable = { global.AOH_stage = 2 }
+		aoh_tree_sync_all = yes
+		every_country = {
+			country_event = { id = aoh_stage.2 }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_notify_step_2 = yes
+		log = "AOH|stage|enter|step=[?global.aoh_step] stage=[?global.AOH_stage]"
+		aoh_ms_auto = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_step = 3 }
+		set_variable = { global.AOH_stage = 2 }
+		aoh_tree_sync_all = yes
+		every_country = {
+			country_event = { id = aoh_stage.3 }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_notify_step_3 = yes
+		log = "AOH|stage|enter|step=[?global.aoh_step] stage=[?global.AOH_stage]"
+		aoh_ms_auto = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_step = 4 }
+		set_variable = { global.AOH_stage = 3 }
+		aoh_spheres_law = yes
+		aoh_tree_sync_all = yes
+		every_country = {
+			country_event = { id = aoh_stage.4 }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_notify_step_4 = yes
+		log = "AOH|stage|enter|step=[?global.aoh_step] stage=[?global.AOH_stage]"
+		aoh_ms_auto = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_step = 5 }
+		set_variable = { global.AOH_stage = 4 }
+		aoh_tree_sync_all = yes
+		every_country = {
+			country_event = { id = aoh_stage.5 }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_notify_step_5 = yes
+		log = "AOH|stage|enter|step=[?global.aoh_step] stage=[?global.AOH_stage]"
+		aoh_ms_auto = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_step = 6 }
+		set_variable = { global.AOH_stage = 5 }
+		aoh_tree_sync_all = yes
+		every_country = {
+			country_event = { id = aoh_stage.6 }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_notify_step_6 = yes
+		log = "AOH|stage|enter|step=[?global.aoh_step] stage=[?global.AOH_stage]"
+		aoh_ms_auto = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_step = 7 }
+		set_variable = { global.AOH_stage = 6 }
+		aoh_tree_sync_all = yes
+		every_country = {
+			country_event = { id = aoh_stage.7 }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_notify_step_7 = yes
+		log = "AOH|stage|enter|step=[?global.aoh_step] stage=[?global.AOH_stage]"
+		aoh_ms_auto = yes
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_step = 8 }
+		set_variable = { global.AOH_stage = 7 }
+		aoh_res_gate_open = yes
+		aoh_tree_sync_all = yes
+		every_country = {
+			country_event = { id = aoh_stage.8 }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_notify_step_8 = yes
+		log = "AOH|stage|enter|step=[?global.aoh_step] stage=[?global.AOH_stage]"
+		aoh_ms_auto = yes
+	}
+	else = { log = "AOH|stage|advance_skip|step=[?global.aoh_step]" }
+}
+aoh_ms_spheres_settled_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_spheres_settled }
+		log = "AOH|stage|milestone_skip|name=spheres_settled"
+	}
+	else = {
+		set_global_flag = aoh_ms_spheres_settled
+		log = "AOH|stage|milestone|name=spheres_settled"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_w6_done_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_w6_done }
+		log = "AOH|stage|milestone_skip|name=w6_done"
+	}
+	else = {
+		set_global_flag = aoh_ms_w6_done
+		log = "AOH|stage|milestone|name=w6_done"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_w7_done_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_w7_done }
+		log = "AOH|stage|milestone_skip|name=w7_done"
+	}
+	else = {
+		set_global_flag = aoh_ms_w7_done
+		log = "AOH|stage|milestone|name=w7_done"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_russia_united_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_russia_united }
+		log = "AOH|stage|milestone_skip|name=russia_united"
+	}
+	else = {
+		set_global_flag = aoh_ms_russia_united
+		log = "AOH|stage|milestone|name=russia_united"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_russia_direction_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_russia_direction }
+		log = "AOH|stage|milestone_skip|name=russia_direction"
+	}
+	else = {
+		set_global_flag = aoh_ms_russia_direction
+		log = "AOH|stage|milestone|name=russia_direction"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_w9_done_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_w9_done }
+		log = "AOH|stage|milestone_skip|name=w9_done"
+	}
+	else = {
+		set_global_flag = aoh_ms_w9_done
+		log = "AOH|stage|milestone|name=w9_done"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_w6_empire_atlantic_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_w6_empire_atlantic }
+		log = "AOH|stage|milestone_skip|name=w6_empire_atlantic"
+	}
+	else = {
+		set_global_flag = aoh_ms_w6_empire_atlantic
+		log = "AOH|stage|milestone|name=w6_empire_atlantic"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_w9b_started_set = {
+	if = {
+		limit = { has_global_flag = aoh_ms_w9b_started }
+		log = "AOH|stage|milestone_skip|name=w9b_started"
+	}
+	else = {
+		set_global_flag = aoh_ms_w9b_started
+		log = "AOH|stage|milestone|name=w9b_started"
+		aoh_stage_try = yes
+	}
+}
+aoh_ms_auto = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_ms_spheres_settled }
+			aoh_war_P1_is_done = yes
+			aoh_war_P2_is_done = yes
+			aoh_war_P3_is_done = yes
+			aoh_war_P4_is_done = yes
+			aoh_war_P4C_is_done = yes
+			aoh_war_P5_is_done = yes
+			aoh_war_P5U_is_done = yes
+			aoh_war_P5a_is_done = yes
+			aoh_war_P6_is_done = yes
+			aoh_war_P6a_is_done = yes
+			aoh_war_P6aU_is_done = yes
+			aoh_war_P7_is_done = yes
+			aoh_war_P8_is_done = yes
+			aoh_war_T3_is_done = yes
+		}
+		aoh_ms_spheres_settled_set = yes
+	}
+}
+aoh_stage_init = {
+	set_variable = { global.aoh_step = 1 }
+	set_variable = { global.AOH_stage = 1 }
+}
+aoh_stage_snapshot = { log = "AOH|state|stage|step=[?global.aoh_step] stage=[?global.AOH_stage]" }
+aoh_stage_invariants = {
+	if = {
+		limit = {
+			OR = {
+				check_variable = {
+					var = global.aoh_step
+					value = 1
+					compare = less_than
+				}
+				check_variable = {
+					var = global.aoh_step
+					value = 9
+					compare = greater_than_or_equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_range step=[?global.aoh_step]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=1 stage=[?global.AOH_stage]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=2 stage=[?global.AOH_stage]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=3 stage=[?global.AOH_stage]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 3
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=4 stage=[?global.AOH_stage]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=5 stage=[?global.AOH_stage]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=6 stage=[?global.AOH_stage]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 6
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=7 stage=[?global.AOH_stage]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = equals
+			}
+			NOT = {
+				check_variable = {
+					var = global.AOH_stage
+					value = 7
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=stage_mismatch step=8 stage=[?global.AOH_stage]"
+	}
+}

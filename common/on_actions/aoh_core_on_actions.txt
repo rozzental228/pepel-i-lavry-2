@@ -1,0 +1,22 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			GER = { aoh_core_boot = yes }
+		}
+	}
+	on_daily = {
+		effect = { aoh_core_on_daily = yes }
+	}
+	on_capitulation_immediate = {
+		effect = { aoh_war_on_cap_immediate = yes }
+	}
+	on_capitulation = {
+		effect = { aoh_war_on_cap_late = yes }
+	}
+	on_before_peace_conference_start = {
+		effect = { aoh_war_on_pc_before = yes }
+	}
+	on_peaceconference_started = {
+		effect = { aoh_war_on_pc_started = yes }
+	}
+}

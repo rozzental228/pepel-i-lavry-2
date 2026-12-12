@@ -1,0 +1,58 @@
+ideas = {
+	country = {
+		CHI_s5_new_wall = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.1
+				max_dig_in = 5
+				supply_consumption_factor = 0.05
+			}
+		}
+		CHI_s5_closed_frontier = {
+			picture = closed_economy
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				encryption_factor = 0.1
+				decryption_factor = -0.1
+			}
+		}
+		CHI_s5_open_window = {
+			picture = generic_spy_intel
+			allowed_civil_war = { always = no }
+			modifier = {
+				intel_network_gain_factor = 0.15
+				decryption_factor = 0.1
+				stability_factor = -0.03
+			}
+		}
+		CHI_s5_bitter_border = {
+			picture = chi_war_of_resistance
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.05
+				political_power_gain = -0.05
+				max_dig_in = 3
+			}
+		}
+		CHI_s5_survival_government = {
+			picture = chi_chinese_unity
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		CHI_s5_underground_state = {
+			picture = undisturbed_isolation
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_core_defence_factor = 0.1
+				conscription_factor = -0.1
+				political_power_gain = -0.1
+			}
+		}
+	}
+}

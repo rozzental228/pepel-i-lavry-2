@@ -1,0 +1,72 @@
+UKR_rada_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	scripted_gui = aoh_pn_UKR_rada
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = UKR }
+	}
+	visible = { tag = UKR }
+}
+UKR_x_cat_ledger = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = UKR }
+	}
+	visible = {
+		tag = UKR
+		OR = {
+			has_country_flag = UKR_berlin_paid
+			has_country_flag = UKR_berlin_haggled
+			has_country_flag = UKR_berlin_cold
+			has_country_flag = UKR_eco_grain
+			has_country_flag = UKR_eco_steel
+		}
+	}
+}
+UKR_x_cat_lavra = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = UKR }
+	}
+	visible = {
+		tag = UKR
+		OR = {
+			has_country_flag = UKR_lavra_academy
+			has_country_flag = UKR_lavra_sealed
+			has_country_flag = UKR_lavra_silent
+		}
+	}
+}
+UKR_x_cat_state = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = UKR }
+	}
+	visible = {
+		tag = UKR
+		OR = {
+			has_country_flag = UKR_regime_civic
+			has_country_flag = UKR_regime_cossack
+			has_country_flag = UKR_regime_hetman
+		}
+	}
+}
+UKR_x_cat_cap = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = UKR }
+	}
+	visible = {
+		tag = UKR
+		check_variable = {
+			var = global.aoh_p_monomakh_life
+			value = 1
+			compare = equals
+		}
+		OR = {
+			has_country_flag = UKR_regime_monomakh
+			has_country_flag = UKR_mono_form_banner
+			has_country_flag = UKR_mono_form_charter
+		}
+	}
+}

@@ -1,0 +1,52 @@
+ideas = {
+	country = {
+		PAL_s3_city_of_david = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		PAL_s3_sinai_line = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.05
+				land_reinforce_rate = 0.02
+			}
+		}
+		PAL_s3_scar = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.05
+			}
+		}
+		PAL_s3_under_watch = {
+			picture = generic_prisoner
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = 0.05
+			}
+		}
+		PAL_s3_admin_lands = {
+			picture = generic_local_self_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+			}
+		}
+		PAL_s3_underground = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.05
+			}
+		}
+	}
+}

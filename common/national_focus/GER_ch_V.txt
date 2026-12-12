@@ -1,0 +1,164 @@
+focus_tree = {
+	id = GER_ch_V
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GER
+			check_variable = {
+				var = aoh_tree
+				value = 6
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = GER_049
+		icon = GFX_goal_generic_dangerous_deal
+		x = 1
+		y = 0
+		cost = 6
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_GER_047
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_GER_047
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			set_country_flag = GER_f049
+			country_event = aoh_ger.115
+			country_event = aoh_ger.1120
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = GER_050
+		icon = GFX_goal_generic_propaganda
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_049 }
+		mutually_exclusive = { focus = GER_051 }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			has_country_flag = GER_e15_open
+		}
+		completion_reward = {
+			set_country_flag = GER_f050
+			set_country_flag = GER_arch_open
+			GER_pw_on_f050 = yes
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_bismarck_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_bismarck_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_bismarck
+				}
+				aoh_p_bismarck_drift_p5 = yes
+			}
+			add_stability = -0.01
+			country_event = aoh_ger.1121
+		}
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = GER_051
+		icon = GFX_goal_generic_dangerous_deal
+		x = 2
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_049 }
+		mutually_exclusive = { focus = GER_050 }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			has_country_flag = GER_e15_closed
+		}
+		completion_reward = {
+			set_country_flag = GER_f051
+			set_country_flag = GER_arch_closed
+			GER_pw_on_f051 = yes
+			country_event = aoh_ger.1122
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = GER_052
+		icon = GFX_focus_GER_f_exit5
+		x = 1
+		y = 2
+		cost = 6
+		prerequisite = {
+			focus = GER_050
+			focus = GER_051
+		}
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ms_russia_united
+			has_global_flag = aoh_ms_russia_direction
+		}
+		completion_reward = {
+			set_country_flag = GER_f052
+			set_global_flag = GER_note_to_russia
+			aoh_chapter_6_close = yes
+			country_event = aoh_ger.1123
+		}
+		ai_will_do = { factor = 40 }
+	}
+}

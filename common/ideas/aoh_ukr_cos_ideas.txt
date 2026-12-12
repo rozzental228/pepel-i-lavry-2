@@ -1,0 +1,95 @@
+ideas = {
+	country = {
+		UKR_cos_bulava = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				war_support_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+		UKR_cos_law_over_regiments = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				mobilization_speed = -0.1
+			}
+		}
+		UKR_cos_circle_word = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				mobilization_speed = 0.1
+				political_power_gain = -0.05
+			}
+		}
+		UKR_cos_three_powers = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = -0.05
+			}
+		}
+		UKR_cos_fast_regiments = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				mobilization_speed = 0.15
+				army_org_factor = -0.03
+			}
+		}
+		UKR_cos_regiments_march = {
+			picture = generic_agrarian_society
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.05
+				training_time_army_factor = -0.05
+			}
+		}
+		UKR_cos_stanitsa_charters = {
+			picture = generic_agrarian_reform
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.03
+			}
+		}
+		UKR_cos_host_to_kuban = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				political_power_gain = 0.05
+			}
+		}
+		UKR_cos_rewritten_registry = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				conscription_factor = 0.03
+			}
+		}
+		UKR_cos_insurgents = {
+			picture = generic_agrarian_society
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.1
+				stability_factor = -0.05
+				political_power_gain = -0.05
+			}
+		}
+		UKR_cos_registries_winner = {
+			picture = generic_king_handled
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.05
+			}
+		}
+	}
+}

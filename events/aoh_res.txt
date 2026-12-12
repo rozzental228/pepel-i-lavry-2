@@ -1,0 +1,64 @@
+add_namespace = aoh_res
+news_event = {
+	id = aoh_res.25
+	title = aoh_res.25.t
+	desc = aoh_res.25.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_res.25.a }
+}
+news_event = {
+	id = aoh_res.50
+	title = aoh_res.50.t
+	desc = aoh_res.50.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_res.50.a }
+}
+news_event = {
+	id = aoh_res.75
+	title = aoh_res.75.t
+	desc = aoh_res.75.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = { name = aoh_res.75.a }
+}
+country_event = {
+	id = aoh_res.100
+	title = aoh_res.100.t
+	desc = aoh_res.100.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_res.100.a
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = aoh_ending_ash
+					has_global_flag = aoh_ending_age
+				}
+			}
+			set_global_flag = aoh_ending_ash
+			log = "AOH|res|ending|ash=1"
+			aoh_notify_ending_ash = yes
+			aoh_se_ending_ash = yes
+		}
+		else = { log = "AOH|res|ending_skip|want=ash" }
+	}
+	option = {
+		name = aoh_res.100.b
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = aoh_ending_ash
+					has_global_flag = aoh_ending_age
+				}
+			}
+			set_global_flag = aoh_ending_age
+			log = "AOH|res|ending|age=1"
+			aoh_notify_ending_age = yes
+			aoh_se_ending_age = yes
+		}
+		else = { log = "AOH|res|ending_skip|want=age" }
+	}
+}

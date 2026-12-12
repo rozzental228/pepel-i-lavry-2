@@ -1,0 +1,338 @@
+aoh_chr_on_CHI_civil_government = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_CHI_civil_government }
+		}
+		set_global_flag = aoh_chr_CHI_civil_government
+		add_country_leader_role = {
+			character = CHI_civil_government
+			promote_leader = no
+			country_leader = {
+				ideology = moderatism
+				traits = { }
+			}
+		}
+		log = "AOH|chr|on|c=CHI_civil_government home=CHI tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_CHI_junta_marshal = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_CHI_junta_marshal }
+		}
+		set_global_flag = aoh_chr_CHI_junta_marshal
+		add_country_leader_role = {
+			character = CHI_junta_marshal
+			promote_leader = no
+			country_leader = {
+				ideology = despotism
+				traits = { }
+			}
+		}
+		log = "AOH|chr|on|c=CHI_junta_marshal home=CHI tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_CHI_mao_zedong = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_CHI_mao_zedong }
+		}
+		set_global_flag = aoh_chr_CHI_mao_zedong
+		add_country_leader_role = {
+			character = CHI_mao_zedong
+			promote_leader = no
+			country_leader = {
+				ideology = marxism
+				traits = { }
+			}
+		}
+		log = "AOH|chr|on|c=CHI_mao_zedong home=CHI tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_CHI_regent_council = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_CHI_regent_council }
+		}
+		set_global_flag = aoh_chr_CHI_regent_council
+		add_country_leader_role = {
+			character = CHI_regent_council
+			promote_leader = no
+			country_leader = {
+				ideology = oligarchism
+				traits = { }
+			}
+		}
+		log = "AOH|chr|on|c=CHI_regent_council home=CHI tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_ENG_archbishop_canterbury = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_ENG_archbishop_canterbury }
+		}
+		set_global_flag = aoh_chr_ENG_archbishop_canterbury
+		log = "AOH|chr|on|c=ENG_archbishop_canterbury home=ENG tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_ENG_mandate_commissioner = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_ENG_mandate_commissioner }
+		}
+		set_global_flag = aoh_chr_ENG_mandate_commissioner
+		log = "AOH|chr|on|c=ENG_mandate_commissioner home=ENG tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_ENG_review_chairman = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_ENG_review_chairman }
+		}
+		set_global_flag = aoh_chr_ENG_review_chairman
+		log = "AOH|chr|on|c=ENG_review_chairman home=ENG tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_ENG_sword_archivist = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_ENG_sword_archivist }
+		}
+		set_global_flag = aoh_chr_ENG_sword_archivist
+		log = "AOH|chr|on|c=ENG_sword_archivist home=ENG tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_ITA_char_king_counsel = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_ITA_char_king_counsel }
+		}
+		set_global_flag = aoh_chr_ITA_char_king_counsel
+		log = "AOH|chr|on|c=ITA_char_king_counsel home=ITA tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_ITA_char_mussolini_counsel = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_ITA_char_mussolini_counsel }
+		}
+		set_global_flag = aoh_chr_ITA_char_mussolini_counsel
+		log = "AOH|chr|on|c=ITA_char_mussolini_counsel home=ITA tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_ITA_char_nuncio = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_ITA_char_nuncio }
+		}
+		set_global_flag = aoh_chr_ITA_char_nuncio
+		log = "AOH|chr|on|c=ITA_char_nuncio home=ITA tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_PAL_s2_commander_thirty = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_PAL_s2_commander_thirty }
+		}
+		set_global_flag = aoh_chr_PAL_s2_commander_thirty
+		add_corps_commander_role = {
+			character = PAL_s2_commander_thirty
+			traits = { }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		log = "AOH|chr|on|c=PAL_s2_commander_thirty home=PAL tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_PAL_s3_adullam_captain = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_PAL_s3_adullam_captain }
+		}
+		set_global_flag = aoh_chr_PAL_s3_adullam_captain
+		add_corps_commander_role = {
+			character = PAL_s3_adullam_captain
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		log = "AOH|chr|on|c=PAL_s3_adullam_captain home=PAL tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_PAL_s4_son = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_PAL_s4_son }
+		}
+		set_global_flag = aoh_chr_PAL_s4_son
+		add_corps_commander_role = {
+			character = PAL_s4_son
+			traits = { }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		log = "AOH|chr|on|c=PAL_s4_son home=PAL tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_SOV_char_bukharin = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_SOV_char_bukharin }
+		}
+		set_global_flag = aoh_chr_SOV_char_bukharin
+		add_country_leader_role = {
+			character = SOV_char_bukharin
+			promote_leader = no
+			country_leader = {
+				ideology = leninism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=SOV_char_bukharin home=SOV tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_SOV_char_council = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_SOV_char_council }
+		}
+		set_global_flag = aoh_chr_SOV_char_council
+		add_country_leader_role = {
+			character = SOV_char_council
+			promote_leader = no
+			country_leader = {
+				ideology = leninism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=SOV_char_council home=SOV tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_SOV_char_molotov = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_SOV_char_molotov }
+		}
+		set_global_flag = aoh_chr_SOV_char_molotov
+		add_country_leader_role = {
+			character = SOV_char_molotov
+			promote_leader = no
+			country_leader = {
+				ideology = stalinism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=SOV_char_molotov home=SOV tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_SOV_char_ryazanov = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_SOV_char_ryazanov }
+		}
+		set_global_flag = aoh_chr_SOV_char_ryazanov
+		add_country_leader_role = {
+			character = SOV_char_ryazanov
+			promote_leader = no
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=SOV_char_ryazanov home=SOV tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_SOV_char_tukhachevsky = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_SOV_char_tukhachevsky }
+		}
+		set_global_flag = aoh_chr_SOV_char_tukhachevsky
+		add_country_leader_role = {
+			character = SOV_char_tukhachevsky
+			promote_leader = no
+			country_leader = {
+				ideology = stalinism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=SOV_char_tukhachevsky home=SOV tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_SOV_char_varga = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_SOV_char_varga }
+		}
+		set_global_flag = aoh_chr_SOV_char_varga
+		add_country_leader_role = {
+			character = SOV_char_varga
+			promote_leader = no
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=SOV_char_varga home=SOV tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_SOV_char_voroshilov = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_SOV_char_voroshilov }
+		}
+		set_global_flag = aoh_chr_SOV_char_voroshilov
+		add_country_leader_role = {
+			character = SOV_char_voroshilov
+			promote_leader = no
+			country_leader = {
+				ideology = stalinism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=SOV_char_voroshilov home=SOV tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_USA_char_archive_curator = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_USA_char_archive_curator }
+		}
+		set_global_flag = aoh_chr_USA_char_archive_curator
+		log = "AOH|chr|on|c=USA_char_archive_curator home=USA tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_USA_char_atlantic_admiral = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_USA_char_atlantic_admiral }
+		}
+		set_global_flag = aoh_chr_USA_char_atlantic_admiral
+		log = "AOH|chr|on|c=USA_char_atlantic_admiral home=USA tag=[ROOT.GetTag]"
+	}
+}
+aoh_chr_on_USA_char_senate_envoy = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_USA_char_senate_envoy }
+		}
+		set_global_flag = aoh_chr_USA_char_senate_envoy
+		log = "AOH|chr|on|c=USA_char_senate_envoy home=USA tag=[ROOT.GetTag]"
+	}
+}

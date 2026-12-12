@@ -1,0 +1,465 @@
+focus_tree = {
+	id = CHI_ch_IIb
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = CHI
+			check_variable = {
+				var = aoh_tree
+				value = 3
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = CHI_2_6_echo_of_partition_IIb
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 1
+		y = 0
+		cost = 4
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_5a_w2_victory_integration
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_CHI_2_5b_w2_defeat_enclave }
+				}
+				has_country_flag = aoh_fd_CHI_2_5b_w2_defeat_enclave
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_CHI_2_5a_w2_victory_integration }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_5a_w2_victory_integration
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_CHI_2_5b_w2_defeat_enclave }
+				}
+				has_country_flag = aoh_fd_CHI_2_5b_w2_defeat_enclave
+				AND = {
+					has_country_flag = aoh_tskip_2
+					NOT = { has_country_flag = aoh_fd_CHI_2_5a_w2_victory_integration }
+				}
+			}
+		}
+		completion_reward = { country_event = aoh_chi.52 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_7_two_measures_choice
+		icon = GFX_goal_generic_dangerous_deal
+		x = 1
+		y = 1
+		cost = 4
+		prerequisite = { focus = CHI_2_6_echo_of_partition_IIb }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_chi.53 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_8a_qin_burning_of_scrolls
+		icon = GFX_goal_generic_propaganda
+		x = 0
+		y = 2
+		cost = 6
+		prerequisite = { focus = CHI_2_7_two_measures_choice }
+		mutually_exclusive = { focus = CHI_2_8b_mao_peoples_war_doctrine }
+		allow_branch = { has_country_flag = CHI_camp_qin }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_camp_qin
+		}
+		completion_reward = {
+			set_country_flag = CHI_s2b_scrolls_burned
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+				}
+				aoh_p_qin_design_p10 = yes
+			}
+			country_event = aoh_chi.100
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_8b_mao_peoples_war_doctrine
+		icon = GFX_goal_generic_army_doctrines
+		x = 2
+		y = 2
+		cost = 6
+		prerequisite = { focus = CHI_2_7_two_measures_choice }
+		mutually_exclusive = { focus = CHI_2_8a_qin_burning_of_scrolls }
+		allow_branch = { has_country_flag = CHI_camp_mao }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_camp_mao
+		}
+		completion_reward = {
+			add_ideas = CHI_s2b_peoples_war
+			set_country_flag = CHI_s2b_peoples_war
+			add_stability = -0.02
+			army_experience = 20
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_9_u_W3
+		icon = GFX_focus_CHI_2_9_u_W3
+		x = 0
+		y = 3
+		cost = 2
+		prerequisite = { focus = CHI_2_8a_qin_burning_of_scrolls }
+		mutually_exclusive = { focus = CHI_2_9_u_W3M }
+		allow_branch = { has_country_flag = CHI_camp_qin }
+		available = {
+			tag = CHI
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_W3_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = CHI_camp_qin
+			NOT = { has_country_flag = CHI_camp_mao }
+			has_country_flag = CHI_s2b_scrolls_burned
+		}
+		completion_reward = {
+			set_country_flag = CHI_w3_variant_q
+			aoh_war_W3M_skip = yes
+			aoh_war_W3_start = yes
+			SHX = { country_event = aoh_chi.105 }
+			SIK = { country_event = aoh_chi.106 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_9_u_W3M
+		icon = GFX_focus_CHI_2_9_u_W3M
+		x = 2
+		y = 3
+		cost = 2
+		prerequisite = { focus = CHI_2_8b_mao_peoples_war_doctrine }
+		mutually_exclusive = { focus = CHI_2_9_u_W3 }
+		allow_branch = { has_country_flag = CHI_camp_mao }
+		available = {
+			tag = CHI
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_W3M_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = CHI_camp_mao
+			NOT = { has_country_flag = CHI_camp_qin }
+			has_country_flag = CHI_s2b_peoples_war
+		}
+		completion_reward = {
+			set_country_flag = CHI_w3_variant_m
+			aoh_war_W3_skip = yes
+			if = {
+				limit = {
+					NOT = { tag = PRC }
+					PRC = {
+						exists = yes
+						is_subject = no
+						NOT = { has_war_with = PREV }
+					}
+				}
+				puppet = PRC
+				log = "AOH|diplo|puppet|by=[THIS.GetTag] tag=PRC"
+			}
+			else = { log = "AOH|diplo|puppet_skip|by=[THIS.GetTag] tag=PRC" }
+			if = {
+				limit = { owns_state = 744 }
+				XSM = { transfer_state = 744 }
+			}
+			XSM = { country_event = aoh_chi.104 }
+			aoh_war_W3M_start = yes
+			GXC = { country_event = aoh_chi.107 }
+			YUN = { country_event = aoh_chi.108 }
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_10_w3_front_of_loess
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 1
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = CHI_2_9_u_W3
+			focus = CHI_2_9_u_W3M
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_chi.101 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_11a_w3_qin_triumph
+		icon = GFX_goal_generic_national_unity
+		x = 0
+		y = 5
+		cost = 6
+		prerequisite = { focus = CHI_2_10_w3_front_of_loess }
+		mutually_exclusive = { focus = CHI_2_11b_w3_mao_triumph }
+		allow_branch = {
+			OR = {
+				has_global_flag = aoh_war_W3_won_A
+				has_global_flag = aoh_war_W3M_won_B
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_global_flag = aoh_war_W3_won_A
+				has_global_flag = aoh_war_W3M_won_B
+			}
+		}
+		completion_reward = {
+			CHI_clear_rulers = yes
+			if = {
+				limit = { has_global_flag = aoh_war_W3M_won_B }
+				aoh_p_qin_move_here = yes
+			}
+			aoh_p_qin_to_ruler = yes
+			set_country_flag = CHI_w3_winner_qin
+			if = {
+				limit = {
+					NOT = { has_global_flag = aoh_rk_chi_empire_proclaimed }
+				}
+				set_global_flag = aoh_rk_chi_empire_proclaimed
+				aoh_res_p4 = yes
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+				}
+				aoh_p_qin_design_p10 = yes
+			}
+			add_ideas = CHI_s2b_empire_of_one_law
+			country_event = aoh_chi.102
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_11b_w3_mao_triumph
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 5
+		cost = 6
+		prerequisite = { focus = CHI_2_10_w3_front_of_loess }
+		mutually_exclusive = { focus = CHI_2_11a_w3_qin_triumph }
+		allow_branch = {
+			OR = {
+				has_global_flag = aoh_war_W3M_won_A
+				has_global_flag = aoh_war_W3_won_B
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_global_flag = aoh_war_W3M_won_A
+				has_global_flag = aoh_war_W3_won_B
+			}
+		}
+		completion_reward = {
+			aoh_p_qin_to_witness = yes
+			if = {
+				limit = { has_global_flag = aoh_war_W3M_won_A }
+				aoh_p_qin_move_here = yes
+			}
+			CHI_install_mao = yes
+			set_country_flag = CHI_w3_winner_mao
+			set_country_flag = CHI_s2b_emperor_path_closed
+			add_ideas = CHI_s2b_republic_without_emperor
+			country_event = aoh_chi.103
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_12a_qin_hunting_the_mountains
+		icon = GFX_goal_generic_fortify_city
+		x = 0
+		y = 6
+		cost = 6
+		prerequisite = { focus = CHI_2_11a_w3_qin_triumph }
+		allow_branch = { has_country_flag = CHI_w3_winner_qin }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_w3_winner_qin
+			OR = {
+				has_country_flag = CHI_s2b_gates_closed
+				has_country_flag = CHI_s2b_amnesty
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_qin
+				}
+				aoh_p_qin_design_p5 = yes
+			}
+			set_country_flag = CHI_s2b_mountains_swept
+			if = {
+				limit = { has_country_flag = CHI_s2b_gates_closed }
+				add_stability = -0.03
+				add_war_support = 0.03
+				add_political_power = 15
+			}
+			else = {
+				add_stability = 0.02
+				add_war_support = -0.02
+			}
+			if = {
+				limit = { has_country_flag = CHI_nanjing_compromise }
+				add_stability = 0.02
+				add_political_power = -5
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_12b_mao_fate_of_the_seal
+		icon = GFX_goal_generic_secret_weapon
+		x = 2
+		y = 6
+		cost = 6
+		prerequisite = { focus = CHI_2_11b_w3_mao_triumph }
+		allow_branch = { has_country_flag = CHI_w3_winner_mao }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			has_country_flag = CHI_w3_winner_mao
+			OR = {
+				has_country_flag = CHI_s2b_choice_break
+				has_country_flag = CHI_s2b_choice_adviser
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = CHI_s2b_choice_break }
+				aoh_a_jade_break = yes
+				set_country_flag = CHI_seal_shards
+				add_stability = -0.02
+				add_war_support = 0.03
+			}
+			else = {
+				aoh_p_qin_soft_on = yes
+				set_country_flag = CHI_seal_adviser
+				add_stability = 0.02
+				add_political_power = -10
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = CHI_2_13_china_united_seal
+		icon = GFX_focus_CHI_2_13_china_united_seal
+		x = 1
+		y = 7
+		cost = 8
+		prerequisite = {
+			focus = CHI_2_12a_qin_hunting_the_mountains
+			focus = CHI_2_12b_mao_fate_of_the_seal
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = CHI_w3_winner_qin
+				has_country_flag = CHI_w3_winner_mao
+			}
+		}
+		completion_reward = {
+			set_country_flag = CHI_china_united
+			if = {
+				limit = { has_country_flag = CHI_w2_lost }
+				add_ideas = CHI_s2b_price_of_collusion
+			}
+			aoh_chapter_3_close = yes
+			aoh_se_CHI_se_one_land = yes
+			country_event = aoh_chi.113
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

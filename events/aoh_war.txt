@@ -1,0 +1,1999 @@
+add_namespace = aoh_war
+country_event = {
+	id = aoh_war.2
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { aoh_war_postcheck_all = yes }
+}
+country_event = {
+	id = aoh_war.11
+	title = aoh_war.11.t
+	desc = aoh_war.11.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.11.a }
+}
+country_event = {
+	id = aoh_war.1001
+	title = aoh_war.1001.t
+	desc = aoh_war.1001.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1001.a
+		log = "AOH|war|exh_choice|id=W11iR choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11iR_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1001.b
+		log = "AOH|war|exh_choice|id=W11iR choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.12
+	title = aoh_war.12.t
+	desc = aoh_war.12.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.12.a }
+}
+country_event = {
+	id = aoh_war.1002
+	title = aoh_war.1002.t
+	desc = aoh_war.1002.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1002.a
+		log = "AOH|war|exh_choice|id=W11iM choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11iM_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1002.b
+		log = "AOH|war|exh_choice|id=W11iM choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.13
+	title = aoh_war.13.t
+	desc = aoh_war.13.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.13.a }
+}
+country_event = {
+	id = aoh_war.1003
+	title = aoh_war.1003.t
+	desc = aoh_war.1003.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1003.a
+		log = "AOH|war|exh_choice|id=W2 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W2_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1003.b
+		log = "AOH|war|exh_choice|id=W2 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.14
+	title = aoh_war.14.t
+	desc = aoh_war.14.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.14.a }
+}
+country_event = {
+	id = aoh_war.1004
+	title = aoh_war.1004.t
+	desc = aoh_war.1004.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1004.a
+		log = "AOH|war|exh_choice|id=W3 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W3_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1004.b
+		log = "AOH|war|exh_choice|id=W3 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.15
+	title = aoh_war.15.t
+	desc = aoh_war.15.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.15.a }
+}
+country_event = {
+	id = aoh_war.1005
+	title = aoh_war.1005.t
+	desc = aoh_war.1005.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1005.a
+		log = "AOH|war|exh_choice|id=W3M choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W3M_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1005.b
+		log = "AOH|war|exh_choice|id=W3M choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.16
+	title = aoh_war.16.t
+	desc = aoh_war.16.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.16.a }
+}
+country_event = {
+	id = aoh_war.1006
+	title = aoh_war.1006.t
+	desc = aoh_war.1006.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1006.a
+		log = "AOH|war|exh_choice|id=W11e choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11e_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1006.b
+		log = "AOH|war|exh_choice|id=W11e choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.17
+	title = aoh_war.17.t
+	desc = aoh_war.17.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.17.a }
+}
+country_event = {
+	id = aoh_war.1007
+	title = aoh_war.1007.t
+	desc = aoh_war.1007.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1007.a
+		log = "AOH|war|exh_choice|id=P1 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P1_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1007.b
+		log = "AOH|war|exh_choice|id=P1 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.18
+	title = aoh_war.18.t
+	desc = aoh_war.18.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.18.a }
+}
+country_event = {
+	id = aoh_war.1008
+	title = aoh_war.1008.t
+	desc = aoh_war.1008.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1008.a
+		log = "AOH|war|exh_choice|id=P2 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P2_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1008.b
+		log = "AOH|war|exh_choice|id=P2 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.19
+	title = aoh_war.19.t
+	desc = aoh_war.19.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.19.a }
+}
+country_event = {
+	id = aoh_war.1009
+	title = aoh_war.1009.t
+	desc = aoh_war.1009.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1009.a
+		log = "AOH|war|exh_choice|id=W6_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W6_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1009.b
+		log = "AOH|war|exh_choice|id=W6_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.20
+	title = aoh_war.20.t
+	desc = aoh_war.20.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.20.a }
+}
+country_event = {
+	id = aoh_war.1010
+	title = aoh_war.1010.t
+	desc = aoh_war.1010.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1010.a
+		log = "AOH|war|exh_choice|id=W11a_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11a_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1010.b
+		log = "AOH|war|exh_choice|id=W11a_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.21
+	title = aoh_war.21.t
+	desc = aoh_war.21.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.21.a }
+}
+country_event = {
+	id = aoh_war.1011
+	title = aoh_war.1011.t
+	desc = aoh_war.1011.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1011.a
+		log = "AOH|war|exh_choice|id=W11a_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11a_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1011.b
+		log = "AOH|war|exh_choice|id=W11a_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.22
+	title = aoh_war.22.t
+	desc = aoh_war.22.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.22.a }
+}
+country_event = {
+	id = aoh_war.1012
+	title = aoh_war.1012.t
+	desc = aoh_war.1012.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1012.a
+		log = "AOH|war|exh_choice|id=P6 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P6_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1012.b
+		log = "AOH|war|exh_choice|id=P6 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.23
+	title = aoh_war.23.t
+	desc = aoh_war.23.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.23.a }
+}
+country_event = {
+	id = aoh_war.1013
+	title = aoh_war.1013.t
+	desc = aoh_war.1013.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1013.a
+		log = "AOH|war|exh_choice|id=P7 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P7_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1013.b
+		log = "AOH|war|exh_choice|id=P7 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.24
+	title = aoh_war.24.t
+	desc = aoh_war.24.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.24.a }
+}
+country_event = {
+	id = aoh_war.1014
+	title = aoh_war.1014.t
+	desc = aoh_war.1014.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1014.a
+		log = "AOH|war|exh_choice|id=W6G choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W6G_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1014.b
+		log = "AOH|war|exh_choice|id=W6G choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.25
+	title = aoh_war.25.t
+	desc = aoh_war.25.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.25.a }
+}
+country_event = {
+	id = aoh_war.1015
+	title = aoh_war.1015.t
+	desc = aoh_war.1015.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1015.a
+		log = "AOH|war|exh_choice|id=W11d_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11d_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1015.b
+		log = "AOH|war|exh_choice|id=W11d_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.26
+	title = aoh_war.26.t
+	desc = aoh_war.26.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.26.a }
+}
+country_event = {
+	id = aoh_war.1016
+	title = aoh_war.1016.t
+	desc = aoh_war.1016.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1016.a
+		log = "AOH|war|exh_choice|id=W11d_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11d_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1016.b
+		log = "AOH|war|exh_choice|id=W11d_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.27
+	title = aoh_war.27.t
+	desc = aoh_war.27.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.27.a }
+}
+country_event = {
+	id = aoh_war.1017
+	title = aoh_war.1017.t
+	desc = aoh_war.1017.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1017.a
+		log = "AOH|war|exh_choice|id=W11d_ENG choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11d_ENG_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1017.b
+		log = "AOH|war|exh_choice|id=W11d_ENG choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.28
+	title = aoh_war.28.t
+	desc = aoh_war.28.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.28.a }
+}
+country_event = {
+	id = aoh_war.1018
+	title = aoh_war.1018.t
+	desc = aoh_war.1018.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1018.a
+		log = "AOH|war|exh_choice|id=P3 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P3_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1018.b
+		log = "AOH|war|exh_choice|id=P3 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.29
+	title = aoh_war.29.t
+	desc = aoh_war.29.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.29.a }
+}
+country_event = {
+	id = aoh_war.1019
+	title = aoh_war.1019.t
+	desc = aoh_war.1019.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1019.a
+		log = "AOH|war|exh_choice|id=P5a choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P5a_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1019.b
+		log = "AOH|war|exh_choice|id=P5a choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.30
+	title = aoh_war.30.t
+	desc = aoh_war.30.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.30.a }
+}
+country_event = {
+	id = aoh_war.1020
+	title = aoh_war.1020.t
+	desc = aoh_war.1020.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1020.a
+		log = "AOH|war|exh_choice|id=W5 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W5_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1020.b
+		log = "AOH|war|exh_choice|id=W5 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.31
+	title = aoh_war.31.t
+	desc = aoh_war.31.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.31.a }
+}
+country_event = {
+	id = aoh_war.1021
+	title = aoh_war.1021.t
+	desc = aoh_war.1021.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1021.a
+		log = "AOH|war|exh_choice|id=W6_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W6_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1021.b
+		log = "AOH|war|exh_choice|id=W6_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.32
+	title = aoh_war.32.t
+	desc = aoh_war.32.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.32.a }
+}
+country_event = {
+	id = aoh_war.1022
+	title = aoh_war.1022.t
+	desc = aoh_war.1022.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1022.a
+		log = "AOH|war|exh_choice|id=RomeFall choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_RomeFall_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1022.b
+		log = "AOH|war|exh_choice|id=RomeFall choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.33
+	title = aoh_war.33.t
+	desc = aoh_war.33.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.33.a }
+}
+country_event = {
+	id = aoh_war.1023
+	title = aoh_war.1023.t
+	desc = aoh_war.1023.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1023.a
+		log = "AOH|war|exh_choice|id=W11b_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11b_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1023.b
+		log = "AOH|war|exh_choice|id=W11b_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.34
+	title = aoh_war.34.t
+	desc = aoh_war.34.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.34.a }
+}
+country_event = {
+	id = aoh_war.1024
+	title = aoh_war.1024.t
+	desc = aoh_war.1024.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1024.a
+		log = "AOH|war|exh_choice|id=W11b_EQ choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11b_EQ_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1024.b
+		log = "AOH|war|exh_choice|id=W11b_EQ choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.35
+	title = aoh_war.35.t
+	desc = aoh_war.35.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.35.a }
+}
+country_event = {
+	id = aoh_war.1025
+	title = aoh_war.1025.t
+	desc = aoh_war.1025.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1025.a
+		log = "AOH|war|exh_choice|id=W11b_UKR choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11b_UKR_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1025.b
+		log = "AOH|war|exh_choice|id=W11b_UKR choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.36
+	title = aoh_war.36.t
+	desc = aoh_war.36.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.36.a }
+}
+country_event = {
+	id = aoh_war.1026
+	title = aoh_war.1026.t
+	desc = aoh_war.1026.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1026.a
+		log = "AOH|war|exh_choice|id=W11b_USA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11b_USA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1026.b
+		log = "AOH|war|exh_choice|id=W11b_USA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.37
+	title = aoh_war.37.t
+	desc = aoh_war.37.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.37.a }
+}
+country_event = {
+	id = aoh_war.1027
+	title = aoh_war.1027.t
+	desc = aoh_war.1027.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1027.a
+		log = "AOH|war|exh_choice|id=W11c_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11c_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1027.b
+		log = "AOH|war|exh_choice|id=W11c_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.38
+	title = aoh_war.38.t
+	desc = aoh_war.38.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.38.a }
+}
+country_event = {
+	id = aoh_war.1028
+	title = aoh_war.1028.t
+	desc = aoh_war.1028.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1028.a
+		log = "AOH|war|exh_choice|id=W11c_EQ choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11c_EQ_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1028.b
+		log = "AOH|war|exh_choice|id=W11c_EQ choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.39
+	title = aoh_war.39.t
+	desc = aoh_war.39.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.39.a }
+}
+country_event = {
+	id = aoh_war.1029
+	title = aoh_war.1029.t
+	desc = aoh_war.1029.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1029.a
+		log = "AOH|war|exh_choice|id=W11c_UKR choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11c_UKR_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1029.b
+		log = "AOH|war|exh_choice|id=W11c_UKR choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.40
+	title = aoh_war.40.t
+	desc = aoh_war.40.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.40.a }
+}
+country_event = {
+	id = aoh_war.1030
+	title = aoh_war.1030.t
+	desc = aoh_war.1030.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1030.a
+		log = "AOH|war|exh_choice|id=W11c_USA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11c_USA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1030.b
+		log = "AOH|war|exh_choice|id=W11c_USA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.41
+	title = aoh_war.41.t
+	desc = aoh_war.41.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.41.a }
+}
+country_event = {
+	id = aoh_war.1031
+	title = aoh_war.1031.t
+	desc = aoh_war.1031.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1031.a
+		log = "AOH|war|exh_choice|id=W11b_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11b_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1031.b
+		log = "AOH|war|exh_choice|id=W11b_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.42
+	title = aoh_war.42.t
+	desc = aoh_war.42.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.42.a }
+}
+country_event = {
+	id = aoh_war.1032
+	title = aoh_war.1032.t
+	desc = aoh_war.1032.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1032.a
+		log = "AOH|war|exh_choice|id=W11c_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11c_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1032.b
+		log = "AOH|war|exh_choice|id=W11c_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.43
+	title = aoh_war.43.t
+	desc = aoh_war.43.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.43.a }
+}
+country_event = {
+	id = aoh_war.1033
+	title = aoh_war.1033.t
+	desc = aoh_war.1033.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1033.a
+		log = "AOH|war|exh_choice|id=W4 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W4_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1033.b
+		log = "AOH|war|exh_choice|id=W4 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.44
+	title = aoh_war.44.t
+	desc = aoh_war.44.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.44.a }
+}
+country_event = {
+	id = aoh_war.1034
+	title = aoh_war.1034.t
+	desc = aoh_war.1034.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1034.a
+		log = "AOH|war|exh_choice|id=W11k choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1034.b
+		log = "AOH|war|exh_choice|id=W11k choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.45
+	title = aoh_war.45.t
+	desc = aoh_war.45.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.45.a }
+}
+country_event = {
+	id = aoh_war.1035
+	title = aoh_war.1035.t
+	desc = aoh_war.1035.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1035.a
+		log = "AOH|war|exh_choice|id=W11k_USA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_USA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1035.b
+		log = "AOH|war|exh_choice|id=W11k_USA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.46
+	title = aoh_war.46.t
+	desc = aoh_war.46.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.46.a }
+}
+country_event = {
+	id = aoh_war.1036
+	title = aoh_war.1036.t
+	desc = aoh_war.1036.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1036.a
+		log = "AOH|war|exh_choice|id=W11k_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1036.b
+		log = "AOH|war|exh_choice|id=W11k_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.47
+	title = aoh_war.47.t
+	desc = aoh_war.47.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.47.a }
+}
+country_event = {
+	id = aoh_war.1037
+	title = aoh_war.1037.t
+	desc = aoh_war.1037.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1037.a
+		log = "AOH|war|exh_choice|id=W11k_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1037.b
+		log = "AOH|war|exh_choice|id=W11k_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.48
+	title = aoh_war.48.t
+	desc = aoh_war.48.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.48.a }
+}
+country_event = {
+	id = aoh_war.1038
+	title = aoh_war.1038.t
+	desc = aoh_war.1038.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1038.a
+		log = "AOH|war|exh_choice|id=W11k_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1038.b
+		log = "AOH|war|exh_choice|id=W11k_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.49
+	title = aoh_war.49.t
+	desc = aoh_war.49.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.49.a }
+}
+country_event = {
+	id = aoh_war.1039
+	title = aoh_war.1039.t
+	desc = aoh_war.1039.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1039.a
+		log = "AOH|war|exh_choice|id=P8 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P8_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1039.b
+		log = "AOH|war|exh_choice|id=P8 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.50
+	title = aoh_war.50.t
+	desc = aoh_war.50.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.50.a }
+}
+country_event = {
+	id = aoh_war.1040
+	title = aoh_war.1040.t
+	desc = aoh_war.1040.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1040.a
+		log = "AOH|war|exh_choice|id=W8U choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W8U_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1040.b
+		log = "AOH|war|exh_choice|id=W8U choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.51
+	title = aoh_war.51.t
+	desc = aoh_war.51.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.51.a }
+}
+country_event = {
+	id = aoh_war.1041
+	title = aoh_war.1041.t
+	desc = aoh_war.1041.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1041.a
+		log = "AOH|war|exh_choice|id=W8C choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W8C_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1041.b
+		log = "AOH|war|exh_choice|id=W8C choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.52
+	title = aoh_war.52.t
+	desc = aoh_war.52.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.52.a }
+}
+country_event = {
+	id = aoh_war.1042
+	title = aoh_war.1042.t
+	desc = aoh_war.1042.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1042.a
+		log = "AOH|war|exh_choice|id=W1_S_LEN choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_S_LEN_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1042.b
+		log = "AOH|war|exh_choice|id=W1_S_LEN choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.53
+	title = aoh_war.53.t
+	desc = aoh_war.53.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.53.a }
+}
+country_event = {
+	id = aoh_war.1043
+	title = aoh_war.1043.t
+	desc = aoh_war.1043.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1043.a
+		log = "AOH|war|exh_choice|id=W1_S_MRX choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_S_MRX_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1043.b
+		log = "AOH|war|exh_choice|id=W1_S_MRX choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.54
+	title = aoh_war.54.t
+	desc = aoh_war.54.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.54.a }
+}
+country_event = {
+	id = aoh_war.1044
+	title = aoh_war.1044.t
+	desc = aoh_war.1044.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1044.a
+		log = "AOH|war|exh_choice|id=W1_S_LM choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_S_LM_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1044.b
+		log = "AOH|war|exh_choice|id=W1_S_LM choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.55
+	title = aoh_war.55.t
+	desc = aoh_war.55.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.55.a }
+}
+country_event = {
+	id = aoh_war.1045
+	title = aoh_war.1045.t
+	desc = aoh_war.1045.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1045.a
+		log = "AOH|war|exh_choice|id=W1_L_STL choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_L_STL_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1045.b
+		log = "AOH|war|exh_choice|id=W1_L_STL choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.56
+	title = aoh_war.56.t
+	desc = aoh_war.56.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.56.a }
+}
+country_event = {
+	id = aoh_war.1046
+	title = aoh_war.1046.t
+	desc = aoh_war.1046.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1046.a
+		log = "AOH|war|exh_choice|id=W1_L_MRX choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_L_MRX_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1046.b
+		log = "AOH|war|exh_choice|id=W1_L_MRX choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.57
+	title = aoh_war.57.t
+	desc = aoh_war.57.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.57.a }
+}
+country_event = {
+	id = aoh_war.1047
+	title = aoh_war.1047.t
+	desc = aoh_war.1047.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1047.a
+		log = "AOH|war|exh_choice|id=W1_L_SM choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_L_SM_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1047.b
+		log = "AOH|war|exh_choice|id=W1_L_SM choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.58
+	title = aoh_war.58.t
+	desc = aoh_war.58.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.58.a }
+}
+country_event = {
+	id = aoh_war.1048
+	title = aoh_war.1048.t
+	desc = aoh_war.1048.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1048.a
+		log = "AOH|war|exh_choice|id=W1_M_STL choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_M_STL_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1048.b
+		log = "AOH|war|exh_choice|id=W1_M_STL choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.59
+	title = aoh_war.59.t
+	desc = aoh_war.59.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.59.a }
+}
+country_event = {
+	id = aoh_war.1049
+	title = aoh_war.1049.t
+	desc = aoh_war.1049.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1049.a
+		log = "AOH|war|exh_choice|id=W1_M_LEN choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_M_LEN_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1049.b
+		log = "AOH|war|exh_choice|id=W1_M_LEN choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.60
+	title = aoh_war.60.t
+	desc = aoh_war.60.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.60.a }
+}
+country_event = {
+	id = aoh_war.1050
+	title = aoh_war.1050.t
+	desc = aoh_war.1050.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1050.a
+		log = "AOH|war|exh_choice|id=W1_M_SL choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_M_SL_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1050.b
+		log = "AOH|war|exh_choice|id=W1_M_SL choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.61
+	title = aoh_war.61.t
+	desc = aoh_war.61.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.61.a }
+}
+country_event = {
+	id = aoh_war.1051
+	title = aoh_war.1051.t
+	desc = aoh_war.1051.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1051.a
+		log = "AOH|war|exh_choice|id=W11g_UKR choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11g_UKR_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1051.b
+		log = "AOH|war|exh_choice|id=W11g_UKR choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.62
+	title = aoh_war.62.t
+	desc = aoh_war.62.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.62.a }
+}
+country_event = {
+	id = aoh_war.1052
+	title = aoh_war.1052.t
+	desc = aoh_war.1052.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1052.a
+		log = "AOH|war|exh_choice|id=W11g_CHI choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11g_CHI_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1052.b
+		log = "AOH|war|exh_choice|id=W11g_CHI choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.63
+	title = aoh_war.63.t
+	desc = aoh_war.63.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.63.a }
+}
+country_event = {
+	id = aoh_war.1053
+	title = aoh_war.1053.t
+	desc = aoh_war.1053.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1053.a
+		log = "AOH|war|exh_choice|id=W11h_UKR choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11h_UKR_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1053.b
+		log = "AOH|war|exh_choice|id=W11h_UKR choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.64
+	title = aoh_war.64.t
+	desc = aoh_war.64.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.64.a }
+}
+country_event = {
+	id = aoh_war.1054
+	title = aoh_war.1054.t
+	desc = aoh_war.1054.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1054.a
+		log = "AOH|war|exh_choice|id=W11h_CHI choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11h_CHI_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1054.b
+		log = "AOH|war|exh_choice|id=W11h_CHI choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.65
+	title = aoh_war.65.t
+	desc = aoh_war.65.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.65.a }
+}
+country_event = {
+	id = aoh_war.1055
+	title = aoh_war.1055.t
+	desc = aoh_war.1055.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1055.a
+		log = "AOH|war|exh_choice|id=W11f_SOV choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_SOV_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1055.b
+		log = "AOH|war|exh_choice|id=W11f_SOV choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.66
+	title = aoh_war.66.t
+	desc = aoh_war.66.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.66.a }
+}
+country_event = {
+	id = aoh_war.1056
+	title = aoh_war.1056.t
+	desc = aoh_war.1056.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1056.a
+		log = "AOH|war|exh_choice|id=W11f_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1056.b
+		log = "AOH|war|exh_choice|id=W11f_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.67
+	title = aoh_war.67.t
+	desc = aoh_war.67.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.67.a }
+}
+country_event = {
+	id = aoh_war.1057
+	title = aoh_war.1057.t
+	desc = aoh_war.1057.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1057.a
+		log = "AOH|war|exh_choice|id=W11f_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1057.b
+		log = "AOH|war|exh_choice|id=W11f_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.68
+	title = aoh_war.68.t
+	desc = aoh_war.68.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.68.a }
+}
+country_event = {
+	id = aoh_war.1058
+	title = aoh_war.1058.t
+	desc = aoh_war.1058.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1058.a
+		log = "AOH|war|exh_choice|id=W11f_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1058.b
+		log = "AOH|war|exh_choice|id=W11f_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.69
+	title = aoh_war.69.t
+	desc = aoh_war.69.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.69.a }
+}
+country_event = {
+	id = aoh_war.1059
+	title = aoh_war.1059.t
+	desc = aoh_war.1059.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1059.a
+		log = "AOH|war|exh_choice|id=P4 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P4_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1059.b
+		log = "AOH|war|exh_choice|id=P4 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.70
+	title = aoh_war.70.t
+	desc = aoh_war.70.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.70.a }
+}
+country_event = {
+	id = aoh_war.1060
+	title = aoh_war.1060.t
+	desc = aoh_war.1060.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1060.a
+		log = "AOH|war|exh_choice|id=P4C choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P4C_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1060.b
+		log = "AOH|war|exh_choice|id=P4C choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.71
+	title = aoh_war.71.t
+	desc = aoh_war.71.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.71.a }
+}
+country_event = {
+	id = aoh_war.1061
+	title = aoh_war.1061.t
+	desc = aoh_war.1061.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1061.a
+		log = "AOH|war|exh_choice|id=P5 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P5_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1061.b
+		log = "AOH|war|exh_choice|id=P5 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.72
+	title = aoh_war.72.t
+	desc = aoh_war.72.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.72.a }
+}
+country_event = {
+	id = aoh_war.1062
+	title = aoh_war.1062.t
+	desc = aoh_war.1062.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1062.a
+		log = "AOH|war|exh_choice|id=P5U choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P5U_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1062.b
+		log = "AOH|war|exh_choice|id=P5U choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.73
+	title = aoh_war.73.t
+	desc = aoh_war.73.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.73.a }
+}
+country_event = {
+	id = aoh_war.1063
+	title = aoh_war.1063.t
+	desc = aoh_war.1063.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1063.a
+		log = "AOH|war|exh_choice|id=P6a choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P6a_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1063.b
+		log = "AOH|war|exh_choice|id=P6a choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.74
+	title = aoh_war.74.t
+	desc = aoh_war.74.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.74.a }
+}
+country_event = {
+	id = aoh_war.1064
+	title = aoh_war.1064.t
+	desc = aoh_war.1064.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1064.a
+		log = "AOH|war|exh_choice|id=P6aU choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P6aU_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1064.b
+		log = "AOH|war|exh_choice|id=P6aU choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.75
+	title = aoh_war.75.t
+	desc = aoh_war.75.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.75.a }
+}
+country_event = {
+	id = aoh_war.1065
+	title = aoh_war.1065.t
+	desc = aoh_war.1065.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1065.a
+		log = "AOH|war|exh_choice|id=BALK choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_BALK_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1065.b
+		log = "AOH|war|exh_choice|id=BALK choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.76
+	title = aoh_war.76.t
+	desc = aoh_war.76.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.76.a }
+}
+country_event = {
+	id = aoh_war.1066
+	title = aoh_war.1066.t
+	desc = aoh_war.1066.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1066.a
+		log = "AOH|war|exh_choice|id=W7_SOV choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W7_SOV_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1066.b
+		log = "AOH|war|exh_choice|id=W7_SOV choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.77
+	title = aoh_war.77.t
+	desc = aoh_war.77.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.77.a }
+}
+country_event = {
+	id = aoh_war.1067
+	title = aoh_war.1067.t
+	desc = aoh_war.1067.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1067.a
+		log = "AOH|war|exh_choice|id=W9A_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9A_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1067.b
+		log = "AOH|war|exh_choice|id=W9A_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.78
+	title = aoh_war.78.t
+	desc = aoh_war.78.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.78.a }
+}
+country_event = {
+	id = aoh_war.1068
+	title = aoh_war.1068.t
+	desc = aoh_war.1068.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1068.a
+		log = "AOH|war|exh_choice|id=W9A_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9A_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1068.b
+		log = "AOH|war|exh_choice|id=W9A_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.79
+	title = aoh_war.79.t
+	desc = aoh_war.79.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.79.a }
+}
+country_event = {
+	id = aoh_war.1069
+	title = aoh_war.1069.t
+	desc = aoh_war.1069.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1069.a
+		log = "AOH|war|exh_choice|id=W9A_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9A_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1069.b
+		log = "AOH|war|exh_choice|id=W9A_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.80
+	title = aoh_war.80.t
+	desc = aoh_war.80.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.80.a }
+}
+country_event = {
+	id = aoh_war.1070
+	title = aoh_war.1070.t
+	desc = aoh_war.1070.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1070.a
+		log = "AOH|war|exh_choice|id=W9B_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1070.b
+		log = "AOH|war|exh_choice|id=W9B_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.81
+	title = aoh_war.81.t
+	desc = aoh_war.81.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.81.a }
+}
+country_event = {
+	id = aoh_war.1071
+	title = aoh_war.1071.t
+	desc = aoh_war.1071.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1071.a
+		log = "AOH|war|exh_choice|id=W9B_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1071.b
+		log = "AOH|war|exh_choice|id=W9B_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.82
+	title = aoh_war.82.t
+	desc = aoh_war.82.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.82.a }
+}
+country_event = {
+	id = aoh_war.1072
+	title = aoh_war.1072.t
+	desc = aoh_war.1072.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1072.a
+		log = "AOH|war|exh_choice|id=W9B_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1072.b
+		log = "AOH|war|exh_choice|id=W9B_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.83
+	title = aoh_war.83.t
+	desc = aoh_war.83.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.83.a }
+}
+country_event = {
+	id = aoh_war.1073
+	title = aoh_war.1073.t
+	desc = aoh_war.1073.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1073.a
+		log = "AOH|war|exh_choice|id=W9B_ENG choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_ENG_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1073.b
+		log = "AOH|war|exh_choice|id=W9B_ENG choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.84
+	title = aoh_war.84.t
+	desc = aoh_war.84.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.84.a }
+}
+country_event = {
+	id = aoh_war.1074
+	title = aoh_war.1074.t
+	desc = aoh_war.1074.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1074.a
+		log = "AOH|war|exh_choice|id=W11j_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_FRA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1074.b
+		log = "AOH|war|exh_choice|id=W11j_FRA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.85
+	title = aoh_war.85.t
+	desc = aoh_war.85.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.85.a }
+}
+country_event = {
+	id = aoh_war.1075
+	title = aoh_war.1075.t
+	desc = aoh_war.1075.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1075.a
+		log = "AOH|war|exh_choice|id=W11j_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_GER_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1075.b
+		log = "AOH|war|exh_choice|id=W11j_GER choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.86
+	title = aoh_war.86.t
+	desc = aoh_war.86.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.86.a }
+}
+country_event = {
+	id = aoh_war.1076
+	title = aoh_war.1076.t
+	desc = aoh_war.1076.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1076.a
+		log = "AOH|war|exh_choice|id=W11j_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_ITA_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1076.b
+		log = "AOH|war|exh_choice|id=W11j_ITA choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.87
+	title = aoh_war.87.t
+	desc = aoh_war.87.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.87.a }
+}
+country_event = {
+	id = aoh_war.1077
+	title = aoh_war.1077.t
+	desc = aoh_war.1077.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1077.a
+		log = "AOH|war|exh_choice|id=W11j_ENG choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_ENG_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1077.b
+		log = "AOH|war|exh_choice|id=W11j_ENG choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.88
+	title = aoh_war.88.t
+	desc = aoh_war.88.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.88.a }
+}
+country_event = {
+	id = aoh_war.1078
+	title = aoh_war.1078.t
+	desc = aoh_war.1078.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1078.a
+		log = "AOH|war|exh_choice|id=T1 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_T1_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1078.b
+		log = "AOH|war|exh_choice|id=T1 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.89
+	title = aoh_war.89.t
+	desc = aoh_war.89.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.89.a }
+}
+country_event = {
+	id = aoh_war.1079
+	title = aoh_war.1079.t
+	desc = aoh_war.1079.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1079.a
+		log = "AOH|war|exh_choice|id=T2 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_T2_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1079.b
+		log = "AOH|war|exh_choice|id=T2 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.90
+	title = aoh_war.90.t
+	desc = aoh_war.90.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.90.a }
+}
+country_event = {
+	id = aoh_war.1080
+	title = aoh_war.1080.t
+	desc = aoh_war.1080.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1080.a
+		log = "AOH|war|exh_choice|id=T3 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_T3_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1080.b
+		log = "AOH|war|exh_choice|id=T3 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.91
+	title = aoh_war.91.t
+	desc = aoh_war.91.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.91.a }
+}
+country_event = {
+	id = aoh_war.1081
+	title = aoh_war.1081.t
+	desc = aoh_war.1081.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1081.a
+		log = "AOH|war|exh_choice|id=T4 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_T4_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1081.b
+		log = "AOH|war|exh_choice|id=T4 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.92
+	title = aoh_war.92.t
+	desc = aoh_war.92.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.92.a }
+}
+country_event = {
+	id = aoh_war.1082
+	title = aoh_war.1082.t
+	desc = aoh_war.1082.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1082.a
+		log = "AOH|war|exh_choice|id=T5 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_T5_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1082.b
+		log = "AOH|war|exh_choice|id=T5 choice=fight tag=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_war.93
+	title = aoh_war.93.t
+	desc = aoh_war.93.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = aoh_war.93.a }
+}
+country_event = {
+	id = aoh_war.1083
+	title = aoh_war.1083.t
+	desc = aoh_war.1083.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_war.1083.a
+		log = "AOH|war|exh_choice|id=T6 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_T6_arbitrate = yes
+	}
+	option = {
+		name = aoh_war.1083.b
+		log = "AOH|war|exh_choice|id=T6 choice=fight tag=[ROOT.GetTag]"
+	}
+}

@@ -1,0 +1,530 @@
+focus_tree = {
+	id = FRA_ch_III
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FRA
+			check_variable = {
+				var = aoh_tree
+				value = 4
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = FRA_32
+		icon = GFX_goal_generic_alliance
+		x = 0
+		y = 2
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_30
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = FRA_alliance
+			OR = {
+				has_country_flag = aoh_fd_FRA_30
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.311
+			set_country_flag = FRA_w5_skipped_alliance
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_33
+		icon = GFX_focus_FRA_f_w5
+		x = 3
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_30
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = FRA_feud
+			OR = {
+				has_country_flag = FRA_in_w5_note
+				aoh_war_W5_is_running = yes
+				aoh_war_W5_is_done = yes
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_30
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.312
+			country_event = aoh_fra.330
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = FRA_34
+		icon = GFX_goal_generic_forceful_treaty
+		x = 3
+		y = 1
+		cost = 5
+		prerequisite = { focus = FRA_33 }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			aoh_war_W5_is_done = yes
+		}
+		completion_reward = {
+			country_event = aoh_fra.313
+			if = {
+				limit = {
+					has_global_flag = aoh_war_W5_won_B
+					NOT = { has_country_flag = FRA_w5_paid }
+				}
+				FRA_glory_p15 = yes
+				set_country_flag = FRA_w5_paid
+			}
+			if = {
+				limit = {
+					has_global_flag = aoh_war_W5_won_A
+					NOT = { has_country_flag = FRA_w5_conceded }
+					NOT = { has_country_flag = FRA_w5_paid }
+				}
+				FRA_glory_m20 = yes
+				set_country_flag = FRA_w5_paid
+			}
+			country_event = aoh_fra.331
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_35
+		icon = GFX_goal_generic_defence
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = FRA_34 }
+		available = { has_global_flag = aoh_war_W5_won_A }
+		completion_reward = {
+			country_event = aoh_fra.13
+			add_ideas = FRA_s3_w5_limits
+			set_country_flag = FRA_no_defence_army
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_W5_tier_FRA
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				set_country_flag = FRA_w5_dependent
+			}
+			FRA_mech_init = yes
+			FRA_mar_m10 = yes
+			set_variable = { FRA_seat_head = 3 }
+			set_variable = { FRA_seat_council = 3 }
+			set_country_flag = FRA_mechflag_FRA_35
+			country_event = aoh_fra.332
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_36
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 4
+		y = 2
+		cost = 5
+		prerequisite = { focus = FRA_34 }
+		available = { has_global_flag = aoh_war_W5_won_B }
+		completion_reward = {
+			if = {
+				limit = {
+					2 = { is_owned_by = ROOT }
+					check_variable = {
+						var = global.aoh_a_laurel_st
+						value = 0
+						compare = equals
+					}
+				}
+				country_event = aoh_fra.302
+			}
+			else = { country_event = aoh_fra.303 }
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_37
+		icon = GFX_goal_generic_major_alliance
+		x = 2
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = FRA_32
+			focus = FRA_35
+			focus = FRA_36
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					FRA = { is_subject_of = ITA }
+				}
+				set_country_flag = FRA_cont_vassal
+			}
+			else = {
+				if = {
+					limit = {
+						ITA = { is_subject_of = FRA }
+					}
+					set_country_flag = FRA_cont_suzerain
+				}
+				else = { set_country_flag = FRA_cont_allies }
+			}
+			add_political_power = 15
+			country_event = aoh_fra.333
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_38_H
+		icon = GFX_goal_generic_scientific_exchange
+		x = 1
+		y = 4
+		cost = 5
+		prerequisite = { focus = FRA_37 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = FRA_w6_goals_public
+			add_stability = 0.03
+			country_event = aoh_fra.334
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = FRA_38_R
+		icon = GFX_goal_generic_military_deal
+		x = 3
+		y = 4
+		cost = 5
+		prerequisite = { focus = FRA_37 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = FRA_w6_goals_closed
+			add_war_support = 0.05
+			country_event = aoh_fra.335
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = FRA_39
+		icon = GFX_focus_FRA_f_w6
+		x = 1
+		y = 5
+		cost = 5
+		prerequisite = {
+			focus = FRA_38_H
+			focus = FRA_38_R
+		}
+		bypass = { has_global_flag = aoh_war_W6_FRA_skipped }
+		available = {
+			tag = FRA
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			aoh_war_W6_FRA_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			FRA = { is_subject = no }
+			NOT = {
+				GER = { has_country_flag = GER_path_one_order }
+			}
+		}
+		completion_reward = {
+			aoh_war_W6_FRA_start = yes
+			aoh_war_W6_ITA_skip = yes
+			set_country_flag = FRA_w6_initiator
+		}
+		ai_will_do = { factor = 50 }
+	}
+	focus = {
+		id = FRA_39_J
+		icon = GFX_goal_generic_alliance
+		x = 3
+		y = 5
+		cost = 5
+		prerequisite = {
+			focus = FRA_38_H
+			focus = FRA_38_R
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				aoh_war_W6_ITA_is_running = yes
+				aoh_war_W6G_is_running = yes
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					aoh_war_W6_ITA_is_running = yes
+					NOT = { aoh_war_W6_ITA_is_joined = yes }
+				}
+				aoh_war_W6_ITA_join = yes
+			}
+			if = {
+				limit = { aoh_war_W6_FRA_is_waiting = yes }
+				aoh_war_W6_FRA_skip = yes
+			}
+			set_country_flag = FRA_w6_joined
+		}
+		ai_will_do = { factor = 50 }
+	}
+	focus = {
+		id = FRA_40
+		icon = GFX_goal_generic_secret_weapon
+		x = 2
+		y = 6
+		cost = 5
+		prerequisite = {
+			focus = FRA_39
+			focus = FRA_39_J
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				aoh_war_W6_FRA_is_running = yes
+				aoh_war_W6_ITA_is_running = yes
+				aoh_war_W6G_is_running = yes
+			}
+		}
+		completion_reward = { country_event = aoh_fra.314 }
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_42
+		icon = GFX_goal_generic_demand_territory
+		x = 1
+		y = 7
+		cost = 5
+		prerequisite = { focus = FRA_40 }
+		available = {
+			OR = {
+				aoh_war_W6_FRA_is_done = yes
+				aoh_war_W6_ITA_is_done = yes
+				aoh_war_W6G_is_done = yes
+			}
+			OR = {
+				has_global_flag = aoh_war_W6_FRA_won_A
+				has_global_flag = aoh_war_W6_ITA_won_A
+				check_variable = {
+					var = global.aoh_war_W6G_win_FRA
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.14
+			if = {
+				limit = {
+					NOT = { has_country_flag = FRA_w6_paid }
+				}
+				FRA_glory_p15 = yes
+				set_country_flag = FRA_w6_paid
+			}
+			add_ideas = FRA_s3_w6_victor
+			if = {
+				limit = {
+					64 = { is_owned_by = ROOT }
+					check_variable = {
+						var = global.aoh_a_iron_seal_st
+						value = 0
+						compare = equals
+					}
+				}
+				country_event = aoh_fra.304
+			}
+			if = {
+				limit = {
+					123 = { is_owned_by = ROOT }
+					check_variable = {
+						var = global.aoh_a_sword_st
+						value = 0
+						compare = equals
+					}
+				}
+				country_event = aoh_fra.305
+			}
+			FRA_mech_init = yes
+			FRA_legit_p10 = yes
+			FRA_mar_p5 = yes
+			set_country_flag = FRA_mechflag_FRA_42
+			country_event = aoh_fra.336
+			aoh_se_FRA_se_w6 = yes
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_43
+		icon = GFX_goal_generic_defence
+		x = 3
+		y = 7
+		cost = 5
+		prerequisite = { focus = FRA_40 }
+		available = {
+			OR = {
+				aoh_war_W6_FRA_is_done = yes
+				aoh_war_W6_ITA_is_done = yes
+				aoh_war_W6G_is_done = yes
+			}
+			OR = {
+				has_global_flag = aoh_war_W6_FRA_won_B
+				has_global_flag = aoh_war_W6_ITA_won_B
+				check_variable = {
+					var = global.aoh_war_W6G_win_FRA
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.14
+			if = {
+				limit = {
+					NOT = { has_country_flag = FRA_w6_paid }
+				}
+				FRA_glory_m20 = yes
+				set_country_flag = FRA_w6_paid
+			}
+			add_ideas = FRA_s3_w6_constitution
+			set_country_flag = FRA_no_defence_army
+			FRA_mech_init = yes
+			FRA_legit_m10 = yes
+			FRA_mar_m10 = yes
+			set_variable = { FRA_seat_head = 3 }
+			set_country_flag = FRA_mechflag_FRA_43
+			country_event = aoh_fra.337
+			aoh_se_FRA_se_w6 = yes
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_44
+		icon = GFX_goal_generic_fortify_city
+		x = 2
+		y = 8
+		cost = 5
+		prerequisite = {
+			focus = FRA_42
+			focus = FRA_43
+		}
+		completion_reward = {
+			country_event = aoh_fra.307
+			country_event = aoh_fra.338
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_45
+		icon = GFX_goal_generic_improve_relations
+		x = 2
+		y = 9
+		cost = 5
+		prerequisite = { focus = FRA_44 }
+		completion_reward = { country_event = aoh_fra.15 }
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_46
+		icon = GFX_focus_FRA_f_ch3
+		x = 2
+		y = 10
+		cost = 5
+		prerequisite = { focus = FRA_45 }
+		available = {
+			OR = {
+				aoh_war_W6_FRA_is_done = yes
+				aoh_war_W6_ITA_is_done = yes
+				aoh_war_W6G_is_done = yes
+			}
+		}
+		completion_reward = {
+			aoh_chapter_4_close = yes
+			set_country_flag = FRA_ch3_done
+			add_political_power = 20
+			if = {
+				limit = { has_global_flag = aoh_war_W6_FRA_won_A }
+				aoh_role_eu_initiator_take = yes
+			}
+		}
+		ai_will_do = { factor = 40 }
+	}
+}

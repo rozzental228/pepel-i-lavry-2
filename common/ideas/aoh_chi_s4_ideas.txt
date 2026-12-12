@@ -1,0 +1,31 @@
+ideas = {
+	country = {
+		CHI_s4_closed_commission = {
+			picture = generic_intel_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				intelligence_agency_defense = 0.1
+				research_speed_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		CHI_s4_northern_supply = {
+			picture = generic_railroads
+			allowed_civil_war = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.1
+				army_speed_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+		CHI_s4_frontier_compact = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				recruitable_population_factor = 0.03
+				army_org_factor = 0.03
+			}
+		}
+	}
+}

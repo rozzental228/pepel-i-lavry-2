@@ -1,0 +1,10271 @@
+aoh_war_W11iR_member_A = {
+	OR = {
+		tag = CHI
+		is_subject_of = CHI
+		is_in_faction_with = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11iR
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11iR_ctl_A = {
+	controller = { aoh_war_W11iR_member_A = yes }
+}
+aoh_war_W11iR_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11iR_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11iR_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 617
+						state = 618
+						state = 619
+						state = 621
+						state = 615
+						state = 614
+						state = 1039
+						state = 746
+						state = 744
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11iR_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 409
+						state = 561
+						state = 563
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11iR_member_B = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11iR
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11iR_ctl_B = {
+	controller = { aoh_war_W11iR_member_B = yes }
+}
+aoh_war_W11iR_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11iR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11iR_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11iR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11iR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11iR_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = CHI
+		tag = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11iR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11iR_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11iR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11iR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11iR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = CHI
+		tag = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11iR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11e_member_A = {
+	OR = {
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11e
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11e_ctl_A = {
+	controller = { aoh_war_W11e_member_A = yes }
+}
+aoh_war_W11e_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11e_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11e_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 118 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11e_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 116
+						state = 183
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11e_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11e
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11e_ctl_B = {
+	controller = { aoh_war_W11e_member_B = yes }
+}
+aoh_war_W11e_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11e_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11e_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 120 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11e_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 119 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11e_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11e_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11e_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11e_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ENG
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11e
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11e_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11e_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11e_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11e_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ENG
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11e
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P1_member_A = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P1
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P1_ctl_A = {
+	controller = { aoh_war_P1_member_A = yes }
+}
+aoh_war_P1_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P1_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P1_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 172
+						state = 792
+						state = 165
+						state = 166
+						state = 794
+						state = 180
+						state = 181
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P1_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 176
+						state = 790
+						state = 174
+						state = 788
+						state = 791
+						state = 793
+						state = 167
+						state = 795
+						state = 179
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P1_member_B = {
+	OR = {
+		tag = SPR
+		is_subject_of = SPR
+		is_in_faction_with = SPR
+		tag = POR
+		is_subject_of = POR
+		is_in_faction_with = POR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P1
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P1_ctl_B = {
+	controller = { aoh_war_P1_member_B = yes }
+}
+aoh_war_P1_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P1_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P1_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P1_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P1_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P1_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = SPR
+		tag = POR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P1
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P1_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P1_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P1_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P1_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = SPR
+		tag = POR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P1
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P2_member_A = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P2
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P2_ctl_A = {
+	controller = { aoh_war_P2_member_A = yes }
+}
+aoh_war_P2_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P2_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P2_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 34
+						state = 980
+						state = 35
+						state = 845
+						state = 847
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P2_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 977
+						state = 36
+						state = 846
+						state = 151
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P2_member_B = {
+	OR = {
+		tag = BEL
+		is_subject_of = BEL
+		is_in_faction_with = BEL
+		tag = HOL
+		is_subject_of = HOL
+		is_in_faction_with = HOL
+		tag = LUX
+		is_subject_of = LUX
+		is_in_faction_with = LUX
+		tag = SWI
+		is_subject_of = SWI
+		is_in_faction_with = SWI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P2
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P2_ctl_B = {
+	controller = { aoh_war_P2_member_B = yes }
+}
+aoh_war_P2_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P2_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P2_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P2_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P2_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P2_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = BEL
+		tag = HOL
+		tag = LUX
+		tag = SWI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P2
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P2_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P2_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P2_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P2_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = BEL
+		tag = HOL
+		tag = LUX
+		tag = SWI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P2
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W6_FRA_member_A = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W6_FRA_joined_ITA
+		}
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W6_FRA_ctl_A = {
+	controller = { aoh_war_W6_FRA_member_A = yes }
+}
+aoh_war_W6_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W6_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 51
+						state = 42
+						state = 118
+						state = 116
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 57
+						state = 55
+						state = 978
+						state = 50
+						state = 183
+						state = 446
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W6_FRA_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W6_FRA_ctl_B = {
+	controller = { aoh_war_W6_FRA_member_B = yes }
+}
+aoh_war_W6_FRA_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W6_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 28
+						state = 15
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 17
+						state = 27
+						state = 18
+						state = 29
+						state = 14
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W6_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W6_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W6_FRA_joined_ITA
+		}
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W6_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W6_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W6_FRA_joined_ITA
+		}
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11a_GER_member_A = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11a_GER_ctl_A = {
+	controller = { aoh_war_W11a_GER_member_A = yes }
+}
+aoh_war_W11a_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11a_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11a_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 51 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11a_GER_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11a_GER_ctl_B = {
+	controller = { aoh_war_W11a_GER_member_B = yes }
+}
+aoh_war_W11a_GER_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11a_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11a_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11a_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11a_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11a_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11a_ITA_member_A = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11a_ITA_ctl_A = {
+	controller = { aoh_war_W11a_ITA_member_A = yes }
+}
+aoh_war_W11a_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11a_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11a_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 158 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11a_ITA_member_B = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11a_ITA_ctl_B = {
+	controller = { aoh_war_W11a_ITA_member_B = yes }
+}
+aoh_war_W11a_ITA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11a_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11a_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11a_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11a_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P6_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P6_ctl_A = {
+	controller = { aoh_war_P6_member_A = yes }
+}
+aoh_war_P6_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P6_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P6_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 153
+						state = 848
+						state = 69
+						state = 74
+						state = 972
+						state = 85
+						state = 807
+						state = 86
+						state = 762
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P6_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 976
+						state = 152
+						state = 75
+						state = 72
+						state = 87
+						state = 88
+						state = 90
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P6_member_B = {
+	OR = {
+		tag = AUS
+		is_subject_of = AUS
+		is_in_faction_with = AUS
+		tag = CZE
+		is_subject_of = CZE
+		is_in_faction_with = CZE
+		tag = POL
+		is_subject_of = POL
+		is_in_faction_with = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P6_ctl_B = {
+	controller = { aoh_war_P6_member_B = yes }
+}
+aoh_war_P6_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P6_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P6_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P6_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = AUS
+		tag = CZE
+		tag = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P6_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P6_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = AUS
+		tag = CZE
+		tag = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P7_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_P7_joined_ENG
+		}
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P7
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P7_ctl_A = {
+	controller = { aoh_war_P7_member_A = yes }
+}
+aoh_war_P7_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P7_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P7_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 912
+						state = 337
+						state = 101
+						state = 138
+						state = 142
+						state = 100
+						state = 135
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P7_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 99
+						state = 911
+						state = 139
+						state = 140
+						state = 915
+						state = 124
+						state = 143
+						state = 144
+						state = 134
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P7_member_B = {
+	OR = {
+		tag = DEN
+		is_subject_of = DEN
+		is_in_faction_with = DEN
+		tag = SWE
+		is_subject_of = SWE
+		is_in_faction_with = SWE
+		tag = NOR
+		is_subject_of = NOR
+		is_in_faction_with = NOR
+		tag = ICE
+		is_subject_of = ICE
+		is_in_faction_with = ICE
+		tag = IRE
+		is_subject_of = IRE
+		is_in_faction_with = IRE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P7
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P7_ctl_B = {
+	controller = { aoh_war_P7_member_B = yes }
+}
+aoh_war_P7_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P7_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P7_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P7_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P7_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P7_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_P7_joined_ENG
+		}
+		tag = DEN
+		tag = SWE
+		tag = NOR
+		tag = ICE
+		tag = IRE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P7
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P7_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P7_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P7_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P7_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_P7_joined_ENG
+		}
+		tag = DEN
+		tag = SWE
+		tag = NOR
+		tag = ICE
+		tag = IRE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P7
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W6G_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6G
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W6G_ctl_A = {
+	controller = { aoh_war_W6G_member_A = yes }
+}
+aoh_war_W6G_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W6G_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6G_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 28
+						state = 8
+						state = 39
+						state = 850
+						state = 118
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6G_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 17
+						state = 27
+						state = 18
+						state = 29
+						state = 160
+						state = 736
+						state = 852
+						state = 159
+						state = 158
+						state = 100
+						state = 337
+						state = 101
+						state = 116
+						state = 183
+						state = 446
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W6G_member_B = {
+	OR = {
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6G
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W6G_ctl_B = {
+	controller = { aoh_war_W6G_member_B = yes }
+}
+aoh_war_W6G_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W6G_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6G_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 51
+						state = 42
+						state = 4
+						state = 152
+						state = 153
+						state = 848
+						state = 975
+						state = 976
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6G_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 57
+						state = 55
+						state = 978
+						state = 50
+						state = 58
+						state = 909
+						state = 59
+						state = 56
+						state = 9
+						state = 69
+						state = 74
+						state = 75
+						state = 972
+						state = 53
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W6G_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W6G_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6G_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6G_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = ENG
+		tag = FRA
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6G
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W6G_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W6G_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6G_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6G_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = ENG
+		tag = FRA
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6G
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11d_FRA_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11d_FRA_ctl_A = {
+	controller = { aoh_war_W11d_FRA_member_A = yes }
+}
+aoh_war_W11d_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11d_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11d_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 51 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11d_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 42 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11d_FRA_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11d_FRA_ctl_B = {
+	controller = { aoh_war_W11d_FRA_member_B = yes }
+}
+aoh_war_W11d_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11d_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11d_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11d_ITA_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11d_ITA_ctl_A = {
+	controller = { aoh_war_W11d_ITA_member_A = yes }
+}
+aoh_war_W11d_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11d_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11d_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 39 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11d_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 850 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11d_ITA_member_B = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11d_ITA_ctl_B = {
+	controller = { aoh_war_W11d_ITA_member_B = yes }
+}
+aoh_war_W11d_ITA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11d_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11d_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11d_ENG_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ENG
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11d_ENG_ctl_A = {
+	controller = { aoh_war_W11d_ENG_member_A = yes }
+}
+aoh_war_W11d_ENG_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11d_ENG_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11d_ENG_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 118 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11d_ENG_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 116 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11d_ENG_member_B = {
+	OR = {
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ENG
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11d_ENG_ctl_B = {
+	controller = { aoh_war_W11d_ENG_member_B = yes }
+}
+aoh_war_W11d_ENG_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11d_ENG_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ENG
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11d_ENG_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11d_ENG_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11d_ENG
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P3_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P3
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P3_ctl_A = {
+	controller = { aoh_war_P3_member_A = yes }
+}
+aoh_war_P3_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P3_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P3_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 103
+						state = 934
+						state = 805
+						state = 185
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P3_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 109
+						state = 104
+						state = 105
+						state = 804
+						state = 731
+						state = 184
+						state = 186
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P3_member_B = {
+	OR = {
+		tag = YUG
+		is_subject_of = YUG
+		is_in_faction_with = YUG
+		tag = ALB
+		is_subject_of = ALB
+		is_in_faction_with = ALB
+		tag = GRE
+		is_subject_of = GRE
+		is_in_faction_with = GRE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P3
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P3_ctl_B = {
+	controller = { aoh_war_P3_member_B = yes }
+}
+aoh_war_P3_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P3_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P3_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P3_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P3_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P3_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = YUG
+		tag = ALB
+		tag = GRE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P3
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P3_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P3_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P3_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P3_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = YUG
+		tag = ALB
+		tag = GRE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P3
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P5a_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5a
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P5a_ctl_A = {
+	controller = { aoh_war_P5a_member_A = yes }
+}
+aoh_war_P5a_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P5a_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P5a_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 82
+						state = 83
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P5a_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 84 }
+				}
+			}
+		}
+	}
+}
+aoh_war_P5a_member_B = {
+	OR = {
+		tag = ROM
+		is_subject_of = ROM
+		is_in_faction_with = ROM
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5a
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P5a_ctl_B = {
+	controller = { aoh_war_P5a_member_B = yes }
+}
+aoh_war_P5a_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P5a_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P5a_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P5a_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5a_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5a_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = ROM
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5a
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P5a_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P5a_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5a_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5a_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = ROM
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5a
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W5_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W5
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W5_ctl_A = {
+	controller = { aoh_war_W5_member_A = yes }
+}
+aoh_war_W5_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W5_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W5_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1
+						state = 735
+						state = 32
+						state = 458
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W5_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 20
+						state = 21
+						state = 22
+						state = 459
+						state = 460
+						state = 513
+						state = 665
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W5_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W5
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W5_ctl_B = {
+	controller = { aoh_war_W5_member_B = yes }
+}
+aoh_war_W5_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W5_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W5_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 158
+						state = 159
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W5_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 161
+						state = 162
+						state = 160
+						state = 39
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W5_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W5_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W5_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W5_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W5
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W5_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W5_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W5_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W5_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W5
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W6_ITA_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W6_ITA_joined_FRA
+		}
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W6_ITA_ctl_A = {
+	controller = { aoh_war_W6_ITA_member_A = yes }
+}
+aoh_war_W6_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W6_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 51
+						state = 42
+						state = 118
+						state = 116
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 57
+						state = 55
+						state = 978
+						state = 50
+						state = 183
+						state = 446
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W6_ITA_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W6_ITA_ctl_B = {
+	controller = { aoh_war_W6_ITA_member_B = yes }
+}
+aoh_war_W6_ITA_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W6_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 39
+						state = 850
+						state = 114
+						state = 28
+						state = 8
+						state = 15
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W6_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 160
+						state = 736
+						state = 852
+						state = 115
+						state = 17
+						state = 27
+						state = 18
+						state = 29
+						state = 14
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W6_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W6_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W6_ITA_joined_FRA
+		}
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W6_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W6_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W6_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W6_ITA_joined_FRA
+		}
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W6_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_FRA_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_FRA_ctl_A = {
+	controller = { aoh_war_W11b_FRA_member_A = yes }
+}
+aoh_war_W11b_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11b_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1
+						state = 735
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 32
+						state = 458
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11b_FRA_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_FRA_ctl_B = {
+	controller = { aoh_war_W11b_FRA_member_B = yes }
+}
+aoh_war_W11b_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11b_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_EQ_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_EQ
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_EQ_ctl_A = {
+	controller = { aoh_war_W11b_EQ_member_A = yes }
+}
+aoh_war_W11b_EQ_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11b_EQ_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_EQ_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 51
+						state = 118
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_EQ_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 42
+						state = 116
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11b_EQ_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_EQ
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_EQ_ctl_B = {
+	controller = { aoh_war_W11b_EQ_member_B = yes }
+}
+aoh_war_W11b_EQ_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11b_EQ_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_EQ
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_EQ_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_EQ_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_EQ
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_UKR_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_UKR
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_UKR_ctl_A = {
+	controller = { aoh_war_W11b_UKR_member_A = yes }
+}
+aoh_war_W11b_UKR_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11b_UKR_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_UKR_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 43
+						state = 154
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_UKR_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 80
+						state = 78
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11b_UKR_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_UKR
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_UKR_ctl_B = {
+	controller = { aoh_war_W11b_UKR_member_B = yes }
+}
+aoh_war_W11b_UKR_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11b_UKR_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_UKR_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_UKR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_USA_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_USA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_USA_ctl_A = {
+	controller = { aoh_war_W11b_USA_member_A = yes }
+}
+aoh_war_W11b_USA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11b_USA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_USA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 696
+						state = 331
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_USA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 690
+						state = 693
+						state = 689
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11b_USA_member_B = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_USA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_USA_ctl_B = {
+	controller = { aoh_war_W11b_USA_member_B = yes }
+}
+aoh_war_W11b_USA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11b_USA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11b_USA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11b_USA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_USA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_USA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_USA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_USA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11b_USA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_USA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_USA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_USA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_FRA_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_FRA_ctl_A = {
+	controller = { aoh_war_W11c_FRA_member_A = yes }
+}
+aoh_war_W11c_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11c_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1
+						state = 735
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 32
+						state = 458
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11c_FRA_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_FRA_ctl_B = {
+	controller = { aoh_war_W11c_FRA_member_B = yes }
+}
+aoh_war_W11c_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11c_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_EQ_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_EQ
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_EQ_ctl_A = {
+	controller = { aoh_war_W11c_EQ_member_A = yes }
+}
+aoh_war_W11c_EQ_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11c_EQ_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_EQ_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 51
+						state = 118
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_EQ_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 42
+						state = 116
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11c_EQ_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_EQ
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_EQ_ctl_B = {
+	controller = { aoh_war_W11c_EQ_member_B = yes }
+}
+aoh_war_W11c_EQ_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11c_EQ_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_EQ
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_EQ_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_EQ_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_EQ
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_UKR_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_UKR
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_UKR_ctl_A = {
+	controller = { aoh_war_W11c_UKR_member_A = yes }
+}
+aoh_war_W11c_UKR_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11c_UKR_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_UKR_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 43
+						state = 154
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_UKR_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 80
+						state = 78
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11c_UKR_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_UKR
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_UKR_ctl_B = {
+	controller = { aoh_war_W11c_UKR_member_B = yes }
+}
+aoh_war_W11c_UKR_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11c_UKR_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_UKR_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_UKR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_USA_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_USA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_USA_ctl_A = {
+	controller = { aoh_war_W11c_USA_member_A = yes }
+}
+aoh_war_W11c_USA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11c_USA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_USA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 696
+						state = 331
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_USA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 690
+						state = 693
+						state = 689
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11c_USA_member_B = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_USA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_USA_ctl_B = {
+	controller = { aoh_war_W11c_USA_member_B = yes }
+}
+aoh_war_W11c_USA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11c_USA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11c_USA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11c_USA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_USA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_USA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_USA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_USA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11c_USA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_USA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_USA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_USA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_GER_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_GER_ctl_A = {
+	controller = { aoh_war_W11b_GER_member_A = yes }
+}
+aoh_war_W11b_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11b_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 51 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11b_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 42 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11b_GER_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11b_GER_ctl_B = {
+	controller = { aoh_war_W11b_GER_member_B = yes }
+}
+aoh_war_W11b_GER_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11b_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11b_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11b_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11b_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11b_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11b_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11b_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_GER_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_GER_ctl_A = {
+	controller = { aoh_war_W11c_GER_member_A = yes }
+}
+aoh_war_W11c_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11c_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 51 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11c_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 42 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11c_GER_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11c_GER_ctl_B = {
+	controller = { aoh_war_W11c_GER_member_B = yes }
+}
+aoh_war_W11c_GER_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11c_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11c_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11c_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11c_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11c_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11c_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11c_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W4_member_A = {
+	OR = {
+		tag = PAL
+		is_subject_of = PAL
+		is_in_faction_with = PAL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W4
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W4_ctl_A = {
+	controller = { aoh_war_W4_member_A = yes }
+}
+aoh_war_W4_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W4_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W4_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 454
+						state = 1083
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W4_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1082
+						state = 1084
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W4_member_B = {
+	OR = {
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W4
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W4_ctl_B = {
+	controller = { aoh_war_W4_member_B = yes }
+}
+aoh_war_W4_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W4_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W4_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 1085 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W4_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1082
+						state = 1084
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W4_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W4_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W4_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W4_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W4
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W4_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W4_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W4_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W4_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W4
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_member_A = {
+	OR = {
+		tag = PAL
+		is_subject_of = PAL
+		is_in_faction_with = PAL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_ctl_A = {
+	controller = { aoh_war_W11k_member_A = yes }
+}
+aoh_war_W11k_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11k_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 1085 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1082
+						state = 1084
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11k_member_B = {
+	OR = {
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_ctl_B = {
+	controller = { aoh_war_W11k_member_B = yes }
+}
+aoh_war_W11k_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11k_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11k_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11k_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11k_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_USA_member_A = {
+	OR = {
+		tag = PAL
+		is_subject_of = PAL
+		is_in_faction_with = PAL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_USA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_USA_ctl_A = {
+	controller = { aoh_war_W11k_USA_member_A = yes }
+}
+aoh_war_W11k_USA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11k_USA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_USA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 1085 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_USA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1082
+						state = 1084
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11k_USA_member_B = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_USA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_USA_ctl_B = {
+	controller = { aoh_war_W11k_USA_member_B = yes }
+}
+aoh_war_W11k_USA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11k_USA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11k_USA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11k_USA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_USA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_USA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_USA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_USA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11k_USA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_USA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_USA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_USA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_FRA_member_A = {
+	OR = {
+		tag = PAL
+		is_subject_of = PAL
+		is_in_faction_with = PAL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_FRA_ctl_A = {
+	controller = { aoh_war_W11k_FRA_member_A = yes }
+}
+aoh_war_W11k_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11k_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 1085 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1082
+						state = 1084
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11k_FRA_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_FRA_ctl_B = {
+	controller = { aoh_war_W11k_FRA_member_B = yes }
+}
+aoh_war_W11k_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11k_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_GER_member_A = {
+	OR = {
+		tag = PAL
+		is_subject_of = PAL
+		is_in_faction_with = PAL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_GER_ctl_A = {
+	controller = { aoh_war_W11k_GER_member_A = yes }
+}
+aoh_war_W11k_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11k_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 1085 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1082
+						state = 1084
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11k_GER_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_GER_ctl_B = {
+	controller = { aoh_war_W11k_GER_member_B = yes }
+}
+aoh_war_W11k_GER_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11k_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11k_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11k_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11k_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_ITA_member_A = {
+	OR = {
+		tag = PAL
+		is_subject_of = PAL
+		is_in_faction_with = PAL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_ITA_ctl_A = {
+	controller = { aoh_war_W11k_ITA_member_A = yes }
+}
+aoh_war_W11k_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11k_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 1085 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11k_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1082
+						state = 1084
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11k_ITA_member_B = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11k_ITA_ctl_B = {
+	controller = { aoh_war_W11k_ITA_member_B = yes }
+}
+aoh_war_W11k_ITA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11k_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11k_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11k_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = PAL
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11k_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P8_member_A = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P8
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P8_ctl_A = {
+	controller = { aoh_war_P8_member_A = yes }
+}
+aoh_war_P8_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P8_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P8_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 146
+						state = 147
+						state = 722
+						state = 813
+						state = 191
+						state = 810
+						state = 815
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P8_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 928
+						state = 930
+						state = 150
+						state = 148
+						state = 811
+						state = 12
+						state = 809
+						state = 814
+						state = 189
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P8_member_B = {
+	OR = {
+		tag = FIN
+		is_subject_of = FIN
+		is_in_faction_with = FIN
+		tag = EST
+		is_subject_of = EST
+		is_in_faction_with = EST
+		tag = LAT
+		is_subject_of = LAT
+		is_in_faction_with = LAT
+		tag = LIT
+		is_subject_of = LIT
+		is_in_faction_with = LIT
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P8
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P8_ctl_B = {
+	controller = { aoh_war_P8_member_B = yes }
+}
+aoh_war_P8_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P8_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P8_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P8_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P8_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P8_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = FIN
+		tag = EST
+		tag = LAT
+		tag = LIT
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P8
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P8_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P8_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P8_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P8_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = FIN
+		tag = EST
+		tag = LAT
+		tag = LIT
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P8
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W8U_member_A = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8U
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W8U_ctl_A = {
+	controller = { aoh_war_W8U_member_A = yes }
+}
+aoh_war_W8U_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W8U_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8U_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 218
+						state = 238
+						state = 245
+						state = 234
+						state = 221
+						state = 225
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8U_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 227
+						state = 228
+						state = 226
+						state = 193
+						state = 137
+						state = 259
+						state = 834
+						state = 92
+						state = 94
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W8U_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8U
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W8U_ctl_B = {
+	controller = { aoh_war_W8U_member_B = yes }
+}
+aoh_war_W8U_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W8U_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8U_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 218
+						state = 238
+						state = 245
+						state = 234
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8U_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 240
+						state = 220
+						state = 224
+						state = 241
+						state = 194
+						state = 204
+						state = 206
+						state = 207
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W8U_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W8U_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8U_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8U_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8U
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W8U_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W8U_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8U_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8U_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8U
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W8C_member_A = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8C
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W8C_ctl_A = {
+	controller = { aoh_war_W8C_member_A = yes }
+}
+aoh_war_W8C_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W8C_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8C_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 617
+						state = 618
+						state = 619
+						state = 621
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8C_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 615
+						state = 614
+						state = 1039
+						state = 746
+						state = 744
+						state = 283
+						state = 616
+						state = 608
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W8C_member_B = {
+	OR = {
+		tag = CHI
+		is_subject_of = CHI
+		is_in_faction_with = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8C
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W8C_ctl_B = {
+	controller = { aoh_war_W8C_member_B = yes }
+}
+aoh_war_W8C_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W8C_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8C_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 654
+						state = 564
+						state = 563
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W8C_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 561
+						state = 657
+						state = 409
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W8C_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W8C_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8C_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8C_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8C
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W8C_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W8C_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8C_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W8C_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W8C
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11g_UKR_member_A = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_UKR
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11g_UKR_ctl_A = {
+	controller = { aoh_war_W11g_UKR_member_A = yes }
+}
+aoh_war_W11g_UKR_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11g_UKR_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_UKR_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 219
+						state = 247
+						state = 218
+						state = 238
+						state = 245
+						state = 234
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_UKR_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 240
+						state = 220
+						state = 224
+						state = 241
+						state = 194
+						state = 204
+						state = 206
+						state = 207
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11g_UKR_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_UKR
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11g_UKR_ctl_B = {
+	controller = { aoh_war_W11g_UKR_member_B = yes }
+}
+aoh_war_W11g_UKR_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11g_UKR_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_UKR_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 218
+						state = 238
+						state = 245
+						state = 234
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_UKR_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 240
+						state = 220
+						state = 224
+						state = 241
+						state = 194
+						state = 204
+						state = 206
+						state = 207
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11g_UKR_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11g_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_UKR_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11g_UKR_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11g_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_UKR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11g_CHI_member_A = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_CHI
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11g_CHI_ctl_A = {
+	controller = { aoh_war_W11g_CHI_member_A = yes }
+}
+aoh_war_W11g_CHI_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11g_CHI_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_CHI_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 654
+						state = 564
+						state = 563
+						state = 561
+						state = 657
+						state = 409
+						state = 617
+						state = 618
+						state = 619
+						state = 621
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_CHI_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 408
+						state = 615
+						state = 614
+						state = 1039
+						state = 746
+						state = 744
+						state = 283
+						state = 616
+						state = 608
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11g_CHI_member_B = {
+	OR = {
+		tag = CHI
+		is_subject_of = CHI
+		is_in_faction_with = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_CHI
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11g_CHI_ctl_B = {
+	controller = { aoh_war_W11g_CHI_member_B = yes }
+}
+aoh_war_W11g_CHI_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11g_CHI_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_CHI_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 617
+						state = 618
+						state = 619
+						state = 621
+						state = 615
+						state = 614
+						state = 1039
+						state = 746
+						state = 744
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11g_CHI_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 409
+						state = 561
+						state = 563
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11g_CHI_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11g_CHI_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_CHI_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_CHI_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_CHI
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11g_CHI_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11g_CHI_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_CHI_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11g_CHI_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11g_CHI
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11h_UKR_member_A = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_UKR
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11h_UKR_ctl_A = {
+	controller = { aoh_war_W11h_UKR_member_A = yes }
+}
+aoh_war_W11h_UKR_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11h_UKR_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_UKR_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 219
+						state = 247
+						state = 218
+						state = 238
+						state = 245
+						state = 234
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_UKR_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 240
+						state = 220
+						state = 224
+						state = 241
+						state = 194
+						state = 204
+						state = 206
+						state = 207
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11h_UKR_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_UKR
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11h_UKR_ctl_B = {
+	controller = { aoh_war_W11h_UKR_member_B = yes }
+}
+aoh_war_W11h_UKR_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11h_UKR_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_UKR_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 218
+						state = 238
+						state = 245
+						state = 234
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_UKR_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 240
+						state = 220
+						state = 224
+						state = 241
+						state = 194
+						state = 204
+						state = 206
+						state = 207
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11h_UKR_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11h_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_UKR_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11h_UKR_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11h_UKR_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_UKR_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_UKR_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_UKR
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11h_CHI_member_A = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_CHI
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11h_CHI_ctl_A = {
+	controller = { aoh_war_W11h_CHI_member_A = yes }
+}
+aoh_war_W11h_CHI_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11h_CHI_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_CHI_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 654
+						state = 564
+						state = 563
+						state = 561
+						state = 657
+						state = 409
+						state = 617
+						state = 618
+						state = 619
+						state = 621
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_CHI_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 408
+						state = 615
+						state = 614
+						state = 1039
+						state = 746
+						state = 744
+						state = 283
+						state = 616
+						state = 608
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11h_CHI_member_B = {
+	OR = {
+		tag = CHI
+		is_subject_of = CHI
+		is_in_faction_with = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_CHI
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11h_CHI_ctl_B = {
+	controller = { aoh_war_W11h_CHI_member_B = yes }
+}
+aoh_war_W11h_CHI_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11h_CHI_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_CHI_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 617
+						state = 618
+						state = 619
+						state = 621
+						state = 615
+						state = 614
+						state = 1039
+						state = 746
+						state = 744
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11h_CHI_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 409
+						state = 561
+						state = 563
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11h_CHI_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11h_CHI_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_CHI_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_CHI_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_CHI
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11h_CHI_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11h_CHI_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_CHI_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11h_CHI_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = SOV
+		tag = CHI
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11h_CHI
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_SOV_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_SOV
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_SOV_ctl_A = {
+	controller = { aoh_war_W11f_SOV_member_A = yes }
+}
+aoh_war_W11f_SOV_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11f_SOV_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_SOV_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 218
+						state = 234
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_SOV_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 219 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11f_SOV_member_B = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_SOV
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_SOV_ctl_B = {
+	controller = { aoh_war_W11f_SOV_member_B = yes }
+}
+aoh_war_W11f_SOV_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11f_SOV_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_SOV
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_SOV_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_SOV_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_SOV
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_GER_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_GER_ctl_A = {
+	controller = { aoh_war_W11f_GER_member_A = yes }
+}
+aoh_war_W11f_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11f_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 90
+						state = 88
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 64 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11f_GER_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_GER_ctl_B = {
+	controller = { aoh_war_W11f_GER_member_B = yes }
+}
+aoh_war_W11f_GER_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11f_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11f_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11f_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11f_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_FRA_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_FRA_ctl_A = {
+	controller = { aoh_war_W11f_FRA_member_A = yes }
+}
+aoh_war_W11f_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11f_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 51 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 16 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11f_FRA_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_FRA_ctl_B = {
+	controller = { aoh_war_W11f_FRA_member_B = yes }
+}
+aoh_war_W11f_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11f_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_ITA_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_ITA_ctl_A = {
+	controller = { aoh_war_W11f_ITA_member_A = yes }
+}
+aoh_war_W11f_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11f_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 76
+						state = 84
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11f_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 2 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W11f_ITA_member_B = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11f_ITA_ctl_B = {
+	controller = { aoh_war_W11f_ITA_member_B = yes }
+}
+aoh_war_W11f_ITA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11f_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11f_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11f_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11f_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P4_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P4_ctl_A = {
+	controller = { aoh_war_P4_member_A = yes }
+}
+aoh_war_P4_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P4_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P4_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 78
+						state = 766
+						state = 80
+						state = 801
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P4_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 79
+						state = 971
+						state = 77
+						state = 211
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P4_member_B = {
+	OR = {
+		tag = ROM
+		is_subject_of = ROM
+		is_in_faction_with = ROM
+		tag = BUL
+		is_subject_of = BUL
+		is_in_faction_with = BUL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P4_ctl_B = {
+	controller = { aoh_war_P4_member_B = yes }
+}
+aoh_war_P4_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P4_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P4_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P4_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = ROM
+		tag = BUL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P4_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P4_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = ROM
+		tag = BUL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P4C_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4C
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P4C_ctl_A = {
+	controller = { aoh_war_P4C_member_A = yes }
+}
+aoh_war_P4C_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P4C_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P4C_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 801 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P4C_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 211 }
+				}
+			}
+		}
+	}
+}
+aoh_war_P4C_member_B = {
+	OR = {
+		tag = BUL
+		is_subject_of = BUL
+		is_in_faction_with = BUL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4C
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P4C_ctl_B = {
+	controller = { aoh_war_P4C_member_B = yes }
+}
+aoh_war_P4C_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P4C_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P4C_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P4C_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4C_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4C_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = BUL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4C
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P4C_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P4C_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4C_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P4C_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = BUL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P4C
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P5_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_P5_joined_ITA
+		}
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P5_ctl_A = {
+	controller = { aoh_war_P5_member_A = yes }
+}
+aoh_war_P5_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P5_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P5_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 43
+						state = 973
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P5_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 154
+						state = 974
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P5_member_B = {
+	OR = {
+		tag = HUN
+		is_subject_of = HUN
+		is_in_faction_with = HUN
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P5_ctl_B = {
+	controller = { aoh_war_P5_member_B = yes }
+}
+aoh_war_P5_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P5_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P5_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P5_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_P5_joined_ITA
+		}
+		tag = HUN
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P5_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P5_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_P5_joined_ITA
+		}
+		tag = HUN
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P5U_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5U
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P5U_ctl_A = {
+	controller = { aoh_war_P5U_member_A = yes }
+}
+aoh_war_P5U_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P5U_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P5U_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 43
+						state = 973
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P5U_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 154
+						state = 974
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P5U_member_B = {
+	OR = {
+		tag = HUN
+		is_subject_of = HUN
+		is_in_faction_with = HUN
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5U
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P5U_ctl_B = {
+	controller = { aoh_war_P5U_member_B = yes }
+}
+aoh_war_P5U_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P5U_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P5U_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P5U_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5U_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5U_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = HUN
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5U
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P5U_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P5U_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5U_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P5U_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = HUN
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P5U
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P6a_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			tag = SOV
+			has_global_flag = aoh_war_P6a_joined_SOV
+		}
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6a
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P6a_ctl_A = {
+	controller = { aoh_war_P6a_member_A = yes }
+}
+aoh_war_P6a_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P6a_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P6a_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 94
+						state = 97
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P6a_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 92
+						state = 95
+						state = 96
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_P6a_member_B = {
+	OR = {
+		tag = POL
+		is_subject_of = POL
+		is_in_faction_with = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6a
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P6a_ctl_B = {
+	controller = { aoh_war_P6a_member_B = yes }
+}
+aoh_war_P6a_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P6a_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P6a_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P6a_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6a_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6a_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		AND = {
+			tag = SOV
+			has_global_flag = aoh_war_P6a_joined_SOV
+		}
+		tag = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6a
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P6a_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P6a_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6a_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6a_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		AND = {
+			tag = SOV
+			has_global_flag = aoh_war_P6a_joined_SOV
+		}
+		tag = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6a
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P6aU_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6aU
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P6aU_ctl_A = {
+	controller = { aoh_war_P6aU_member_A = yes }
+}
+aoh_war_P6aU_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_P6aU_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P6aU_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 94 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_P6aU_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 92 }
+				}
+			}
+		}
+	}
+}
+aoh_war_P6aU_member_B = {
+	OR = {
+		tag = POL
+		is_subject_of = POL
+		is_in_faction_with = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6aU
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_P6aU_ctl_B = {
+	controller = { aoh_war_P6aU_member_B = yes }
+}
+aoh_war_P6aU_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_P6aU_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_P6aU_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_P6aU_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6aU_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6aU_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6aU
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_P6aU_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_P6aU_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6aU_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_P6aU_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_P6aU
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_BALK_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_BALK
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_BALK_ctl_A = {
+	controller = { aoh_war_BALK_member_A = yes }
+}
+aoh_war_BALK_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_BALK_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_BALK_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 76
+						state = 84
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_BALK_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 82
+						state = 83
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_BALK_member_B = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_BALK
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_BALK_ctl_B = {
+	controller = { aoh_war_BALK_member_B = yes }
+}
+aoh_war_BALK_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_BALK_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_BALK_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 154 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_BALK_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 43 }
+				}
+			}
+		}
+	}
+}
+aoh_war_BALK_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_BALK_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_BALK_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_BALK_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_BALK
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_BALK_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_BALK_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_BALK_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_BALK_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_BALK
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W7_SOV_member_A = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W7_SOV
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W7_SOV_ctl_A = {
+	controller = { aoh_war_W7_SOV_member_A = yes }
+}
+aoh_war_W7_SOV_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W7_SOV_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W7_SOV_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 218
+						state = 238
+						state = 245
+						state = 234
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W7_SOV_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 240
+						state = 220
+						state = 224
+						state = 241
+						state = 194
+						state = 204
+						state = 206
+						state = 207
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W7_SOV_member_B = {
+	OR = {
+		tag = SOV
+		is_subject_of = SOV
+		is_in_faction_with = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W7_SOV
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W7_SOV_ctl_B = {
+	controller = { aoh_war_W7_SOV_member_B = yes }
+}
+aoh_war_W7_SOV_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W7_SOV_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W7_SOV_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 221
+						state = 227
+						state = 228
+						state = 225
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W7_SOV_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 226
+						state = 193
+						state = 196
+						state = 192
+						state = 197
+						state = 137
+						state = 259
+						state = 834
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W7_SOV_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W7_SOV_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W7_SOV_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W7_SOV_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W7_SOV
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W7_SOV_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W7_SOV_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W7_SOV_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W7_SOV_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = UKR
+		tag = SOV
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W7_SOV
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9A_GER_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_GER_joined_ENG
+		}
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9A_GER_ctl_A = {
+	controller = { aoh_war_W9A_GER_member_A = yes }
+}
+aoh_war_W9A_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9A_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 92
+						state = 94
+						state = 93
+						state = 91
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 43
+						state = 154
+						state = 80
+						state = 78
+						state = 89
+						state = 199
+						state = 198
+						state = 201
+						state = 766
+						state = 79
+						state = 971
+						state = 77
+						state = 81
+						state = 801
+						state = 211
+						state = 212
+						state = 73
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9A_GER_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9A_GER_ctl_B = {
+	controller = { aoh_war_W9A_GER_member_B = yes }
+}
+aoh_war_W9A_GER_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9A_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 90
+						state = 73
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 88 }
+				}
+			}
+		}
+	}
+}
+aoh_war_W9A_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W9A_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_GER_joined_ENG
+		}
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9A_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W9A_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_GER_joined_ENG
+		}
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9A_FRA_member_A = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_FRA_joined_ENG
+		}
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9A_FRA_ctl_A = {
+	controller = { aoh_war_W9A_FRA_member_A = yes }
+}
+aoh_war_W9A_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9A_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 92
+						state = 94
+						state = 93
+						state = 91
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 43
+						state = 154
+						state = 80
+						state = 78
+						state = 89
+						state = 199
+						state = 198
+						state = 201
+						state = 766
+						state = 79
+						state = 971
+						state = 77
+						state = 81
+						state = 801
+						state = 211
+						state = 212
+						state = 73
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9A_FRA_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9A_FRA_ctl_B = {
+	controller = { aoh_war_W9A_FRA_member_B = yes }
+}
+aoh_war_W9A_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W9A_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_FRA_joined_ENG
+		}
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9A_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_FRA_joined_ENG
+		}
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9A_ITA_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_ITA_joined_ENG
+		}
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9A_ITA_ctl_A = {
+	controller = { aoh_war_W9A_ITA_member_A = yes }
+}
+aoh_war_W9A_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9A_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 43
+						state = 154
+						state = 80
+						state = 78
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 92
+						state = 94
+						state = 93
+						state = 91
+						state = 89
+						state = 199
+						state = 198
+						state = 201
+						state = 766
+						state = 79
+						state = 971
+						state = 77
+						state = 81
+						state = 801
+						state = 211
+						state = 212
+						state = 73
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9A_ITA_member_B = {
+	OR = {
+		tag = UKR
+		is_subject_of = UKR
+		is_in_faction_with = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9A_ITA_ctl_B = {
+	controller = { aoh_war_W9A_ITA_member_B = yes }
+}
+aoh_war_W9A_ITA_disputed_B = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9A_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 76
+						state = 84
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9A_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 82
+						state = 83
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9A_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W9A_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_ITA_joined_ENG
+		}
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9A_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W9A_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9A_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9A_ITA_joined_ENG
+		}
+		tag = UKR
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9A_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_FRA_member_A = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_FRA_joined_GER
+		}
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_FRA_joined_ITA
+		}
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_FRA_joined_ENG
+		}
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_FRA_ctl_A = {
+	controller = { aoh_war_W9B_FRA_member_A = yes }
+}
+aoh_war_W9B_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9B_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9B_FRA_member_B = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_FRA_ctl_B = {
+	controller = { aoh_war_W9B_FRA_member_B = yes }
+}
+aoh_war_W9B_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W9B_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_FRA_joined_GER
+		}
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_FRA_joined_ITA
+		}
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_FRA_joined_ENG
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = FRA
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_FRA_joined_GER
+		}
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_FRA_joined_ITA
+		}
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_FRA_joined_ENG
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_GER_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_GER_joined_FRA
+		}
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_GER_joined_ITA
+		}
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_GER_joined_ENG
+		}
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_GER_ctl_A = {
+	controller = { aoh_war_W9B_GER_member_A = yes }
+}
+aoh_war_W9B_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9B_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9B_GER_member_B = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_GER_ctl_B = {
+	controller = { aoh_war_W9B_GER_member_B = yes }
+}
+aoh_war_W9B_GER_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W9B_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W9B_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W9B_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_GER_joined_FRA
+		}
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_GER_joined_ITA
+		}
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_GER_joined_ENG
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W9B_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_GER_joined_FRA
+		}
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_GER_joined_ITA
+		}
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_GER_joined_ENG
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_ITA_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_ITA_joined_FRA
+		}
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_ITA_joined_GER
+		}
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_ITA_joined_ENG
+		}
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_ITA_ctl_A = {
+	controller = { aoh_war_W9B_ITA_member_A = yes }
+}
+aoh_war_W9B_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9B_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9B_ITA_member_B = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_ITA_ctl_B = {
+	controller = { aoh_war_W9B_ITA_member_B = yes }
+}
+aoh_war_W9B_ITA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W9B_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_ITA_joined_FRA
+		}
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_ITA_joined_GER
+		}
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_ITA_joined_ENG
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_ITA_joined_FRA
+		}
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_ITA_joined_GER
+		}
+		AND = {
+			tag = ENG
+			has_global_flag = aoh_war_W9B_ITA_joined_ENG
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_ENG_member_A = {
+	OR = {
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_ENG_joined_FRA
+		}
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_ENG_joined_GER
+		}
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_ENG_joined_ITA
+		}
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ENG
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_ENG_ctl_A = {
+	controller = { aoh_war_W9B_ENG_member_A = yes }
+}
+aoh_war_W9B_ENG_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W9B_ENG_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_ENG_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W9B_ENG_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W9B_ENG_member_B = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ENG
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W9B_ENG_ctl_B = {
+	controller = { aoh_war_W9B_ENG_member_B = yes }
+}
+aoh_war_W9B_ENG_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W9B_ENG_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ENG
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_ENG_joined_FRA
+		}
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_ENG_joined_GER
+		}
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_ENG_joined_ITA
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ENG
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W9B_ENG_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W9B_ENG_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ENG
+		AND = {
+			tag = FRA
+			has_global_flag = aoh_war_W9B_ENG_joined_FRA
+		}
+		AND = {
+			tag = GER
+			has_global_flag = aoh_war_W9B_ENG_joined_GER
+		}
+		AND = {
+			tag = ITA
+			has_global_flag = aoh_war_W9B_ENG_joined_ITA
+		}
+		tag = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W9B_ENG
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_FRA_member_A = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_FRA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_FRA_ctl_A = {
+	controller = { aoh_war_W11j_FRA_member_A = yes }
+}
+aoh_war_W11j_FRA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11j_FRA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_FRA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_FRA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11j_FRA_member_B = {
+	OR = {
+		tag = FRA
+		is_subject_of = FRA
+		is_in_faction_with = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_FRA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_FRA_ctl_B = {
+	controller = { aoh_war_W11j_FRA_member_B = yes }
+}
+aoh_war_W11j_FRA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11j_FRA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_FRA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_FRA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = FRA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_FRA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_GER_member_A = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_GER
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_GER_ctl_A = {
+	controller = { aoh_war_W11j_GER_member_A = yes }
+}
+aoh_war_W11j_GER_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11j_GER_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_GER_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_GER_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11j_GER_member_B = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_GER
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_GER_ctl_B = {
+	controller = { aoh_war_W11j_GER_member_B = yes }
+}
+aoh_war_W11j_GER_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11j_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11j_GER_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11j_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_GER_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_GER_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11j_GER_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_GER_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_GER_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_GER
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_ITA_member_A = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ITA
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_ITA_ctl_A = {
+	controller = { aoh_war_W11j_ITA_member_A = yes }
+}
+aoh_war_W11j_ITA_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11j_ITA_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11j_ITA_member_B = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ITA
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_ITA_ctl_B = {
+	controller = { aoh_war_W11j_ITA_member_B = yes }
+}
+aoh_war_W11j_ITA_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11j_ITA_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_ITA_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ITA_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = ITA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_ENG_member_A = {
+	OR = {
+		tag = USA
+		is_subject_of = USA
+		is_in_faction_with = USA
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ENG
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_ENG_ctl_A = {
+	controller = { aoh_war_W11j_ENG_member_A = yes }
+}
+aoh_war_W11j_ENG_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_W11j_ENG_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_ENG_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 686
+						state = 685
+						state = 366
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11j_ENG_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 359
+						state = 363
+						state = 364
+						state = 365
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_W11j_ENG_member_B = {
+	OR = {
+		tag = ENG
+		is_subject_of = ENG
+		is_in_faction_with = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ENG
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_W11j_ENG_ctl_B = {
+	controller = { aoh_war_W11j_ENG_member_B = yes }
+}
+aoh_war_W11j_ENG_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_W11j_ENG_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ENG
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_W11j_ENG_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_W11j_ENG_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = USA
+		tag = ENG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_W11j_ENG
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T1_member_A = {
+	OR = {
+		tag = GER
+		is_subject_of = GER
+		is_in_faction_with = GER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T1
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T1_ctl_A = {
+	controller = { aoh_war_T1_member_A = yes }
+}
+aoh_war_T1_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_T1_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T1_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 69
+						state = 74
+						state = 972
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T1_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 75
+						state = 72
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_T1_member_B = {
+	OR = {
+		tag = CZE
+		is_subject_of = CZE
+		is_in_faction_with = CZE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T1
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T1_ctl_B = {
+	controller = { aoh_war_T1_member_B = yes }
+}
+aoh_war_T1_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_T1_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_T1_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_T1_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T1_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T1_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = CZE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T1
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T1_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_T1_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T1_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T1_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = GER
+		tag = CZE
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T1
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T2_member_A = {
+	OR = {
+		tag = POL
+		is_subject_of = POL
+		is_in_faction_with = POL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T2
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T2_ctl_A = {
+	controller = { aoh_war_T2_member_A = yes }
+}
+aoh_war_T2_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_T2_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T2_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 188 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T2_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 189
+						state = 814
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_T2_member_B = {
+	OR = {
+		tag = LIT
+		is_subject_of = LIT
+		is_in_faction_with = LIT
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T2
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T2_ctl_B = {
+	controller = { aoh_war_T2_member_B = yes }
+}
+aoh_war_T2_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_T2_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_T2_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_T2_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T2_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T2_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = POL
+		tag = LIT
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T2
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T2_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_T2_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T2_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T2_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = POL
+		tag = LIT
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T2
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T3_member_A = {
+	OR = {
+		tag = ITA
+		is_subject_of = ITA
+		is_in_faction_with = ITA
+		tag = HUN
+		is_subject_of = HUN
+		is_in_faction_with = HUN
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T3
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T3_ctl_A = {
+	controller = { aoh_war_T3_member_A = yes }
+}
+aoh_war_T3_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_T3_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T3_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 934
+						state = 45
+						state = 764
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T3_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 805
+						state = 109
+						state = 102
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_T3_member_B = {
+	OR = {
+		tag = YUG
+		is_subject_of = YUG
+		is_in_faction_with = YUG
+		tag = ALB
+		is_subject_of = ALB
+		is_in_faction_with = ALB
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T3
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T3_ctl_B = {
+	controller = { aoh_war_T3_member_B = yes }
+}
+aoh_war_T3_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_T3_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_T3_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_T3_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T3_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T3_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = HUN
+		tag = YUG
+		tag = ALB
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T3
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T3_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_T3_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T3_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T3_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ITA
+		tag = HUN
+		tag = YUG
+		tag = ALB
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T3
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T5_member_A = {
+	OR = {
+		tag = PER
+		is_subject_of = PER
+		is_in_faction_with = PER
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T5
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T5_ctl_A = {
+	controller = { aoh_war_T5_member_A = yes }
+}
+aoh_war_T5_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_T5_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T5_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = { state = 676 }
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T5_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 1010
+						state = 675
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_T5_member_B = {
+	OR = {
+		tag = IRQ
+		is_subject_of = IRQ
+		is_in_faction_with = IRQ
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T5
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T5_ctl_B = {
+	controller = { aoh_war_T5_member_B = yes }
+}
+aoh_war_T5_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_T5_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_T5_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_T5_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T5_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T5_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = PER
+		tag = IRQ
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T5
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T5_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_T5_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T5_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T5_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = PER
+		tag = IRQ
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T5
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T6_member_A = {
+	OR = {
+		tag = ARG
+		is_subject_of = ARG
+		is_in_faction_with = ARG
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T6
+				value = 1
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T6_ctl_A = {
+	controller = { aoh_war_T6_member_A = yes }
+}
+aoh_war_T6_disputed_A = {
+	OR = {
+		check_variable = {
+			var = global.aoh_war_T6_rung
+			value = 3
+			compare = greater_than_or_equals
+		}
+		AND = {
+			NOT = { is_capital = yes }
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T6_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 951
+						state = 952
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_T6_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = {
+						state = 506
+						state = 950
+					}
+				}
+			}
+		}
+	}
+}
+aoh_war_T6_member_B = {
+	OR = {
+		tag = CHL
+		is_subject_of = CHL
+		is_in_faction_with = CHL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T6
+				value = 2
+				compare = equals
+			}
+		}
+	}
+}
+aoh_war_T6_ctl_B = {
+	controller = { aoh_war_T6_member_B = yes }
+}
+aoh_war_T6_disputed_B = {
+	check_variable = {
+		var = global.aoh_war_T6_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+}
+aoh_war_T6_nocap_low = {
+	check_variable = {
+		var = global.aoh_war_T6_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T6_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T6_rung
+		value = 2
+		compare = less_than_or_equals
+	}
+	OR = {
+		tag = ARG
+		tag = CHL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T6
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_war_T6_nocap_tot = {
+	check_variable = {
+		var = global.aoh_war_T6_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T6_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_T6_rung
+		value = 3
+		compare = greater_than_or_equals
+	}
+	OR = {
+		tag = ARG
+		tag = CHL
+		AND = {
+			check_variable = {
+				var = aoh_lad_iv_T6
+				value = 0
+				compare = greater_than
+			}
+		}
+	}
+}
+aoh_ladder_nocap_want = {
+	OR = {
+		aoh_war_W11iR_nocap_low = yes
+		aoh_war_W11e_nocap_low = yes
+		aoh_war_P1_nocap_low = yes
+		aoh_war_P2_nocap_low = yes
+		aoh_war_W6_FRA_nocap_low = yes
+		aoh_war_W11a_GER_nocap_low = yes
+		aoh_war_W11a_ITA_nocap_low = yes
+		aoh_war_P6_nocap_low = yes
+		aoh_war_P7_nocap_low = yes
+		aoh_war_W6G_nocap_low = yes
+		aoh_war_W11d_FRA_nocap_low = yes
+		aoh_war_W11d_ITA_nocap_low = yes
+		aoh_war_W11d_ENG_nocap_low = yes
+		aoh_war_P3_nocap_low = yes
+		aoh_war_P5a_nocap_low = yes
+		aoh_war_W5_nocap_low = yes
+		aoh_war_W6_ITA_nocap_low = yes
+		aoh_war_W11b_FRA_nocap_low = yes
+		aoh_war_W11b_EQ_nocap_low = yes
+		aoh_war_W11b_UKR_nocap_low = yes
+		aoh_war_W11b_USA_nocap_low = yes
+		aoh_war_W11c_FRA_nocap_low = yes
+		aoh_war_W11c_EQ_nocap_low = yes
+		aoh_war_W11c_UKR_nocap_low = yes
+		aoh_war_W11c_USA_nocap_low = yes
+		aoh_war_W11b_GER_nocap_low = yes
+		aoh_war_W11c_GER_nocap_low = yes
+		aoh_war_W4_nocap_low = yes
+		aoh_war_W11k_nocap_low = yes
+		aoh_war_W11k_USA_nocap_low = yes
+		aoh_war_W11k_FRA_nocap_low = yes
+		aoh_war_W11k_GER_nocap_low = yes
+		aoh_war_W11k_ITA_nocap_low = yes
+		aoh_war_P8_nocap_low = yes
+		aoh_war_W8U_nocap_low = yes
+		aoh_war_W8C_nocap_low = yes
+		aoh_war_W11g_UKR_nocap_low = yes
+		aoh_war_W11g_CHI_nocap_low = yes
+		aoh_war_W11h_UKR_nocap_low = yes
+		aoh_war_W11h_CHI_nocap_low = yes
+		aoh_war_W11f_SOV_nocap_low = yes
+		aoh_war_W11f_GER_nocap_low = yes
+		aoh_war_W11f_FRA_nocap_low = yes
+		aoh_war_W11f_ITA_nocap_low = yes
+		aoh_war_P4_nocap_low = yes
+		aoh_war_P4C_nocap_low = yes
+		aoh_war_P5_nocap_low = yes
+		aoh_war_P5U_nocap_low = yes
+		aoh_war_P6a_nocap_low = yes
+		aoh_war_P6aU_nocap_low = yes
+		aoh_war_BALK_nocap_low = yes
+		aoh_war_W7_SOV_nocap_low = yes
+		aoh_war_W9A_GER_nocap_low = yes
+		aoh_war_W9A_FRA_nocap_low = yes
+		aoh_war_W9A_ITA_nocap_low = yes
+		aoh_war_W9B_FRA_nocap_low = yes
+		aoh_war_W9B_GER_nocap_low = yes
+		aoh_war_W9B_ITA_nocap_low = yes
+		aoh_war_W9B_ENG_nocap_low = yes
+		aoh_war_W11j_FRA_nocap_low = yes
+		aoh_war_W11j_GER_nocap_low = yes
+		aoh_war_W11j_ITA_nocap_low = yes
+		aoh_war_W11j_ENG_nocap_low = yes
+		aoh_war_T1_nocap_low = yes
+		aoh_war_T2_nocap_low = yes
+		aoh_war_T3_nocap_low = yes
+		aoh_war_T5_nocap_low = yes
+		aoh_war_T6_nocap_low = yes
+	}
+	NOT = {
+		OR = {
+			aoh_war_W11iR_nocap_tot = yes
+			aoh_war_W11e_nocap_tot = yes
+			aoh_war_P1_nocap_tot = yes
+			aoh_war_P2_nocap_tot = yes
+			aoh_war_W6_FRA_nocap_tot = yes
+			aoh_war_W11a_GER_nocap_tot = yes
+			aoh_war_W11a_ITA_nocap_tot = yes
+			aoh_war_P6_nocap_tot = yes
+			aoh_war_P7_nocap_tot = yes
+			aoh_war_W6G_nocap_tot = yes
+			aoh_war_W11d_FRA_nocap_tot = yes
+			aoh_war_W11d_ITA_nocap_tot = yes
+			aoh_war_W11d_ENG_nocap_tot = yes
+			aoh_war_P3_nocap_tot = yes
+			aoh_war_P5a_nocap_tot = yes
+			aoh_war_W5_nocap_tot = yes
+			aoh_war_W6_ITA_nocap_tot = yes
+			aoh_war_W11b_FRA_nocap_tot = yes
+			aoh_war_W11b_EQ_nocap_tot = yes
+			aoh_war_W11b_UKR_nocap_tot = yes
+			aoh_war_W11b_USA_nocap_tot = yes
+			aoh_war_W11c_FRA_nocap_tot = yes
+			aoh_war_W11c_EQ_nocap_tot = yes
+			aoh_war_W11c_UKR_nocap_tot = yes
+			aoh_war_W11c_USA_nocap_tot = yes
+			aoh_war_W11b_GER_nocap_tot = yes
+			aoh_war_W11c_GER_nocap_tot = yes
+			aoh_war_W4_nocap_tot = yes
+			aoh_war_W11k_nocap_tot = yes
+			aoh_war_W11k_USA_nocap_tot = yes
+			aoh_war_W11k_FRA_nocap_tot = yes
+			aoh_war_W11k_GER_nocap_tot = yes
+			aoh_war_W11k_ITA_nocap_tot = yes
+			aoh_war_P8_nocap_tot = yes
+			aoh_war_W8U_nocap_tot = yes
+			aoh_war_W8C_nocap_tot = yes
+			aoh_war_W11g_UKR_nocap_tot = yes
+			aoh_war_W11g_CHI_nocap_tot = yes
+			aoh_war_W11h_UKR_nocap_tot = yes
+			aoh_war_W11h_CHI_nocap_tot = yes
+			aoh_war_W11f_SOV_nocap_tot = yes
+			aoh_war_W11f_GER_nocap_tot = yes
+			aoh_war_W11f_FRA_nocap_tot = yes
+			aoh_war_W11f_ITA_nocap_tot = yes
+			aoh_war_P4_nocap_tot = yes
+			aoh_war_P4C_nocap_tot = yes
+			aoh_war_P5_nocap_tot = yes
+			aoh_war_P5U_nocap_tot = yes
+			aoh_war_P6a_nocap_tot = yes
+			aoh_war_P6aU_nocap_tot = yes
+			aoh_war_BALK_nocap_tot = yes
+			aoh_war_W7_SOV_nocap_tot = yes
+			aoh_war_W9A_GER_nocap_tot = yes
+			aoh_war_W9A_FRA_nocap_tot = yes
+			aoh_war_W9A_ITA_nocap_tot = yes
+			aoh_war_W9B_FRA_nocap_tot = yes
+			aoh_war_W9B_GER_nocap_tot = yes
+			aoh_war_W9B_ITA_nocap_tot = yes
+			aoh_war_W9B_ENG_nocap_tot = yes
+			aoh_war_W11j_FRA_nocap_tot = yes
+			aoh_war_W11j_GER_nocap_tot = yes
+			aoh_war_W11j_ITA_nocap_tot = yes
+			aoh_war_W11j_ENG_nocap_tot = yes
+			aoh_war_T1_nocap_tot = yes
+			aoh_war_T2_nocap_tot = yes
+			aoh_war_T3_nocap_tot = yes
+			aoh_war_T5_nocap_tot = yes
+			aoh_war_T6_nocap_tot = yes
+		}
+	}
+}

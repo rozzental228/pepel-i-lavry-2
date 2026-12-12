@@ -1,0 +1,15 @@
+state = {
+	id = 1085
+	name = "STATE_1085"
+	manpower = 74651
+	state_category = wasteland
+	history = {
+		owner = PAL
+		add_core_of = PAL
+		add_core_of = ISR
+		buildings = { infrastructure = 3 }
+		victory_points = { 11970 1 }
+	}
+	provinces = { 1015 11970 }
+	local_supplies = 0
+}

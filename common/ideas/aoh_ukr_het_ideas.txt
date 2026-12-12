@@ -1,0 +1,145 @@
+ideas = {
+	country = {
+		UKR_het_state = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.1
+				war_support_factor = -0.03
+			}
+		}
+		UKR_het_unity = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = -0.03
+			}
+		}
+		UKR_het_veiled = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.02
+				war_support_factor = -0.03
+			}
+		}
+		UKR_het_buyout = {
+			picture = generic_agrarian_reform
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.05
+				consumer_goods_factor = 0.02
+			}
+		}
+		UKR_het_village_dispute = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.05
+				conscription_factor = 0.05
+			}
+		}
+		UKR_het_order = {
+			picture = rigid_bureaucracy_spirit
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				research_speed_factor = -0.03
+				production_factory_max_efficiency_factor = 0.03
+			}
+		}
+		UKR_het_gub_bessar = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.03
+			}
+		}
+		UKR_het_pristavy = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.02
+				political_power_factor = 0.05
+				war_support_factor = -0.02
+			}
+		}
+		UKR_het_mobilization = {
+			picture = generic_reserve_divisions
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.1
+				mobilization_speed = 0.1
+				consumer_goods_factor = 0.03
+			}
+		}
+		UKR_het_sea_to_sea = {
+			picture = generic_victors_of_ww1
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.08
+				political_power_gain = 0.1
+				war_support_factor = 0.05
+			}
+		}
+		UKR_het_heir = {
+			picture = generic_commission
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = 0.05
+				research_speed_factor = 0.03
+			}
+		}
+		UKR_het_purge = {
+			picture = generic_purge
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.1
+				army_org_factor = -0.03
+			}
+		}
+		UKR_het_cabinet = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.05
+				war_support_factor = -0.02
+			}
+		}
+		UKR_het_regency = {
+			picture = generic_disjointed_gov
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = -0.1
+			}
+		}
+		UKR_het_occupation = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.1
+				political_power_factor = -0.2
+				consumer_goods_factor = 0.05
+			}
+		}
+		UKR_het_quiet_office = {
+			picture = generic_local_self_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.03
+				political_power_factor = -0.1
+				drift_defence_factor = 0.1
+			}
+		}
+	}
+}

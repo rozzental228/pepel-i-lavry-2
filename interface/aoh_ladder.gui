@@ -1,0 +1,314 @@
+guiTypes = {
+	containerWindowType = {
+		name = "aoh_ladder_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 362
+		}
+		iconType = {
+			name = "aoh_ladder_bg"
+			spriteType = "GFX_aoh_ladder_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_ladder_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "aoh_ladder_panel_title"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+		}
+		buttonType = {
+			name = "aoh_lad_prev"
+			position = {
+				x = 14
+				y = 42
+			}
+			spriteType = "GFX_small_button_71x26"
+			buttonText = "aoh_ladder_panel_btn_prev"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_prev"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "aoh_lad_next"
+			position = {
+				x = 475
+				y = 42
+			}
+			spriteType = "GFX_small_button_71x26"
+			buttonText = "aoh_ladder_panel_btn_next"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_next"
+			clicksound = click_default
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_war"
+			position = {
+				x = 95
+				y = 46
+			}
+			font = "hoi_18mbs"
+			text = "aoh_ladder_panel_t_title"
+			maxWidth = 370
+			maxHeight = 22
+			format = centre
+		}
+		iconType = {
+			name = "aoh_lad_row0_plate"
+			spriteType = "GFX_aoh_ladder_row"
+			position = {
+				x = 14
+				y = 80
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_row0_t"
+			position = {
+				x = 24
+				y = 84
+			}
+			font = "hoi_16mbs"
+			text = "aoh_ladder_panel_t_step0"
+			maxWidth = 234
+			maxHeight = 20
+			format = left
+		}
+		iconType = {
+			name = "aoh_lad_row0_bar"
+			spriteType = "GFX_aoh_lad_meter_00"
+			position = {
+				x = 26
+				y = 104
+			}
+		}
+		iconType = {
+			name = "aoh_lad_row1_plate"
+			spriteType = "GFX_aoh_ladder_row"
+			position = {
+				x = 14
+				y = 126
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_row1_t"
+			position = {
+				x = 24
+				y = 130
+			}
+			font = "hoi_16mbs"
+			text = "aoh_ladder_panel_t_step1"
+			maxWidth = 234
+			maxHeight = 20
+			format = left
+		}
+		iconType = {
+			name = "aoh_lad_row1_bar"
+			spriteType = "GFX_aoh_lad_meter_00"
+			position = {
+				x = 26
+				y = 150
+			}
+		}
+		iconType = {
+			name = "aoh_lad_row2_plate"
+			spriteType = "GFX_aoh_ladder_row"
+			position = {
+				x = 14
+				y = 172
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_row2_t"
+			position = {
+				x = 24
+				y = 176
+			}
+			font = "hoi_16mbs"
+			text = "aoh_ladder_panel_t_step2"
+			maxWidth = 234
+			maxHeight = 20
+			format = left
+		}
+		iconType = {
+			name = "aoh_lad_row2_bar"
+			spriteType = "GFX_aoh_lad_meter_00"
+			position = {
+				x = 26
+				y = 196
+			}
+		}
+		iconType = {
+			name = "aoh_lad_row3_plate"
+			spriteType = "GFX_aoh_ladder_row"
+			position = {
+				x = 14
+				y = 218
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_row3_t"
+			position = {
+				x = 24
+				y = 222
+			}
+			font = "hoi_16mbs"
+			text = "aoh_ladder_panel_t_step3"
+			maxWidth = 234
+			maxHeight = 20
+			format = left
+		}
+		iconType = {
+			name = "aoh_lad_row3_bar"
+			spriteType = "GFX_aoh_lad_meter_00"
+			position = {
+				x = 26
+				y = 242
+			}
+		}
+		iconType = {
+			name = "aoh_lad_info_plate"
+			spriteType = "GFX_aoh_ladder_info"
+			position = {
+				x = 292
+				y = 80
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_months"
+			position = {
+				x = 300
+				y = 86
+			}
+			font = "hoi_16mbs"
+			text = "aoh_ladder_panel_t_months"
+			maxWidth = 238
+			maxHeight = 34
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_cost"
+			position = {
+				x = 300
+				y = 124
+			}
+			font = "hoi_16mbs"
+			text = "aoh_ladder_panel_t_cost"
+			maxWidth = 238
+			maxHeight = 84
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_lad_disp"
+			position = {
+				x = 300
+				y = 212
+			}
+			font = "hoi_16mbs"
+			text = "aoh_ladder_panel_t_disp"
+			maxWidth = 238
+			maxHeight = 44
+			format = left
+		}
+		buttonType = {
+			name = "aoh_lad_up"
+			position = {
+				x = 30
+				y = 272
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_ladder_panel_btn_up"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_up"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "aoh_lad_offer"
+			position = {
+				x = 308
+				y = 272
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_ladder_panel_btn_offer"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_offer"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "aoh_lad_ia"
+			position = {
+				x = 30
+				y = 272
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_ladder_panel_btn_ia"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_ia"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "aoh_lad_ib"
+			position = {
+				x = 308
+				y = 272
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_ladder_panel_btn_ib"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_ib"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "aoh_lad_line"
+			position = {
+				x = 30
+				y = 314
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_ladder_panel_btn_line"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_line"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "aoh_lad_yield"
+			position = {
+				x = 30
+				y = 314
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_ladder_panel_btn_yield"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_yield"
+			clicksound = click_default
+		}
+		buttonType = {
+			name = "aoh_lad_back"
+			position = {
+				x = 30
+				y = 314
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_ladder_panel_btn_back"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "aoh_ladder_panel_tip_back"
+			clicksound = click_default
+		}
+	}
+}

@@ -1,0 +1,237 @@
+FRA_mech_init = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = FRA_mech_ready }
+		}
+		set_country_flag = FRA_mech_ready
+		FRA_glory_init = yes
+		set_variable = { FRA_legit = 25 }
+		set_variable = { FRA_asm = 55 }
+		set_variable = { FRA_mar = 40 }
+		set_variable = { FRA_seat_head = 0 }
+		set_variable = { FRA_seat_chamber = 0 }
+		set_variable = { FRA_seat_council = 0 }
+		set_variable = { FRA_seat_record = 0 }
+		set_variable = { FRA_mech_stab = 0.005 }
+		set_variable = { FRA_mech_pp = 0.025 }
+		set_variable = { FRA_mech_morale = -0.02 }
+	}
+}
+FRA_mech_recalc = {
+	set_variable = { FRA_mech_stab = FRA_asm }
+	subtract_from_variable = { FRA_mech_stab = 50 }
+	divide_variable = { FRA_mech_stab = 1000 }
+	set_variable = { FRA_mech_pp = FRA_legit }
+	divide_variable = { FRA_mech_pp = 1000 }
+	set_variable = { FRA_mech_morale = FRA_mar }
+	subtract_from_variable = { FRA_mech_morale = 50 }
+	divide_variable = { FRA_mech_morale = 500 }
+}
+FRA_mech_check = {
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_legit
+				value = 10
+				compare = less_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_th_legit_lo }
+			has_country_flag = FRA_napoleon_seen
+		}
+		set_country_flag = FRA_th_legit_lo
+		country_event = aoh_fra.801
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_legit
+				value = 85
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_th_legit_hi }
+			has_country_flag = FRA_napoleon_seen
+		}
+		set_country_flag = FRA_th_legit_hi
+		country_event = aoh_fra.802
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_asm
+				value = 15
+				compare = less_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_th_asm_lo }
+		}
+		set_country_flag = FRA_th_asm_lo
+		country_event = aoh_fra.803
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_asm
+				value = 85
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_th_asm_hi }
+		}
+		set_country_flag = FRA_th_asm_hi
+		country_event = aoh_fra.804
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_mar
+				value = 15
+				compare = less_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_th_mar_lo }
+		}
+		set_country_flag = FRA_th_mar_lo
+		country_event = aoh_fra.805
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = FRA_mar
+				value = 85
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = FRA_th_mar_hi }
+		}
+		set_country_flag = FRA_th_mar_hi
+		country_event = aoh_fra.806
+	}
+}
+FRA_legit_p5 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_legit = 5 }
+	clamp_variable = {
+		var = FRA_legit
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_legit_p10 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_legit = 10 }
+	clamp_variable = {
+		var = FRA_legit
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_legit_m5 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_legit = -5 }
+	clamp_variable = {
+		var = FRA_legit
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_legit_m10 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_legit = -10 }
+	clamp_variable = {
+		var = FRA_legit
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_asm_p5 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_asm = 5 }
+	clamp_variable = {
+		var = FRA_asm
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_asm_p10 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_asm = 10 }
+	clamp_variable = {
+		var = FRA_asm
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_asm_m5 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_asm = -5 }
+	clamp_variable = {
+		var = FRA_asm
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_asm_m10 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_asm = -10 }
+	clamp_variable = {
+		var = FRA_asm
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_mar_p5 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_mar = 5 }
+	clamp_variable = {
+		var = FRA_mar
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_mar_p10 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_mar = 10 }
+	clamp_variable = {
+		var = FRA_mar
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_mar_m5 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_mar = -5 }
+	clamp_variable = {
+		var = FRA_mar
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}
+FRA_mar_m10 = {
+	FRA_mech_init = yes
+	add_to_variable = { FRA_mar = -10 }
+	clamp_variable = {
+		var = FRA_mar
+		min = 0
+		max = 100
+	}
+	FRA_mech_recalc = yes
+	FRA_mech_check = yes
+}

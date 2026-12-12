@@ -1,0 +1,88 @@
+USA_cong_apply = {
+	clamp_variable = {
+		var = USA_cong_north
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = USA_cong_south
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = USA_cong_design
+		min = 0
+		max = 100
+	}
+	set_temp_variable = { USA_t_n = USA_cong_north }
+	multiply_temp_variable = { USA_t_n = 0.55 }
+	set_temp_variable = { USA_t_s = USA_cong_south }
+	multiply_temp_variable = { USA_t_s = 0.45 }
+	set_variable = { USA_cong_votes = 0 }
+	add_to_variable = { USA_cong_votes = USA_t_n }
+	add_to_variable = { USA_cong_votes = USA_t_s }
+	if = {
+		limit = {
+			check_variable = {
+				var = USA_seat_speaker
+				value = 0
+				compare = equals
+			}
+		}
+		add_to_variable = { USA_cong_votes = -5 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = USA_seat_speaker
+				value = 2
+				compare = equals
+			}
+		}
+		add_to_variable = { USA_cong_votes = 5 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = USA_seat_court
+				value = 1
+				compare = equals
+			}
+		}
+		add_to_variable = { USA_cong_votes = 3 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = USA_seat_court
+				value = 3
+				compare = equals
+			}
+		}
+		add_to_variable = { USA_cong_votes = 6 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = USA_seat_court
+				value = 4
+				compare = equals
+			}
+		}
+		add_to_variable = { USA_cong_votes = -4 }
+	}
+	clamp_variable = {
+		var = USA_cong_votes
+		min = 0
+		max = 100
+	}
+	set_variable = { USA_cong_stab = USA_cong_votes }
+	add_to_variable = { USA_cong_stab = -50 }
+	multiply_variable = { USA_cong_stab = 0.001 }
+	set_variable = { USA_cong_ppg = USA_cong_votes }
+	add_to_variable = { USA_cong_ppg = -50 }
+	multiply_variable = { USA_cong_ppg = 0.004 }
+	set_variable = { USA_cong_ws = USA_cong_north }
+	add_to_variable = { USA_cong_ws = -50 }
+	multiply_variable = { USA_cong_ws = 0.001 }
+}

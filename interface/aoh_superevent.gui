@@ -1,0 +1,78 @@
+guiTypes = {
+	containerWindowType = {
+		name = "aoh_superevent_window"
+		position = {
+			x = -430
+			y = -340
+		}
+		size = {
+			width = 860
+			height = 680
+		}
+		orientation = center
+		moveable = no
+		iconType = {
+			name = "aoh_se_bg"
+			spriteType = "GFX_aoh_se_frame"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		iconType = {
+			name = "aoh_se_picture"
+			spriteType = "GFX_report_event_generic_read_write"
+			position = {
+				x = 30
+				y = 68
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_se_title_text"
+			position = {
+				x = 30
+				y = 14
+			}
+			font = "hoi_36header"
+			text = "[aoh_se_title]"
+			maxWidth = 800
+			maxHeight = 40
+			format = centre
+		}
+		instantTextBoxType = {
+			name = "aoh_se_quote_text"
+			position = {
+				x = 60
+				y = 486
+			}
+			font = "hoi_18mbs"
+			text = "[aoh_se_quote]"
+			maxWidth = 740
+			maxHeight = 88
+			format = centre
+		}
+		instantTextBoxType = {
+			name = "aoh_se_author_text"
+			position = {
+				x = 60
+				y = 574
+			}
+			font = "hoi_16mbs"
+			text = "[aoh_se_author]"
+			maxWidth = 740
+			maxHeight = 22
+			format = right
+		}
+		buttonType = {
+			name = "aoh_se_close_btn"
+			position = {
+				x = 319
+				y = 630
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "aoh_se_close_btn"
+			buttonFont = "hoi_18mbs"
+			clicksound = click_default
+		}
+	}
+}

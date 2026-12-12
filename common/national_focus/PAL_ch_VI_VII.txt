@@ -1,0 +1,651 @@
+focus_tree = {
+	id = PAL_ch_VI_VII
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PAL
+			check_variable = {
+				var = aoh_tree
+				value = 6
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = PAL_h_ships
+		icon = GFX_focus_PAL_h_ships
+		x = 0
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = { country_event = aoh_pal.624 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_h_sea
+		icon = GFX_goal_generic_neutrality_focus
+		x = 2
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = { country_event = aoh_pal.630 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_r_return
+		icon = GFX_focus_PAL_r_return
+		x = 6
+		y = 0
+		cost = 26
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_B
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			tag = PAL
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			aoh_war_W11k_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_global_flag = aoh_war_W4_won_B
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 4
+					compare = equals
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					NOT = { has_global_flag = aoh_p_david_called }
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_david_called
+				}
+			}
+			NOT = { has_country_flag = PAL_adullam_disbanded }
+			NOT = { has_global_flag = aoh_p_david_fulfilled }
+			NOT = { has_global_flag = aoh_p_david_w11 }
+			check_variable = {
+				var = global.aoh_a_harp_st
+				value = 0
+				compare = equals
+			}
+			NOT = { has_global_flag = aoh_a_harp_sealed }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			454 = { is_controlled_by = ROOT }
+			NOT = { has_political_power < 150 }
+			NOT = { has_war_support < 0.5 }
+			NOT = {
+				USA = { has_country_flag = aoh_keeps_harp }
+			}
+			NOT = {
+				FRA = { has_country_flag = aoh_keeps_harp }
+			}
+			NOT = {
+				GER = { has_country_flag = aoh_keeps_harp }
+			}
+			NOT = {
+				ITA = { has_country_flag = aoh_keeps_harp }
+			}
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			aoh_se_PAL_se_return = yes
+			aoh_p_david_return_again = yes
+			aoh_war_W11k_start = yes
+			aoh_war_W11k_USA_skip = yes
+			aoh_war_W11k_FRA_skip = yes
+			aoh_war_W11k_GER_skip = yes
+			aoh_war_W11k_ITA_skip = yes
+			add_political_power = -150
+			country_event = aoh_pal.621
+		}
+		ai_will_do = { factor = 1000 }
+	}
+	focus = {
+		id = PAL_r_return_usa
+		icon = GFX_focus_PAL_r_return_usa
+		x = 8
+		y = 0
+		cost = 26
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_B
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			tag = PAL
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			aoh_war_W11k_USA_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_global_flag = aoh_war_W4_won_B
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 4
+					compare = equals
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					NOT = { has_global_flag = aoh_p_david_called }
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_david_called
+				}
+			}
+			NOT = { has_country_flag = PAL_adullam_disbanded }
+			NOT = { has_global_flag = aoh_p_david_fulfilled }
+			NOT = { has_global_flag = aoh_p_david_w11 }
+			check_variable = {
+				var = global.aoh_a_harp_st
+				value = 0
+				compare = equals
+			}
+			NOT = { has_global_flag = aoh_a_harp_sealed }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			454 = { is_controlled_by = ROOT }
+			NOT = { has_political_power < 150 }
+			NOT = { has_war_support < 0.5 }
+			USA = { has_country_flag = aoh_keeps_harp }
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			aoh_se_PAL_se_return = yes
+			aoh_p_david_return_again = yes
+			aoh_war_W11k_USA_start = yes
+			aoh_war_W11k_skip = yes
+			aoh_war_W11k_FRA_skip = yes
+			aoh_war_W11k_GER_skip = yes
+			aoh_war_W11k_ITA_skip = yes
+			add_political_power = -150
+			country_event = aoh_pal.621
+		}
+		ai_will_do = { factor = 1000 }
+	}
+	focus = {
+		id = PAL_r_return_fra
+		icon = GFX_focus_PAL_r_return_fra
+		x = 10
+		y = 0
+		cost = 26
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_B
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			tag = PAL
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			aoh_war_W11k_FRA_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_global_flag = aoh_war_W4_won_B
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 4
+					compare = equals
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					NOT = { has_global_flag = aoh_p_david_called }
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_david_called
+				}
+			}
+			NOT = { has_country_flag = PAL_adullam_disbanded }
+			NOT = { has_global_flag = aoh_p_david_fulfilled }
+			NOT = { has_global_flag = aoh_p_david_w11 }
+			check_variable = {
+				var = global.aoh_a_harp_st
+				value = 0
+				compare = equals
+			}
+			NOT = { has_global_flag = aoh_a_harp_sealed }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			454 = { is_controlled_by = ROOT }
+			NOT = { has_political_power < 150 }
+			NOT = { has_war_support < 0.5 }
+			FRA = { has_country_flag = aoh_keeps_harp }
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			aoh_se_PAL_se_return = yes
+			aoh_p_david_return_again = yes
+			aoh_war_W11k_FRA_start = yes
+			aoh_war_W11k_skip = yes
+			aoh_war_W11k_USA_skip = yes
+			aoh_war_W11k_GER_skip = yes
+			aoh_war_W11k_ITA_skip = yes
+			add_political_power = -150
+			country_event = aoh_pal.621
+		}
+		ai_will_do = { factor = 1000 }
+	}
+	focus = {
+		id = PAL_r_return_ger
+		icon = GFX_focus_PAL_r_return_ger
+		x = 12
+		y = 0
+		cost = 26
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_B
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			tag = PAL
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			aoh_war_W11k_GER_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_global_flag = aoh_war_W4_won_B
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 4
+					compare = equals
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					NOT = { has_global_flag = aoh_p_david_called }
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_david_called
+				}
+			}
+			NOT = { has_country_flag = PAL_adullam_disbanded }
+			NOT = { has_global_flag = aoh_p_david_fulfilled }
+			NOT = { has_global_flag = aoh_p_david_w11 }
+			check_variable = {
+				var = global.aoh_a_harp_st
+				value = 0
+				compare = equals
+			}
+			NOT = { has_global_flag = aoh_a_harp_sealed }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			454 = { is_controlled_by = ROOT }
+			NOT = { has_political_power < 150 }
+			NOT = { has_war_support < 0.5 }
+			GER = { has_country_flag = aoh_keeps_harp }
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			aoh_se_PAL_se_return = yes
+			aoh_p_david_return_again = yes
+			aoh_war_W11k_GER_start = yes
+			aoh_war_W11k_skip = yes
+			aoh_war_W11k_USA_skip = yes
+			aoh_war_W11k_FRA_skip = yes
+			aoh_war_W11k_ITA_skip = yes
+			add_political_power = -150
+			country_event = aoh_pal.621
+		}
+		ai_will_do = { factor = 1000 }
+	}
+	focus = {
+		id = PAL_r_return_ita
+		icon = GFX_focus_PAL_r_return_ita
+		x = 14
+		y = 0
+		cost = 26
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_B
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			tag = PAL
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			aoh_war_W11k_ITA_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_global_flag = aoh_war_W4_won_B
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 4
+					compare = equals
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					NOT = { has_global_flag = aoh_p_david_called }
+				}
+			}
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_david_called
+				}
+			}
+			NOT = { has_country_flag = PAL_adullam_disbanded }
+			NOT = { has_global_flag = aoh_p_david_fulfilled }
+			NOT = { has_global_flag = aoh_p_david_w11 }
+			check_variable = {
+				var = global.aoh_a_harp_st
+				value = 0
+				compare = equals
+			}
+			NOT = { has_global_flag = aoh_a_harp_sealed }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			454 = { is_controlled_by = ROOT }
+			NOT = { has_political_power < 150 }
+			NOT = { has_war_support < 0.5 }
+			ITA = { has_country_flag = aoh_keeps_harp }
+			OR = {
+				has_country_flag = aoh_fd_PAL_V_end
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			aoh_se_PAL_se_return = yes
+			aoh_p_david_return_again = yes
+			aoh_war_W11k_ITA_start = yes
+			aoh_war_W11k_skip = yes
+			aoh_war_W11k_USA_skip = yes
+			aoh_war_W11k_FRA_skip = yes
+			aoh_war_W11k_GER_skip = yes
+			add_political_power = -150
+			country_event = aoh_pal.621
+		}
+		ai_will_do = { factor = 1000 }
+	}
+	focus = {
+		id = PAL_VI_end
+		icon = GFX_focus_PAL_VI_end
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = PAL_h_ships }
+		prerequisite = { focus = PAL_h_sea }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { aoh_chapter_7_close = yes }
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = PAL_z_absalom
+		icon = GFX_focus_PAL_z_absalom
+		x = 0
+		y = 2
+		cost = 8
+		prerequisite = { focus = PAL_VI_end }
+		allow_branch = { has_global_flag = aoh_p_david_fulfilled }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_p_david_fulfilled
+			NOT = { has_country_flag = PAL_s6_epilogue }
+		}
+		completion_reward = {
+			aoh_se_PAL_se_absalom = yes
+			country_event = aoh_pal.620
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = PAL_z_doors
+		icon = GFX_focus_PAL_z_doors
+		x = 2
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_VI_end }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			OR = {
+				NOT = { has_global_flag = aoh_p_david_fulfilled }
+				has_country_flag = PAL_s6_absalom_done
+			}
+		}
+		completion_reward = { country_event = aoh_pal.640 }
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = PAL_z_end
+		icon = GFX_focus_PAL_z_end
+		x = 2
+		y = 3
+		cost = 5
+		prerequisite = { focus = PAL_z_doors }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			aoh_chapter_8_close = yes
+			country_event = aoh_pal.650
+		}
+		ai_will_do = { factor = 30 }
+	}
+}

@@ -1,0 +1,108 @@
+aoh_core_boot = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_core_initialized }
+		}
+		log = "AOH|core|boot|build=1ee7728b16 game=1.20.1.0 mode=release tag=[THIS.GetTag]"
+		set_global_flag = aoh_core_initialized
+		set_variable = { global.aoh_build_num = 25330 }
+		set_variable = { global.aoh_tick_day = -1 }
+		set_variable = { global.aoh_tick_n = 0 }
+		aoh_res_init = yes
+		log = "AOH|core|init_step|done=aoh_res_init"
+		aoh_persons_init = yes
+		log = "AOH|core|init_step|done=aoh_persons_init"
+		aoh_cascade_init = yes
+		log = "AOH|core|init_step|done=aoh_cascade_init"
+		aoh_stage_init = yes
+		log = "AOH|core|init_step|done=aoh_stage_init"
+		aoh_war_init = yes
+		log = "AOH|core|init_step|done=aoh_war_init"
+		aoh_ladder_limited_init = yes
+		log = "AOH|core|init_step|done=aoh_ladder_limited_init"
+		aoh_pn_refresh_all = yes
+		log = "AOH|core|init_step|done=aoh_pn_refresh_all"
+		log = "AOH|core|init|build=1ee7728b16 game=1.20.1.0 mode=release"
+	}
+	else = {
+		log = "AOH|core|load|build=1ee7728b16 day=[?global.num_days]"
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						var = global.aoh_build_num
+						value = 25330
+						compare = equals
+					}
+				}
+			}
+			log = "AOH|core|build_mismatch|saved=[?global.aoh_build_num] now=25330"
+		}
+		aoh_core_snapshot = yes
+	}
+}
+aoh_core_on_daily = {
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = global.aoh_tick_day
+					value = global.num_days
+					compare = equals
+				}
+			}
+		}
+		set_variable = { global.aoh_tick_day = global.num_days }
+		aoh_core_tick = yes
+	}
+}
+aoh_core_tick = {
+	aoh_cascade_step = yes
+	aoh_ladder_limited_daily = yes
+	aoh_lad_panel_daily = yes
+	add_to_variable = { global.aoh_tick_n = 1 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_tick_n
+				value = 30
+				compare = greater_than_or_equals
+			}
+		}
+		set_variable = { global.aoh_tick_n = 0 }
+		log = "AOH|core|tick|day=[?global.num_days]"
+		every_country = {
+			limit = { is_ai = no }
+			mark_focus_tree_layout_dirty = yes
+		}
+		aoh_res_month = yes
+		aoh_persons_month = yes
+		aoh_ms_auto = yes
+		aoh_stage_try = yes
+		aoh_tree_sync_all = yes
+		aoh_war_watch = yes
+		aoh_war_months = yes
+		aoh_ladder_limited_month = yes
+		aoh_ladder_ai_month = yes
+		aoh_pn_refresh_all = yes
+		aoh_res_invariants = yes
+		aoh_persons_invariants = yes
+		aoh_stage_invariants = yes
+		aoh_tree_invariants = yes
+	}
+}
+aoh_core_snapshot = {
+	log = "AOH|state|core|build=1ee7728b16 day=[?global.num_days]"
+	aoh_res_snapshot = yes
+	aoh_persons_snapshot = yes
+	aoh_cascade_snapshot = yes
+	aoh_stage_snapshot = yes
+	aoh_tree_snapshot = yes
+	aoh_war_snapshot = yes
+	aoh_pn_snapshot = yes
+	aoh_se_snapshot = yes
+	aoh_res_invariants = yes
+	aoh_persons_invariants = yes
+	aoh_stage_invariants = yes
+	aoh_tree_invariants = yes
+}

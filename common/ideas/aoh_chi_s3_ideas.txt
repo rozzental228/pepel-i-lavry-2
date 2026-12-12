@@ -1,0 +1,83 @@
+ideas = {
+	country = {
+		CHI_s3_great_roads = {
+			picture = generic_railroads
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_speed_factor = 0.05
+				supply_consumption_factor = -0.05
+				stability_factor = -0.05
+			}
+		}
+		CHI_s3_new_wall = {
+			picture = generic_wall_line
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.05
+				land_reinforce_rate = 0.03
+				production_speed_arms_factory_factor = -0.05
+			}
+		}
+		CHI_s3_secret_census = {
+			picture = generic_manpower_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.08
+				industrial_capacity_factory = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		CHI_s3_village_census = {
+			picture = generic_agrarian_reform
+			allowed_civil_war = { always = no }
+			modifier = {
+				recruitable_population_factor = 0.04
+				consumer_goods_factor = -0.03
+				stability_factor = 0.03
+			}
+		}
+		CHI_s3_armed_villages = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_core_defence_factor = 0.1
+				conscription_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+		CHI_s3_evacuated_industry = {
+			picture = generic_nationalization
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.06
+				stability_factor = -0.05
+				local_resources_factor = 0.05
+			}
+		}
+		CHI_s3_spent_batteries = {
+			picture = generic_artillery_regiments
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.03
+				supply_consumption_factor = 0.1
+			}
+		}
+		CHI_s3_eastern_line = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.04
+				war_support_factor = 0.04
+			}
+		}
+		CHI_s3_border_buffer = {
+			picture = generic_japanese_conflict
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.03
+				political_power_gain = -0.05
+			}
+		}
+	}
+}

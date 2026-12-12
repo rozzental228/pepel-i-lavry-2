@@ -1,0 +1,16 @@
+defined_text = {
+	name = PAL_s3_council_name
+	text = {
+		trigger = { has_country_flag = PAL_david_under_watch }
+		localization_key = PAL_s3_council_name_watch
+	}
+	text = { localization_key = PAL_s3_council_name_crownless }
+}
+defined_text = {
+	name = PAL_s3_council_desc
+	text = {
+		trigger = { has_country_flag = PAL_david_under_watch }
+		localization_key = PAL_s3_council_desc_watch
+	}
+	text = { localization_key = PAL_s3_council_desc_crownless }
+}

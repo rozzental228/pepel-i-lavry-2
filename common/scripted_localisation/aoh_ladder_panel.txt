@@ -1,0 +1,1344 @@
+defined_text = {
+	name = aoh_lad_title
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = CHI_war_W11iR
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = ENG_war_W11e
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = FRA_war_P1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = FRA_war_P2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 9
+				compare = equals
+			}
+		}
+		localization_key = FRA_war_W6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 10
+				compare = equals
+			}
+		}
+		localization_key = FRA_war_W11a_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 11
+				compare = equals
+			}
+		}
+		localization_key = FRA_war_W11a_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 12
+				compare = equals
+			}
+		}
+		localization_key = GER_war_P6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 13
+				compare = equals
+			}
+		}
+		localization_key = GER_war_P7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 14
+				compare = equals
+			}
+		}
+		localization_key = GER_war_W6G
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 15
+				compare = equals
+			}
+		}
+		localization_key = GER_war_W11d_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 16
+				compare = equals
+			}
+		}
+		localization_key = GER_war_W11d_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 17
+				compare = equals
+			}
+		}
+		localization_key = GER_war_W11d_ENG
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 18
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_P3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 19
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_P5a
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 20
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 21
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W6_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 23
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11b_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 24
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11b_EQ
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 25
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11b_UKR
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 26
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11b_USA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 27
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11c_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 28
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11c_EQ
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 29
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11c_UKR
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 30
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11c_USA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 31
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11b_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 32
+				compare = equals
+			}
+		}
+		localization_key = ITA_war_W11c_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 33
+				compare = equals
+			}
+		}
+		localization_key = PAL_war_W4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 34
+				compare = equals
+			}
+		}
+		localization_key = PAL_war_W11k
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 35
+				compare = equals
+			}
+		}
+		localization_key = PAL_war_W11k_USA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 36
+				compare = equals
+			}
+		}
+		localization_key = PAL_war_W11k_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 37
+				compare = equals
+			}
+		}
+		localization_key = PAL_war_W11k_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 38
+				compare = equals
+			}
+		}
+		localization_key = PAL_war_W11k_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 39
+				compare = equals
+			}
+		}
+		localization_key = SOV_war_P8
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 40
+				compare = equals
+			}
+		}
+		localization_key = SOV_war_W8U
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 41
+				compare = equals
+			}
+		}
+		localization_key = SOV_war_W8C
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 51
+				compare = equals
+			}
+		}
+		localization_key = SOV_war_W11g_UKR
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 52
+				compare = equals
+			}
+		}
+		localization_key = SOV_war_W11g_CHI
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 53
+				compare = equals
+			}
+		}
+		localization_key = SOV_war_W11h_UKR
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 54
+				compare = equals
+			}
+		}
+		localization_key = SOV_war_W11h_CHI
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 55
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W11f_SOV
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 56
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W11f_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 57
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W11f_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 58
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W11f_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 59
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_P4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 60
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_P4C
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 61
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_P5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 62
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_P5U
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 63
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_P6a
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 64
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_P6aU
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 65
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_BALK
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 66
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W7_SOV
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 67
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W9A_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 68
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W9A_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 69
+				compare = equals
+			}
+		}
+		localization_key = UKR_war_W9A_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 70
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W9B_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 71
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W9B_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 72
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W9B_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 73
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W9B_ENG
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 74
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W11j_FRA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 75
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W11j_GER
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 76
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W11j_ITA
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 77
+				compare = equals
+			}
+		}
+		localization_key = USA_war_W11j_ENG
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 78
+				compare = equals
+			}
+		}
+		localization_key = aoh_war_T1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 79
+				compare = equals
+			}
+		}
+		localization_key = aoh_war_T2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 80
+				compare = equals
+			}
+		}
+		localization_key = aoh_war_T3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 82
+				compare = equals
+			}
+		}
+		localization_key = aoh_war_T5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_sel
+				value = 83
+				compare = equals
+			}
+		}
+		localization_key = aoh_war_T6
+	}
+	text = { localization_key = aoh_ladder_panel_none }
+}
+defined_text = {
+	name = aoh_lad_step0
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_step_0_cur
+	}
+	text = { localization_key = aoh_ladder_panel_step_0 }
+}
+defined_text = {
+	name = aoh_lad_step0_img
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 0
+				compare = greater_than
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_20
+	}
+	text = { localization_key = GFX_aoh_lad_meter_00 }
+}
+defined_text = {
+	name = aoh_lad_step1
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_step_1_cur
+	}
+	text = { localization_key = aoh_ladder_panel_step_1 }
+}
+defined_text = {
+	name = aoh_lad_step1_img
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 1
+				compare = greater_than
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_20
+	}
+	text = { localization_key = GFX_aoh_lad_meter_00 }
+}
+defined_text = {
+	name = aoh_lad_step2
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_step_2_cur
+	}
+	text = { localization_key = aoh_ladder_panel_step_2 }
+}
+defined_text = {
+	name = aoh_lad_step2_img
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 2
+				compare = greater_than
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_20
+	}
+	text = { localization_key = GFX_aoh_lad_meter_00 }
+}
+defined_text = {
+	name = aoh_lad_step3
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_step_3_cur
+	}
+	text = { localization_key = aoh_ladder_panel_step_3 }
+}
+defined_text = {
+	name = aoh_lad_step3_img
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 3
+				compare = greater_than
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_lad_meter_20
+	}
+	text = { localization_key = GFX_aoh_lad_meter_00 }
+}
+defined_text = {
+	name = aoh_lad_months_line
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_empty
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_state
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_m_inc
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_exh
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_m_noexh
+	}
+	text = { localization_key = aoh_ladder_panel_m_exh }
+}
+defined_text = {
+	name = aoh_lad_cost_line
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_empty
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_cost_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_cost_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_cost_2
+	}
+	text = { localization_key = aoh_ladder_panel_cost_max }
+}
+defined_text = {
+	name = aoh_lad_disp_line
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_valid
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_empty
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_disp_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_rung
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_disp_3
+	}
+	text = { localization_key = aoh_ladder_panel_disp_12 }
+}
+defined_text = {
+	name = aoh_lad_why_up
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_up
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_8
+	}
+	text = { localization_key = aoh_ladder_panel_why_0 }
+}
+defined_text = {
+	name = aoh_lad_why_off
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_off
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_8
+	}
+	text = { localization_key = aoh_ladder_panel_why_0 }
+}
+defined_text = {
+	name = aoh_lad_why_ia
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ia
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_8
+	}
+	text = { localization_key = aoh_ladder_panel_why_0 }
+}
+defined_text = {
+	name = aoh_lad_why_ib
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_5
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_lad_v_why_ib
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = aoh_ladder_panel_why_8
+	}
+	text = { localization_key = aoh_ladder_panel_why_0 }
+}

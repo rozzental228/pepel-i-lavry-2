@@ -1,0 +1,246 @@
+focus_tree = {
+	id = SOV_ch_VII
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SOV
+			check_variable = {
+				var = aoh_tree
+				value = 8
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = SOV_vii_after_doors
+		icon = GFX_goal_generic_fortify_city
+		x = 0
+		y = 0
+		cost = 5
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			OR = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than_or_equals
+				}
+				has_global_flag = aoh_ending_ash
+				has_global_flag = aoh_ending_age
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_vii_doors_seen
+			if = {
+				limit = { has_global_flag = aoh_ending_ash }
+				country_event = aoh_sov.1101
+				country_event = aoh_sov.1104
+			}
+			if = {
+				limit = { has_global_flag = aoh_ending_age }
+				set_country_flag = SOV_s7_after_age
+				add_stability = 0.02
+				country_event = aoh_sov.1112
+				country_event = aoh_sov.1147
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_global_flag = aoh_ending_ash
+			}
+		}
+	}
+	focus = {
+		id = SOV_vii_containment
+		icon = GFX_goal_generic_neutrality_focus
+		x = 2
+		y = 0
+		cost = 5
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_vi_foreign_war
+				has_country_flag = aoh_tskip_7
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+			NOT = {
+				has_global_flag = aoh_ending_ash
+				has_global_flag = aoh_ending_age
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_vi_foreign_war
+				has_country_flag = aoh_tskip_7
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_vii_contained
+			country_event = aoh_sov.1160
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.AOH_resonance
+					value = 75
+					compare = less_than
+				}
+			}
+		}
+	}
+	focus = {
+		id = SOV_vii_lenin_mute
+		icon = GFX_goal_generic_national_unity
+		x = 6
+		y = 0
+		cost = 5
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			has_country_flag = aoh_hosts_lenin
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_p_lenin_life
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_lenin
+			check_variable = {
+				var = global.aoh_p_lenin_design
+				value = 100
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				has_global_flag = aoh_ending_ash
+				has_global_flag = aoh_ending_age
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_vii_lenin_done
+			country_event = aoh_sov.1140
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_vii_marx_page
+		icon = GFX_goal_generic_national_unity
+		x = 8
+		y = 0
+		cost = 5
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			has_country_flag = aoh_hosts_marx
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_p_marx_life
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_marx
+			check_variable = {
+				var = global.aoh_p_marx_design
+				value = 100
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				has_global_flag = aoh_ending_ash
+				has_global_flag = aoh_ending_age
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_vii_marx_done
+			country_event = aoh_sov.1141
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_vii_archive
+		icon = GFX_focus_SOV_vii_archive
+		x = 1
+		y = 1
+		cost = 6
+		prerequisite = {
+			focus = SOV_vii_after_doors
+			focus = SOV_vii_containment
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 8
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			aoh_chapter_8_close = yes
+			set_country_flag = SOV_vii_epilogue_done
+			country_event = aoh_sov.1180
+			if = {
+				limit = { has_country_flag = SOV_hyp_subdued }
+				country_event = aoh_sov.1144
+			}
+			if = {
+				limit = { has_country_flag = SOV_hyp_closed }
+				country_event = aoh_sov.1145
+			}
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = SOV_s7_marx_gone
+						has_country_flag = SOV_s7_era_marx
+					}
+				}
+				country_event = aoh_sov.1146
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

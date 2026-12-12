@@ -1,0 +1,2868 @@
+GER_cw_win_bis_mark = {
+	GER = { set_country_flag = GER_cw_win_bis }
+}
+GER_cw_win_hit_mark = {
+	GER = { set_country_flag = GER_cw_win_hit }
+}
+GER_cw_win_kai_mark = {
+	GER = { set_country_flag = GER_cw_win_kai }
+}
+GER_pw_big_act = {
+	GER_pw_lever_reset = yes
+	if = {
+		limit = {
+			has_country_flag = GER_tbl_open
+			NOT = { has_country_flag = GER_civil_war }
+			NOT = { has_country_flag = GER_form_cabinet }
+			OR = {
+				AND = {
+					has_country_flag = GER_seat_bis_in
+					has_country_flag = GER_seat_hit_in
+				}
+				AND = {
+					has_country_flag = GER_seat_bis_in
+					has_country_flag = GER_seat_kai_in
+				}
+				AND = {
+					has_country_flag = GER_seat_hit_in
+					has_country_flag = GER_seat_kai_in
+				}
+			}
+		}
+		country_event = aoh_ger.302
+	}
+	if = {
+		limit = { has_country_flag = GER_form_order }
+		add_to_variable = { GER_archive_cases = 1 }
+	}
+}
+GER_pw_check_bis = {
+	add_to_variable = { GER_w_bis = -8 }
+	add_to_variable = { GER_w_civ = 4 }
+	GER_pw_recalc = yes
+}
+GER_pw_check_hit = {
+	add_to_variable = { GER_w_hit = -8 }
+	add_to_variable = { GER_w_civ = 3 }
+	GER_pw_recalc = yes
+}
+GER_pw_check_kai = {
+	add_to_variable = { GER_w_kai = -8 }
+	add_to_variable = { GER_w_civ = 3 }
+	GER_pw_recalc = yes
+}
+GER_pw_civil_arbitrate = {
+	set_variable = { GER_cw_tier = 1 }
+	if = {
+		limit = {
+			has_capitulated = no
+			NOT = {
+				any_country = {
+					has_country_flag = GER_cw_rebel
+					has_capitulated = no
+				}
+			}
+		}
+		GER_pw_civil_settle = yes
+	}
+	else = {
+		GER_pw_table_forced = yes
+		GER_pw_cw_merge = yes
+	}
+}
+GER_pw_civil_settle = {
+	clr_country_flag = GER_cw_win_bis
+	clr_country_flag = GER_cw_win_hit
+	clr_country_flag = GER_cw_win_kai
+	if = {
+		limit = { has_capitulated = yes }
+		every_country = {
+			limit = {
+				has_country_flag = GER_cw_rebel
+				NOT = { has_capitulated = yes }
+			}
+			if = {
+				limit = { has_country_flag = GER_cw_rebel_bis }
+				GER_cw_win_bis_mark = yes
+			}
+			if = {
+				limit = { has_country_flag = GER_cw_rebel_hit }
+				GER_cw_win_hit_mark = yes
+			}
+			if = {
+				limit = { has_country_flag = GER_cw_rebel_kai }
+				GER_cw_win_kai_mark = yes
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = { has_country_flag = GER_cw_berlin_bis }
+			set_country_flag = GER_cw_win_bis
+		}
+		if = {
+			limit = { has_country_flag = GER_cw_berlin_hit }
+			set_country_flag = GER_cw_win_hit
+		}
+		if = {
+			limit = { has_country_flag = GER_cw_berlin_kai }
+			set_country_flag = GER_cw_win_kai
+		}
+	}
+	set_variable = { GER_cw_tier = 1 }
+	if = {
+		limit = {
+			OR = {
+				has_capitulated = yes
+				any_country = {
+					has_country_flag = GER_cw_rebel
+					has_capitulated = yes
+				}
+			}
+		}
+		set_variable = { GER_cw_tier = 2 }
+	}
+	clr_country_flag = GER_cw_loser_bis
+	clr_country_flag = GER_cw_loser_hit
+	clr_country_flag = GER_cw_loser_kai
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_cw_win_bis }
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+				has_country_flag = GER_cw_berlin_bis
+			}
+		}
+		set_country_flag = GER_cw_loser_bis
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_cw_win_hit }
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+				has_country_flag = GER_cw_berlin_hit
+			}
+		}
+		set_country_flag = GER_cw_loser_hit
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_cw_win_kai }
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+				has_country_flag = GER_cw_berlin_kai
+			}
+		}
+		set_country_flag = GER_cw_loser_kai
+	}
+	GER_pw_cw_merge = yes
+	if = {
+		limit = { has_country_flag = GER_cw_win_bis }
+		clr_country_flag = GER_seat_bis_in
+		clr_country_flag = GER_seat_bis_shadow
+		clr_country_flag = GER_seat_bis_exile
+		clr_country_flag = GER_seat_bis_gone
+		set_country_flag = GER_seat_bis_in
+		set_variable = { GER_w_bis = 40 }
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_win_hit }
+		clr_country_flag = GER_seat_hit_in
+		clr_country_flag = GER_seat_hit_shadow
+		clr_country_flag = GER_seat_hit_exile
+		clr_country_flag = GER_seat_hit_gone
+		set_country_flag = GER_seat_hit_in
+		set_variable = { GER_w_hit = 40 }
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_win_kai }
+		clr_country_flag = GER_seat_kai_in
+		clr_country_flag = GER_seat_kai_shadow
+		clr_country_flag = GER_seat_kai_exile
+		clr_country_flag = GER_seat_kai_gone
+		set_country_flag = GER_seat_kai_in
+		set_variable = { GER_w_kai = 40 }
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_loser_bis }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_cw_tier
+					value = 1
+					compare = equals
+				}
+			}
+			clr_country_flag = GER_seat_bis_in
+			clr_country_flag = GER_seat_bis_shadow
+			clr_country_flag = GER_seat_bis_exile
+			clr_country_flag = GER_seat_bis_gone
+			set_country_flag = GER_seat_bis_shadow
+			set_variable = { GER_w_bis = 20 }
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					var = GER_cw_tier
+					value = 2
+					compare = equals
+				}
+			}
+			clr_country_flag = GER_seat_bis_in
+			clr_country_flag = GER_seat_bis_shadow
+			clr_country_flag = GER_seat_bis_exile
+			clr_country_flag = GER_seat_bis_gone
+			set_country_flag = GER_seat_bis_exile
+			set_variable = { GER_w_bis = 15 }
+		}
+		else = {
+			clr_country_flag = GER_seat_bis_in
+			clr_country_flag = GER_seat_bis_shadow
+			clr_country_flag = GER_seat_bis_exile
+			clr_country_flag = GER_seat_bis_gone
+			set_country_flag = GER_seat_bis_exile
+			set_variable = { GER_w_bis = 0 }
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_loser_hit }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_cw_tier
+					value = 1
+					compare = equals
+				}
+			}
+			clr_country_flag = GER_seat_hit_in
+			clr_country_flag = GER_seat_hit_shadow
+			clr_country_flag = GER_seat_hit_exile
+			clr_country_flag = GER_seat_hit_gone
+			set_country_flag = GER_seat_hit_shadow
+			set_variable = { GER_w_hit = 20 }
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					var = GER_cw_tier
+					value = 2
+					compare = equals
+				}
+			}
+			clr_country_flag = GER_seat_hit_in
+			clr_country_flag = GER_seat_hit_shadow
+			clr_country_flag = GER_seat_hit_exile
+			clr_country_flag = GER_seat_hit_gone
+			set_country_flag = GER_seat_hit_exile
+			set_variable = { GER_w_hit = 15 }
+		}
+		else = {
+			clr_country_flag = GER_seat_hit_in
+			clr_country_flag = GER_seat_hit_shadow
+			clr_country_flag = GER_seat_hit_exile
+			clr_country_flag = GER_seat_hit_gone
+			set_country_flag = GER_seat_hit_gone
+			set_variable = { GER_w_hit = 0 }
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_loser_kai }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_cw_tier
+					value = 1
+					compare = equals
+				}
+			}
+			clr_country_flag = GER_seat_kai_in
+			clr_country_flag = GER_seat_kai_shadow
+			clr_country_flag = GER_seat_kai_exile
+			clr_country_flag = GER_seat_kai_gone
+			set_country_flag = GER_seat_kai_shadow
+			set_variable = { GER_w_kai = 20 }
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					var = GER_cw_tier
+					value = 2
+					compare = equals
+				}
+			}
+			clr_country_flag = GER_seat_kai_in
+			clr_country_flag = GER_seat_kai_shadow
+			clr_country_flag = GER_seat_kai_exile
+			clr_country_flag = GER_seat_kai_gone
+			set_country_flag = GER_seat_kai_exile
+			set_variable = { GER_w_kai = 15 }
+		}
+		else = {
+			clr_country_flag = GER_seat_kai_in
+			clr_country_flag = GER_seat_kai_shadow
+			clr_country_flag = GER_seat_kai_exile
+			clr_country_flag = GER_seat_kai_gone
+			set_country_flag = GER_seat_kai_gone
+			set_variable = { GER_w_kai = 0 }
+		}
+	}
+	clr_country_flag = GER_cw_rebel_bis
+	clr_country_flag = GER_cw_rebel_hit
+	clr_country_flag = GER_cw_rebel_kai
+	clr_country_flag = GER_cw_berlin_bis
+	clr_country_flag = GER_cw_berlin_hit
+	clr_country_flag = GER_cw_berlin_kai
+	set_country_flag = GER_tbl_open
+	if = {
+		limit = {
+			has_country_flag = GER_cw_win_hit
+			has_country_flag = GER_cw_loser_bis
+		}
+		set_country_flag = GER_order_on
+	}
+	GER_pw_recalc = yes
+	country_event = aoh_ger.314
+}
+GER_pw_civil_start_kai_bis = {
+	set_country_flag = GER_civil_war
+	add_stability = -0.1
+	set_country_flag = GER_cw_berlin_bis
+	GER_pw_cw_spawn_kai = yes
+	GER_pw_recalc = yes
+}
+GER_pw_civil_start_kai_hit = {
+	set_country_flag = GER_civil_war
+	add_stability = -0.1
+	set_country_flag = GER_cw_berlin_hit
+	if = {
+		limit = { has_country_flag = GER_cw_berlin_hit }
+		GER_pw_face_hit = yes
+	}
+	GER_pw_cw_spawn_kai = yes
+	GER_pw_recalc = yes
+}
+GER_pw_civil_start_mutiny = {
+	set_country_flag = GER_civil_war
+	add_stability = -0.1
+	if = {
+		limit = { has_country_flag = GER_cw_target_bis }
+		GER_pw_cw_spawn_bis = yes
+		set_country_flag = GER_cw_berlin_hit
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_target_hit }
+		GER_pw_cw_spawn_hit = yes
+		set_country_flag = GER_cw_berlin_bis
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_target_kai }
+		GER_pw_cw_spawn_kai = yes
+		set_country_flag = GER_cw_berlin_bis
+	}
+	clr_country_flag = GER_cw_target_bis
+	clr_country_flag = GER_cw_target_hit
+	clr_country_flag = GER_cw_target_kai
+	GER_pw_recalc = yes
+}
+GER_pw_civil_start_night = {
+	set_country_flag = GER_civil_war
+	add_stability = -0.1
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_cw_berlin_bis }
+			NOT = { has_country_flag = GER_cw_berlin_hit }
+		}
+		set_country_flag = GER_cw_berlin_hit
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_berlin_bis }
+		GER_pw_face_bis = yes
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_berlin_hit }
+		GER_pw_face_hit = yes
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_berlin_bis }
+		GER_pw_cw_spawn_hit = yes
+	}
+	else = { GER_pw_cw_spawn_bis = yes }
+	GER_pw_recalc = yes
+}
+GER_pw_civil_start_three = {
+	set_country_flag = GER_civil_war
+	add_stability = -0.1
+	if = {
+		limit = { has_country_flag = GER_cw_berlin_bis }
+		GER_pw_face_bis = yes
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_berlin_hit }
+		GER_pw_face_hit = yes
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_berlin_kai }
+		GER_pw_face_kai = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_cw_berlin_bis }
+		}
+		GER_pw_cw_spawn_bis = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_cw_berlin_hit }
+		}
+		GER_pw_cw_spawn_hit = yes
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_cw_berlin_kai }
+		}
+		GER_pw_cw_spawn_kai = yes
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_cw_merge = {
+	every_country = {
+		limit = { has_country_flag = GER_cw_rebel }
+		every_owned_state = { set_state_owner_to = GER }
+	}
+	clr_country_flag = GER_civil_war
+}
+GER_pw_cw_spawn_bis = {
+	start_civil_war = {
+		ideology = neutrality
+		size = 0.4
+		states = { 59 57 51 42 }
+		keep_political_leader = no
+		set_country_flag = GER_cw_rebel
+		set_country_flag = GER_cw_rebel_bis
+	}
+}
+GER_pw_cw_spawn_hit = {
+	start_civil_war = {
+		ideology = fascism
+		size = 0.4
+		states = { 52 53 54 60 }
+		keep_political_leader = no
+		set_country_flag = GER_cw_rebel
+		set_country_flag = GER_cw_rebel_hit
+	}
+}
+GER_pw_cw_spawn_kai = {
+	start_civil_war = {
+		ideology = democratic
+		size = 0.4
+		states = { 5 763 62 63 61 }
+		keep_political_leader = no
+		set_country_flag = GER_cw_rebel
+		set_country_flag = GER_cw_rebel_kai
+	}
+}
+GER_pw_dissolve = {
+	set_country_flag = GER_dissolved
+	set_country_flag = GER_tbl_open
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_gone
+	if = {
+		limit = { has_country_flag = GER_seat_hit_in }
+		clr_country_flag = GER_seat_hit_in
+		clr_country_flag = GER_seat_hit_shadow
+		clr_country_flag = GER_seat_hit_exile
+		clr_country_flag = GER_seat_hit_gone
+		set_country_flag = GER_seat_hit_shadow
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_in }
+		clr_country_flag = GER_seat_kai_in
+		clr_country_flag = GER_seat_kai_shadow
+		clr_country_flag = GER_seat_kai_exile
+		clr_country_flag = GER_seat_kai_gone
+		set_country_flag = GER_seat_kai_shadow
+	}
+	set_variable = { GER_w_bis = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_enter_extreme = {
+	clr_country_flag = GER_order_on
+	set_country_flag = GER_tbl_open
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_in
+	set_variable = { GER_w_hit = 40 }
+	GER_pw_recalc = yes
+}
+GER_pw_enter_order = {
+	set_country_flag = GER_order_on
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_gone
+	set_variable = { GER_w_hit = 100 }
+	set_variable = { GER_w_bis = 0 }
+	set_variable = { GER_w_kai = 0 }
+	set_variable = { GER_w_civ = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_face_bis = {
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+}
+GER_pw_face_hit = {
+	set_politics = {
+		ruling_party = fascism
+		elections_allowed = no
+	}
+	promote_character = GER_adolf_hitler
+}
+GER_pw_face_kai = {
+	set_party_name = {
+		ideology = democratic
+		long_name = GER_party_oath_long
+		name = GER_party_oath
+	}
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = no
+	}
+	promote_character = GER_char_kaiser
+}
+GER_pw_front_table = {
+	GER_pw_cw_merge = yes
+	set_country_flag = GER_tbl_open
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+				has_country_flag = GER_seat_bis_exile
+			}
+		}
+		clr_country_flag = GER_seat_bis_in
+		clr_country_flag = GER_seat_bis_shadow
+		clr_country_flag = GER_seat_bis_exile
+		clr_country_flag = GER_seat_bis_gone
+		set_country_flag = GER_seat_bis_in
+		set_variable = { GER_w_bis = 30 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+				has_country_flag = GER_seat_hit_exile
+			}
+		}
+		clr_country_flag = GER_seat_hit_in
+		clr_country_flag = GER_seat_hit_shadow
+		clr_country_flag = GER_seat_hit_exile
+		clr_country_flag = GER_seat_hit_gone
+		set_country_flag = GER_seat_hit_in
+		set_variable = { GER_w_hit = 30 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+				has_country_flag = GER_seat_kai_exile
+			}
+		}
+		clr_country_flag = GER_seat_kai_in
+		clr_country_flag = GER_seat_kai_shadow
+		clr_country_flag = GER_seat_kai_exile
+		clr_country_flag = GER_seat_kai_gone
+		set_country_flag = GER_seat_kai_in
+		set_variable = { GER_w_kai = 30 }
+	}
+	set_variable = { GER_w_civ = 15 }
+	GER_pw_recalc = yes
+}
+GER_pw_hand_over_overweight = {
+	if = {
+		limit = { has_country_flag = GER_over_bis }
+		if = {
+			limit = { has_country_flag = GER_seat_hit_in }
+			clr_country_flag = GER_seat_hit_in
+			clr_country_flag = GER_seat_hit_shadow
+			clr_country_flag = GER_seat_hit_exile
+			clr_country_flag = GER_seat_hit_gone
+			set_country_flag = GER_seat_hit_shadow
+		}
+		if = {
+			limit = { has_country_flag = GER_seat_kai_in }
+			clr_country_flag = GER_seat_kai_in
+			clr_country_flag = GER_seat_kai_shadow
+			clr_country_flag = GER_seat_kai_exile
+			clr_country_flag = GER_seat_kai_gone
+			set_country_flag = GER_seat_kai_shadow
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_over_hit }
+		if = {
+			limit = { has_country_flag = GER_seat_bis_in }
+			clr_country_flag = GER_seat_bis_in
+			clr_country_flag = GER_seat_bis_shadow
+			clr_country_flag = GER_seat_bis_exile
+			clr_country_flag = GER_seat_bis_gone
+			set_country_flag = GER_seat_bis_shadow
+		}
+		if = {
+			limit = { has_country_flag = GER_seat_kai_in }
+			clr_country_flag = GER_seat_kai_in
+			clr_country_flag = GER_seat_kai_shadow
+			clr_country_flag = GER_seat_kai_exile
+			clr_country_flag = GER_seat_kai_gone
+			set_country_flag = GER_seat_kai_shadow
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_over_kai }
+		if = {
+			limit = { has_country_flag = GER_seat_bis_in }
+			clr_country_flag = GER_seat_bis_in
+			clr_country_flag = GER_seat_bis_shadow
+			clr_country_flag = GER_seat_bis_exile
+			clr_country_flag = GER_seat_bis_gone
+			set_country_flag = GER_seat_bis_shadow
+		}
+		if = {
+			limit = { has_country_flag = GER_seat_hit_in }
+			clr_country_flag = GER_seat_hit_in
+			clr_country_flag = GER_seat_hit_shadow
+			clr_country_flag = GER_seat_hit_exile
+			clr_country_flag = GER_seat_hit_gone
+			set_country_flag = GER_seat_hit_shadow
+		}
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_k02_bypass = {
+	set_temp_variable = { GER_t_min = 101 }
+	set_temp_variable = { GER_t_done = 0 }
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			check_variable = {
+				var = GER_w_bis
+				value = GER_t_min
+				compare = less_than
+			}
+		}
+		set_temp_variable = { GER_t_min = GER_w_bis }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			check_variable = {
+				var = GER_w_hit
+				value = GER_t_min
+				compare = less_than
+			}
+		}
+		set_temp_variable = { GER_t_min = GER_w_hit }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_in
+			check_variable = {
+				var = GER_w_kai
+				value = GER_t_min
+				compare = less_than
+			}
+		}
+		set_temp_variable = { GER_t_min = GER_w_kai }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			check_variable = {
+				var = GER_t_done
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = GER_w_bis
+				value = GER_t_min
+				compare = equals
+			}
+		}
+		set_temp_variable = { GER_t_done = 1 }
+		add_to_variable = { GER_w_bis = -4 }
+		add_to_variable = { GER_bypass_bis = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_bypass_bis
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_variable = { GER_bypass_bis = 0 }
+			GER_pw_unseat_bis = yes
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			check_variable = {
+				var = GER_t_done
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = GER_w_hit
+				value = GER_t_min
+				compare = equals
+			}
+		}
+		set_temp_variable = { GER_t_done = 1 }
+		add_to_variable = { GER_w_hit = -4 }
+		add_to_variable = { GER_bypass_hit = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_bypass_hit
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_variable = { GER_bypass_hit = 0 }
+			GER_pw_unseat_hit = yes
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_in
+			check_variable = {
+				var = GER_t_done
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = GER_w_kai
+				value = GER_t_min
+				compare = equals
+			}
+		}
+		set_temp_variable = { GER_t_done = 1 }
+		add_to_variable = { GER_w_kai = -4 }
+		add_to_variable = { GER_bypass_kai = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_bypass_kai
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_variable = { GER_bypass_kai = 0 }
+			GER_pw_unseat_kai = yes
+		}
+	}
+	add_stability = -0.03
+	GER_pw_recalc = yes
+}
+GER_pw_k02_commission = {
+	add_to_variable = { GER_w_civ = 3 }
+	GER_pw_recalc = yes
+}
+GER_pw_k02_concede = {
+	set_temp_variable = { GER_t_min = 101 }
+	set_temp_variable = { GER_t_done = 0 }
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			check_variable = {
+				var = GER_w_bis
+				value = GER_t_min
+				compare = less_than
+			}
+		}
+		set_temp_variable = { GER_t_min = GER_w_bis }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			check_variable = {
+				var = GER_w_hit
+				value = GER_t_min
+				compare = less_than
+			}
+		}
+		set_temp_variable = { GER_t_min = GER_w_hit }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_in
+			check_variable = {
+				var = GER_w_kai
+				value = GER_t_min
+				compare = less_than
+			}
+		}
+		set_temp_variable = { GER_t_min = GER_w_kai }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			check_variable = {
+				var = GER_t_done
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = GER_w_bis
+				value = GER_t_min
+				compare = equals
+			}
+		}
+		set_temp_variable = { GER_t_done = 1 }
+		add_to_variable = { GER_w_bis = 8 }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			check_variable = {
+				var = GER_t_done
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = GER_w_hit
+				value = GER_t_min
+				compare = equals
+			}
+		}
+		set_temp_variable = { GER_t_done = 1 }
+		add_to_variable = { GER_w_hit = 8 }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_in
+			check_variable = {
+				var = GER_t_done
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = GER_w_kai
+				value = GER_t_min
+				compare = equals
+			}
+		}
+		set_temp_variable = { GER_t_done = 1 }
+		add_to_variable = { GER_w_kai = 8 }
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_k06_refuse = {
+	if = {
+		limit = { has_country_flag = GER_shadow_over_bis }
+		add_to_variable = { GER_refuse_bis = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_refuse_bis
+					value = 2
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = GER_w_bis
+					value = 25
+					compare = greater_than_or_equals
+				}
+				NOT = { has_country_flag = GER_war_busy }
+			}
+			set_variable = { GER_refuse_bis = 0 }
+			set_country_flag = GER_cw_target_bis
+			country_event = aoh_ger.311
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_shadow_over_hit }
+		add_to_variable = { GER_refuse_hit = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_refuse_hit
+					value = 2
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = GER_w_hit
+					value = 25
+					compare = greater_than_or_equals
+				}
+				NOT = { has_country_flag = GER_war_busy }
+			}
+			set_variable = { GER_refuse_hit = 0 }
+			set_country_flag = GER_cw_target_hit
+			country_event = aoh_ger.311
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_shadow_over_kai }
+		add_to_variable = { GER_refuse_kai = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_refuse_kai
+					value = 2
+					compare = greater_than_or_equals
+				}
+				check_variable = {
+					var = GER_w_kai
+					value = 25
+					compare = greater_than_or_equals
+				}
+				NOT = { has_country_flag = GER_war_busy }
+			}
+			set_variable = { GER_refuse_kai = 0 }
+			set_country_flag = GER_cw_target_kai
+			country_event = aoh_ger.311
+		}
+	}
+}
+GER_pw_k06_return = {
+	if = {
+		limit = { has_country_flag = GER_shadow_over_bis }
+		GER_pw_seat_in_bis = yes
+		clr_country_flag = GER_shadow_over_bis
+		set_variable = { GER_refuse_bis = 0 }
+	}
+	if = {
+		limit = { has_country_flag = GER_shadow_over_hit }
+		GER_pw_seat_in_hit = yes
+		clr_country_flag = GER_shadow_over_hit
+		set_variable = { GER_refuse_hit = 0 }
+	}
+	if = {
+		limit = { has_country_flag = GER_shadow_over_kai }
+		GER_pw_seat_in_kai = yes
+		clr_country_flag = GER_shadow_over_kai
+		set_variable = { GER_refuse_kai = 0 }
+	}
+}
+GER_pw_k11_cancel = {
+	if = {
+		limit = { has_country_flag = GER_cw_target_bis }
+		GER_pw_seat_in_bis = yes
+		add_to_variable = { GER_w_bis = 5 }
+		clr_country_flag = GER_cw_target_bis
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_target_hit }
+		GER_pw_seat_in_hit = yes
+		add_to_variable = { GER_w_hit = 5 }
+		clr_country_flag = GER_cw_target_hit
+	}
+	if = {
+		limit = { has_country_flag = GER_cw_target_kai }
+		GER_pw_seat_in_kai = yes
+		add_to_variable = { GER_w_kai = 5 }
+		clr_country_flag = GER_cw_target_kai
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_kaiser_bk = {
+	set_country_flag = GER_kaiser_arrived
+	set_country_flag = GER_tbl_open
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_in
+	set_variable = { GER_w_kai = 20 }
+	if = {
+		limit = { has_country_flag = GER_doc_v }
+		add_to_variable = { GER_w_kai = 5 }
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_kaiser_hk = {
+	set_country_flag = GER_kaiser_arrived
+	clr_country_flag = GER_order_on
+	set_country_flag = GER_tbl_open
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_in
+	set_variable = { GER_w_hit = 35 }
+	set_variable = { GER_w_kai = 20 }
+	set_variable = { GER_w_civ = 10 }
+	GER_pw_recalc = yes
+}
+GER_pw_kaiser_trium = {
+	set_country_flag = GER_kaiser_arrived
+	set_country_flag = GER_tbl_open
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_in
+	set_variable = { GER_w_kai = 20 }
+	if = {
+		limit = { has_country_flag = GER_doc_v }
+		add_to_variable = { GER_w_kai = 5 }
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_lever_bis = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = 8 }
+		set_country_flag = GER_lever_used_bis
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_hit_shadow }
+		add_to_variable = { GER_w_hit = 3 }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_shadow }
+		add_to_variable = { GER_w_kai = 3 }
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_lever_hit = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 8 }
+		set_country_flag = GER_lever_used_hit
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_bis_shadow }
+		add_to_variable = { GER_w_bis = 3 }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_shadow }
+		add_to_variable = { GER_w_kai = 3 }
+	}
+	add_to_variable = { GER_archive_cases = 1 }
+	GER_pw_recalc = yes
+}
+GER_pw_lever_kai = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 8 }
+		set_country_flag = GER_lever_used_kai
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_bis_shadow }
+		add_to_variable = { GER_w_bis = 3 }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_hit_shadow }
+		add_to_variable = { GER_w_hit = 3 }
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_lever_reset = {
+	clr_country_flag = GER_lever_used_bis
+	clr_country_flag = GER_lever_used_hit
+	clr_country_flag = GER_lever_used_kai
+}
+GER_pw_on_cab_doctrine = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_cab_regent = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = -5 }
+	}
+	add_to_variable = { GER_w_civ = 5 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_cab_union = {
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_doc_d = {
+	add_to_variable = { GER_w_civ = 5 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_doc_v = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f013 = {
+	add_to_variable = { GER_w_civ = 5 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f014 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 3 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f022 = {
+	add_to_variable = { GER_w_civ = 5 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f023 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f033 = {
+	add_to_variable = { GER_w_civ = 5 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f034 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 5 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 3 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f039 = {
+	set_country_flag = GER_hitler_testified
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			check_variable = {
+				var = GER_w_hit
+				value = 25
+				compare = greater_than_or_equals
+			}
+		}
+		GER_pw_unseat_hit = yes
+	}
+	else = {
+		clr_country_flag = GER_seat_hit_in
+		clr_country_flag = GER_seat_hit_shadow
+		clr_country_flag = GER_seat_hit_exile
+		clr_country_flag = GER_seat_hit_gone
+		set_country_flag = GER_seat_hit_gone
+		set_variable = { GER_w_hit = 0 }
+		add_to_variable = { GER_w_civ = 10 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f040 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 10 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f040_crown = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 15 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f043_crush = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 8 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f043_talk = {
+	add_to_variable = { GER_w_civ = 3 }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = -5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f045 = {
+	add_to_variable = { GER_w_civ = 3 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f046 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 3 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f050 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = -5 }
+	}
+	add_to_variable = { GER_w_civ = 3 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f051 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f053_closed = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 3 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f053_open = {
+	add_to_variable = { GER_w_civ = 5 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f060_condemn = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = -5 }
+	}
+	add_to_variable = { GER_w_civ = 3 }
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f060_sign = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_f074_civil = {
+	set_country_flag = GER_empty_chair_on
+	add_to_variable = { GER_w_civ = GER_w_bis }
+	set_variable = { GER_w_bis = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_on_f074_military = {
+	set_country_flag = GER_regency_military
+	GER_pw_recalc = yes
+}
+GER_pw_on_hitler_given = {
+	set_country_flag = GER_hitler_given
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_gone
+	set_variable = { GER_w_hit = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_on_hitler_hidden = {
+	set_country_flag = GER_hitler_hidden
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_shadow
+	GER_pw_recalc = yes
+}
+GER_pw_on_kaiser_banner = {
+	set_country_flag = GER_kaiser_banner
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_exile
+	GER_pw_recalc = yes
+}
+GER_pw_on_kaiser_home = {
+	set_country_flag = GER_kaiser_doorn
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_shadow
+	GER_pw_recalc = yes
+}
+GER_pw_on_p6_loss = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = -3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = -3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 3 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_p6_win = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 2 }
+	}
+	if = {
+		limit = { has_country_flag = GER_doc_v }
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = GER_seat_hit_in
+					has_country_flag = GER_seat_hit_shadow
+				}
+			}
+			add_to_variable = { GER_w_hit = 2 }
+		}
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_p7_loss = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = -3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = -3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 3 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_p7_win = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 2 }
+	}
+	if = {
+		limit = { has_country_flag = GER_doc_v }
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = GER_seat_hit_in
+					has_country_flag = GER_seat_hit_shadow
+				}
+			}
+			add_to_variable = { GER_w_hit = 2 }
+		}
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_w11d_loss = {
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_gone
+	set_variable = { GER_w_bis = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_on_w11d_win = { GER_pw_lever_reset = yes }
+GER_pw_on_w6_loss_t1 = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = -10 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_w6_loss_t2 = {
+	GER_pw_dissolve = yes
+	GER_pw_lever_reset = yes
+}
+GER_pw_on_w6_loss_t3 = {
+	GER_pw_dissolve = yes
+	GER_pw_lever_reset = yes
+}
+GER_pw_on_w6_win = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+			}
+		}
+		add_to_variable = { GER_w_bis = 5 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_w9_loss = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = -10 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = -5 }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_bis_shadow }
+		add_to_variable = { GER_w_bis = 5 }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_hit_shadow }
+		add_to_variable = { GER_w_hit = 5 }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_shadow }
+		add_to_variable = { GER_w_kai = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_w9_win = {
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+			}
+		}
+		add_to_variable = { GER_w_kai = 5 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+			}
+		}
+		add_to_variable = { GER_w_hit = 5 }
+	}
+	GER_pw_lever_reset = yes
+	GER_pw_recalc = yes
+}
+GER_pw_on_w9b_shatter = { GER_pw_shatter = yes }
+GER_pw_open_table_pact = {
+	set_country_flag = GER_tbl_open
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_in
+	set_variable = { GER_w_bis = 30 }
+	set_variable = { GER_w_hit = 30 }
+	set_variable = { GER_w_kai = 0 }
+	set_variable = { GER_w_civ = 10 }
+	GER_pw_recalc = yes
+}
+GER_pw_recalc = {
+	clamp_variable = {
+		var = GER_w_bis
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = GER_w_hit
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = GER_w_kai
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = GER_w_civ
+		min = 0
+		max = 100
+	}
+	clr_country_flag = GER_form_order
+	clr_country_flag = GER_form_duum_bh
+	clr_country_flag = GER_form_trium
+	clr_country_flag = GER_form_duum_bk
+	clr_country_flag = GER_form_duum_hk
+	clr_country_flag = GER_form_sole_bis
+	clr_country_flag = GER_form_sole_hit
+	clr_country_flag = GER_form_sole_kai
+	clr_country_flag = GER_form_cabinet
+	if = {
+		limit = {
+			has_country_flag = GER_order_on
+			NOT = { has_country_flag = GER_seat_kai_in }
+		}
+		set_country_flag = GER_form_order
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			has_country_flag = GER_seat_hit_in
+			has_country_flag = GER_seat_kai_in
+		}
+		set_country_flag = GER_form_trium
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			has_country_flag = GER_seat_hit_in
+			NOT = { has_country_flag = GER_seat_kai_in }
+		}
+		set_country_flag = GER_form_duum_bh
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			has_country_flag = GER_seat_kai_in
+			NOT = { has_country_flag = GER_seat_hit_in }
+		}
+		set_country_flag = GER_form_duum_bk
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			has_country_flag = GER_seat_kai_in
+			NOT = { has_country_flag = GER_seat_bis_in }
+		}
+		set_country_flag = GER_form_duum_hk
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			NOT = { has_country_flag = GER_seat_hit_in }
+			NOT = { has_country_flag = GER_seat_kai_in }
+		}
+		set_country_flag = GER_form_sole_bis
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			NOT = { has_country_flag = GER_seat_bis_in }
+			NOT = { has_country_flag = GER_seat_kai_in }
+		}
+		set_country_flag = GER_form_sole_hit
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_seat_kai_in
+			NOT = { has_country_flag = GER_seat_bis_in }
+			NOT = { has_country_flag = GER_seat_hit_in }
+		}
+		set_country_flag = GER_form_sole_kai
+	}
+	else_if = {
+		limit = { has_country_flag = GER_tbl_open }
+		set_country_flag = GER_form_cabinet
+	}
+	clr_country_flag = GER_tbl_empty_chair
+	if = {
+		limit = {
+			has_country_flag = GER_form_cabinet
+			has_country_flag = GER_empty_chair_on
+		}
+		set_country_flag = GER_tbl_empty_chair
+	}
+	set_temp_variable = { GER_t_oth = GER_w_civ }
+	if = {
+		limit = { has_country_flag = GER_seat_hit_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_hit }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_kai }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_kai_in
+			}
+			NOT = { has_country_flag = GER_civil_war }
+			check_variable = {
+				var = GER_w_bis
+				value = GER_t_oth
+				compare = greater_than
+			}
+		}
+		set_country_flag = GER_over_bis
+	}
+	else = {
+		clr_country_flag = GER_over_bis
+		clr_country_flag = GER_over_shown_bis
+	}
+	set_temp_variable = { GER_t_oth = GER_w_civ }
+	if = {
+		limit = { has_country_flag = GER_seat_bis_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_bis }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_kai }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_in
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_kai_in
+			}
+			NOT = { has_country_flag = GER_civil_war }
+			check_variable = {
+				var = GER_w_hit
+				value = GER_t_oth
+				compare = greater_than
+			}
+		}
+		set_country_flag = GER_over_hit
+	}
+	else = {
+		clr_country_flag = GER_over_hit
+		clr_country_flag = GER_over_shown_hit
+	}
+	set_temp_variable = { GER_t_oth = GER_w_civ }
+	if = {
+		limit = { has_country_flag = GER_seat_bis_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_bis }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_hit_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_hit }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_in
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_hit_in
+			}
+			NOT = { has_country_flag = GER_civil_war }
+			check_variable = {
+				var = GER_w_kai
+				value = GER_t_oth
+				compare = greater_than
+			}
+		}
+		set_country_flag = GER_over_kai
+	}
+	else = {
+		clr_country_flag = GER_over_kai
+		clr_country_flag = GER_over_shown_kai
+	}
+	set_temp_variable = { GER_t_oth = GER_w_civ }
+	if = {
+		limit = { has_country_flag = GER_seat_hit_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_hit }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_kai }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_shadow
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_kai_in
+			}
+			NOT = { has_country_flag = GER_civil_war }
+			check_variable = {
+				var = GER_w_bis
+				value = GER_t_oth
+				compare = greater_than
+			}
+		}
+		set_country_flag = GER_shadow_over_bis
+	}
+	else = { clr_country_flag = GER_shadow_over_bis }
+	set_temp_variable = { GER_t_oth = GER_w_civ }
+	if = {
+		limit = { has_country_flag = GER_seat_bis_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_bis }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_kai }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_shadow
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_kai_in
+			}
+			NOT = { has_country_flag = GER_civil_war }
+			check_variable = {
+				var = GER_w_hit
+				value = GER_t_oth
+				compare = greater_than
+			}
+		}
+		set_country_flag = GER_shadow_over_hit
+	}
+	else = { clr_country_flag = GER_shadow_over_hit }
+	set_temp_variable = { GER_t_oth = GER_w_civ }
+	if = {
+		limit = { has_country_flag = GER_seat_bis_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_bis }
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_hit_in }
+		add_to_temp_variable = { GER_t_oth = GER_w_hit }
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_shadow
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_hit_in
+			}
+			NOT = { has_country_flag = GER_civil_war }
+			check_variable = {
+				var = GER_w_kai
+				value = GER_t_oth
+				compare = greater_than
+			}
+		}
+		set_country_flag = GER_shadow_over_kai
+	}
+	else = { clr_country_flag = GER_shadow_over_kai }
+	clr_country_flag = GER_tbl_balanced
+	if = {
+		limit = {
+			has_country_flag = GER_tbl_open
+			has_country_flag = GER_seat_bis_in
+			NOT = { has_country_flag = GER_civil_war }
+			NOT = { has_country_flag = GER_over_bis }
+			NOT = { has_country_flag = GER_over_hit }
+			NOT = { has_country_flag = GER_over_kai }
+			NOT = { has_country_flag = GER_form_sole_bis }
+		}
+		set_country_flag = GER_tbl_balanced
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_sole_bis
+			has_country_flag = GER_tbl_open
+			NOT = { has_country_flag = GER_civil_war }
+			check_variable = {
+				var = GER_w_bis
+				value = GER_w_civ
+				compare = less_than_or_equals
+			}
+		}
+		set_country_flag = GER_tbl_balanced
+	}
+	set_variable = { GER_pn_seat_bis = 0 }
+	if = {
+		limit = { has_country_flag = GER_seat_bis_in }
+		set_variable = { GER_pn_seat_bis = 1 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_bis_shadow }
+		set_variable = { GER_pn_seat_bis = 2 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_bis_exile }
+		set_variable = { GER_pn_seat_bis = 3 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_bis_gone }
+		set_variable = { GER_pn_seat_bis = 4 }
+	}
+	set_variable = { GER_pn_seat_hit = 0 }
+	if = {
+		limit = { has_country_flag = GER_seat_hit_in }
+		set_variable = { GER_pn_seat_hit = 1 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_hit_shadow }
+		set_variable = { GER_pn_seat_hit = 2 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_hit_exile }
+		set_variable = { GER_pn_seat_hit = 3 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_hit_gone }
+		set_variable = { GER_pn_seat_hit = 4 }
+	}
+	set_variable = { GER_pn_seat_kai = 0 }
+	if = {
+		limit = { has_country_flag = GER_seat_kai_in }
+		set_variable = { GER_pn_seat_kai = 1 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_kai_shadow }
+		set_variable = { GER_pn_seat_kai = 2 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_kai_exile }
+		set_variable = { GER_pn_seat_kai = 3 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_seat_kai_gone }
+		set_variable = { GER_pn_seat_kai = 4 }
+	}
+	set_variable = { GER_pn_form = 0 }
+	if = {
+		limit = { has_country_flag = GER_form_order }
+		set_variable = { GER_pn_form = 1 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_duum_bh }
+		set_variable = { GER_pn_form = 2 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_trium }
+		set_variable = { GER_pn_form = 3 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_duum_bk }
+		set_variable = { GER_pn_form = 4 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_duum_hk }
+		set_variable = { GER_pn_form = 5 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_sole_bis }
+		set_variable = { GER_pn_form = 6 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_sole_hit }
+		set_variable = { GER_pn_form = 7 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_sole_kai }
+		set_variable = { GER_pn_form = 8 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_form_cabinet }
+		set_variable = { GER_pn_form = 9 }
+	}
+	set_variable = { GER_pn_war = 0 }
+	if = {
+		limit = { has_country_flag = GER_civil_war }
+		set_variable = { GER_pn_war = 1 }
+	}
+	else_if = {
+		limit = { has_country_flag = GER_mutiny_pending }
+		set_variable = { GER_pn_war = 2 }
+	}
+	set_variable = { GER_pn_berlin = 0 }
+	if = {
+		limit = {
+			has_country_flag = GER_civil_war
+			has_country_flag = GER_cw_berlin_bis
+		}
+		set_variable = { GER_pn_berlin = 1 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_civil_war
+			has_country_flag = GER_cw_berlin_hit
+		}
+		set_variable = { GER_pn_berlin = 2 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = GER_civil_war
+			has_country_flag = GER_cw_berlin_kai
+		}
+		set_variable = { GER_pn_berlin = 3 }
+	}
+	set_temp_variable = { GER_t_peak = 0 }
+	set_temp_variable = { GER_t_sum = 0 }
+	if = {
+		limit = { has_country_flag = GER_seat_bis_in }
+		add_to_temp_variable = { GER_t_sum = GER_w_bis }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_w_bis
+					value = GER_t_peak
+					compare = greater_than
+				}
+			}
+			set_temp_variable = { GER_t_peak = GER_w_bis }
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_hit_in }
+		add_to_temp_variable = { GER_t_sum = GER_w_hit }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_w_hit
+					value = GER_t_peak
+					compare = greater_than
+				}
+			}
+			set_temp_variable = { GER_t_peak = GER_w_hit }
+		}
+	}
+	if = {
+		limit = { has_country_flag = GER_seat_kai_in }
+		add_to_temp_variable = { GER_t_sum = GER_w_kai }
+		if = {
+			limit = {
+				check_variable = {
+					var = GER_w_kai
+					value = GER_t_peak
+					compare = greater_than
+				}
+			}
+			set_temp_variable = { GER_t_peak = GER_w_kai }
+		}
+	}
+	set_variable = { GER_pn_peak = GER_t_peak }
+	clamp_variable = {
+		var = GER_pn_peak
+		min = 0
+		max = 100
+	}
+	add_to_temp_variable = { GER_t_sum = GER_w_civ }
+	set_temp_variable = { GER_t_tilt = GER_t_peak }
+	multiply_temp_variable = { GER_t_tilt = 2 }
+	subtract_from_temp_variable = { GER_t_tilt = GER_t_sum }
+	set_variable = { GER_pn_tilt = GER_t_tilt }
+	clamp_variable = {
+		var = GER_pn_tilt
+		min = 0
+		max = 100
+	}
+	set_variable = { GER_pn_stab = 0 }
+	if = {
+		limit = { has_country_flag = GER_tbl_balanced }
+		set_variable = { GER_pn_stab = 0.03 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_over_bis
+				has_country_flag = GER_over_hit
+				has_country_flag = GER_over_kai
+			}
+		}
+		set_variable = { GER_pn_stab = -0.05 }
+	}
+	set_variable = { GER_pn_pp = GER_archive_cases }
+	multiply_variable = { GER_pn_pp = -0.005 }
+	clamp_variable = {
+		var = GER_pn_pp
+		min = -0.1
+		max = 0
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_order
+			NOT = { has_country_flag = GER_form_order }
+		}
+		remove_ideas = GER_idea_form_order
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_order
+			NOT = { has_idea = GER_idea_form_order }
+		}
+		add_ideas = GER_idea_form_order
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_duum_bh
+			NOT = { has_country_flag = GER_form_duum_bh }
+		}
+		remove_ideas = GER_idea_form_duum_bh
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_duum_bh
+			NOT = { has_idea = GER_idea_form_duum_bh }
+		}
+		add_ideas = GER_idea_form_duum_bh
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_trium
+			NOT = { has_country_flag = GER_form_trium }
+		}
+		remove_ideas = GER_idea_form_trium
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_trium
+			NOT = { has_idea = GER_idea_form_trium }
+		}
+		add_ideas = GER_idea_form_trium
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_duum_bk
+			NOT = { has_country_flag = GER_form_duum_bk }
+		}
+		remove_ideas = GER_idea_form_duum_bk
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_duum_bk
+			NOT = { has_idea = GER_idea_form_duum_bk }
+		}
+		add_ideas = GER_idea_form_duum_bk
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_duum_hk
+			NOT = { has_country_flag = GER_form_duum_hk }
+		}
+		remove_ideas = GER_idea_form_duum_hk
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_duum_hk
+			NOT = { has_idea = GER_idea_form_duum_hk }
+		}
+		add_ideas = GER_idea_form_duum_hk
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_sole_bis
+			NOT = { has_country_flag = GER_form_sole_bis }
+		}
+		remove_ideas = GER_idea_form_sole_bis
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_sole_bis
+			NOT = { has_idea = GER_idea_form_sole_bis }
+		}
+		add_ideas = GER_idea_form_sole_bis
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_sole_hit
+			NOT = { has_country_flag = GER_form_sole_hit }
+		}
+		remove_ideas = GER_idea_form_sole_hit
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_sole_hit
+			NOT = { has_idea = GER_idea_form_sole_hit }
+		}
+		add_ideas = GER_idea_form_sole_hit
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_sole_kai
+			NOT = { has_country_flag = GER_form_sole_kai }
+		}
+		remove_ideas = GER_idea_form_sole_kai
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_sole_kai
+			NOT = { has_idea = GER_idea_form_sole_kai }
+		}
+		add_ideas = GER_idea_form_sole_kai
+	}
+	if = {
+		limit = {
+			has_idea = GER_idea_form_cabinet
+			NOT = { has_country_flag = GER_form_cabinet }
+		}
+		remove_ideas = GER_idea_form_cabinet
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_form_cabinet
+			NOT = { has_idea = GER_idea_form_cabinet }
+		}
+		add_ideas = GER_idea_form_cabinet
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_shadow
+			NOT = { has_idea = GER_idea_bis_shadow }
+		}
+		add_ideas = GER_idea_bis_shadow
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_seat_bis_shadow }
+			has_idea = GER_idea_bis_shadow
+		}
+		remove_ideas = GER_idea_bis_shadow
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_exile
+			NOT = { has_idea = GER_idea_bis_exile }
+		}
+		add_ideas = GER_idea_bis_exile
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_seat_bis_exile }
+			has_idea = GER_idea_bis_exile
+		}
+		remove_ideas = GER_idea_bis_exile
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_shadow
+			NOT = { has_idea = GER_idea_hit_shadow }
+		}
+		add_ideas = GER_idea_hit_shadow
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_seat_hit_shadow }
+			has_idea = GER_idea_hit_shadow
+		}
+		remove_ideas = GER_idea_hit_shadow
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_hit_exile
+			NOT = { has_idea = GER_idea_hit_exile }
+		}
+		add_ideas = GER_idea_hit_exile
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_seat_hit_exile }
+			has_idea = GER_idea_hit_exile
+		}
+		remove_ideas = GER_idea_hit_exile
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_shadow
+			NOT = { has_idea = GER_idea_kai_shadow }
+		}
+		add_ideas = GER_idea_kai_shadow
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_seat_kai_shadow }
+			has_idea = GER_idea_kai_shadow
+		}
+		remove_ideas = GER_idea_kai_shadow
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_kai_exile
+			NOT = { has_idea = GER_idea_kai_exile }
+		}
+		add_ideas = GER_idea_kai_exile
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_seat_kai_exile }
+			has_idea = GER_idea_kai_exile
+		}
+		remove_ideas = GER_idea_kai_exile
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_civil_war
+			NOT = { has_idea = GER_idea_civil_war }
+		}
+		add_ideas = GER_idea_civil_war
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_civil_war }
+			has_idea = GER_idea_civil_war
+		}
+		remove_ideas = GER_idea_civil_war
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_over_bis
+			NOT = { has_country_flag = GER_over_shown_bis }
+		}
+		set_country_flag = GER_over_shown_bis
+		country_event = aoh_ger.304
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_over_hit
+			NOT = { has_country_flag = GER_over_shown_hit }
+		}
+		set_country_flag = GER_over_shown_hit
+		country_event = aoh_ger.303
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_over_kai
+			NOT = { has_country_flag = GER_over_shown_kai }
+		}
+		set_country_flag = GER_over_shown_kai
+		country_event = aoh_ger.303
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_shadow_over_bis
+				has_country_flag = GER_shadow_over_hit
+				has_country_flag = GER_shadow_over_kai
+			}
+			NOT = { has_country_flag = GER_k06_shown }
+		}
+		set_country_flag = GER_k06_shown
+		country_event = aoh_ger.306
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_shadow_over_bis }
+			NOT = { has_country_flag = GER_shadow_over_hit }
+			NOT = { has_country_flag = GER_shadow_over_kai }
+		}
+		clr_country_flag = GER_k06_shown
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_seat_bis_in
+			NOT = { has_country_flag = GER_k09_with }
+			has_country_flag = GER_tbl_open
+		}
+		set_country_flag = GER_k09_with
+		country_event = aoh_ger.309
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = GER_seat_bis_in }
+			has_country_flag = GER_k09_with
+		}
+		clr_country_flag = GER_k09_with
+		country_event = aoh_ger.309
+	}
+	if = {
+		limit = {
+			has_country_flag = GER_tbl_open
+			NOT = { has_country_flag = GER_seat_bis_in }
+			NOT = { has_country_flag = GER_k07_seen }
+			NOT = { has_country_flag = GER_civil_war }
+		}
+		set_country_flag = GER_k07_seen
+		country_event = aoh_ger.307
+	}
+}
+GER_pw_reseat_bis = {
+	if = {
+		limit = {
+			check_variable = {
+				var = GER_w_bis
+				value = 20
+				compare = less_than
+			}
+		}
+		set_variable = { GER_w_bis = 20 }
+	}
+	GER_pw_seat_in_bis = yes
+}
+GER_pw_reseat_hit = {
+	if = {
+		limit = {
+			check_variable = {
+				var = GER_w_hit
+				value = 20
+				compare = less_than
+			}
+		}
+		set_variable = { GER_w_hit = 20 }
+	}
+	GER_pw_seat_in_hit = yes
+}
+GER_pw_reseat_kai = {
+	if = {
+		limit = {
+			check_variable = {
+				var = GER_w_kai
+				value = 20
+				compare = less_than
+			}
+		}
+		set_variable = { GER_w_kai = 20 }
+	}
+	GER_pw_seat_in_kai = yes
+}
+GER_pw_restore_table = {
+	if = {
+		limit = { has_country_flag = GER_over_bis }
+		add_to_variable = { GER_w_bis = -8 }
+		add_to_variable = { GER_w_civ = 3 }
+	}
+	if = {
+		limit = { has_country_flag = GER_over_hit }
+		add_to_variable = { GER_w_hit = -8 }
+		add_to_variable = { GER_w_civ = 3 }
+	}
+	if = {
+		limit = { has_country_flag = GER_over_kai }
+		add_to_variable = { GER_w_kai = -8 }
+		add_to_variable = { GER_w_civ = 3 }
+	}
+	GER_pw_recalc = yes
+}
+GER_pw_seat_exile_bis = {
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_exile
+	GER_pw_recalc = yes
+}
+GER_pw_seat_exile_hit = {
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_exile
+	GER_pw_recalc = yes
+}
+GER_pw_seat_exile_kai = {
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_exile
+	GER_pw_recalc = yes
+}
+GER_pw_seat_gone_bis = {
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_gone
+	set_variable = { GER_w_bis = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_seat_gone_hit = {
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_gone
+	set_variable = { GER_w_hit = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_seat_gone_kai = {
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_gone
+	set_variable = { GER_w_kai = 0 }
+	GER_pw_recalc = yes
+}
+GER_pw_seat_in_bis = {
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_in
+	GER_pw_recalc = yes
+}
+GER_pw_seat_in_hit = {
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_in
+	GER_pw_recalc = yes
+}
+GER_pw_seat_in_kai = {
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_in
+	GER_pw_recalc = yes
+}
+GER_pw_seat_shadow_bis = {
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_shadow
+	GER_pw_recalc = yes
+}
+GER_pw_seat_shadow_hit = {
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_shadow
+	GER_pw_recalc = yes
+}
+GER_pw_seat_shadow_kai = {
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_shadow
+	GER_pw_recalc = yes
+}
+GER_pw_shatter = {
+	set_country_flag = GER_tbl_shattered
+	set_country_flag = GER_empty_chair_on
+	clr_country_flag = GER_seat_bis_in
+	clr_country_flag = GER_seat_bis_shadow
+	clr_country_flag = GER_seat_bis_exile
+	clr_country_flag = GER_seat_bis_gone
+	set_country_flag = GER_seat_bis_gone
+	clr_country_flag = GER_seat_hit_in
+	clr_country_flag = GER_seat_hit_shadow
+	clr_country_flag = GER_seat_hit_exile
+	clr_country_flag = GER_seat_hit_gone
+	set_country_flag = GER_seat_hit_gone
+	clr_country_flag = GER_seat_kai_in
+	clr_country_flag = GER_seat_kai_shadow
+	clr_country_flag = GER_seat_kai_exile
+	clr_country_flag = GER_seat_kai_gone
+	set_country_flag = GER_seat_kai_gone
+	set_variable = { GER_w_bis = 0 }
+	set_variable = { GER_w_hit = 0 }
+	set_variable = { GER_w_kai = 0 }
+	set_country_flag = GER_tbl_open
+	GER_pw_recalc = yes
+	clr_country_flag = GER_tbl_open
+}
+GER_pw_shift_party = {
+	add_to_variable = { GER_w_kai = -8 }
+	add_to_variable = { GER_w_hit = 5 }
+	GER_pw_recalc = yes
+}
+GER_pw_shift_staff = {
+	add_to_variable = { GER_w_hit = -8 }
+	add_to_variable = { GER_w_kai = 5 }
+	GER_pw_recalc = yes
+}
+GER_pw_table_forced = {
+	set_country_flag = GER_tbl_open
+	clr_country_flag = GER_civil_war
+	add_stability = -0.1
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_bis_in
+				has_country_flag = GER_seat_bis_shadow
+				has_country_flag = GER_seat_bis_exile
+			}
+		}
+		clr_country_flag = GER_seat_bis_in
+		clr_country_flag = GER_seat_bis_shadow
+		clr_country_flag = GER_seat_bis_exile
+		clr_country_flag = GER_seat_bis_gone
+		set_country_flag = GER_seat_bis_in
+		set_variable = { GER_w_bis = 26 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_hit_shadow
+				has_country_flag = GER_seat_hit_exile
+			}
+		}
+		clr_country_flag = GER_seat_hit_in
+		clr_country_flag = GER_seat_hit_shadow
+		clr_country_flag = GER_seat_hit_exile
+		clr_country_flag = GER_seat_hit_gone
+		set_country_flag = GER_seat_hit_in
+		set_variable = { GER_w_hit = 26 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_kai_shadow
+				has_country_flag = GER_seat_kai_exile
+			}
+		}
+		clr_country_flag = GER_seat_kai_in
+		clr_country_flag = GER_seat_kai_shadow
+		clr_country_flag = GER_seat_kai_exile
+		clr_country_flag = GER_seat_kai_gone
+		set_country_flag = GER_seat_kai_in
+		set_variable = { GER_w_kai = 26 }
+	}
+	set_variable = { GER_w_civ = 15 }
+	GER_pw_recalc = yes
+}
+GER_pw_two_against_one = {
+	add_stability = -0.1
+	if = {
+		limit = { has_country_flag = GER_over_bis }
+		GER_pw_unseat_bis = yes
+	}
+	if = {
+		limit = { has_country_flag = GER_over_hit }
+		GER_pw_unseat_hit = yes
+	}
+	if = {
+		limit = { has_country_flag = GER_over_kai }
+		GER_pw_unseat_kai = yes
+	}
+}
+GER_pw_unseat_bis = {
+	add_to_variable = { GER_bypass_bis = 0 }
+	if = {
+		limit = {
+			check_variable = {
+				var = GER_w_bis
+				value = 25
+				compare = less_than
+			}
+		}
+		GER_pw_seat_shadow_bis = yes
+	}
+	else_if = {
+		limit = { has_country_flag = GER_war_busy }
+		set_country_flag = GER_mutiny_pending
+		set_country_flag = GER_mutiny_pending_bis
+		GER_pw_seat_shadow_bis = yes
+	}
+	else = {
+		set_country_flag = GER_cw_target_bis
+		GER_pw_seat_shadow_bis = yes
+		country_event = aoh_ger.311
+	}
+}
+GER_pw_unseat_hit = {
+	add_to_variable = { GER_bypass_hit = 0 }
+	if = {
+		limit = {
+			check_variable = {
+				var = GER_w_hit
+				value = 25
+				compare = less_than
+			}
+		}
+		GER_pw_seat_shadow_hit = yes
+	}
+	else_if = {
+		limit = { has_country_flag = GER_war_busy }
+		set_country_flag = GER_mutiny_pending
+		set_country_flag = GER_mutiny_pending_hit
+		GER_pw_seat_shadow_hit = yes
+	}
+	else = {
+		set_country_flag = GER_cw_target_hit
+		GER_pw_seat_shadow_hit = yes
+		country_event = aoh_ger.311
+	}
+}
+GER_pw_unseat_kai = {
+	add_to_variable = { GER_bypass_kai = 0 }
+	if = {
+		limit = {
+			check_variable = {
+				var = GER_w_kai
+				value = 25
+				compare = less_than
+			}
+		}
+		GER_pw_seat_shadow_kai = yes
+	}
+	else_if = {
+		limit = { has_country_flag = GER_war_busy }
+		set_country_flag = GER_mutiny_pending
+		set_country_flag = GER_mutiny_pending_kai
+		GER_pw_seat_shadow_kai = yes
+	}
+	else = {
+		set_country_flag = GER_cw_target_kai
+		GER_pw_seat_shadow_kai = yes
+		country_event = aoh_ger.311
+	}
+}
+GER_pw_war_off = {
+	clr_country_flag = GER_war_busy
+	if = {
+		limit = { has_country_flag = GER_mutiny_pending }
+		clr_country_flag = GER_mutiny_pending
+		if = {
+			limit = {
+				has_country_flag = GER_mutiny_pending_bis
+				check_variable = {
+					var = GER_w_bis
+					value = 25
+					compare = greater_than_or_equals
+				}
+			}
+			clr_country_flag = GER_mutiny_pending_bis
+			set_country_flag = GER_cw_target_bis
+			country_event = aoh_ger.311
+		}
+		if = {
+			limit = {
+				has_country_flag = GER_mutiny_pending_hit
+				check_variable = {
+					var = GER_w_hit
+					value = 25
+					compare = greater_than_or_equals
+				}
+			}
+			clr_country_flag = GER_mutiny_pending_hit
+			set_country_flag = GER_cw_target_hit
+			country_event = aoh_ger.311
+		}
+		if = {
+			limit = {
+				has_country_flag = GER_mutiny_pending_kai
+				check_variable = {
+					var = GER_w_kai
+					value = 25
+					compare = greater_than_or_equals
+				}
+			}
+			clr_country_flag = GER_mutiny_pending_kai
+			set_country_flag = GER_cw_target_kai
+			country_event = aoh_ger.311
+		}
+	}
+}
+GER_pw_war_on = { set_country_flag = GER_war_busy }

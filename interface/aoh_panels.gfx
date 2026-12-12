@@ -1,0 +1,143 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_aoh_pn_meter_00"
+		texturefile = "gfx/aoh/panels/meter_00.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_01"
+		texturefile = "gfx/aoh/panels/meter_01.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_02"
+		texturefile = "gfx/aoh/panels/meter_02.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_03"
+		texturefile = "gfx/aoh/panels/meter_03.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_04"
+		texturefile = "gfx/aoh/panels/meter_04.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_05"
+		texturefile = "gfx/aoh/panels/meter_05.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_06"
+		texturefile = "gfx/aoh/panels/meter_06.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_07"
+		texturefile = "gfx/aoh/panels/meter_07.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_08"
+		texturefile = "gfx/aoh/panels/meter_08.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_09"
+		texturefile = "gfx/aoh/panels/meter_09.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_10"
+		texturefile = "gfx/aoh/panels/meter_10.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_11"
+		texturefile = "gfx/aoh/panels/meter_11.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_12"
+		texturefile = "gfx/aoh/panels/meter_12.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_13"
+		texturefile = "gfx/aoh/panels/meter_13.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_14"
+		texturefile = "gfx/aoh/panels/meter_14.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_15"
+		texturefile = "gfx/aoh/panels/meter_15.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_16"
+		texturefile = "gfx/aoh/panels/meter_16.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_17"
+		texturefile = "gfx/aoh/panels/meter_17.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_18"
+		texturefile = "gfx/aoh/panels/meter_18.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_19"
+		texturefile = "gfx/aoh/panels/meter_19.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_meter_20"
+		texturefile = "gfx/aoh/panels/meter_20.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_aoh_pn_plate"
+		texturefile = "gfx/interface/decisionview/decision_item_bg.dds"
+		size = {
+			x = 254
+			y = 56
+		}
+		borderSize = {
+			x = 8
+			y = 8
+		}
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_CHI_mandate_bg"
+		texturefile = "gfx/aoh/panels/CHI_mandate.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_ENG_crown_bg"
+		texturefile = "gfx/aoh/panels/ENG_crown.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_FRA_republic_bg"
+		texturefile = "gfx/aoh/panels/FRA_republic.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_GER_front_bg"
+		texturefile = "gfx/aoh/panels/GER_front.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_GER_limit_bg"
+		texturefile = "gfx/aoh/panels/GER_limit.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_GER_table_bg"
+		texturefile = "gfx/aoh/panels/GER_table.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_ITA_senate_bg"
+		texturefile = "gfx/aoh/panels/ITA_senate.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_PAL_tribes_bg"
+		texturefile = "gfx/aoh/panels/PAL_tribes.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_SOV_mausoleum_bg"
+		texturefile = "gfx/aoh/panels/SOV_mausoleum.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_UKR_rada_bg"
+		texturefile = "gfx/aoh/panels/UKR_rada.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pn_USA_congress_bg"
+		texturefile = "gfx/aoh/panels/USA_congress.dds"
+	}
+}

@@ -1,0 +1,327 @@
+focus_tree = {
+	id = SOV_ch_IIb
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SOV
+			check_variable = {
+				var = aoh_tree
+				value = 3
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = SOV_p8_window
+		icon = GFX_goal_generic_demand_territory
+		x = 1
+		y = 0
+		cost = 3
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_ii_order
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			195 = { is_controlled_by = ROOT }
+			OR = {
+				has_country_flag = aoh_fd_SOV_ii_order
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			add_state_claim = 146
+			add_state_claim = 147
+			add_state_claim = 722
+			add_state_claim = 813
+			add_state_claim = 191
+			add_state_claim = 810
+			add_state_claim = 815
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+	focus = {
+		id = SOV_p8_ultimatum
+		icon = GFX_focus_SOV_p8_ultimatum
+		x = 1
+		y = 1
+		cost = 6
+		prerequisite = { focus = SOV_p8_window }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		bypass = {
+			NOT = {
+				OR = {
+					FIN = { exists = yes }
+					EST = { exists = yes }
+					LAT = { exists = yes }
+					LIT = { exists = yes }
+				}
+			}
+		}
+		available = {
+			tag = SOV
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P8_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			195 = { is_controlled_by = ROOT }
+			OR = {
+				FIN = { exists = yes }
+				EST = { exists = yes }
+				LAT = { exists = yes }
+				LIT = { exists = yes }
+			}
+		}
+		completion_reward = {
+			aoh_war_P8_start = yes
+			country_event = aoh_sov.401
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_p8_line
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 1
+		y = 2
+		cost = 3
+		prerequisite = { focus = SOV_p8_ultimatum }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				aoh_war_P8_is_done = yes
+				NOT = {
+					OR = {
+						FIN = { exists = yes }
+						EST = { exists = yes }
+						LAT = { exists = yes }
+						LIT = { exists = yes }
+					}
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { aoh_war_P8_is_waiting = yes }
+				aoh_war_P8_skip = yes
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_P8_win_FIN
+						value = 2
+						compare = equals
+					}
+					OR = {
+						check_variable = {
+							var = global.aoh_war_P8_win_EST
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P8_win_LAT
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_war_P8_win_LIT
+							value = 2
+							compare = equals
+						}
+					}
+				}
+				set_country_flag = SOV_p8_failed
+				country_event = aoh_sov.404
+			}
+			else = { country_event = aoh_sov.403 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_p6a_talks
+		icon = GFX_goal_generic_alliance
+		x = 0
+		y = 3
+		cost = 3
+		prerequisite = { focus = SOV_p8_line }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = SOV_p8_failed }
+		}
+		completion_reward = { country_event = aoh_sov.402 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_marx
+			}
+		}
+	}
+	focus = {
+		id = SOV_p6a_ultimatum
+		icon = GFX_goal_poland_goal
+		x = 0
+		y = 4
+		cost = 6
+		prerequisite = { focus = SOV_p6a_talks }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			tag = SOV
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = aoh_slot_busy }
+			NOT = { has_country_flag = SOV_p8_failed }
+			OR = {
+				aoh_war_P6a_is_waiting = yes
+				aoh_war_P6a_is_running = yes
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					POL = { exists = yes }
+					aoh_war_P6a_is_waiting = yes
+				}
+				aoh_war_P6a_start = yes
+				country_event = aoh_sov.406
+			}
+			if = {
+				limit = {
+					POL = { exists = yes }
+					aoh_war_P6a_is_running = yes
+				}
+				aoh_war_P6a_join = yes
+				country_event = aoh_sov.406
+			}
+			if = {
+				limit = {
+					NOT = {
+						POL = { exists = yes }
+					}
+				}
+				set_country_flag = SOV_p6a_closed
+				country_event = aoh_sov.405
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_lenin
+			}
+		}
+	}
+	focus = {
+		id = SOV_iib_settlement
+		icon = GFX_focus_SOV_iib_settlement
+		x = 2
+		y = 3
+		cost = 4
+		prerequisite = { focus = SOV_p8_line }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_ii_underground
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = SOV_p6a_closed
+				has_country_flag = SOV_p8_failed
+				aoh_war_P6a_is_done = yes
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_ii_underground
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { aoh_war_P8_is_waiting = yes }
+				aoh_war_P8_skip = yes
+			}
+			aoh_chapter_3_close = yes
+			country_event = aoh_sov.407
+			if = {
+				limit = {
+					OR = {
+						NOT = {
+							GER = { exists = yes }
+						}
+						has_country_flag = SOV_br_p6_lost
+					}
+				}
+				country_event = aoh_sov.408
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

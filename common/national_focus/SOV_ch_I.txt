@@ -1,0 +1,237 @@
+focus_tree = {
+	id = SOV_ch_I
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SOV
+			NOT = {
+				check_variable = {
+					var = aoh_tree
+					value = 1
+					compare = greater_than
+				}
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = SOV_i_mausoleum
+		icon = GFX_focus_SOV_i_mausoleum
+		x = 5
+		y = 0
+		cost = 3
+		completion_reward = {
+			SOV_init_state = yes
+			set_country_flag = SOV_i_started
+			country_event = aoh_sov.160
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = SOV_i_warm_tissue
+		icon = GFX_focus_SOV_i_warm_tissue
+		x = 2
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_i_mausoleum }
+		completion_reward = { country_event = aoh_sov.161 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_i_extra_pages
+		icon = GFX_focus_SOV_i_extra_pages
+		x = 4
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_i_mausoleum }
+		completion_reward = { country_event = aoh_sov.162 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_i_barkenko_diary
+		icon = GFX_focus_SOV_i_barkenko_diary
+		x = 8
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_i_mausoleum }
+		completion_reward = { country_event = aoh_sov.101 }
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = SOV_h_letter
+		icon = GFX_goal_generic_secret_weapon
+		x = 8
+		y = 2
+		cost = 3
+		prerequisite = { focus = SOV_i_barkenko_diary }
+		allow_branch = { has_country_flag = SOV_hyp_open }
+		available = { has_country_flag = SOV_hyp_open }
+		completion_reward = {
+			set_country_flag = SOV_hyp_letter_read
+			country_event = aoh_sov.700
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_i_whom
+		icon = GFX_focus_SOV_i_whom
+		x = 3
+		y = 2
+		cost = 5
+		prerequisite = { focus = SOV_i_warm_tissue }
+		prerequisite = { focus = SOV_i_extra_pages }
+		completion_reward = { country_event = aoh_sov.163 }
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = SOV_h_expedition
+		icon = GFX_goal_generic_special_forces
+		x = 8
+		y = 3
+		cost = 5
+		prerequisite = { focus = SOV_h_letter }
+		allow_branch = { has_country_flag = SOV_hyp_open }
+		available = {
+			has_country_flag = SOV_hyp_letter_read
+			213 = { is_controlled_by = ROOT }
+		}
+		completion_reward = {
+			set_country_flag = SOV_hyp_expedition
+			country_event = aoh_sov.710
+			country_event = aoh_sov.785
+		}
+		ai_will_do = { factor = 9 }
+	}
+	focus = {
+		id = SOV_i_apparatus
+		icon = GFX_goal_continuous_suppression
+		x = 0
+		y = 3
+		cost = 5
+		prerequisite = { focus = SOV_i_whom }
+		completion_reward = { country_event = aoh_sov.164 }
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_refused
+			}
+		}
+	}
+	focus = {
+		id = SOV_i_old_guard
+		icon = GFX_goal_generic_propaganda
+		x = 2
+		y = 3
+		cost = 5
+		prerequisite = { focus = SOV_i_whom }
+		completion_reward = { country_event = aoh_sov.165 }
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_acc_lenin
+			}
+		}
+	}
+	focus = {
+		id = SOV_i_theorists
+		icon = GFX_goal_generic_scientific_exchange
+		x = 4
+		y = 3
+		cost = 5
+		prerequisite = { focus = SOV_i_whom }
+		completion_reward = { country_event = aoh_sov.166 }
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_acc_marx
+			}
+		}
+	}
+	focus = {
+		id = SOV_i_contour_voice
+		icon = GFX_goal_generic_dangerous_deal
+		x = 6
+		y = 3
+		cost = 3
+		prerequisite = { focus = SOV_i_whom }
+		allow_branch = { has_country_flag = SOV_refused }
+		bypass = {
+			OR = {
+				has_country_flag = aoh_hosts_lenin
+				has_country_flag = aoh_hosts_marx
+			}
+		}
+		available = {
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_lenin_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_lenin_called
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_p_marx_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_marx_called
+				}
+			}
+		}
+		completion_reward = { country_event = aoh_sov.167 }
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = SOV_i_three_forces
+		icon = GFX_focus_SOV_i_three_forces
+		x = 2
+		y = 4
+		cost = 4
+		prerequisite = { focus = SOV_i_apparatus }
+		prerequisite = { focus = SOV_i_old_guard }
+		prerequisite = { focus = SOV_i_theorists }
+		available = {
+			OR = {
+				has_country_flag = aoh_hosts_lenin
+				has_country_flag = aoh_hosts_marx
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_country_flag = aoh_hosts_lenin
+					has_country_flag = aoh_hosts_marx
+				}
+				set_country_flag = SOV_path_flags
+				country_event = aoh_sov.169
+			}
+			if = {
+				limit = {
+					has_country_flag = aoh_hosts_lenin
+					NOT = { has_country_flag = aoh_hosts_marx }
+				}
+				set_country_flag = SOV_path_congress
+				set_country_flag = SOV_cp_lenin
+				country_event = aoh_sov.168
+			}
+			if = {
+				limit = {
+					has_country_flag = aoh_hosts_marx
+					NOT = { has_country_flag = aoh_hosts_lenin }
+				}
+				set_country_flag = SOV_path_congress
+				set_country_flag = SOV_cp_marx
+				country_event = aoh_sov.168
+			}
+			aoh_chapter_1_close = yes
+		}
+		ai_will_do = { factor = 20 }
+	}
+}

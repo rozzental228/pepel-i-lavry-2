@@ -1,0 +1,20 @@
+ideas = {
+	country = {
+		FRA_s4_open_registry = {
+			picture = FRA_generic_1
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.05
+			}
+		}
+		FRA_s4_closed_lists = {
+			picture = FRA_generic_2
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+	}
+}

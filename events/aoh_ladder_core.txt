@@ -1,0 +1,2313 @@
+add_namespace = aoh_ladder_core
+country_event = {
+	id = aoh_ladder_core.1
+	title = aoh_ladder_core.1.t
+	desc = aoh_ladder_core.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.1.a
+		aoh_war_W11iR_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.1.b
+		aoh_war_W11iR_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.1.c
+		log = "AOH|ladder|wait|id=W11iR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.2
+	title = aoh_ladder_core.2.t
+	desc = aoh_ladder_core.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.2.a
+		aoh_war_W11iR_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.2.b
+		log = "AOH|ladder|wait|id=W11iR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.3
+	title = aoh_ladder_core.3.t
+	desc = aoh_ladder_core.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.3.a
+		aoh_war_W11e_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.3.b
+		aoh_war_W11e_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.3.c
+		log = "AOH|ladder|wait|id=W11e by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.4
+	title = aoh_ladder_core.4.t
+	desc = aoh_ladder_core.4.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.4.a
+		aoh_war_W11e_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.4.b
+		log = "AOH|ladder|wait|id=W11e by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.5
+	title = aoh_ladder_core.5.t
+	desc = aoh_ladder_core.5.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.5.a
+		aoh_war_P1_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.5.b
+		aoh_war_P1_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.5.c
+		log = "AOH|ladder|wait|id=P1 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.6
+	title = aoh_ladder_core.6.t
+	desc = aoh_ladder_core.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.6.a
+		aoh_war_P1_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.6.b
+		log = "AOH|ladder|wait|id=P1 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.7
+	title = aoh_ladder_core.7.t
+	desc = aoh_ladder_core.7.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.7.a
+		aoh_war_P2_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.7.b
+		aoh_war_P2_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.7.c
+		log = "AOH|ladder|wait|id=P2 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.8
+	title = aoh_ladder_core.8.t
+	desc = aoh_ladder_core.8.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.8.a
+		aoh_war_P2_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.8.b
+		log = "AOH|ladder|wait|id=P2 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.9
+	title = aoh_ladder_core.9.t
+	desc = aoh_ladder_core.9.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.9.a
+		aoh_war_W6_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.9.b
+		aoh_war_W6_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.9.c
+		log = "AOH|ladder|wait|id=W6_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.10
+	title = aoh_ladder_core.10.t
+	desc = aoh_ladder_core.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.10.a
+		aoh_war_W6_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.10.b
+		log = "AOH|ladder|wait|id=W6_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.11
+	title = aoh_ladder_core.11.t
+	desc = aoh_ladder_core.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.11.a
+		aoh_war_W11a_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.11.b
+		aoh_war_W11a_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.11.c
+		log = "AOH|ladder|wait|id=W11a_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.12
+	title = aoh_ladder_core.12.t
+	desc = aoh_ladder_core.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.12.a
+		aoh_war_W11a_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.12.b
+		log = "AOH|ladder|wait|id=W11a_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.13
+	title = aoh_ladder_core.13.t
+	desc = aoh_ladder_core.13.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.13.a
+		aoh_war_W11a_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.13.b
+		aoh_war_W11a_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.13.c
+		log = "AOH|ladder|wait|id=W11a_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.14
+	title = aoh_ladder_core.14.t
+	desc = aoh_ladder_core.14.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.14.a
+		aoh_war_W11a_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.14.b
+		log = "AOH|ladder|wait|id=W11a_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.15
+	title = aoh_ladder_core.15.t
+	desc = aoh_ladder_core.15.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.15.a
+		aoh_war_P6_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.15.b
+		aoh_war_P6_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.15.c
+		log = "AOH|ladder|wait|id=P6 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.16
+	title = aoh_ladder_core.16.t
+	desc = aoh_ladder_core.16.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.16.a
+		aoh_war_P6_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.16.b
+		log = "AOH|ladder|wait|id=P6 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.17
+	title = aoh_ladder_core.17.t
+	desc = aoh_ladder_core.17.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.17.a
+		aoh_war_P7_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.17.b
+		aoh_war_P7_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.17.c
+		log = "AOH|ladder|wait|id=P7 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.18
+	title = aoh_ladder_core.18.t
+	desc = aoh_ladder_core.18.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.18.a
+		aoh_war_P7_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.18.b
+		log = "AOH|ladder|wait|id=P7 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.19
+	title = aoh_ladder_core.19.t
+	desc = aoh_ladder_core.19.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.19.a
+		aoh_war_W6G_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.19.b
+		aoh_war_W6G_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.19.c
+		log = "AOH|ladder|wait|id=W6G by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.20
+	title = aoh_ladder_core.20.t
+	desc = aoh_ladder_core.20.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.20.a
+		aoh_war_W6G_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.20.b
+		log = "AOH|ladder|wait|id=W6G by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.21
+	title = aoh_ladder_core.21.t
+	desc = aoh_ladder_core.21.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.21.a
+		aoh_war_W11d_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.21.b
+		aoh_war_W11d_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.21.c
+		log = "AOH|ladder|wait|id=W11d_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.22
+	title = aoh_ladder_core.22.t
+	desc = aoh_ladder_core.22.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.22.a
+		aoh_war_W11d_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.22.b
+		log = "AOH|ladder|wait|id=W11d_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.23
+	title = aoh_ladder_core.23.t
+	desc = aoh_ladder_core.23.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.23.a
+		aoh_war_W11d_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.23.b
+		aoh_war_W11d_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.23.c
+		log = "AOH|ladder|wait|id=W11d_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.24
+	title = aoh_ladder_core.24.t
+	desc = aoh_ladder_core.24.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.24.a
+		aoh_war_W11d_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.24.b
+		log = "AOH|ladder|wait|id=W11d_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.25
+	title = aoh_ladder_core.25.t
+	desc = aoh_ladder_core.25.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.25.a
+		aoh_war_W11d_ENG_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.25.b
+		aoh_war_W11d_ENG_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.25.c
+		log = "AOH|ladder|wait|id=W11d_ENG by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.26
+	title = aoh_ladder_core.26.t
+	desc = aoh_ladder_core.26.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.26.a
+		aoh_war_W11d_ENG_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.26.b
+		log = "AOH|ladder|wait|id=W11d_ENG by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.27
+	title = aoh_ladder_core.27.t
+	desc = aoh_ladder_core.27.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.27.a
+		aoh_war_P3_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.27.b
+		aoh_war_P3_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.27.c
+		log = "AOH|ladder|wait|id=P3 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.28
+	title = aoh_ladder_core.28.t
+	desc = aoh_ladder_core.28.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.28.a
+		aoh_war_P3_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.28.b
+		log = "AOH|ladder|wait|id=P3 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.29
+	title = aoh_ladder_core.29.t
+	desc = aoh_ladder_core.29.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.29.a
+		aoh_war_P5a_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.29.b
+		aoh_war_P5a_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.29.c
+		log = "AOH|ladder|wait|id=P5a by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.30
+	title = aoh_ladder_core.30.t
+	desc = aoh_ladder_core.30.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.30.a
+		aoh_war_P5a_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.30.b
+		log = "AOH|ladder|wait|id=P5a by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.31
+	title = aoh_ladder_core.31.t
+	desc = aoh_ladder_core.31.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.31.a
+		aoh_war_W5_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.31.b
+		aoh_war_W5_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.31.c
+		log = "AOH|ladder|wait|id=W5 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.32
+	title = aoh_ladder_core.32.t
+	desc = aoh_ladder_core.32.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.32.a
+		aoh_war_W5_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.32.b
+		log = "AOH|ladder|wait|id=W5 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.33
+	title = aoh_ladder_core.33.t
+	desc = aoh_ladder_core.33.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.33.a
+		aoh_war_W6_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.33.b
+		aoh_war_W6_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.33.c
+		log = "AOH|ladder|wait|id=W6_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.34
+	title = aoh_ladder_core.34.t
+	desc = aoh_ladder_core.34.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.34.a
+		aoh_war_W6_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.34.b
+		log = "AOH|ladder|wait|id=W6_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.35
+	title = aoh_ladder_core.35.t
+	desc = aoh_ladder_core.35.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.35.a
+		aoh_war_W11b_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.35.b
+		aoh_war_W11b_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.35.c
+		log = "AOH|ladder|wait|id=W11b_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.36
+	title = aoh_ladder_core.36.t
+	desc = aoh_ladder_core.36.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.36.a
+		aoh_war_W11b_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.36.b
+		log = "AOH|ladder|wait|id=W11b_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.37
+	title = aoh_ladder_core.37.t
+	desc = aoh_ladder_core.37.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.37.a
+		aoh_war_W11b_EQ_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.37.b
+		aoh_war_W11b_EQ_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.37.c
+		log = "AOH|ladder|wait|id=W11b_EQ by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.38
+	title = aoh_ladder_core.38.t
+	desc = aoh_ladder_core.38.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.38.a
+		aoh_war_W11b_EQ_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.38.b
+		log = "AOH|ladder|wait|id=W11b_EQ by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.39
+	title = aoh_ladder_core.39.t
+	desc = aoh_ladder_core.39.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.39.a
+		aoh_war_W11b_UKR_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.39.b
+		aoh_war_W11b_UKR_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.39.c
+		log = "AOH|ladder|wait|id=W11b_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.40
+	title = aoh_ladder_core.40.t
+	desc = aoh_ladder_core.40.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.40.a
+		aoh_war_W11b_UKR_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.40.b
+		log = "AOH|ladder|wait|id=W11b_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.41
+	title = aoh_ladder_core.41.t
+	desc = aoh_ladder_core.41.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.41.a
+		aoh_war_W11b_USA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.41.b
+		aoh_war_W11b_USA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.41.c
+		log = "AOH|ladder|wait|id=W11b_USA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.42
+	title = aoh_ladder_core.42.t
+	desc = aoh_ladder_core.42.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.42.a
+		aoh_war_W11b_USA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.42.b
+		log = "AOH|ladder|wait|id=W11b_USA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.43
+	title = aoh_ladder_core.43.t
+	desc = aoh_ladder_core.43.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.43.a
+		aoh_war_W11c_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.43.b
+		aoh_war_W11c_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.43.c
+		log = "AOH|ladder|wait|id=W11c_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.44
+	title = aoh_ladder_core.44.t
+	desc = aoh_ladder_core.44.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.44.a
+		aoh_war_W11c_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.44.b
+		log = "AOH|ladder|wait|id=W11c_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.45
+	title = aoh_ladder_core.45.t
+	desc = aoh_ladder_core.45.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.45.a
+		aoh_war_W11c_EQ_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.45.b
+		aoh_war_W11c_EQ_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.45.c
+		log = "AOH|ladder|wait|id=W11c_EQ by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.46
+	title = aoh_ladder_core.46.t
+	desc = aoh_ladder_core.46.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.46.a
+		aoh_war_W11c_EQ_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.46.b
+		log = "AOH|ladder|wait|id=W11c_EQ by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.47
+	title = aoh_ladder_core.47.t
+	desc = aoh_ladder_core.47.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.47.a
+		aoh_war_W11c_UKR_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.47.b
+		aoh_war_W11c_UKR_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.47.c
+		log = "AOH|ladder|wait|id=W11c_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.48
+	title = aoh_ladder_core.48.t
+	desc = aoh_ladder_core.48.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.48.a
+		aoh_war_W11c_UKR_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.48.b
+		log = "AOH|ladder|wait|id=W11c_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.49
+	title = aoh_ladder_core.49.t
+	desc = aoh_ladder_core.49.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.49.a
+		aoh_war_W11c_USA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.49.b
+		aoh_war_W11c_USA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.49.c
+		log = "AOH|ladder|wait|id=W11c_USA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.50
+	title = aoh_ladder_core.50.t
+	desc = aoh_ladder_core.50.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.50.a
+		aoh_war_W11c_USA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.50.b
+		log = "AOH|ladder|wait|id=W11c_USA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.51
+	title = aoh_ladder_core.51.t
+	desc = aoh_ladder_core.51.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.51.a
+		aoh_war_W11b_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.51.b
+		aoh_war_W11b_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.51.c
+		log = "AOH|ladder|wait|id=W11b_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.52
+	title = aoh_ladder_core.52.t
+	desc = aoh_ladder_core.52.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.52.a
+		aoh_war_W11b_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.52.b
+		log = "AOH|ladder|wait|id=W11b_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.53
+	title = aoh_ladder_core.53.t
+	desc = aoh_ladder_core.53.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.53.a
+		aoh_war_W11c_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.53.b
+		aoh_war_W11c_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.53.c
+		log = "AOH|ladder|wait|id=W11c_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.54
+	title = aoh_ladder_core.54.t
+	desc = aoh_ladder_core.54.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.54.a
+		aoh_war_W11c_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.54.b
+		log = "AOH|ladder|wait|id=W11c_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.55
+	title = aoh_ladder_core.55.t
+	desc = aoh_ladder_core.55.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.55.a
+		aoh_war_W4_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.55.b
+		aoh_war_W4_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.55.c
+		log = "AOH|ladder|wait|id=W4 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.56
+	title = aoh_ladder_core.56.t
+	desc = aoh_ladder_core.56.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.56.a
+		aoh_war_W4_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.56.b
+		log = "AOH|ladder|wait|id=W4 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.57
+	title = aoh_ladder_core.57.t
+	desc = aoh_ladder_core.57.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.57.a
+		aoh_war_W11k_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.57.b
+		aoh_war_W11k_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.57.c
+		log = "AOH|ladder|wait|id=W11k by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.58
+	title = aoh_ladder_core.58.t
+	desc = aoh_ladder_core.58.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.58.a
+		aoh_war_W11k_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.58.b
+		log = "AOH|ladder|wait|id=W11k by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.59
+	title = aoh_ladder_core.59.t
+	desc = aoh_ladder_core.59.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.59.a
+		aoh_war_W11k_USA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.59.b
+		aoh_war_W11k_USA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.59.c
+		log = "AOH|ladder|wait|id=W11k_USA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.60
+	title = aoh_ladder_core.60.t
+	desc = aoh_ladder_core.60.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.60.a
+		aoh_war_W11k_USA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.60.b
+		log = "AOH|ladder|wait|id=W11k_USA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.61
+	title = aoh_ladder_core.61.t
+	desc = aoh_ladder_core.61.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.61.a
+		aoh_war_W11k_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.61.b
+		aoh_war_W11k_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.61.c
+		log = "AOH|ladder|wait|id=W11k_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.62
+	title = aoh_ladder_core.62.t
+	desc = aoh_ladder_core.62.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.62.a
+		aoh_war_W11k_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.62.b
+		log = "AOH|ladder|wait|id=W11k_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.63
+	title = aoh_ladder_core.63.t
+	desc = aoh_ladder_core.63.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.63.a
+		aoh_war_W11k_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.63.b
+		aoh_war_W11k_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.63.c
+		log = "AOH|ladder|wait|id=W11k_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.64
+	title = aoh_ladder_core.64.t
+	desc = aoh_ladder_core.64.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.64.a
+		aoh_war_W11k_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.64.b
+		log = "AOH|ladder|wait|id=W11k_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.65
+	title = aoh_ladder_core.65.t
+	desc = aoh_ladder_core.65.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.65.a
+		aoh_war_W11k_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.65.b
+		aoh_war_W11k_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.65.c
+		log = "AOH|ladder|wait|id=W11k_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.66
+	title = aoh_ladder_core.66.t
+	desc = aoh_ladder_core.66.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.66.a
+		aoh_war_W11k_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.66.b
+		log = "AOH|ladder|wait|id=W11k_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.67
+	title = aoh_ladder_core.67.t
+	desc = aoh_ladder_core.67.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.67.a
+		aoh_war_P8_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.67.b
+		aoh_war_P8_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.67.c
+		log = "AOH|ladder|wait|id=P8 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.68
+	title = aoh_ladder_core.68.t
+	desc = aoh_ladder_core.68.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.68.a
+		aoh_war_P8_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.68.b
+		log = "AOH|ladder|wait|id=P8 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.69
+	title = aoh_ladder_core.69.t
+	desc = aoh_ladder_core.69.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.69.a
+		aoh_war_W8U_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.69.b
+		aoh_war_W8U_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.69.c
+		log = "AOH|ladder|wait|id=W8U by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.70
+	title = aoh_ladder_core.70.t
+	desc = aoh_ladder_core.70.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.70.a
+		aoh_war_W8U_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.70.b
+		log = "AOH|ladder|wait|id=W8U by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.71
+	title = aoh_ladder_core.71.t
+	desc = aoh_ladder_core.71.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.71.a
+		aoh_war_W8C_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.71.b
+		aoh_war_W8C_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.71.c
+		log = "AOH|ladder|wait|id=W8C by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.72
+	title = aoh_ladder_core.72.t
+	desc = aoh_ladder_core.72.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.72.a
+		aoh_war_W8C_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.72.b
+		log = "AOH|ladder|wait|id=W8C by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.73
+	title = aoh_ladder_core.73.t
+	desc = aoh_ladder_core.73.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.73.a
+		aoh_war_W11g_UKR_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.73.b
+		aoh_war_W11g_UKR_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.73.c
+		log = "AOH|ladder|wait|id=W11g_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.74
+	title = aoh_ladder_core.74.t
+	desc = aoh_ladder_core.74.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.74.a
+		aoh_war_W11g_UKR_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.74.b
+		log = "AOH|ladder|wait|id=W11g_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.75
+	title = aoh_ladder_core.75.t
+	desc = aoh_ladder_core.75.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.75.a
+		aoh_war_W11g_CHI_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.75.b
+		aoh_war_W11g_CHI_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.75.c
+		log = "AOH|ladder|wait|id=W11g_CHI by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.76
+	title = aoh_ladder_core.76.t
+	desc = aoh_ladder_core.76.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.76.a
+		aoh_war_W11g_CHI_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.76.b
+		log = "AOH|ladder|wait|id=W11g_CHI by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.77
+	title = aoh_ladder_core.77.t
+	desc = aoh_ladder_core.77.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.77.a
+		aoh_war_W11h_UKR_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.77.b
+		aoh_war_W11h_UKR_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.77.c
+		log = "AOH|ladder|wait|id=W11h_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.78
+	title = aoh_ladder_core.78.t
+	desc = aoh_ladder_core.78.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.78.a
+		aoh_war_W11h_UKR_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.78.b
+		log = "AOH|ladder|wait|id=W11h_UKR by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.79
+	title = aoh_ladder_core.79.t
+	desc = aoh_ladder_core.79.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.79.a
+		aoh_war_W11h_CHI_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.79.b
+		aoh_war_W11h_CHI_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.79.c
+		log = "AOH|ladder|wait|id=W11h_CHI by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.80
+	title = aoh_ladder_core.80.t
+	desc = aoh_ladder_core.80.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.80.a
+		aoh_war_W11h_CHI_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.80.b
+		log = "AOH|ladder|wait|id=W11h_CHI by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.81
+	title = aoh_ladder_core.81.t
+	desc = aoh_ladder_core.81.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.81.a
+		aoh_war_W11f_SOV_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.81.b
+		aoh_war_W11f_SOV_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.81.c
+		log = "AOH|ladder|wait|id=W11f_SOV by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.82
+	title = aoh_ladder_core.82.t
+	desc = aoh_ladder_core.82.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.82.a
+		aoh_war_W11f_SOV_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.82.b
+		log = "AOH|ladder|wait|id=W11f_SOV by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.83
+	title = aoh_ladder_core.83.t
+	desc = aoh_ladder_core.83.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.83.a
+		aoh_war_W11f_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.83.b
+		aoh_war_W11f_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.83.c
+		log = "AOH|ladder|wait|id=W11f_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.84
+	title = aoh_ladder_core.84.t
+	desc = aoh_ladder_core.84.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.84.a
+		aoh_war_W11f_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.84.b
+		log = "AOH|ladder|wait|id=W11f_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.85
+	title = aoh_ladder_core.85.t
+	desc = aoh_ladder_core.85.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.85.a
+		aoh_war_W11f_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.85.b
+		aoh_war_W11f_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.85.c
+		log = "AOH|ladder|wait|id=W11f_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.86
+	title = aoh_ladder_core.86.t
+	desc = aoh_ladder_core.86.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.86.a
+		aoh_war_W11f_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.86.b
+		log = "AOH|ladder|wait|id=W11f_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.87
+	title = aoh_ladder_core.87.t
+	desc = aoh_ladder_core.87.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.87.a
+		aoh_war_W11f_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.87.b
+		aoh_war_W11f_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.87.c
+		log = "AOH|ladder|wait|id=W11f_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.88
+	title = aoh_ladder_core.88.t
+	desc = aoh_ladder_core.88.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.88.a
+		aoh_war_W11f_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.88.b
+		log = "AOH|ladder|wait|id=W11f_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.89
+	title = aoh_ladder_core.89.t
+	desc = aoh_ladder_core.89.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.89.a
+		aoh_war_P4_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.89.b
+		aoh_war_P4_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.89.c
+		log = "AOH|ladder|wait|id=P4 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.90
+	title = aoh_ladder_core.90.t
+	desc = aoh_ladder_core.90.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.90.a
+		aoh_war_P4_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.90.b
+		log = "AOH|ladder|wait|id=P4 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.91
+	title = aoh_ladder_core.91.t
+	desc = aoh_ladder_core.91.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.91.a
+		aoh_war_P4C_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.91.b
+		aoh_war_P4C_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.91.c
+		log = "AOH|ladder|wait|id=P4C by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.92
+	title = aoh_ladder_core.92.t
+	desc = aoh_ladder_core.92.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.92.a
+		aoh_war_P4C_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.92.b
+		log = "AOH|ladder|wait|id=P4C by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.93
+	title = aoh_ladder_core.93.t
+	desc = aoh_ladder_core.93.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.93.a
+		aoh_war_P5_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.93.b
+		aoh_war_P5_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.93.c
+		log = "AOH|ladder|wait|id=P5 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.94
+	title = aoh_ladder_core.94.t
+	desc = aoh_ladder_core.94.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.94.a
+		aoh_war_P5_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.94.b
+		log = "AOH|ladder|wait|id=P5 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.95
+	title = aoh_ladder_core.95.t
+	desc = aoh_ladder_core.95.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.95.a
+		aoh_war_P5U_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.95.b
+		aoh_war_P5U_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.95.c
+		log = "AOH|ladder|wait|id=P5U by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.96
+	title = aoh_ladder_core.96.t
+	desc = aoh_ladder_core.96.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.96.a
+		aoh_war_P5U_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.96.b
+		log = "AOH|ladder|wait|id=P5U by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.97
+	title = aoh_ladder_core.97.t
+	desc = aoh_ladder_core.97.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.97.a
+		aoh_war_P6a_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.97.b
+		aoh_war_P6a_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.97.c
+		log = "AOH|ladder|wait|id=P6a by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.98
+	title = aoh_ladder_core.98.t
+	desc = aoh_ladder_core.98.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.98.a
+		aoh_war_P6a_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.98.b
+		log = "AOH|ladder|wait|id=P6a by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.99
+	title = aoh_ladder_core.99.t
+	desc = aoh_ladder_core.99.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.99.a
+		aoh_war_P6aU_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.99.b
+		aoh_war_P6aU_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.99.c
+		log = "AOH|ladder|wait|id=P6aU by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.100
+	title = aoh_ladder_core.100.t
+	desc = aoh_ladder_core.100.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.100.a
+		aoh_war_P6aU_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.100.b
+		log = "AOH|ladder|wait|id=P6aU by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.101
+	title = aoh_ladder_core.101.t
+	desc = aoh_ladder_core.101.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.101.a
+		aoh_war_BALK_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.101.b
+		aoh_war_BALK_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.101.c
+		log = "AOH|ladder|wait|id=BALK by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.102
+	title = aoh_ladder_core.102.t
+	desc = aoh_ladder_core.102.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.102.a
+		aoh_war_BALK_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.102.b
+		log = "AOH|ladder|wait|id=BALK by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.103
+	title = aoh_ladder_core.103.t
+	desc = aoh_ladder_core.103.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.103.a
+		aoh_war_W7_SOV_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.103.b
+		aoh_war_W7_SOV_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.103.c
+		log = "AOH|ladder|wait|id=W7_SOV by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.104
+	title = aoh_ladder_core.104.t
+	desc = aoh_ladder_core.104.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.104.a
+		aoh_war_W7_SOV_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.104.b
+		log = "AOH|ladder|wait|id=W7_SOV by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.105
+	title = aoh_ladder_core.105.t
+	desc = aoh_ladder_core.105.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.105.a
+		aoh_war_W9A_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.105.b
+		aoh_war_W9A_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.105.c
+		log = "AOH|ladder|wait|id=W9A_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.106
+	title = aoh_ladder_core.106.t
+	desc = aoh_ladder_core.106.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.106.a
+		aoh_war_W9A_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.106.b
+		log = "AOH|ladder|wait|id=W9A_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.107
+	title = aoh_ladder_core.107.t
+	desc = aoh_ladder_core.107.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.107.a
+		aoh_war_W9A_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.107.b
+		aoh_war_W9A_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.107.c
+		log = "AOH|ladder|wait|id=W9A_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.108
+	title = aoh_ladder_core.108.t
+	desc = aoh_ladder_core.108.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.108.a
+		aoh_war_W9A_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.108.b
+		log = "AOH|ladder|wait|id=W9A_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.109
+	title = aoh_ladder_core.109.t
+	desc = aoh_ladder_core.109.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.109.a
+		aoh_war_W9A_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.109.b
+		aoh_war_W9A_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.109.c
+		log = "AOH|ladder|wait|id=W9A_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.110
+	title = aoh_ladder_core.110.t
+	desc = aoh_ladder_core.110.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.110.a
+		aoh_war_W9A_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.110.b
+		log = "AOH|ladder|wait|id=W9A_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.111
+	title = aoh_ladder_core.111.t
+	desc = aoh_ladder_core.111.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.111.a
+		aoh_war_W9B_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.111.b
+		aoh_war_W9B_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.111.c
+		log = "AOH|ladder|wait|id=W9B_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.112
+	title = aoh_ladder_core.112.t
+	desc = aoh_ladder_core.112.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.112.a
+		aoh_war_W9B_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.112.b
+		log = "AOH|ladder|wait|id=W9B_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.113
+	title = aoh_ladder_core.113.t
+	desc = aoh_ladder_core.113.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.113.a
+		aoh_war_W9B_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.113.b
+		aoh_war_W9B_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.113.c
+		log = "AOH|ladder|wait|id=W9B_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.114
+	title = aoh_ladder_core.114.t
+	desc = aoh_ladder_core.114.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.114.a
+		aoh_war_W9B_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.114.b
+		log = "AOH|ladder|wait|id=W9B_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.115
+	title = aoh_ladder_core.115.t
+	desc = aoh_ladder_core.115.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.115.a
+		aoh_war_W9B_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.115.b
+		aoh_war_W9B_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.115.c
+		log = "AOH|ladder|wait|id=W9B_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.116
+	title = aoh_ladder_core.116.t
+	desc = aoh_ladder_core.116.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.116.a
+		aoh_war_W9B_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.116.b
+		log = "AOH|ladder|wait|id=W9B_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.117
+	title = aoh_ladder_core.117.t
+	desc = aoh_ladder_core.117.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.117.a
+		aoh_war_W9B_ENG_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.117.b
+		aoh_war_W9B_ENG_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.117.c
+		log = "AOH|ladder|wait|id=W9B_ENG by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.118
+	title = aoh_ladder_core.118.t
+	desc = aoh_ladder_core.118.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.118.a
+		aoh_war_W9B_ENG_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.118.b
+		log = "AOH|ladder|wait|id=W9B_ENG by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.119
+	title = aoh_ladder_core.119.t
+	desc = aoh_ladder_core.119.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.119.a
+		aoh_war_W11j_FRA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.119.b
+		aoh_war_W11j_FRA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.119.c
+		log = "AOH|ladder|wait|id=W11j_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.120
+	title = aoh_ladder_core.120.t
+	desc = aoh_ladder_core.120.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.120.a
+		aoh_war_W11j_FRA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.120.b
+		log = "AOH|ladder|wait|id=W11j_FRA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.121
+	title = aoh_ladder_core.121.t
+	desc = aoh_ladder_core.121.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.121.a
+		aoh_war_W11j_GER_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.121.b
+		aoh_war_W11j_GER_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.121.c
+		log = "AOH|ladder|wait|id=W11j_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.122
+	title = aoh_ladder_core.122.t
+	desc = aoh_ladder_core.122.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.122.a
+		aoh_war_W11j_GER_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.122.b
+		log = "AOH|ladder|wait|id=W11j_GER by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.123
+	title = aoh_ladder_core.123.t
+	desc = aoh_ladder_core.123.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.123.a
+		aoh_war_W11j_ITA_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.123.b
+		aoh_war_W11j_ITA_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.123.c
+		log = "AOH|ladder|wait|id=W11j_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.124
+	title = aoh_ladder_core.124.t
+	desc = aoh_ladder_core.124.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.124.a
+		aoh_war_W11j_ITA_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.124.b
+		log = "AOH|ladder|wait|id=W11j_ITA by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.125
+	title = aoh_ladder_core.125.t
+	desc = aoh_ladder_core.125.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.125.a
+		aoh_war_W11j_ENG_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.125.b
+		aoh_war_W11j_ENG_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.125.c
+		log = "AOH|ladder|wait|id=W11j_ENG by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.126
+	title = aoh_ladder_core.126.t
+	desc = aoh_ladder_core.126.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.126.a
+		aoh_war_W11j_ENG_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.126.b
+		log = "AOH|ladder|wait|id=W11j_ENG by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.127
+	title = aoh_ladder_core.127.t
+	desc = aoh_ladder_core.127.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.127.a
+		aoh_war_T1_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.127.b
+		aoh_war_T1_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.127.c
+		log = "AOH|ladder|wait|id=T1 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.128
+	title = aoh_ladder_core.128.t
+	desc = aoh_ladder_core.128.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.128.a
+		aoh_war_T1_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.128.b
+		log = "AOH|ladder|wait|id=T1 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.129
+	title = aoh_ladder_core.129.t
+	desc = aoh_ladder_core.129.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.129.a
+		aoh_war_T2_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.129.b
+		aoh_war_T2_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.129.c
+		log = "AOH|ladder|wait|id=T2 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.130
+	title = aoh_ladder_core.130.t
+	desc = aoh_ladder_core.130.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.130.a
+		aoh_war_T2_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.130.b
+		log = "AOH|ladder|wait|id=T2 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.131
+	title = aoh_ladder_core.131.t
+	desc = aoh_ladder_core.131.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.131.a
+		aoh_war_T3_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.131.b
+		aoh_war_T3_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.131.c
+		log = "AOH|ladder|wait|id=T3 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.132
+	title = aoh_ladder_core.132.t
+	desc = aoh_ladder_core.132.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.132.a
+		aoh_war_T3_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.132.b
+		log = "AOH|ladder|wait|id=T3 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.133
+	title = aoh_ladder_core.133.t
+	desc = aoh_ladder_core.133.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.133.a
+		aoh_war_T5_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.133.b
+		aoh_war_T5_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.133.c
+		log = "AOH|ladder|wait|id=T5 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.134
+	title = aoh_ladder_core.134.t
+	desc = aoh_ladder_core.134.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.134.a
+		aoh_war_T5_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.134.b
+		log = "AOH|ladder|wait|id=T5 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.135
+	title = aoh_ladder_core.135.t
+	desc = aoh_ladder_core.135.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.135.a
+		aoh_war_T6_rung_up = yes
+	}
+	option = {
+		name = aoh_ladder_core.135.b
+		aoh_war_T6_backdown = yes
+	}
+	option = {
+		name = aoh_ladder_core.135.c
+		log = "AOH|ladder|wait|id=T6 by=[ROOT.GetTag]"
+	}
+}
+country_event = {
+	id = aoh_ladder_core.136
+	title = aoh_ladder_core.136.t
+	desc = aoh_ladder_core.136.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_ladder_core.136.a
+		aoh_war_T6_concede = yes
+	}
+	option = {
+		name = aoh_ladder_core.136.b
+		log = "AOH|ladder|wait|id=T6 by=[ROOT.GetTag]"
+	}
+}

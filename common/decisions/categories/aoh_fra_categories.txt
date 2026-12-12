@@ -1,0 +1,24 @@
+FRA_republic_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	picture = GFX_decision_cat_picture_naval_treaties
+	scripted_gui = aoh_pn_FRA_republic
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = FRA }
+	}
+	visible = {
+		tag = FRA
+		check_variable = {
+			var = global.aoh_step
+			value = 1
+			compare = greater_than_or_equals
+		}
+	}
+}
+FRA_cat_republic = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = FRA }
+	}
+	visible = { tag = FRA }
+}

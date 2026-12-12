@@ -1,0 +1,246 @@
+focus_tree = {
+	id = FRA_ch_V
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FRA
+			check_variable = {
+				var = aoh_tree
+				value = 6
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = FRA_54
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 1
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_52
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_FRA_52
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			every_country = {
+				limit = { has_country_flag = aoh_role_russia }
+				country_event = { id = aoh_fra.406 }
+			}
+			country_event = aoh_fra.18
+			country_event = aoh_fra.450
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = FRA_55_H
+		icon = GFX_goal_generic_improve_relations
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = FRA_54 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_08
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_09 }
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = FRA_law_extended }
+				set_country_flag = FRA_promise_kept
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_p_napoleon_life
+							value = 1
+							compare = equals
+						}
+					}
+					aoh_p_napoleon_design_p10 = yes
+				}
+			}
+			else = { set_country_flag = FRA_promise_broken }
+			FRA_mech_init = yes
+			FRA_asm_p5 = yes
+			set_country_flag = FRA_mechflag_FRA_55_H
+			country_event = aoh_fra.451
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = FRA_55_R
+		icon = GFX_goal_generic_special_forces
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = FRA_54 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = aoh_fd_FRA_09
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_FRA_08 }
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_fra.407
+			FRA_mech_init = yes
+			FRA_mar_p5 = yes
+			set_country_flag = FRA_mechflag_FRA_55_R
+			country_event = aoh_fra.452
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = FRA_56
+		icon = GFX_goal_generic_fortify_city
+		x = 1
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = FRA_55_H
+			focus = FRA_55_R
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_a_eagle_st
+						value = 3
+						compare = equals
+					}
+				}
+				set_country_flag = FRA_eagle_closed
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_a_eagle_st
+						value = 2
+						compare = equals
+					}
+				}
+				set_country_flag = FRA_eagle_shards_search
+			}
+			if = {
+				limit = { has_country_flag = aoh_keeps_eagle }
+				set_country_flag = FRA_eagle_ours
+			}
+			add_political_power = 10
+			FRA_mech_init = yes
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_napoleon_life
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_napoleon_life
+							value = 3
+							compare = equals
+						}
+					}
+				}
+				set_variable = { FRA_seat_head = 4 }
+			}
+			set_country_flag = FRA_mechflag_FRA_56
+			country_event = aoh_fra.453
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_57
+		icon = GFX_goal_generic_dangerous_deal
+		x = 1
+		y = 3
+		cost = 5
+		prerequisite = { focus = FRA_56 }
+		completion_reward = {
+			country_event = aoh_fra.19
+			country_event = aoh_fra.454
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = FRA_58
+		icon = GFX_focus_FRA_f_ch5
+		x = 1
+		y = 4
+		cost = 5
+		prerequisite = { focus = FRA_57 }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ms_russia_united
+			has_global_flag = aoh_ms_russia_direction
+		}
+		completion_reward = {
+			country_event = aoh_fra.409
+			country_event = aoh_fra.21
+			aoh_chapter_6_close = yes
+			set_country_flag = FRA_ch5_done
+			add_political_power = 20
+			country_event = aoh_fra.455
+			if = {
+				limit = { has_global_flag = FRA_archive_copy_given }
+				country_event = aoh_fra.410
+			}
+			else = {
+				if = {
+					limit = { has_global_flag = SOV_archive_open }
+					country_event = aoh_fra.411
+				}
+				else = {
+					if = {
+						limit = { has_global_flag = SOV_archive_secret }
+						country_event = aoh_fra.412
+					}
+					else = { country_event = aoh_fra.413 }
+				}
+			}
+		}
+		ai_will_do = { factor = 40 }
+	}
+}

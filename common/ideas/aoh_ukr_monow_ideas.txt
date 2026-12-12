@@ -1,0 +1,22 @@
+ideas = {
+	country = {
+		UKR_monow_shadow_republic = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.03
+				political_power_gain = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		UKR_monow_prince_host = {
+			picture = generic_king_handled
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.1
+				army_morale_factor = 0.1
+				political_power_gain = -0.05
+			}
+		}
+	}
+}

@@ -1,0 +1,2452 @@
+defined_text = {
+	name = aoh_se_pic
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_cinnabar_cup
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_doors_xian
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_one_land
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_two_measures
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_eng_se_far_shore
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_eng_se_mandate
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_eng_se_promise
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_eng_se_still_water
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 9
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_fra_se_hundred
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 10
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_fra_se_oath
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 11
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_fra_se_shatter
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 12
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_fra_se_w6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 13
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ger_doorn
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 14
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ger_night
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 15
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ger_unawake
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 16
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ger_ashes
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 17
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ger_ultimatum
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 18
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ITA_capri
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 19
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ITA_ides
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 20
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ITA_return
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 21
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ITA_rome_fall
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 22
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ephraim_wood
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 23
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_cave_adullam
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 24
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_jerusalem_gate
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 25
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_harp_cistern
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 26
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_king_returns
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 27
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_sov_se_empty_tribune
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 28
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_sov_se_inventory
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 29
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_sov_se_three_speeches
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 30
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ukr_two_caps
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 31
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ukr_guest
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 32
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ukr_lavra_night
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 33
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ukr_name
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 34
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_ukr_seym
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 35
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_USA_port_landing
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 36
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_USA_theatre_box
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 37
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_USA_empty_chamber
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 38
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_USA_hat_ash
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 39
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_doors
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 40
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_ending_age
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 41
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_ending_ash
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 42
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_europe_shattered
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 43
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_arthur
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 44
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_augustus
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 45
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_bismarck
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 46
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_caesar
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 47
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_david
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 48
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_lenin
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 49
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_lincoln
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 50
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_marx
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 51
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_monomakh
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 52
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_napoleon
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 53
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_return_qin
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 54
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w6_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 55
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 56
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w6g_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 57
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w6g
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 58
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w7_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 59
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w7
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 60
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w9_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 61
+				compare = equals
+			}
+		}
+		localization_key = GFX_aoh_pic_se_w9
+	}
+}
+defined_text = {
+	name = aoh_se_title
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_cinnabar
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_doors_xian
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_one_land
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_two_measures
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_far_shore
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_mandate
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_promise
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_still_water
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 9
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_hundred
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 10
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_oath
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 11
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_shatter
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 12
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_w6
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 13
+				compare = equals
+			}
+		}
+		localization_key = GER_se_kaiser
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 14
+				compare = equals
+			}
+		}
+		localization_key = GER_se_night
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 15
+				compare = equals
+			}
+		}
+		localization_key = GER_se_unawake
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 16
+				compare = equals
+			}
+		}
+		localization_key = GER_se_w6g_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 17
+				compare = equals
+			}
+		}
+		localization_key = GER_se_w6g_start
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 18
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_capri
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 19
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_ides
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 20
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_return
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 21
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_rome_fall
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 22
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_absalom
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 23
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_adullam
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 24
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_city
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 25
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_harp
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 26
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_return
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 27
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_empty_tribune
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 28
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_inventory
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 29
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_three_speeches
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 30
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_caps
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 31
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_guest
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 32
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_lavra
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 33
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_name
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 34
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_seym
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 35
+				compare = equals
+			}
+		}
+		localization_key = USA_se_eastern_shore
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 36
+				compare = equals
+			}
+		}
+		localization_key = USA_se_fords_theatre
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 37
+				compare = equals
+			}
+		}
+		localization_key = USA_se_house_divided
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 38
+				compare = equals
+			}
+		}
+		localization_key = USA_se_second_return
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 39
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_doors
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 40
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_ending_age
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 41
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_ending_ash
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 42
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_europe_shattered
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 43
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_arthur
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 44
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_augustus
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 45
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_bismarck
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 46
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_caesar
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 47
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_david
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 48
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_lenin
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 49
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_lincoln
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 50
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_marx
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 51
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_monomakh
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 52
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_napoleon
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 53
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_qin
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 54
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 55
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6_start
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 56
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6g_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 57
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6g_start
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 58
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w7_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 59
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w7_start
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 60
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w9_end
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 61
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w9_start
+	}
+}
+defined_text = {
+	name = aoh_se_quote
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_cinnabar_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_doors_xian_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_one_land_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_two_measures_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_far_shore_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_mandate_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_promise_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_still_water_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 9
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_hundred_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 10
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_oath_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 11
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_shatter_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 12
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_w6_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 13
+				compare = equals
+			}
+		}
+		localization_key = GER_se_kaiser_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 14
+				compare = equals
+			}
+		}
+		localization_key = GER_se_night_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 15
+				compare = equals
+			}
+		}
+		localization_key = GER_se_unawake_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 16
+				compare = equals
+			}
+		}
+		localization_key = GER_se_w6g_end_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 17
+				compare = equals
+			}
+		}
+		localization_key = GER_se_w6g_start_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 18
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_capri_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 19
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_ides_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 20
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_return_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 21
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_rome_fall_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 22
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_absalom_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 23
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_adullam_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 24
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_city_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 25
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_harp_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 26
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_return_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 27
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_empty_tribune_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 28
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_inventory_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 29
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_three_speeches_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 30
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_caps_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 31
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_guest_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 32
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_lavra_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 33
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_name_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 34
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_seym_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 35
+				compare = equals
+			}
+		}
+		localization_key = USA_se_eastern_shore_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 36
+				compare = equals
+			}
+		}
+		localization_key = USA_se_fords_theatre_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 37
+				compare = equals
+			}
+		}
+		localization_key = USA_se_house_divided_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 38
+				compare = equals
+			}
+		}
+		localization_key = USA_se_second_return_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 39
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_doors_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 40
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_ending_age_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 41
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_ending_ash_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 42
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_europe_shattered_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 43
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_arthur_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 44
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_augustus_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 45
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_bismarck_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 46
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_caesar_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 47
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_david_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 48
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_lenin_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 49
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_lincoln_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 50
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_marx_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 51
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_monomakh_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 52
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_napoleon_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 53
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_qin_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 54
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6_end_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 55
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6_start_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 56
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6g_end_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 57
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6g_start_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 58
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w7_end_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 59
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w7_start_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 60
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w9_end_quote
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 61
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w9_start_quote
+	}
+}
+defined_text = {
+	name = aoh_se_author
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_cinnabar_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_doors_xian_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_one_land_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 4
+				compare = equals
+			}
+		}
+		localization_key = CHI_se_two_measures_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 5
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_far_shore_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 6
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_mandate_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 7
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_promise_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 8
+				compare = equals
+			}
+		}
+		localization_key = ENG_se_still_water_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 9
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_hundred_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 10
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_oath_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 11
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_shatter_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 12
+				compare = equals
+			}
+		}
+		localization_key = FRA_se_w6_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 13
+				compare = equals
+			}
+		}
+		localization_key = GER_se_kaiser_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 14
+				compare = equals
+			}
+		}
+		localization_key = GER_se_night_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 15
+				compare = equals
+			}
+		}
+		localization_key = GER_se_unawake_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 16
+				compare = equals
+			}
+		}
+		localization_key = GER_se_w6g_end_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 17
+				compare = equals
+			}
+		}
+		localization_key = GER_se_w6g_start_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 18
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_capri_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 19
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_ides_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 20
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_return_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 21
+				compare = equals
+			}
+		}
+		localization_key = ITA_se_rome_fall_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 22
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_absalom_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 23
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_adullam_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 24
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_city_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 25
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_harp_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 26
+				compare = equals
+			}
+		}
+		localization_key = PAL_se_return_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 27
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_empty_tribune_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 28
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_inventory_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 29
+				compare = equals
+			}
+		}
+		localization_key = SOV_se_three_speeches_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 30
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_caps_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 31
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_guest_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 32
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_lavra_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 33
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_name_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 34
+				compare = equals
+			}
+		}
+		localization_key = UKR_se_seym_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 35
+				compare = equals
+			}
+		}
+		localization_key = USA_se_eastern_shore_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 36
+				compare = equals
+			}
+		}
+		localization_key = USA_se_fords_theatre_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 37
+				compare = equals
+			}
+		}
+		localization_key = USA_se_house_divided_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 38
+				compare = equals
+			}
+		}
+		localization_key = USA_se_second_return_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 39
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_doors_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 40
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_ending_age_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 41
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_ending_ash_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 42
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_europe_shattered_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 43
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_arthur_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 44
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_augustus_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 45
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_bismarck_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 46
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_caesar_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 47
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_david_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 48
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_lenin_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 49
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_lincoln_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 50
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_marx_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 51
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_monomakh_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 52
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_napoleon_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 53
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_return_qin_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 54
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6_end_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 55
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6_start_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 56
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6g_end_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 57
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w6g_start_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 58
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w7_end_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 59
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w7_start_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 60
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w9_end_author
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 61
+				compare = equals
+			}
+		}
+		localization_key = aoh_se_w9_start_author
+	}
+}

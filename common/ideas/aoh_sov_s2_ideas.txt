@@ -1,0 +1,12 @@
+ideas = {
+	country = {
+		SOV_s2_headless_army = {
+			picture = generic_communist_army
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_morale_factor = -0.1
+				stability_factor = 0.05
+			}
+		}
+	}
+}

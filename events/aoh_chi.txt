@@ -1,0 +1,5332 @@
+add_namespace = aoh_chi
+country_event = {
+	id = aoh_chi.900
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		set_country_flag = CHI_br_ru_w8c
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.901
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		set_country_flag = CHI_br_ru_w8u
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.902
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		set_country_flag = CHI_br_w8c_running
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.903
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		set_country_flag = CHI_br_w8c_done
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.904
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		set_country_flag = CHI_br_w8c_chi_won
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.905
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_war_W8C_tier_CHI
+			value = 1
+			compare = greater_than_or_equals
+		}
+	}
+	option = {
+		set_country_flag = CHI_br_w8c_t1
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.906
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_war_W8C_tier_CHI
+			value = 2
+			compare = greater_than_or_equals
+		}
+	}
+	option = {
+		set_country_flag = CHI_br_w8c_t2
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.907
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_war_W8C_tier_CHI
+			value = 3
+			compare = greater_than_or_equals
+		}
+	}
+	option = {
+		set_country_flag = CHI_br_w8c_t3
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.908
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		set_country_flag = CHI_br_w8u_running
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.909
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		set_country_flag = CHI_br_w9_done
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.910
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			add_to_variable = { CHI_m_mandate = 6 }
+			add_to_variable = { CHI_m_shadow = 6 }
+		}
+		else = {
+			add_to_variable = { CHI_m_shadow = 3 }
+		}
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.911
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_seal_seat = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			set_variable = { CHI_m_s_seal = 2 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_a_jade_st
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { CHI_m_s_seal = 4 }
+		}
+		if = {
+			limit = { has_global_flag = aoh_a_jade_sealed }
+			set_variable = { CHI_m_s_seal = 5 }
+		}
+		CHI_m_clamp = yes
+		CHI_m_thresholds = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.912
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_advance_clique = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			add_to_variable = { CHI_m_mandate = -1 }
+		}
+		else = {
+			if = {
+				limit = { has_country_flag = CHI_ruler_mao }
+				add_to_variable = { CHI_m_mandate = 1 }
+			}
+			else = {
+				add_to_variable = { CHI_m_mandate = -3 }
+			}
+		}
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.913
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			add_to_variable = { CHI_m_measure = 10 }
+			add_to_variable = { CHI_m_shadow = 3 }
+		}
+		else = {
+			if = {
+				limit = { has_country_flag = CHI_ruler_mao }
+				add_to_variable = { CHI_m_measure = 6 }
+				add_to_variable = { CHI_m_mandate = 2 }
+			}
+			else = {
+				add_to_variable = { CHI_m_measure = 4 }
+				add_to_variable = { CHI_m_mandate = -1 }
+			}
+		}
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.914
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		add_to_variable = { CHI_m_mandate = 8 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			add_to_variable = { CHI_m_shadow = 2 }
+			add_stability = -0.02
+		}
+		else = {
+			if = {
+				limit = { has_country_flag = CHI_ruler_mao }
+				add_stability = 0.01
+			}
+			else = { add_stability = -0.01 }
+		}
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.915
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		add_to_variable = { CHI_m_mandate = -3 }
+		add_to_variable = { CHI_m_shadow = 2 }
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.916
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_crush_w2 = yes
+		add_to_variable = { CHI_m_mandate = 8 }
+		add_to_variable = { CHI_m_measure = 20 }
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.917
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_w2_lost = yes
+		add_to_variable = { CHI_m_mandate = -12 }
+		add_to_variable = { CHI_m_measure = -10 }
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.918
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_camps = yes
+		add_to_variable = { CHI_m_shadow = 2 }
+		aoh_se_CHI_se_two_measures = yes
+		country_event = aoh_chi.911
+		country_event = aoh_chi.928
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.919
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_camps = yes
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						var = CHI_m_s_xsm
+						value = 5
+						compare = equals
+					}
+				}
+			}
+			set_variable = { CHI_m_s_xsm = 3 }
+		}
+		aoh_se_CHI_se_two_measures = yes
+		country_event = aoh_chi.911
+		country_event = aoh_chi.928
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.920
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_crush_cliques = yes
+		add_to_variable = { CHI_m_mandate = 12 }
+		add_to_variable = { CHI_m_measure = 15 }
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.921
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		CHI_m_crush_cliques = yes
+		add_to_variable = { CHI_m_mandate = -10 }
+		add_to_variable = { CHI_m_measure = 10 }
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.922
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 25
+					compare = greater_than_or_equals
+				}
+			}
+			if = {
+				limit = {
+					check_variable = { CHI_m_shadow < 20 }
+				}
+				set_variable = { CHI_m_shadow = 20 }
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 50
+					compare = greater_than_or_equals
+				}
+			}
+			if = {
+				limit = {
+					check_variable = { CHI_m_shadow < 40 }
+				}
+				set_variable = { CHI_m_shadow = 40 }
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 75
+					compare = greater_than_or_equals
+				}
+			}
+			if = {
+				limit = {
+					check_variable = { CHI_m_shadow < 65 }
+				}
+				set_variable = { CHI_m_shadow = 65 }
+			}
+		}
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.930
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_country_flag = CHI_res25_passed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.929
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		CHI_m_init = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			add_to_variable = { CHI_m_shadow = 8 }
+		}
+		else = {
+			add_to_variable = { CHI_m_shadow = 3 }
+		}
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.923
+	title = aoh_chi.923.t
+	desc = aoh_chi.923.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	immediate = {
+		CHI_m_init = yes
+		set_variable = { CHI_m_shadow = 100 }
+		set_country_flag = CHI_m_doors_seen
+		aoh_se_CHI_se_doors_xian = yes
+	}
+	option = {
+		name = aoh_chi.923.a
+		set_country_flag = CHI_m_doors_envoy
+		add_political_power = -25
+		add_stability = 0.01
+		country_event = aoh_chi.911
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_ruler_mao
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.923.b
+		set_country_flag = CHI_m_doors_closed
+		add_stability = 0.03
+		add_war_support = -0.05
+		country_event = aoh_chi.911
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_regency_active
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.923.c
+		set_country_flag = CHI_m_doors_open
+		add_political_power = 20
+		add_war_support = 0.05
+		add_stability = -0.03
+		country_event = aoh_chi.911
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 4
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.924
+	title = aoh_chi.924.t
+	desc = aoh_chi.924.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.924.a
+		add_to_variable = { CHI_m_mandate = 15 }
+		add_political_power = -50
+		add_stability = 0.02
+		set_country_flag = CHI_m_amnesty
+		country_event = aoh_chi.911
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.924.b
+		add_to_variable = { CHI_m_mandate = 6 }
+		add_to_variable = { CHI_m_shadow = 10 }
+		add_stability = -0.04
+		add_war_support = 0.03
+		set_country_flag = CHI_m_terror
+		country_event = aoh_chi.911
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.925
+	title = aoh_chi.925.t
+	desc = aoh_chi.925.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.925.a
+		add_stability = 0.04
+		add_political_power = 25
+		set_country_flag = CHI_m_harvest_credited
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.925.b
+		add_war_support = 0.06
+		add_to_variable = { CHI_m_mandate = -5 }
+		set_country_flag = CHI_m_harvest_hidden
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.926
+	title = aoh_chi.926.t
+	desc = aoh_chi.926.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.926.a
+		add_to_variable = { CHI_m_shadow = -15 }
+		add_political_power = -30
+		add_stability = -0.01
+		set_country_flag = CHI_m_watch_doubled
+		country_event = aoh_chi.911
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.926.b
+		add_to_variable = { CHI_m_shadow = 5 }
+		add_war_support = 0.04
+		add_stability = 0.02
+		set_country_flag = CHI_m_whispers_ignored
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.927
+	title = aoh_chi.927.t
+	desc = aoh_chi.927.d
+	picture = GFX_report_event_chinese_officers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.927.a
+		add_to_variable = { CHI_m_measure = 8 }
+		add_stability = 0.02
+		set_country_flag = CHI_m_generals_seated
+		country_event = aoh_chi.911
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.927.b
+		add_to_variable = { CHI_m_mandate = -4 }
+		add_political_power = 30
+		add_manpower = 20000
+		set_country_flag = CHI_m_generals_kept_out
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.928
+	title = aoh_chi.928.t
+	desc = aoh_chi.928.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.928.a
+		set_country_flag = CHI_m_camps_read
+		add_to_variable = { CHI_m_measure = 3 }
+		country_event = aoh_chi.911
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.928.b
+		set_country_flag = CHI_m_camps_bargain
+		add_political_power = -20
+		add_to_variable = { CHI_m_mandate = 3 }
+		country_event = aoh_chi.911
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.1
+	title = aoh_chi.1.t
+	desc = aoh_chi.1.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.1.a
+		CHI_clear_rulers = yes
+		aoh_p_qin_arrive_ruler = yes
+		set_country_flag = CHI_path_qin
+		set_country_flag = CHI_camp_qin
+		add_stability = -0.03
+		add_war_support = 0.05
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_country_flag = CHI_s1_archive_asked
+				has_country_flag = CHI_s1_xian_martial
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.1.b
+		aoh_p_qin_arrive_witness = yes
+		CHI_install_mao = yes
+		if = {
+			limit = {
+				NOT = { tag = PRC }
+				PRC = {
+					exists = yes
+					is_subject = no
+					NOT = { has_war_with = PREV }
+				}
+			}
+			puppet = PRC
+			log = "AOH|diplo|puppet|by=[THIS.GetTag] tag=PRC"
+		}
+		else = { log = "AOH|diplo|puppet_skip|by=[THIS.GetTag] tag=PRC" }
+		set_country_flag = CHI_path_mao
+		set_country_flag = CHI_camp_mao
+		add_stability = -0.05
+		add_war_support = 0.08
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 4
+				has_country_flag = CHI_s1_silence_kept
+				has_country_flag = CHI_s1_xian_talks
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.1.c
+		aoh_p_qin_arrive_witness = yes
+		CHI_install_chiang = yes
+		set_country_flag = CHI_path_kmt
+		add_stability = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 6 }
+	}
+}
+country_event = {
+	id = aoh_chi.2
+	title = aoh_chi.2.t
+	desc = aoh_chi.2.d
+	picture = GFX_report_event_chinese_officers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.2.a
+		set_country_flag = CHI_s1_xian_talks
+		add_stability = -0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.2.b
+		set_country_flag = CHI_s1_xian_martial
+		add_stability = -0.04
+		add_war_support = 0.05
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.3
+	title = aoh_chi.3.t
+	desc = aoh_chi.3.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.3.a
+		set_country_flag = CHI_s1_ledger_read
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.4
+	title = aoh_chi.4.t
+	desc = aoh_chi.4.d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.4.a
+		set_country_flag = CHI_s1_archive_asked
+		add_political_power = -10
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.4.b
+		set_country_flag = CHI_s1_silence_kept
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.5
+	title = aoh_chi.5.t
+	desc = aoh_chi.5.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s1_lishan_opened
+	}
+	option = {
+		name = aoh_chi.5.a
+		set_country_flag = CHI_s1x_log_sent
+		add_stability = -0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.5.b
+		set_country_flag = CHI_s1x_guard_kept
+		add_stability = -0.02
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.5.c
+		set_country_flag = CHI_s1x_let_go
+		add_stability = 0.01
+		add_war_support = -0.02
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.6
+	title = aoh_chi.6.t
+	desc = aoh_chi.6.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_qin
+	}
+	option = {
+		name = aoh_chi.6.a
+		set_country_flag = CHI_s1x_scrolls_burned
+		add_stability = -0.04
+		add_war_support = -0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.6.b
+		set_country_flag = CHI_s1x_scrolls_archived
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.7
+	title = aoh_chi.7.t
+	desc = aoh_chi.7.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_mao
+	}
+	option = {
+		name = aoh_chi.7.a
+		set_country_flag = CHI_s1x_lists_approved
+		add_stability = -0.02
+		add_manpower = 5000
+		add_war_support = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.7.b
+		set_country_flag = CHI_s1x_lists_deferred
+		add_stability = 0.01
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.8
+	title = aoh_chi.8.t
+	desc = aoh_chi.8.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_kmt
+	}
+	option = {
+		name = aoh_chi.8.a
+		set_country_flag = CHI_s1x_silver_paid
+		add_political_power = -15
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.8.b
+		set_country_flag = CHI_s1x_silver_refused
+		add_stability = -0.03
+		add_war_support = 0.04
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_chi.9
+	title = aoh_chi.9.t
+	desc = aoh_chi.9.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_chi.9.a
+		set_country_flag = CHI_s1x_world_watching
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.10
+	title = aoh_chi.10.t
+	desc = aoh_chi.10.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_qin
+	}
+	option = {
+		name = aoh_chi.10.a
+		set_country_flag = CHI_s1x_census_of_unborn
+		add_political_power = 15
+		add_stability = -0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.10.b
+		set_country_flag = CHI_s1x_census_burned
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.50
+	title = aoh_chi.50.t
+	desc = aoh_chi.50.d
+	picture = GFX_report_event_chinese_officers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.50.a
+		set_country_flag = CHI_s2a_coalition_seen
+		set_country_flag = CHI_s2a_w2_iron
+		add_war_support = 0.06
+		add_stability = -0.03
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				OR = {
+					has_country_flag = CHI_path_qin
+					has_country_flag = CHI_path_mao
+				}
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.50.b
+		set_country_flag = CHI_s2a_coalition_seen
+		set_country_flag = CHI_s2a_w2_bought
+		add_political_power = -25
+		add_stability = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_path_kmt
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.51
+	title = aoh_chi.51.t
+	desc = aoh_chi.51.d
+	picture = GFX_report_event_chinese_soldiers_city_ruin
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.51.a
+		set_country_flag = CHI_s2a_enclave_held
+		add_manpower = 20000
+		add_war_support = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.51.b
+		set_country_flag = CHI_s2a_federation_on_paper
+		add_stability = 0.04
+		add_war_support = -0.04
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.52
+	title = aoh_chi.52.t
+	desc = aoh_chi.52.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.52.a
+		set_country_flag = CHI_s2a_concessions_policed
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.03
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_w2_won
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.52.b
+		set_country_flag = CHI_s2a_concessions_frozen
+		add_stability = 0.03
+		add_political_power = 10
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_w2_lost
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.53
+	title = aoh_chi.53.t
+	desc = aoh_chi.53.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.53.a
+		trigger = {
+			OR = {
+				has_country_flag = CHI_path_qin
+				has_country_flag = CHI_path_kmt
+			}
+		}
+		set_country_flag = CHI_camp_qin
+		if = {
+			limit = { has_country_flag = CHI_path_kmt }
+			CHI_clear_rulers = yes
+			aoh_p_qin_to_ruler = yes
+			set_country_flag = CHI_nanjing_compromise
+			set_country_flag = CHI_s2a_compromise_qin
+			remove_ideas = CHI_s1_balance
+			add_ideas = CHI_s2a_nanjing_compromise
+			add_stability = -0.02
+		}
+		else = {
+			set_country_flag = CHI_s2a_qin_confirmed
+			add_war_support = 0.05
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_s1_archive_asked
+				has_country_flag = CHI_s1_xian_martial
+			}
+			modifier = {
+				factor = 5
+				has_country_flag = CHI_path_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.53.b
+		trigger = {
+			OR = {
+				has_country_flag = CHI_path_mao
+				has_country_flag = CHI_path_kmt
+			}
+		}
+		set_country_flag = CHI_camp_mao
+		if = {
+			limit = { has_country_flag = CHI_path_kmt }
+			CHI_install_mao = yes
+			if = {
+				limit = {
+					NOT = { tag = PRC }
+					PRC = {
+						exists = yes
+						is_subject = no
+						NOT = { has_war_with = PREV }
+					}
+				}
+				puppet = PRC
+				log = "AOH|diplo|puppet|by=[THIS.GetTag] tag=PRC"
+			}
+			else = { log = "AOH|diplo|puppet_skip|by=[THIS.GetTag] tag=PRC" }
+			set_country_flag = CHI_nanjing_compromise
+			set_country_flag = CHI_s2a_compromise_mao
+			remove_ideas = CHI_s1_balance
+			add_ideas = CHI_s2a_nanjing_compromise
+			add_stability = -0.02
+		}
+		else = {
+			set_country_flag = CHI_s2a_mao_confirmed
+			add_war_support = 0.05
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_s1_silence_kept
+				has_country_flag = CHI_s1_xian_talks
+			}
+			modifier = {
+				factor = 5
+				has_country_flag = CHI_path_mao
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.54
+	title = aoh_chi.54.t
+	desc = aoh_chi.54.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		aoh_war_W2_is_running = yes
+	}
+	option = {
+		name = aoh_chi.54.a
+		set_country_flag = CHI_s2a_toll_roads_burned
+		add_war_support = 0.04
+		add_stability = -0.03
+		army_experience = 10
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_s2a_w2_iron
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.54.b
+		set_country_flag = CHI_s2a_toll_roads_opened
+		add_political_power = -10
+		add_stability = 0.03
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_s2a_w2_bought
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.55
+	title = aoh_chi.55.t
+	desc = aoh_chi.55.d
+	picture = GFX_report_event_chinese_officers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_qin
+	}
+	option = {
+		name = aoh_chi.55.a
+		set_country_flag = CHI_s2ax_shanxi_ledger
+		add_stability = -0.02
+		add_war_support = 0.03
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_path_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.55.b
+		set_country_flag = CHI_s2ax_shanxi_paid
+		add_political_power = -8
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.56
+	title = aoh_chi.56.t
+	desc = aoh_chi.56.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_mao
+	}
+	option = {
+		name = aoh_chi.56.a
+		set_country_flag = CHI_s2ax_guangxi_agitated
+		add_manpower = 15000
+		add_stability = -0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_path_mao
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.56.b
+		set_country_flag = CHI_s2ax_guangxi_granaries
+		add_political_power = -5
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.57
+	title = aoh_chi.57.t
+	desc = aoh_chi.57.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_kmt
+	}
+	option = {
+		name = aoh_chi.57.a
+		set_country_flag = CHI_s2ax_ma_silver
+		add_political_power = -12
+		add_stability = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_path_kmt
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.57.b
+		set_country_flag = CHI_s2ax_ma_tolls
+		add_political_power = 4
+		add_stability = -0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.58
+	title = aoh_chi.58.t
+	desc = aoh_chi.58.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_qin
+	}
+	option = {
+		name = aoh_chi.58.a
+		set_country_flag = CHI_s2ax_xinjiang_passes
+		add_political_power = 6
+		add_stability = -0.01
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.58.b
+		set_country_flag = CHI_s2ax_xinjiang_open_border
+		add_political_power = -4
+		add_stability = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.59
+	title = aoh_chi.59.t
+	desc = aoh_chi.59.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_w2_won
+	}
+	option = {
+		name = aoh_chi.59.a
+		set_country_flag = CHI_s2ax_integration_ranks
+		add_stability = 0.02
+		add_manpower = 10000
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_w2_won
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.59.b
+		set_country_flag = CHI_s2ax_integration_ledger
+		add_political_power = 10
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_chi.60
+	title = aoh_chi.60.t
+	desc = aoh_chi.60.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_chi.60.a
+		set_country_flag = CHI_s2ax_world_watching
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.100
+	title = aoh_chi.100.t
+	desc = aoh_chi.100.d
+	picture = GFX_report_event_stalin_propaganda
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.100.a
+		set_country_flag = CHI_s2b_purge_full
+		add_stability = -0.06
+		add_war_support = 0.05
+		add_political_power = 20
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.100.b
+		set_country_flag = CHI_s2b_archive_sealed
+		add_stability = -0.02
+		add_political_power = -10
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_stability < 0.4
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.101
+	title = aoh_chi.101.t
+	desc = aoh_chi.101.d
+	picture = GFX_report_event_chinese_soldiers_fighting
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.101.a
+		set_country_flag = CHI_s2b_front_held
+		add_war_support = 0.04
+		add_stability = -0.02
+		add_manpower = 20000
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.101.b
+		trigger = { has_country_flag = CHI_w3_variant_q }
+		if = {
+			limit = {
+				NOT = { has_country_flag = aoh_cu_W3 }
+			}
+			set_country_flag = aoh_cu_W3
+			aoh_res_p8 = yes
+			aoh_p_here_drift_p5 = yes
+		}
+		set_country_flag = CHI_s2b_contour_used
+		add_stability = -0.03
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.101.c
+		set_country_flag = CHI_s2b_villages_spared
+		add_stability = 0.03
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.102
+	title = aoh_chi.102.t
+	desc = aoh_chi.102.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.102.a
+		set_country_flag = CHI_s2b_gates_closed
+		add_stability = -0.03
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.102.b
+		set_country_flag = CHI_s2b_amnesty
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.103
+	title = aoh_chi.103.t
+	desc = aoh_chi.103.d
+	picture = GFX_report_event_communist_leader
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.103.a
+		set_country_flag = CHI_s2b_choice_break
+		add_war_support = 0.05
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.103.b
+		set_country_flag = CHI_s2b_choice_adviser
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_chi.104
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		aoh_p_qin_move_here = yes
+		aoh_p_qin_to_ruler = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.105
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		aoh_war_W3_join = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.106
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		aoh_war_W3_join = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.107
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		aoh_war_W3M_join = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.108
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		aoh_war_W3M_join = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.109
+	title = aoh_chi.109.t
+	desc = aoh_chi.109.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_camp_qin
+	}
+	option = {
+		name = aoh_chi.109.a
+		set_country_flag = CHI_s2bx_registry_full
+		add_stability = -0.02
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.109.b
+		set_country_flag = CHI_s2bx_registry_loose
+		add_stability = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.110
+	title = aoh_chi.110.t
+	desc = aoh_chi.110.d
+	picture = GFX_report_event_generic_communist_congress
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_camp_mao
+	}
+	option = {
+		name = aoh_chi.110.a
+		set_country_flag = CHI_s2bx_commissars_all
+		add_stability = -0.03
+		add_war_support = 0.04
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.110.b
+		set_country_flag = CHI_s2bx_commissars_towns
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.111
+	title = aoh_chi.111.t
+	desc = aoh_chi.111.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_camp_qin
+	}
+	option = {
+		name = aoh_chi.111.a
+		set_country_flag = CHI_s2bx_loess_punished
+		add_stability = -0.03
+		add_manpower = 10000
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_s2bx_registry_full
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.111.b
+		set_country_flag = CHI_s2bx_loess_spared
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_s2bx_registry_loose
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.112
+	title = aoh_chi.112.t
+	desc = aoh_chi.112.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_camp_mao
+	}
+	option = {
+		name = aoh_chi.112.a
+		set_country_flag = CHI_s2bx_mao_village_home
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.112.b
+		set_country_flag = CHI_s2bx_mao_letter_sent
+		add_stability = -0.02
+		add_war_support = 0.03
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_s2bx_commissars_all
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.113
+	title = aoh_chi.113.t
+	desc = aoh_chi.113.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.113.a
+		trigger = { has_country_flag = CHI_w3_winner_qin }
+		set_country_flag = CHI_s2bx_unity_by_law
+		add_stability = -0.03
+		add_political_power = 10
+		add_war_support = -0.02
+		country_event = aoh_chi.114
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.113.b
+		trigger = { has_country_flag = CHI_w3_winner_mao }
+		set_country_flag = CHI_s2bx_unity_by_committee
+		add_stability = -0.02
+		add_political_power = -5
+		add_war_support = 0.04
+		country_event = aoh_chi.114
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.113.c
+		set_country_flag = CHI_s2bx_unity_deferred
+		add_stability = 0.02
+		add_political_power = -10
+		country_event = aoh_chi.114
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_stability < 0.4
+			}
+		}
+	}
+}
+news_event = {
+	id = aoh_chi.114
+	title = aoh_chi.114.t
+	desc = aoh_chi.114.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_chi.114.a
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.150
+	title = aoh_chi.150.t
+	desc = aoh_chi.150.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.150.a
+		trigger = {
+			NOT = { has_country_flag = CHI_regency_active }
+		}
+		set_country_flag = CHI_s3_roads_forced
+		add_ideas = CHI_s3_great_roads
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		add_stability = -0.04
+		add_manpower = 30000
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.150.b
+		trigger = {
+			NOT = { has_country_flag = CHI_regency_active }
+		}
+		set_country_flag = CHI_s3_roads_contracted
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_political_power = -20
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.150.c
+		trigger = { has_country_flag = CHI_regency_active }
+		set_country_flag = CHI_s3_roads_civil
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_political_power = -10
+		add_stability = 0.01
+		ai_chance = { factor = 4 }
+	}
+}
+country_event = {
+	id = aoh_chi.151
+	title = aoh_chi.151.t
+	desc = aoh_chi.151.d
+	picture = GFX_report_event_SOV_mongolia_fortify_border
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.151.a
+		set_country_flag = CHI_s3_wall_chain
+		add_ideas = CHI_s3_new_wall
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		add_stability = -0.02
+		add_war_support = 0.03
+		add_manpower = 20000
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.151.b
+		set_country_flag = CHI_s3_wall_towers
+		army_experience = 10
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.152
+	title = aoh_chi.152.t
+	desc = aoh_chi.152.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.152.a
+		set_country_flag = CHI_s3_clerks_purged
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = CHI_nanjing_compromise
+					has_country_flag = CHI_regency_active
+				}
+			}
+			add_stability = -0.01
+		}
+		else = { add_stability = -0.04 }
+		add_political_power = 15
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.152.b
+		set_country_flag = CHI_s3_clerks_examined
+		add_political_power = -15
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = industry
+		}
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				OR = {
+					has_country_flag = CHI_nanjing_compromise
+					has_country_flag = CHI_regency_active
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.153
+	title = aoh_chi.153.t
+	desc = aoh_chi.153.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.153.a
+		set_country_flag = CHI_s3_census_corrected
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_drift_m5 = yes
+		}
+		add_political_power = -25
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.153.b
+		set_country_flag = CHI_s3_census_secret
+		add_ideas = CHI_s3_secret_census
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_drift_p5 = yes
+		}
+		add_stability = -0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.aoh_p_qin_drift
+					value = 75
+					compare = greater_than_or_equals
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.154
+	title = aoh_chi.154.t
+	desc = aoh_chi.154.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.154.a
+		set_country_flag = CHI_s3_revision_closed
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_drift_m5 = yes
+		}
+		add_political_power = -15
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.154.b
+		set_country_flag = CHI_s3_revision_file
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_regency_active
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.155
+	title = aoh_chi.155.t
+	desc = aoh_chi.155.d
+	picture = GFX_report_event_china_politicians_captured
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.155.a
+		trigger = {
+			NOT = { has_country_flag = CHI_regency_active }
+		}
+		set_country_flag = CHI_s3_governors_executed
+		add_stability = 0.02
+		add_political_power = -10
+		add_war_support = -0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.155.b
+		set_country_flag = CHI_s3_terror_eased
+		set_country_flag = CHI_s3_underground_grew
+		add_stability = 0.04
+		add_political_power = -10
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				NOT = {
+					AND = {
+						check_variable = {
+							var = global.aoh_p_qin_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_qin_role
+							value = 1
+							compare = equals
+						}
+						has_country_flag = aoh_hosts_qin
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.155.c
+		trigger = { has_country_flag = CHI_regency_active }
+		set_country_flag = CHI_s3_secret_police_tried
+		add_stability = 0.03
+		add_political_power = -15
+		ai_chance = { factor = 4 }
+	}
+}
+country_event = {
+	id = aoh_chi.156
+	title = aoh_chi.156.t
+	desc = aoh_chi.156.d
+	picture = GFX_report_event_generic_communist_congress
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.156.a
+		set_country_flag = CHI_s3_census_assemblies
+		add_ideas = CHI_s3_village_census
+		add_political_power = -15
+		add_manpower = 25000
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.156.b
+		set_country_flag = CHI_s3_census_commissars
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.02
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.157
+	title = aoh_chi.157.t
+	desc = aoh_chi.157.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.157.a
+		set_country_flag = CHI_s3_armed_villages
+		add_ideas = CHI_s3_armed_villages
+		add_stability = -0.03
+		add_manpower = 20000
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.157.b
+		set_country_flag = CHI_s3_commissar_militia
+		add_stability = 0.03
+		add_political_power = -10
+		army_experience = 10
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_nanjing_compromise
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.158
+	title = aoh_chi.158.t
+	desc = aoh_chi.158.d
+	picture = GFX_report_event_chinese_officers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.158.a
+		set_country_flag = CHI_s3_rectified_hard
+		add_stability = -0.03
+		add_political_power = 15
+		add_war_support = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				NOT = { has_country_flag = CHI_nanjing_compromise }
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.158.b
+		set_country_flag = CHI_s3_kmt_officers_kept
+		if = {
+			limit = { has_country_flag = CHI_nanjing_compromise }
+			add_stability = 0.01
+		}
+		else = { add_stability = -0.01 }
+		army_experience = 15
+		add_political_power = -10
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_nanjing_compromise
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.159
+	title = aoh_chi.159.t
+	desc = aoh_chi.159.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.159.a
+		set_country_flag = CHI_s3_suppression_program
+		aoh_res_suppress = yes
+		add_stability = -0.02
+		add_political_power = -10
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.159.b
+		set_country_flag = CHI_s3_whispers_left
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.159.c
+		trigger = { has_country_flag = CHI_seal_shards }
+		set_country_flag = CHI_s3_shards_split
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_chi_s3_shards_split }
+			}
+			set_global_flag = aoh_rk_chi_s3_shards_split
+			aoh_res_m2 = yes
+		}
+		add_stability = -0.01
+		add_political_power = -15
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.160
+	title = aoh_chi.160.t
+	desc = aoh_chi.160.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.160.a
+		set_country_flag = CHI_s3_lishan_guard
+		army_experience = 10
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.160.b
+		set_country_flag = CHI_s3_leaflets_seized
+		add_stability = -0.02
+		add_political_power = 10
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_seal_shards
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.161
+	title = aoh_chi.161.t
+	desc = aoh_chi.161.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_seal_adviser
+	}
+	option = {
+		name = aoh_chi.161.a
+		set_country_flag = CHI_s3_adviser_guarded
+		add_political_power = -10
+		add_stability = 0.01
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = industry
+		}
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.161.b
+		set_country_flag = CHI_s3_adviser_audited
+		add_political_power = -20
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.161.c
+		set_country_flag = CHI_s3_adviser_silenced
+		add_stability = -0.02
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.162
+	title = aoh_chi.162.t
+	desc = aoh_chi.162.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.162.a
+		set_country_flag = CHI_s3_industry_requisitioned
+		add_ideas = CHI_s3_evacuated_industry
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = CHI_nanjing_compromise }
+			clr_country_flag = CHI_nanjing_compromise
+			add_stability = -0.04
+		}
+		else = { add_stability = -0.03 }
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				NOT = { has_country_flag = CHI_nanjing_compromise }
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.162.b
+		set_country_flag = CHI_s3_industry_bought
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_political_power = -25
+		add_stability = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_nanjing_compromise
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.163
+	title = aoh_chi.163.t
+	desc = aoh_chi.163.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.163.a
+		set_country_flag = CHI_s3_treaties_torn
+		add_stability = 0.02
+		add_war_support = 0.04
+		add_political_power = -15
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.163.b
+		set_country_flag = CHI_s3_treaties_revised
+		add_political_power = 15
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		add_stability = 0.01
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_global_flag = aoh_ms_w6_empire_atlantic
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.164
+	title = aoh_chi.164.t
+	desc = aoh_chi.164.d
+	picture = GFX_report_event_chinese_soldiers_fighting
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.164.a
+		set_country_flag = CHI_s3_border_regular
+		CHI_s3_start_border_war = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.164.b
+		set_country_flag = CHI_s3_border_batteries
+		add_ideas = CHI_s3_spent_batteries
+		add_political_power = -10
+		CHI_s3_start_border_war = yes
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_stability < 0.4
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.165
+	title = aoh_chi.165.t
+	desc = aoh_chi.165.d
+	picture = GFX_report_event_chinese_soldiers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	immediate = {
+		set_country_flag = CHI_jap_border_won
+		set_country_flag = CHI_jap_border_done
+		if = {
+			limit = { has_idea = CHI_s3_spent_batteries }
+			remove_ideas = CHI_s3_spent_batteries
+		}
+	}
+	option = {
+		name = aoh_chi.165.a
+		set_country_flag = CHI_s3_border_held
+		if = {
+			limit = {
+				609 = {
+					owner = {
+						OR = {
+							tag = JAP
+							is_subject_of = JAP
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 609
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=609"
+		}
+		add_ideas = CHI_s3_eastern_line
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		add_stability = 0.02
+		add_war_support = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.165.b
+		set_country_flag = CHI_s3_border_quiet
+		add_political_power = 15
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.166
+	title = aoh_chi.166.t
+	desc = aoh_chi.166.d
+	picture = GFX_report_event_chinese_soldiers_running
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	immediate = {
+		set_country_flag = CHI_jap_border_lost
+		set_country_flag = CHI_jap_border_done
+		if = {
+			limit = { has_idea = CHI_s3_spent_batteries }
+			remove_ideas = CHI_s3_spent_batteries
+		}
+	}
+	option = {
+		name = aoh_chi.166.a
+		set_country_flag = CHI_s3_buffer_signed
+		add_ideas = CHI_s3_border_buffer
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_drift_p5 = yes
+		}
+		add_stability = -0.03
+		add_political_power = -15
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.166.b
+		set_country_flag = CHI_s3_buffer_refused
+		add_stability = -0.01
+		add_war_support = -0.03
+		add_political_power = -5
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_ruler_mao
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.167
+	title = aoh_chi.167.t
+	desc = aoh_chi.167.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.167.a
+		set_country_flag = CHI_s3x_weights_issued
+		add_political_power = -10
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.167.b
+		set_country_flag = CHI_s3x_old_measures
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.167.c
+		set_country_flag = CHI_s3x_merchants_punished
+		add_stability = -0.02
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.168
+	title = aoh_chi.168.t
+	desc = aoh_chi.168.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.168.a
+		set_country_flag = CHI_s3x_patrols_doubled
+		army_experience = 10
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.168.b
+		set_country_flag = CHI_s3x_hold_fire
+		add_war_support = -0.02
+		add_stability = 0.01
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.168.c
+		set_country_flag = CHI_s3x_pulled_back
+		add_political_power = -5
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.169
+	title = aoh_chi.169.t
+	desc = aoh_chi.169.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_jap_border_done
+	}
+	option = {
+		name = aoh_chi.169.a
+		set_country_flag = CHI_s3x_tally_published
+		if = {
+			limit = { has_country_flag = CHI_jap_border_won }
+			add_war_support = 0.02
+			add_political_power = 5
+		}
+		else = {
+			add_war_support = -0.02
+			add_stability = -0.01
+		}
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_jap_border_won
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.169.b
+		set_country_flag = CHI_s3x_tally_hidden
+		add_political_power = -10
+		add_stability = 0.01
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_jap_border_lost
+			}
+		}
+	}
+}
+news_event = {
+	id = aoh_chi.170
+	title = aoh_chi.170.t
+	desc = aoh_chi.170.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_chi.170.a
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.200
+	title = aoh_chi.200.t
+	desc = aoh_chi.200.d
+	picture = GFX_report_event_soviet_tanks_snow
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.200.a
+		set_country_flag = CHI_s4_watch_amur
+		add_political_power = -10
+		add_war_support = 0.02
+		army_experience = 10
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.200.b
+		set_country_flag = CHI_s4_wait_for_w7
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.200.c
+		trigger = {
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_lenin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_lenin_role
+						value = 1
+						compare = equals
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_p_marx_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_marx_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = CHI_s4_moscow_channel
+		add_political_power = -10
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_ruler_mao
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.201
+	title = aoh_chi.201.t
+	desc = aoh_chi.201.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.201.a
+		set_country_flag = CHI_barkenko_secret
+		add_ideas = CHI_s4_closed_commission
+		add_political_power = -15
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 2
+				NOT = { has_country_flag = CHI_ruler_mao }
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.201.b
+		set_country_flag = CHI_barkenko_burned
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_chi_burn_notebooks }
+			}
+			set_global_flag = aoh_rk_chi_burn_notebooks
+			aoh_res_m3 = yes
+		}
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_ruler_mao
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.201.c
+		set_country_flag = CHI_barkenko_read
+		add_political_power = -5
+		add_tech_bonus = {
+			bonus = 0.15
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.202
+	title = aoh_chi.202.t
+	desc = aoh_chi.202.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_p_qin_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_qin_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_qin
+		NOT = { has_global_flag = aoh_p_qin_soft }
+	}
+	immediate = { set_country_flag = CHI_s4_legend_seen }
+	option = {
+		name = aoh_chi.202.a
+		aoh_p_qin_legend_accept = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		set_country_flag = CHI_s4_legend_obeyed
+		add_stability = -0.02
+		add_war_support = 0.06
+		add_manpower = 30000
+		country_event = aoh_chi.217
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.202.b
+		add_stability = -0.1
+		set_country_flag = CHI_s4_legend_refused
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.203
+	title = aoh_chi.203.t
+	desc = aoh_chi.203.d
+	picture = GFX_report_event_bunker_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_p_qin_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_qin_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_qin
+		NOT = { has_global_flag = aoh_p_qin_soft }
+	}
+	immediate = {
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_m50 = yes
+		}
+	}
+	option = {
+		name = aoh_chi.203.a
+		set_country_flag = CHI_s4_vault_bunker
+		add_stability = -0.03
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.203.b
+		set_country_flag = CHI_s4_decrees_restored
+		add_political_power = -30
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.204
+	title = aoh_chi.204.t
+	desc = aoh_chi.204.d
+	picture = GFX_report_event_PRC_mao_in_cave
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_ruler_mao
+	}
+	option = {
+		name = aoh_chi.204.a
+		set_country_flag = CHI_s4_north_corps
+		add_war_support = 0.05
+		add_stability = -0.02
+		add_manpower = 40000
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.204.b
+		set_country_flag = CHI_s4_amur_treaty
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_s4_moscow_channel
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.205
+	title = aoh_chi.205.t
+	desc = aoh_chi.205.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		NOT = { has_country_flag = CHI_ruler_mao }
+	}
+	option = {
+		name = aoh_chi.205.a
+		set_country_flag = CHI_s4_north_corps
+		add_war_support = 0.04
+		add_manpower = 40000
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.205.b
+		set_country_flag = CHI_s4_amur_treaty
+		add_stability = 0.03
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_s4_moscow_channel
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.206
+	title = aoh_chi.206.t
+	desc = aoh_chi.206.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		NOT = { has_country_flag = CHI_ruler_mao }
+	}
+	option = {
+		name = aoh_chi.206.a
+		set_country_flag = CHI_s4_generals_court
+		add_war_support = 0.04
+		add_manpower = 30000
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.206.b
+		set_country_flag = CHI_s4_vault_guard
+		add_political_power = -15
+		add_stability = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_ruler_regency
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.207
+	title = aoh_chi.207.t
+	desc = aoh_chi.207.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_p_qin_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_qin_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_qin
+	}
+	option = {
+		name = aoh_chi.207.a
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p10 = yes
+		}
+		set_country_flag = CHI_s4_alchemists
+		add_political_power = -15
+		add_stability = -0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.207.b
+		set_country_flag = CHI_s4_generals_hold
+		add_stability = 0.02
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.207.c
+		set_country_flag = CHI_s4_regency_prepared
+		add_political_power = -10
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.208
+	title = aoh_chi.208.t
+	desc = aoh_chi.208.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		NOT = { has_country_flag = CHI_ruler_mao }
+	}
+	option = {
+		name = aoh_chi.208.a
+		set_country_flag = CHI_s4_empty_throne_kept
+		add_war_support = 0.04
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.208.b
+		set_country_flag = CHI_s4_throne_revised
+		add_stability = 0.03
+		add_political_power = -10
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_ruler_civil
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.209
+	title = aoh_chi.209.t
+	desc = aoh_chi.209.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_ruler_mao
+	}
+	option = {
+		name = aoh_chi.209.a
+		set_country_flag = CHI_s4_shards_guarded
+		add_political_power = -10
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.209.b
+		trigger = {
+			check_variable = {
+				var = global.aoh_a_jade_st
+				value = 2
+				compare = equals
+			}
+		}
+		aoh_a_jade_destroy = yes
+		set_country_flag = CHI_s4_shards_destroyed
+		add_stability = -0.02
+		add_war_support = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_barkenko_burned
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.210
+	title = aoh_chi.210.t
+	desc = aoh_chi.210.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_ruler_mao
+	}
+	option = {
+		name = aoh_chi.210.a
+		set_country_flag = CHI_s4_adviser_kept
+		add_political_power = -10
+		add_stability = 0.01
+		ai_chance = { factor = 4 }
+	}
+	option = {
+		name = aoh_chi.210.b
+		trigger = { has_global_flag = aoh_p_qin_soft }
+		aoh_p_qin_abdicate = yes
+		set_country_flag = CHI_s4_adviser_abdicated
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.210.c
+		trigger = { has_global_flag = aoh_p_qin_soft }
+		aoh_a_jade_break = yes
+		set_country_flag = CHI_s4_seal_broken_late
+		add_stability = -0.03
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.211
+	title = aoh_chi.211.t
+	desc = aoh_chi.211.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.211.a
+		set_country_flag = CHI_s4_road_forced
+		add_ideas = CHI_s4_northern_supply
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		else = { add_stability = -0.04 }
+		add_stability = -0.03
+		add_political_power = -10
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.211.b
+		set_country_flag = CHI_s4_road_compact
+		add_ideas = CHI_s4_frontier_compact
+		add_political_power = -20
+		add_stability = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_ruler_mao
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.212
+	title = aoh_chi.212.t
+	desc = aoh_chi.212.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_ruler_mao
+	}
+	option = {
+		name = aoh_chi.212.a
+		set_country_flag = CHI_s4x_ring_expedition
+		add_political_power = -10
+		army_experience = 5
+		country_event = aoh_chi.216
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.212.b
+		set_country_flag = CHI_s4x_ring_buried
+		add_stability = -0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.212.c
+		trigger = { has_country_flag = CHI_s4_moscow_channel }
+		set_country_flag = CHI_s4x_ring_to_moscow
+		add_political_power = -5
+		add_tech_bonus = {
+			bonus = 0.1
+			uses = 1
+			category = electronics
+		}
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.213
+	title = aoh_chi.213.t
+	desc = aoh_chi.213.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		NOT = { has_country_flag = CHI_ruler_mao }
+		OR = {
+			has_country_flag = CHI_barkenko_secret
+			has_country_flag = CHI_barkenko_read
+		}
+	}
+	option = {
+		name = aoh_chi.213.a
+		set_country_flag = CHI_s4x_sheet_vault
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		add_stability = -0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.213.b
+		set_country_flag = CHI_s4x_sheet_council
+		add_political_power = -5
+		add_stability = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_ruler_regency
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.213.c
+		set_country_flag = CHI_s4x_sheet_burned
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.214
+	title = aoh_chi.214.t
+	desc = aoh_chi.214.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_path_kmt
+	}
+	option = {
+		name = aoh_chi.214.a
+		set_country_flag = CHI_s4x_kmt_copies_given
+		add_political_power = 15
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.214.b
+		set_country_flag = CHI_s4x_kmt_intel_kept
+		army_experience = 10
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.214.c
+		set_country_flag = CHI_s4x_kmt_refused
+		add_war_support = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_chi.215
+	title = aoh_chi.215.t
+	desc = aoh_chi.215.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_chi.215.a
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.216
+	title = aoh_chi.216.t
+	desc = aoh_chi.216.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_ruler_mao
+	}
+	option = {
+		name = aoh_chi.216.a
+		set_country_flag = CHI_s4x_seal_warned
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.216.b
+		set_country_flag = CHI_s4x_seal_hidden
+		add_stability = -0.02
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.217
+	title = aoh_chi.217.t
+	desc = aoh_chi.217.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		NOT = { has_country_flag = CHI_ruler_mao }
+	}
+	option = {
+		name = aoh_chi.217.a
+		set_country_flag = CHI_s4x_districts_archived
+		add_political_power = -10
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.217.b
+		set_country_flag = CHI_s4x_old_names_kept
+		add_stability = -0.01
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_ruler_regency
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.217.c
+		add_war_support = 0.04
+		add_manpower = 20000
+		add_stability = -0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.250
+	title = aoh_chi.250.t
+	desc = aoh_chi.250.d
+	picture = GFX_report_event_chinese_soldiers_mountain
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_p_qin_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_qin_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_qin
+	}
+	immediate = { set_country_flag = CHI_s5_contour_seen }
+	option = {
+		name = aoh_chi.250.a
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_qin
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_chi_w8c_contour }
+			}
+			set_global_flag = aoh_rk_chi_w8c_contour
+			aoh_res_p8 = yes
+		}
+		aoh_p_qin_drift_p5 = yes
+		aoh_p_qin_design_p3 = yes
+		set_country_flag = CHI_s5_contour_used
+		add_war_support = 0.05
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.250.b
+		set_country_flag = CHI_s5_pass_by_infantry
+		add_stability = -0.03
+		add_war_support = -0.03
+		add_political_power = -20
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.AOH_resonance
+					value = 50
+					compare = greater_than_or_equals
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.251
+	title = aoh_chi.251.t
+	desc = aoh_chi.251.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.251.a
+		set_country_flag = CHI_s5_kyiv_channel
+		add_war_support = 0.03
+		add_political_power = -15
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.251.b
+		set_country_flag = CHI_s5_scorched_steppe
+		add_war_support = 0.04
+		add_stability = -0.04
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.251.c
+		set_country_flag = CHI_s5_elastic_line
+		add_stability = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.252
+	title = aoh_chi.252.t
+	desc = aoh_chi.252.d
+	picture = GFX_report_event_SOV_mongolia_fortify_border
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.252.a
+		set_country_flag = CHI_s5_border_closed
+		add_ideas = CHI_s5_closed_frontier
+		add_stability = 0.03
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_qin
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.252.b
+		set_country_flag = CHI_s5_border_window
+		add_ideas = CHI_s5_open_window
+		add_political_power = 15
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				OR = {
+					has_country_flag = CHI_path_mao
+					has_country_flag = CHI_path_kmt
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.253
+	title = aoh_chi.253.t
+	desc = aoh_chi.253.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.AOH_resonance
+			value = 75
+			compare = greater_than_or_equals
+		}
+	}
+	option = {
+		name = aoh_chi.253.a
+		set_country_flag = CHI_s5_dusk_warned
+		add_war_support = 0.03
+		add_stability = -0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.253.b
+		set_country_flag = CHI_s5_dusk_sealed
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.253.c
+		trigger = { has_country_flag = CHI_s5_border_window }
+		set_country_flag = CHI_s5_dusk_bought
+		add_political_power = -10
+		add_research_slot = 1
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.254
+	title = aoh_chi.254.t
+	desc = aoh_chi.254.d
+	picture = GFX_report_event_soviet_invasion_map
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.AOH_resonance
+			value = 75
+			compare = less_than
+		}
+	}
+	option = {
+		name = aoh_chi.254.a
+		set_country_flag = CHI_s5_watch_north
+		add_political_power = -20
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.254.b
+		set_country_flag = CHI_s5_calm_press
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.254.c
+		trigger = { has_country_flag = CHI_s5_border_window }
+		set_country_flag = CHI_s5_sold_rumors
+		add_political_power = -10
+		add_research_slot = 1
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.255
+	title = aoh_chi.255.t
+	desc = aoh_chi.255.d
+	picture = GFX_report_event_chinese_officers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_p_qin_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_qin_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_qin
+	}
+	option = {
+		name = aoh_chi.255.a
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_qin
+		}
+		aoh_p_qin_design_p5 = yes
+		set_country_flag = CHI_s5_census_dictated
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.255.b
+		set_country_flag = CHI_s5_census_delegated
+		add_stability = 0.03
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_chi.256
+	title = aoh_chi.256.t
+	desc = aoh_chi.256.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.256.a
+		set_country_flag = CHI_s5_civil_statute
+		add_stability = 0.05
+		add_political_power = -15
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.256.b
+		set_country_flag = CHI_s5_regency_prolonged
+		add_political_power = 15
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.257
+	title = aoh_chi.257.t
+	desc = aoh_chi.257.d
+	picture = GFX_report_event_generic_communist_congress
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.257.a
+		set_country_flag = CHI_s5_republic_consolidated
+		add_stability = 0.04
+		add_war_support = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.257.b
+		set_country_flag = CHI_s5_archive_watch
+		add_political_power = 10
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.258
+	title = aoh_chi.258.t
+	desc = aoh_chi.258.d
+	picture = GFX_report_event_chinese_soldiers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.258.a
+		set_country_flag = CHI_s5_buffer_held
+		add_war_support = 0.05
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.258.b
+		set_country_flag = CHI_s5_army_home
+		add_stability = 0.04
+		add_manpower = 20000
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.259
+	title = aoh_chi.259.t
+	desc = aoh_chi.259.d
+	picture = GFX_report_event_chinese_soldiers_running
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.259.a
+		set_country_flag = CHI_s5_second_line
+		add_political_power = -20
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.259.b
+		set_country_flag = CHI_s5_belt_on_paper
+		add_stability = 0.03
+		add_war_support = -0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.260
+	title = aoh_chi.260.t
+	desc = aoh_chi.260.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.260.a
+		set_country_flag = CHI_s5_archive_to_civil
+		add_stability = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.260.b
+		set_country_flag = CHI_s5_court_beyond_river
+		add_war_support = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.261
+	title = aoh_chi.261.t
+	desc = aoh_chi.261.d
+	picture = GFX_report_event_china_politicians_captured
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.261.a
+		set_country_flag = CHI_s5_lists_kept
+		add_war_support = 0.03
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.261.b
+		set_country_flag = CHI_s5_service_to_lord
+		add_stability = 0.04
+		add_war_support = -0.04
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.262
+	title = aoh_chi.262.t
+	desc = aoh_chi.262.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_br_ru_w8c
+	}
+	option = {
+		name = aoh_chi.262.a
+		set_country_flag = CHI_s5x_grain_requisitioned
+		add_political_power = 10
+		add_stability = -0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.262.b
+		set_country_flag = CHI_s5x_grain_shared
+		add_stability = 0.03
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.262.c
+		set_country_flag = CHI_s5x_grain_stored
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.263
+	title = aoh_chi.263.t
+	desc = aoh_chi.263.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_br_w8c_running
+	}
+	option = {
+		name = aoh_chi.263.a
+		set_country_flag = CHI_s5x_intercept_public
+		add_war_support = 0.04
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.263.b
+		set_country_flag = CHI_s5x_intercept_answered
+		add_political_power = -5
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.263.c
+		set_country_flag = CHI_s5x_intercept_sealed
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.264
+	title = aoh_chi.264.t
+	desc = aoh_chi.264.d
+	picture = GFX_report_event_chinese_soldiers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_br_w8c_running
+	}
+	option = {
+		name = aoh_chi.264.a
+		set_country_flag = CHI_s5x_pow_tried
+		add_war_support = 0.03
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.264.b
+		set_country_flag = CHI_s5x_pow_archived
+		army_experience = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.264.c
+		set_country_flag = CHI_s5x_pow_released
+		add_stability = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.265
+	title = aoh_chi.265.t
+	desc = aoh_chi.265.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_br_ru_w8u
+	}
+	option = {
+		name = aoh_chi.265.a
+		set_country_flag = CHI_s5x_refugees_camped
+		add_manpower = 10000
+		add_stability = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.265.b
+		set_country_flag = CHI_s5x_refugees_returned
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.266
+	title = aoh_chi.266.t
+	desc = aoh_chi.266.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_p_qin_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_qin_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_qin
+	}
+	option = {
+		name = aoh_chi.266.a
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_qin
+		}
+		set_country_flag = CHI_s5x_seal_locked
+		add_stability = -0.01
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.266.b
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_qin
+		}
+		set_country_flag = CHI_s5x_seal_recorded
+		aoh_p_qin_design_p3 = yes
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+}
+news_event = {
+	id = aoh_chi.267
+	title = aoh_chi.267.t
+	desc = aoh_chi.267.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_chi.267.a
+		set_country_flag = CHI_s5x_world_read_north
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.300
+	title = aoh_chi.300.t
+	desc = aoh_chi.300.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.300.a
+		set_country_flag = CHI_s6_oath
+		add_war_support = 0.05
+		add_stability = -0.05
+		country_event = aoh_chi.306
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.300.b
+		set_country_flag = CHI_s6_declined
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.301
+	title = aoh_chi.301.t
+	desc = aoh_chi.301.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_a_jade_st
+			value = 2
+			compare = equals
+		}
+	}
+	option = {
+		name = aoh_chi.301.a
+		set_country_flag = CHI_s6_testimony
+		set_country_flag = CHI_s6_wit_keeper
+		add_war_support = 0.05
+		country_event = aoh_chi.300
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.301.b
+		set_country_flag = CHI_s6_testimony
+		set_country_flag = CHI_s6_wit_doctor
+		add_stability = 0.03
+		country_event = aoh_chi.300
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.301.c
+		set_country_flag = CHI_s6_declined
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.302
+	title = aoh_chi.302.t
+	desc = aoh_chi.302.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.302.a
+		set_country_flag = CHI_s6_last_words
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.303
+	title = aoh_chi.303.t
+	desc = aoh_chi.303.d
+	picture = GFX_report_event_chinese_soldiers_city_ruin
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.303.a
+		set_country_flag = CHI_s6_garrisons
+		add_war_support = 0.05
+		add_stability = -0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.303.b
+		set_country_flag = CHI_s6_civil_rule
+		add_stability = 0.05
+		add_political_power = 30
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.304
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { tag = CHI }
+	option = {
+		CHI_clear_rulers = yes
+		add_ideas = CHI_s6_second_banner
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.305
+	title = aoh_chi.305.t
+	desc = aoh_chi.305.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.305.a
+		set_country_flag = CHI_s6x_scouts
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.305.b
+		set_country_flag = CHI_s6x_guarded
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.305.c
+		set_country_flag = CHI_s6x_denied
+		add_war_support = -0.03
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_chi.306
+	title = aoh_chi.306.t
+	desc = aoh_chi.306.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s6_oath
+	}
+	option = {
+		name = aoh_chi.306.a
+		set_country_flag = CHI_s6x_witnessed
+		add_war_support = 0.03
+		country_event = aoh_chi.307
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_s6x_scouts
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.306.b
+		set_country_flag = CHI_s6x_disputed
+		add_stability = -0.02
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.306.c
+		set_country_flag = CHI_s6x_delayed
+		add_stability = 0.01
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_s6x_guarded
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.307
+	title = aoh_chi.307.t
+	desc = aoh_chi.307.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s6x_witnessed
+	}
+	option = {
+		name = aoh_chi.307.a
+		set_country_flag = CHI_s6x_checked
+		add_war_support = 0.02
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.307.b
+		set_country_flag = CHI_s6x_doubt
+		add_war_support = -0.02
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_s6x_disputed
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.308
+	title = aoh_chi.308.t
+	desc = aoh_chi.308.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s6_closed
+	}
+	option = {
+		name = aoh_chi.308.a
+		set_country_flag = CHI_s6x_announced
+		add_war_support = 0.03
+		add_stability = -0.01
+		country_event = aoh_chi.309
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.308.b
+		set_country_flag = CHI_s6x_silenced
+		add_stability = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.308.c
+		set_country_flag = CHI_s6x_archived
+		add_political_power = 10
+		ai_chance = { factor = 0 }
+	}
+}
+news_event = {
+	id = aoh_chi.309
+	title = aoh_chi.309.t
+	desc = aoh_chi.309.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_chi.309.a
+		set_country_flag = CHI_s6x_world_told
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.350
+	title = aoh_chi.350.t
+	desc = aoh_chi.350.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.350.a
+		set_country_flag = CHI_s7_scanned
+		set_country_flag = CHI_s7_cities_logged
+		add_stability = -0.02
+		add_war_support = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.350.b
+		set_country_flag = CHI_s7_scanned
+		set_country_flag = CHI_s7_stamps_pulled
+		add_ideas = CHI_s7_stamped_maps
+		add_stability = 0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				check_variable = {
+					var = global.AOH_resonance
+					value = 95
+					compare = greater_than_or_equals
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_chi.351
+	title = aoh_chi.351.t
+	desc = aoh_chi.351.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.351.a
+		set_country_flag = CHI_s7_scanned
+		set_country_flag = CHI_s7_quiet_survey
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.351.b
+		set_country_flag = CHI_s7_scanned
+		set_country_flag = CHI_s7_quiet_survey
+		add_political_power = 20
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.352
+	title = aoh_chi.352.t
+	desc = aoh_chi.352.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	immediate = {
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			set_country_flag = CHI_s7_qin_ruled
+		}
+	}
+	option = {
+		name = aoh_chi.352.a
+		set_country_flag = CHI_s7_choice_made
+		set_country_flag = CHI_s7_suppressed
+		aoh_res_suppress = yes
+		add_stability = -0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				check_variable = {
+					var = global.AOH_resonance
+					value = 75
+					compare = greater_than_or_equals
+				}
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.352.b
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_qin
+		}
+		set_country_flag = CHI_s7_choice_made
+		set_country_flag = CHI_s7_qin_abdicated
+		aoh_p_qin_abdicate = yes
+		CHI_clear_rulers = yes
+		CHI_install_regency = yes
+		set_country_flag = CHI_regency_active
+		add_stability = -0.03
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.352.c
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_qin
+			check_variable = {
+				var = global.aoh_a_jade_st
+				value = 1
+				compare = equals
+			}
+		}
+		set_country_flag = CHI_s7_choice_made
+		set_country_flag = CHI_s7_qin_broke
+		aoh_a_jade_break = yes
+		CHI_clear_rulers = yes
+		CHI_install_regency = yes
+		set_country_flag = CHI_regency_active
+		add_stability = -0.05
+		add_war_support = -0.03
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.352.d
+		trigger = { has_global_flag = aoh_p_qin_soft }
+		set_country_flag = CHI_s7_choice_made
+		set_country_flag = CHI_s7_adviser_dismissed
+		aoh_p_qin_abdicate = yes
+		add_stability = -0.02
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				check_variable = {
+					var = global.AOH_resonance
+					value = 90
+					compare = greater_than_or_equals
+				}
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.352.e
+		trigger = {
+			has_global_flag = aoh_p_qin_soft
+			check_variable = {
+				var = global.aoh_a_jade_st
+				value = 1
+				compare = equals
+			}
+		}
+		set_country_flag = CHI_s7_choice_made
+		set_country_flag = CHI_s7_adviser_broke
+		aoh_a_jade_break = yes
+		add_stability = -0.04
+		add_war_support = 0.02
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.352.f
+		set_country_flag = CHI_s7_choice_made
+		set_country_flag = CHI_s7_refused
+		if = {
+			limit = { has_global_flag = aoh_p_qin_soft }
+			set_country_flag = CHI_s7_adviser_live
+		}
+		add_war_support = 0.02
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_chi.353
+	title = aoh_chi.353.t
+	desc = aoh_chi.353.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.353.a
+		set_country_flag = CHI_s7_stone_hidden
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.353.b
+		set_country_flag = CHI_s7_stone_archived
+		add_political_power = 20
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.354
+	title = aoh_chi.354.t
+	desc = aoh_chi.354.d
+	picture = GFX_report_event_chinese_officers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.354.a
+		set_country_flag = CHI_s7_watch_kept
+		add_ideas = CHI_s7_living_measure
+		add_stability = -0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.354.b
+		set_country_flag = CHI_s7_will_written
+		add_stability = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.355
+	title = aoh_chi.355.t
+	desc = aoh_chi.355.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.355.a
+		set_country_flag = CHI_s7_charter_signed
+		add_ideas = CHI_s7_regency_charter
+		add_political_power = 25
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.355.b
+		set_country_flag = CHI_s7_charter_blank
+		add_stability = 0.01
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.355.c
+		trigger = { has_global_flag = aoh_p_qin_soft }
+		set_country_flag = CHI_s7_charter_seal_clause
+		add_stability = -0.01
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.356
+	title = aoh_chi.356.t
+	desc = aoh_chi.356.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.356.a
+		set_country_flag = CHI_s7_prefectures
+		add_stability = -0.03
+		add_war_support = 0.04
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.356.b
+		set_country_flag = CHI_s7_relay_nodes
+		add_stability = 0.02
+		add_political_power = -20
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.356.c
+		trigger = { has_country_flag = CHI_ruler_mao }
+		set_country_flag = CHI_s7_mao_dead
+		CHI_install_civil = yes
+		set_country_flag = CHI_regency_active
+		add_stability = -0.06
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_chi.357
+	title = aoh_chi.357.t
+	desc = aoh_chi.357.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.357.a
+		trigger = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = CHI_s7_succession_regency
+		CHI_clear_rulers = yes
+		CHI_install_regency = yes
+		set_country_flag = CHI_regency_active
+		add_stability = 0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.357.b
+		trigger = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = CHI_s7_succession_civil
+		CHI_install_civil = yes
+		set_country_flag = CHI_regency_active
+		add_stability = -0.02
+		add_political_power = 20
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.357.c
+		trigger = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = CHI_s7_succession_junta
+		CHI_install_junta = yes
+		add_stability = -0.04
+		add_war_support = 0.05
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.358
+	title = aoh_chi.358.t
+	desc = aoh_chi.358.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.358.a
+		set_country_flag = CHI_s7_adviser_buried
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.358.b
+		set_country_flag = CHI_s7_adviser_unrecorded
+		add_political_power = 15
+		add_stability = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.359
+	title = aoh_chi.359.t
+	desc = aoh_chi.359.d
+	picture = GFX_report_event_chinese_soldiers_city_ruin
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.359.a
+		set_country_flag = CHI_s7_tombs_opened
+		add_stability = -0.02
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.359.b
+		set_country_flag = CHI_s7_tombs_sealed
+		add_stability = 0.02
+		add_political_power = -15
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.360
+	title = aoh_chi.360.t
+	desc = aoh_chi.360.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.360.a
+		set_country_flag = CHI_s7_logs_sealed
+		add_ideas = CHI_s7_contained_measure
+		add_stability = 0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.360.b
+		set_country_flag = CHI_s7_watch_continues
+		add_political_power = 25
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.361
+	title = aoh_chi.361.t
+	desc = aoh_chi.361.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s7_containment
+	}
+	option = {
+		name = aoh_chi.361.a
+		set_country_flag = CHI_s7_doors_over_containment
+		set_country_flag = CHI_s7_ash_here
+		add_stability = -0.04
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.362
+	title = aoh_chi.362.t
+	desc = aoh_chi.362.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s7_containment
+	}
+	immediate = {
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_p_qin_die = yes
+		}
+	}
+	option = {
+		name = aoh_chi.362.a
+		trigger = {
+			has_country_flag = CHI_s7_qin_unfinished
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = CHI_s7_doors_over_containment
+		set_country_flag = CHI_s7_age_here
+		set_country_flag = CHI_s7_succession_regency
+		CHI_clear_rulers = yes
+		CHI_install_regency = yes
+		set_country_flag = CHI_regency_active
+		add_stability = -0.02
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.362.b
+		trigger = {
+			has_country_flag = CHI_s7_qin_unfinished
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_qin_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_qin_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		set_country_flag = CHI_s7_doors_over_containment
+		set_country_flag = CHI_s7_age_here
+		set_country_flag = CHI_s7_succession_junta
+		CHI_install_junta = yes
+		add_stability = -0.05
+		add_war_support = 0.04
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.362.c
+		trigger = {
+			NOT = { has_country_flag = CHI_s7_qin_unfinished }
+		}
+		set_country_flag = CHI_s7_doors_over_containment
+		set_country_flag = CHI_s7_age_here
+		add_stability = -0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_chi.363
+	title = aoh_chi.363.t
+	desc = aoh_chi.363.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		OR = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 2
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 4
+				compare = equals
+			}
+		}
+	}
+	option = {
+		name = aoh_chi.363.a
+		set_country_flag = CHI_s7_words_spoken
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.364
+	title = aoh_chi.364.t
+	desc = aoh_chi.364.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s7_mao_dead
+	}
+	option = {
+		name = aoh_chi.364.a
+		set_country_flag = CHI_s7_mao_words_spoken
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.365
+	title = aoh_chi.365.t
+	desc = aoh_chi.365.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.365.a
+		set_country_flag = CHI_s7_chronicle_365
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.366
+	title = aoh_chi.366.t
+	desc = aoh_chi.366.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.366.a
+		set_country_flag = CHI_s7_chronicle_366
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.367
+	title = aoh_chi.367.t
+	desc = aoh_chi.367.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.367.a
+		set_country_flag = CHI_s7_chronicle_367
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.368
+	title = aoh_chi.368.t
+	desc = aoh_chi.368.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.368.a
+		set_country_flag = CHI_s7_chronicle_368
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.369
+	title = aoh_chi.369.t
+	desc = aoh_chi.369.d
+	picture = GFX_report_event_PRC_mao_in_cave
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.369.a
+		set_country_flag = CHI_s7_chronicle_369
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.370
+	title = aoh_chi.370.t
+	desc = aoh_chi.370.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.370.a
+		set_country_flag = CHI_s7_chronicle_370
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.371
+	title = aoh_chi.371.t
+	desc = aoh_chi.371.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.371.a
+		set_country_flag = CHI_s7_epilogue_371
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.372
+	title = aoh_chi.372.t
+	desc = aoh_chi.372.d
+	picture = GFX_report_event_communist_leader
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.372.a
+		set_country_flag = CHI_s7_epilogue_372
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.373
+	title = aoh_chi.373.t
+	desc = aoh_chi.373.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.373.a
+		set_country_flag = CHI_s7_epilogue_373
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.374
+	title = aoh_chi.374.t
+	desc = aoh_chi.374.d
+	picture = GFX_report_event_china_infiltration
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.374.a
+		set_country_flag = CHI_s7_epilogue_374
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.375
+	title = aoh_chi.375.t
+	desc = aoh_chi.375.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.375.a
+		set_country_flag = CHI_s7_epilogue_375
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.376
+	title = aoh_chi.376.t
+	desc = aoh_chi.376.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.376.a
+		set_country_flag = CHI_s7_epilogue_376
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.377
+	title = aoh_chi.377.t
+	desc = aoh_chi.377.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.377.a
+		set_country_flag = CHI_s7_epilogue_377
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.378
+	title = aoh_chi.378.t
+	desc = aoh_chi.378.d
+	picture = GFX_report_event_chinese_soldiers_city_ruin
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.378.a
+		set_country_flag = CHI_s7_epilogue_378
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.379
+	title = aoh_chi.379.t
+	desc = aoh_chi.379.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = CHI }
+	option = {
+		name = aoh_chi.379.a
+		set_country_flag = CHI_s7_epilogue_379
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.380
+	title = aoh_chi.380.t
+	desc = aoh_chi.380.d
+	picture = GFX_report_event_generic_china
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s7_scanned
+		has_country_flag = CHI_camp_mao
+	}
+	option = {
+		name = aoh_chi.380.a
+		set_country_flag = CHI_s7x_textbooks_new
+		add_stability = 0.01
+		add_war_support = -0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.380.b
+		set_country_flag = CHI_s7x_textbooks_old
+		add_stability = -0.01
+		add_political_power = 10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.380.c
+		set_country_flag = CHI_s7x_school_closed
+		add_stability = -0.03
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.381
+	title = aoh_chi.381.t
+	desc = aoh_chi.381.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s7_scanned
+	}
+	option = {
+		name = aoh_chi.381.a
+		set_country_flag = CHI_s7x_archive_checked
+		add_tech_bonus = {
+			bonus = 0.05
+			uses = 1
+			category = electronics
+		}
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.381.b
+		set_country_flag = CHI_s7x_archive_burned
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.381.c
+		set_country_flag = CHI_s7x_archive_cleared
+		add_political_power = 15
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_chi.382
+	title = aoh_chi.382.t
+	desc = aoh_chi.382.d
+	picture = GFX_report_event_SOV_mongolia_fortify_border
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s7_scanned
+	}
+	option = {
+		name = aoh_chi.382.a
+		set_country_flag = CHI_s7x_river_news
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_chi.383
+	title = aoh_chi.383.t
+	desc = aoh_chi.383.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CHI
+		has_country_flag = CHI_s7_scanned
+		has_country_flag = CHI_camp_qin
+	}
+	option = {
+		name = aoh_chi.383.a
+		set_country_flag = CHI_s7x_signs_repainted
+		add_stability = 0.02
+		add_war_support = -0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_chi.383.b
+		set_country_flag = CHI_s7x_signs_old
+		add_stability = -0.01
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.383.c
+		set_country_flag = CHI_s7x_signs_both
+		add_stability = 0.01
+		add_war_support = 0.01
+		ai_chance = { factor = 1 }
+	}
+}

@@ -1,0 +1,4360 @@
+add_namespace = aoh_pal
+country_event = {
+	id = aoh_pal.12
+	title = aoh_pal.12.t
+	desc = aoh_pal.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.12.a
+		set_temp_variable = { PAL_unity_d = 10 }
+		PAL_unity_add = yes
+		if = {
+			limit = {
+				NOT = {
+					check_variable = { PAL_unity < 25 }
+				}
+			}
+			clr_country_flag = PAL_split_open
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.12.b
+		set_temp_variable = { PAL_unity_d = -15 }
+		PAL_unity_add = yes
+		add_stability = -0.1
+		set_country_flag = PAL_north_revolt
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.700
+	hidden = yes
+	is_triggered_only = yes
+	option = {
+		set_variable = { PAL_seat_throne = 0 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+			set_variable = { PAL_seat_throne = 1 }
+		}
+		if = {
+			limit = {
+				has_country_flag = PAL_david_under_watch
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 2
+						compare = equals
+					}
+				}
+			}
+			set_variable = { PAL_seat_throne = 2 }
+		}
+		if = {
+			limit = {
+				has_country_flag = PAL_david_desert
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 2
+						compare = equals
+					}
+				}
+			}
+			set_variable = { PAL_seat_throne = 3 }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = PAL_david_captive
+					has_global_flag = aoh_p_david_captive
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 2
+						compare = equals
+					}
+				}
+			}
+			set_variable = { PAL_seat_throne = 4 }
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 3
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 4
+						compare = equals
+					}
+				}
+			}
+			set_variable = { PAL_seat_throne = 5 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { PAL_seat_throne = 6 }
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.101
+	title = aoh_pal.101.t
+	desc = aoh_pal.101.d
+	picture = GFX_report_event_museum
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = {
+		set_country_flag = PAL_clue_returns
+		set_country_flag = PAL_clue_rewrites
+	}
+	option = {
+		name = aoh_pal.101.a
+		set_country_flag = PAL_harp_guarded
+		add_stability = 0.03
+		country_event = aoh_pal.102
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.101.b
+		set_country_flag = PAL_harp_exhibited
+		add_political_power = 15
+		add_stability = -0.02
+		country_event = aoh_pal.102
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.101.c
+		set_country_flag = PAL_harp_mandate_custody
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		country_event = aoh_pal.102
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.102
+	title = aoh_pal.102.t
+	desc = aoh_pal.102.d
+	picture = GFX_report_event_finnish_letter
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.102.a
+		set_country_flag = PAL_barkenko_reply
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.102.b
+		set_country_flag = PAL_barkenko_burned
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.102.c
+		set_country_flag = PAL_barkenko_to_british
+		add_political_power = 10
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.103
+	title = aoh_pal.103.t
+	desc = aoh_pal.103.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.103.a
+		aoh_p_david_arrive_ruler = yes
+		set_country_flag = PAL_receiver_elders
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.103.b
+		aoh_p_david_arrive_ruler = yes
+		set_country_flag = PAL_receiver_rabbis
+		add_stability = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.103.c
+		aoh_p_david_arrive_ruler = yes
+		set_country_flag = PAL_receiver_commissioner
+		add_stability = 0.05
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s1_mandate_guardianship
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.104
+	title = aoh_pal.104.t
+	desc = aoh_pal.104.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.104.a
+		set_country_flag = PAL_committee_backed
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.104.b
+		set_country_flag = PAL_agency_settlements
+		add_political_power = 15
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.104.c
+		set_country_flag = PAL_mediator
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_pal.105
+	title = aoh_pal.105.t
+	desc = aoh_pal.105.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = { set_country_flag = PAL_clue_mirror }
+	option = {
+		name = aoh_pal.105.a
+		set_country_flag = PAL_tomb_statusquo
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.105.b
+		set_country_flag = PAL_tomb_shared
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_political_power = -10
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.105.c
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_david_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_david
+		}
+		set_country_flag = PAL_tomb_royal
+		set_temp_variable = { PAL_unity_d = -10 }
+		PAL_unity_add = yes
+		aoh_p_david_design_p5 = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.106
+	title = aoh_pal.106.t
+	desc = aoh_pal.106.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.106.a
+		set_country_flag = PAL_leaning_council
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 0.1
+				has_country_flag = PAL_tomb_royal
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.106.b
+		set_country_flag = PAL_leaning_covenant
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_war_support = 0.05
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 10
+				has_country_flag = PAL_tomb_royal
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.107
+	title = aoh_pal.107.t
+	desc = aoh_pal.107.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.107.a
+		set_country_flag = PAL_map_printed
+		aoh_p_david_design_p5 = yes
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 4
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.107.b
+		set_country_flag = PAL_names_in_speeches
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.107.c
+		trigger = { has_country_flag = PAL_path_council }
+		set_country_flag = PAL_names_in_assembly
+		aoh_p_david_design_p3 = yes
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 4 }
+	}
+}
+country_event = {
+	id = aoh_pal.110
+	title = aoh_pal.110.t
+	desc = aoh_pal.110.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.110.a
+		set_country_flag = PAL_commissioner_guarantees
+		add_stability = 0.05
+		add_political_power = -15
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.110.b
+		add_political_power = 10
+		add_stability = -0.02
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_country_flag = PAL_receiver_commissioner
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.111
+	title = aoh_pal.111.t
+	desc = aoh_pal.111.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.111.a
+		set_country_flag = PAL_agency_ally
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.111.b
+		add_political_power = 15
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.115
+	title = aoh_pal.115.t
+	desc = aoh_pal.115.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = { set_country_flag = PAL_clue_rewrites }
+	option = {
+		name = aoh_pal.115.a
+		set_country_flag = PAL_psalm_checked
+		add_political_power = -15
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_p_david_drift_m5 = yes
+		}
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.115.b
+		set_country_flag = PAL_psalm_accepted
+		if = {
+			limit = { has_country_flag = PAL_path_covenant }
+			set_temp_variable = { PAL_unity_d = 5 }
+			PAL_unity_add = yes
+		}
+		else = {
+			set_temp_variable = { PAL_unity_d = 1 }
+			PAL_unity_add = yes
+		}
+		add_stability = -0.02
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 4
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.123
+	title = aoh_pal.123.t
+	desc = aoh_pal.123.d
+	picture = GFX_report_event_generic_battle
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = { set_country_flag = PAL_clue_returns }
+	option = {
+		name = aoh_pal.123.a
+		set_country_flag = PAL_rephaim_checked
+		add_political_power = -15
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_p_david_drift_m5 = yes
+		}
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.123.b
+		set_country_flag = PAL_rephaim_rewarded
+		add_war_support = 0.05
+		add_stability = -0.02
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 4
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.125
+	title = aoh_pal.125.t
+	desc = aoh_pal.125.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = { set_country_flag = PAL_clue_rewrites }
+	option = {
+		name = aoh_pal.125.a
+		set_country_flag = PAL_elia_seized
+		add_political_power = -20
+		add_stability = 0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.125.b
+		set_country_flag = PAL_elia_archived
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_p_david_drift_p5 = yes
+		}
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.130
+	title = aoh_pal.130.t
+	desc = aoh_pal.130.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.130.a
+		set_country_flag = PAL_x_testimony_kept
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		country_event = aoh_pal.131
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.130.b
+		set_country_flag = PAL_x_testimony_denied
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		country_event = aoh_pal.131
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.130.c
+		set_country_flag = PAL_x_digger_kept
+		add_political_power = -5
+		country_event = aoh_pal.131
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.131
+	title = aoh_pal.131.t
+	desc = aoh_pal.131.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.131.a
+		set_country_flag = PAL_x_owner_returned
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_political_power = -5
+		country_event = aoh_pal.132
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.131.b
+		set_country_flag = PAL_x_owner_refused
+		add_stability = -0.01
+		country_event = aoh_pal.132
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.131.c
+		set_country_flag = PAL_x_plot_bought
+		add_political_power = -15
+		add_stability = 0.01
+		country_event = aoh_pal.132
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.132
+	title = aoh_pal.132.t
+	desc = aoh_pal.132.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.132.a
+		set_country_flag = PAL_x_house_guarded
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.132.b
+		set_country_flag = PAL_x_house_open
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.132.c
+		set_country_flag = PAL_x_house_hushed
+		add_stability = 0.03
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.133
+	title = aoh_pal.133.t
+	desc = aoh_pal.133.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.133.a
+		set_country_flag = PAL_x_quarters_merchants
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_political_power = -5
+		country_event = aoh_pal.134
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.133.b
+		set_country_flag = PAL_x_quarters_committee
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		country_event = aoh_pal.134
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.133.c
+		set_country_flag = PAL_x_quarters_forced
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -4 }
+		PAL_unity_add = yes
+		country_event = aoh_pal.134
+		ai_chance = { factor = 0 }
+	}
+}
+news_event = {
+	id = aoh_pal.134
+	title = aoh_pal.134.t
+	desc = aoh_pal.134.d
+	picture = GFX_news_event_generic_riot
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_pal.134.a
+		set_country_flag = PAL_x_rumour_read
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.135
+	title = aoh_pal.135.t
+	desc = aoh_pal.135.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.135.a
+		set_country_flag = PAL_x_three_voices
+		set_temp_variable = { PAL_unity_d = 4 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.135.b
+		set_country_flag = PAL_x_voices_closed
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.135.c
+		set_country_flag = PAL_x_voices_letters
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.200
+	title = aoh_pal.200.t
+	desc = aoh_pal.200.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.200.a
+		if = {
+			limit = { has_country_flag = PAL_mediator }
+			set_temp_variable = { PAL_unity_d = 10 }
+			PAL_unity_add = yes
+			set_country_flag = PAL_s2_hills_treaty
+		}
+		else = {
+			set_temp_variable = { PAL_unity_d = -5 }
+			PAL_unity_add = yes
+			set_country_flag = PAL_s2_hills_failed
+		}
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_mediator
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.200.b
+		set_temp_variable = { PAL_unity_d = -15 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s2_scorched_roads
+		army_experience = 10
+		set_country_flag = PAL_s2_hills_crushed
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_pal.200.c
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s2_mandate_order
+		set_country_flag = PAL_s2_hills_left
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.202
+	title = aoh_pal.202.t
+	desc = aoh_pal.202.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.202.a
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s2_wells_supply
+		set_country_flag = PAL_s2_wells_done
+		set_country_flag = PAL_s2_wells_artel
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_political_power < 50
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.202.b
+		add_political_power = -20
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_ideas = PAL_s2_wells_supply
+		set_country_flag = PAL_s2_wells_done
+		set_country_flag = PAL_s2_wells_state
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				NOT = { has_political_power < 100 }
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.203
+	title = aoh_pal.203.t
+	desc = aoh_pal.203.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.203.a
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_assembly_lands
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.203.b
+		add_stability = 0.03
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_assembly_pop
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.204
+	title = aoh_pal.204.t
+	desc = aoh_pal.204.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.204.a
+		add_ideas = PAL_s2_old_city_unarmed
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_open_declared
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.204.b
+		add_war_support = 0.03
+		set_country_flag = PAL_s2_open_word
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.205
+	title = aoh_pal.205.t
+	desc = aoh_pal.205.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.205.a
+		set_country_flag = PAL_s2_horn_heard
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.206
+	title = aoh_pal.206.t
+	desc = aoh_pal.206.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.206.a
+		remove_ideas = PAL_s2_old_city_unarmed
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_keys_assembly
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.206.b
+		remove_ideas = PAL_s2_old_city_unarmed
+		add_stability = 0.03
+		set_country_flag = PAL_s2_keys_quiet
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.206.c
+		remove_ideas = PAL_s2_old_city_unarmed
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_war_support = 0.03
+		set_country_flag = PAL_s2_keys_hostages
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.207
+	title = aoh_pal.207.t
+	desc = aoh_pal.207.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.207.a
+		set_country_flag = PAL_s2_son_named
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.208
+	title = aoh_pal.208.t
+	desc = aoh_pal.208.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.208.a
+		trigger = { has_country_flag = PAL_s2_c_open_done }
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_letter_lands
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.208.b
+		trigger = { has_country_flag = PAL_s2_v_shaft_done }
+		add_war_support = 0.05
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_letter_house
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.209
+	title = aoh_pal.209.t
+	desc = aoh_pal.209.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = { set_country_flag = PAL_s2_clue_shaft }
+	option = {
+		name = aoh_pal.209.a
+		add_ideas = PAL_s2_shaft_assault
+		add_manpower = -1500
+		set_country_flag = PAL_s2_shaft_used
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.209.b
+		army_experience = 10
+		set_country_flag = PAL_s2_shaft_reserve
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.210
+	title = aoh_pal.210.t
+	desc = aoh_pal.210.d
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.210.a
+		if = {
+			limit = {
+				NOT = { has_country_flag = aoh_cu_W4 }
+			}
+			set_country_flag = aoh_cu_W4
+			aoh_res_p8 = yes
+			aoh_p_here_drift_p5 = yes
+		}
+		add_ideas = PAL_s2_song_walls
+		set_country_flag = PAL_s2_song_played
+		set_country_flag = PAL_s2_clue_mirror
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.210.b
+		set_country_flag = PAL_s2_song_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.211
+	title = aoh_pal.211.t
+	desc = aoh_pal.211.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.211.a
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_terms_assembly
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.211.b
+		add_war_support = 0.05
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_terms_gate
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.211.c
+		add_stability = 0.03
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s2_terms_silent
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.212
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = {
+		set_country_flag = PAL_w4_won
+		PAL_s2_war_end_cleanup = yes
+	}
+	option = {
+		set_country_flag = PAL_s2_w4_closed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.213
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = {
+		set_country_flag = PAL_w4_lost
+		PAL_s2_war_end_cleanup = yes
+	}
+	option = {
+		set_country_flag = PAL_s2_w4_closed
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.215
+	title = aoh_pal.215.t
+	desc = aoh_pal.215.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.215.a
+		add_stability = 0.03
+		set_country_flag = PAL_s2_tier_A1
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.216
+	title = aoh_pal.216.t
+	desc = aoh_pal.216.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.216.a
+		add_stability = 0.03
+		set_country_flag = PAL_s2_tier_A2
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.217
+	title = aoh_pal.217.t
+	desc = aoh_pal.217.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.217.a
+		add_stability = 0.05
+		set_country_flag = PAL_s2_tier_A3
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.218
+	title = aoh_pal.218.t
+	desc = aoh_pal.218.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.218.a
+		add_stability = -0.03
+		set_country_flag = PAL_s2_tier_B0
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.219
+	title = aoh_pal.219.t
+	desc = aoh_pal.219.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.219.a
+		add_stability = -0.05
+		set_country_flag = PAL_s2_tier_B1
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.220
+	title = aoh_pal.220.t
+	desc = aoh_pal.220.d
+	picture = GFX_report_event_generic_destroyed_vehicles
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.220.a
+		add_stability = -0.05
+		set_country_flag = PAL_s2_tier_B2
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.221
+	title = aoh_pal.221.t
+	desc = aoh_pal.221.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.221.a
+		add_stability = -0.08
+		set_country_flag = PAL_s2_tier_B3
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.230
+	title = aoh_pal.230.t
+	desc = aoh_pal.230.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.230.a
+		set_country_flag = PAL_x_burned_sheltered
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_political_power = -10
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.230.b
+		set_country_flag = PAL_x_burned_reported
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.230.c
+		set_country_flag = PAL_x_burned_sent
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -4 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.231
+	title = aoh_pal.231.t
+	desc = aoh_pal.231.d
+	picture = GFX_report_event_generic_destroyed_vehicles
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.231.a
+		set_country_flag = PAL_x_road_elder
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_political_power = -5
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_mediator
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.231.b
+		set_country_flag = PAL_x_road_guard
+		add_war_support = 0.03
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		add_manpower = 500
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.231.c
+		set_country_flag = PAL_x_road_turned
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.232
+	title = aoh_pal.232.t
+	desc = aoh_pal.232.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.232.a
+		set_country_flag = PAL_x_letter_read
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		country_event = aoh_pal.233
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.232.b
+		set_country_flag = PAL_x_letter_note
+		add_political_power = 5
+		country_event = aoh_pal.233
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.232.c
+		set_country_flag = PAL_x_letter_burned
+		add_stability = 0.01
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		country_event = aoh_pal.233
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_pal.233
+	title = aoh_pal.233.t
+	desc = aoh_pal.233.d
+	picture = GFX_news_event_generic_arab_revolt
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_pal.233.a
+		set_country_flag = PAL_x_w4_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.234
+	title = aoh_pal.234.t
+	desc = aoh_pal.234.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.234.a
+		set_country_flag = PAL_x_maps_shown
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.234.b
+		set_country_flag = PAL_x_maps_ignored
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.234.c
+		set_country_flag = PAL_x_maps_letters
+		add_political_power = -10
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.235
+	title = aoh_pal.235.t
+	desc = aoh_pal.235.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.235.a
+		set_country_flag = PAL_x_graves_common
+		set_temp_variable = { PAL_unity_d = 4 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.235.b
+		set_country_flag = PAL_x_graves_split
+		set_temp_variable = { PAL_unity_d = -1 }
+		PAL_unity_add = yes
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.235.c
+		set_country_flag = PAL_x_graves_none
+		add_political_power = 5
+		add_stability = -0.02
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.300
+	title = aoh_pal.300.t
+	desc = aoh_pal.300.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.300.a
+		add_stability = 0.03
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_entered_gate
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.300.b
+		add_war_support = 0.05
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_entered_slope
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.301
+	title = aoh_pal.301.t
+	desc = aoh_pal.301.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.301.a
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		add_political_power = -20
+		set_country_flag = PAL_north_terms
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.301.b
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_stability = 0.03
+		set_country_flag = PAL_north_oath_bare
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.302
+	title = aoh_pal.302.t
+	desc = aoh_pal.302.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.302.a
+		add_political_power = 25
+		add_stability = 0.02
+		set_country_flag = PAL_oath_in_capital
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.302.b
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_political_power = -15
+		set_country_flag = PAL_oath_tour
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.304
+	title = aoh_pal.304.t
+	desc = aoh_pal.304.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.304.a
+		trigger = {
+			has_country_flag = PAL_path_covenant
+			check_variable = {
+				var = global.aoh_war_W4_tier_ENG
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = 0.02
+		set_country_flag = PAL_sinai_held
+		add_ideas = PAL_s3_sinai_line
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W4_tier_ENG
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			if = {
+				limit = {
+					453 = {
+						owner = {
+							OR = {
+								tag = PAL
+								tag = ENG
+								tag = EGY
+								is_subject_of = PAL
+								is_subject_of = ENG
+								is_subject_of = EGY
+							}
+						}
+						NOT = { is_owned_by = ROOT }
+					}
+				}
+				transfer_state = 453
+				log = "AOH|diplo|take|by=[THIS.GetTag] state=453"
+			}
+			set_country_flag = PAL_sinai_owned
+		}
+		else = {
+			if = {
+				limit = {
+					453 = { is_controlled_by = ROOT }
+				}
+				if = {
+					limit = {
+						453 = {
+							owner = {
+								OR = {
+									tag = PAL
+									tag = ENG
+									tag = EGY
+									is_subject_of = PAL
+									is_subject_of = ENG
+									is_subject_of = EGY
+								}
+							}
+							NOT = { is_owned_by = ROOT }
+						}
+					}
+					transfer_state = 453
+					log = "AOH|diplo|take|by=[THIS.GetTag] state=453"
+				}
+				set_country_flag = PAL_sinai_owned
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.304.b
+		trigger = { has_country_flag = PAL_path_council }
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = 0.02
+		set_country_flag = PAL_sinai_treaty
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W4_tier_ENG
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = PAL_sinai_zone
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.304.c
+		trigger = {
+			has_country_flag = PAL_path_covenant
+			NOT = {
+				check_variable = {
+					var = global.aoh_war_W4_tier_ENG
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+		}
+		add_state_claim = 453
+		add_war_support = 0.03
+		set_country_flag = PAL_sinai_claim
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.306
+	title = aoh_pal.306.t
+	desc = aoh_pal.306.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.306.a
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_asher_border_ok
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.306.b
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_political_power = 10
+		set_country_flag = PAL_asher_border_open
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.308
+	title = aoh_pal.308.t
+	desc = aoh_pal.308.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.308.a
+		add_stability = 0.03
+		set_country_flag = PAL_names_in_assembly
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.308.b
+		add_war_support = 0.03
+		set_country_flag = PAL_names_in_stone
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.309
+	title = aoh_pal.309.t
+	desc = aoh_pal.309.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.309.a
+		add_political_power = 20
+		set_country_flag = PAL_twelve_in_memory
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.309.b
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_war_support = 0.04
+		set_country_flag = PAL_twelve_on_map
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.315
+	title = aoh_pal.315.t
+	desc = aoh_pal.315.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.315.a
+		add_stability = 0.03
+		set_country_flag = PAL_map_unfinished
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.315.b
+		add_war_support = 0.05
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_map_decreed
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.322
+	title = aoh_pal.322.t
+	desc = aoh_pal.322.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.322.a
+		trigger = { has_country_flag = PAL_path_covenant }
+		add_state_claim = 455
+		set_country_flag = PAL_jordan_answer_transfer
+		set_country_flag = PAL_jordan_oath_open
+		country_event = aoh_pal.323
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 1
+				JOR = { is_subject = no }
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.322.b
+		trigger = { has_country_flag = PAL_path_covenant }
+		add_state_claim = 455
+		set_country_flag = PAL_jordan_answer_union
+		set_country_flag = PAL_jordan_oath_open
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		if = {
+			limit = {
+				JOR = { is_subject = no }
+			}
+			if = {
+				limit = {
+					NOT = { tag = JOR }
+					JOR = {
+						exists = yes
+						is_subject = no
+						NOT = { has_war_with = PREV }
+					}
+				}
+				puppet = JOR
+				log = "AOH|diplo|puppet|by=[THIS.GetTag] tag=JOR"
+			}
+			else = { log = "AOH|diplo|puppet_skip|by=[THIS.GetTag] tag=JOR" }
+		}
+		country_event = aoh_pal.323
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 4
+				JOR = { is_subject = no }
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.322.s
+		trigger = { has_country_flag = PAL_path_council }
+		set_country_flag = PAL_jordan_answer_alliance
+		set_country_flag = PAL_jordan_oath_open
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = 0.02
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				JOR = { is_subject = no }
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.322.c
+		set_country_flag = PAL_jordan_answer_refused
+		set_country_flag = PAL_expansion_closed
+		if = {
+			limit = { has_country_flag = PAL_path_covenant }
+			country_event = aoh_pal.323
+		}
+		else = {
+			set_temp_variable = { PAL_unity_d = -3 }
+			PAL_unity_add = yes
+		}
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 4
+				NOT = {
+					JOR = { is_subject = no }
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.323
+	title = aoh_pal.323.t
+	desc = aoh_pal.323.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_path_covenant
+	}
+	option = {
+		name = aoh_pal.323.a
+		trigger = { has_country_flag = PAL_jordan_answer_transfer }
+		set_country_flag = PAL_gadreuben_named
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.323.b
+		trigger = { has_country_flag = PAL_jordan_answer_transfer }
+		set_country_flag = PAL_gadreuben_unnamed
+		add_stability = 0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.323.c
+		trigger = { has_country_flag = PAL_jordan_answer_union }
+		set_country_flag = PAL_jordan_emir_royal
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.323.od
+		trigger = { has_country_flag = PAL_jordan_answer_union }
+		set_country_flag = PAL_jordan_emir_free
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.323.e
+		trigger = { has_country_flag = PAL_jordan_answer_refused }
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_jordan_claim_paper
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.323.f
+		trigger = { has_country_flag = PAL_jordan_answer_refused }
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_jordan_claim_withdrawn
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.310
+	title = aoh_pal.310.t
+	desc = aoh_pal.310.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.310.a
+		add_stability = 0.02
+		set_country_flag = PAL_orders_read_first
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.310.b
+		add_political_power = -10
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_double_orders
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.311
+	title = aoh_pal.311.t
+	desc = aoh_pal.311.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.311.a
+		add_political_power = -10
+		set_country_flag = PAL_desert_search
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.311.b
+		add_stability = 0.03
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_king_in_retreat
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.312
+	title = aoh_pal.312.t
+	desc = aoh_pal.312.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.312.a
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = -0.02
+		set_country_flag = PAL_demand_trial
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.312.b
+		add_political_power = 20
+		set_country_flag = PAL_wait_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.313
+	title = aoh_pal.313.t
+	desc = aoh_pal.313.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.313.a
+		trigger = { has_country_flag = PAL_david_under_watch }
+		add_stability = 0.02
+		set_country_flag = PAL_resident_in_council
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.313.b
+		trigger = { has_country_flag = PAL_david_under_watch }
+		add_political_power = -15
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_two_books
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.313.c
+		trigger = {
+			NOT = { has_country_flag = PAL_david_under_watch }
+		}
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_admin_in_kings_name
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.313.od
+		trigger = {
+			NOT = { has_country_flag = PAL_david_under_watch }
+		}
+		add_stability = 0.03
+		add_political_power = 10
+		set_country_flag = PAL_admin_own_name
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.314
+	title = aoh_pal.314.t
+	desc = aoh_pal.314.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.314.a
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_song_hidden
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.314.b
+		add_stability = 0.02
+		set_country_flag = PAL_song_written
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.318
+	title = aoh_pal.318.t
+	desc = aoh_pal.318.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.318.a
+		set_country_flag = PAL_adullam_gathered
+		add_manpower = 3000
+		add_ideas = PAL_s3_underground
+		aoh_chr_on_PAL_s3_adullam_captain = yes
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_david_desert
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.318.b
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_adullam_disbanded
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.319
+	title = aoh_pal.319.t
+	desc = aoh_pal.319.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		check_variable = {
+			var = global.aoh_p_david_life
+			value = 2
+			compare = equals
+		}
+	}
+	option = {
+		name = aoh_pal.319.a
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_david_buried_hebron
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.319.b
+		add_war_support = 0.04
+		set_country_flag = PAL_david_buried_zion
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.319.c
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_david_unburied
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.330
+	title = aoh_pal.330.t
+	desc = aoh_pal.330.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.330.a
+		trigger = { has_global_flag = aoh_war_W4_won_A }
+		set_country_flag = PAL_x_inventory_taken
+		add_political_power = 10
+		add_stability = 0.01
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.330.b
+		trigger = { has_global_flag = aoh_war_W4_won_A }
+		set_country_flag = PAL_x_inventory_own
+		add_political_power = -5
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.330.c
+		trigger = { has_global_flag = aoh_war_W4_won_B }
+		set_country_flag = PAL_x_inventory_signed
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.330.d
+		trigger = { has_global_flag = aoh_war_W4_won_B }
+		set_country_flag = PAL_x_inventory_hidden
+		add_political_power = 5
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.331
+	title = aoh_pal.331.t
+	desc = aoh_pal.331.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.331.a
+		set_country_flag = PAL_x_gate_open
+		set_temp_variable = { PAL_unity_d = 4 }
+		PAL_unity_add = yes
+		add_political_power = -5
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.331.b
+		set_country_flag = PAL_x_gate_lists
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_stability = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.331.c
+		trigger = { has_country_flag = PAL_path_covenant }
+		set_country_flag = PAL_x_gate_closed
+		add_stability = 0.01
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.332
+	title = aoh_pal.332.t
+	desc = aoh_pal.332.d
+	picture = GFX_report_event_generic_rally2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.332.a
+		set_country_flag = PAL_x_oath_by_seniority
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.332.b
+		set_country_flag = PAL_x_oath_by_lot
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.332.c
+		set_country_flag = PAL_x_oath_crowd
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_political_power = 5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_pal.333
+	title = aoh_pal.333.t
+	desc = aoh_pal.333.d
+	picture = GFX_news_event_generic_rally
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_pal.333.a
+		set_country_flag = PAL_x_flag_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.334
+	title = aoh_pal.334.t
+	desc = aoh_pal.334.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.334.a
+		set_country_flag = PAL_x_two_copies
+		add_political_power = -5
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.334.b
+		set_country_flag = PAL_x_only_readable
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.334.c
+		set_country_flag = PAL_x_false_copy
+		add_political_power = 5
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.335
+	title = aoh_pal.335.t
+	desc = aoh_pal.335.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.335.a
+		set_country_flag = PAL_x_adullam_list
+		add_political_power = -5
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.335.b
+		set_country_flag = PAL_x_adullam_unlisted
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.335.c
+		set_country_flag = PAL_x_adullam_burned
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		add_stability = 0.02
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.336
+	title = aoh_pal.336.t
+	desc = aoh_pal.336.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.336.a
+		trigger = { has_country_flag = PAL_sinai_treaty }
+		set_country_flag = PAL_x_egypt_table
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.336.b
+		trigger = { has_country_flag = PAL_sinai_owned }
+		set_country_flag = PAL_x_egypt_garrison
+		add_war_support = 0.02
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.336.c
+		trigger = { has_country_flag = PAL_sinai_claim }
+		set_country_flag = PAL_x_egypt_claim
+		add_political_power = -5
+		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.336.d
+		trigger = {
+			NOT = { has_country_flag = PAL_sinai_treaty }
+			NOT = { has_country_flag = PAL_sinai_owned }
+			NOT = { has_country_flag = PAL_sinai_claim }
+		}
+		set_country_flag = PAL_x_egypt_pending
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.413
+	title = aoh_pal.413.t
+	desc = aoh_pal.413.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.413.a
+		set_temp_variable = { PAL_unity_d = 10 }
+		PAL_unity_add = yes
+		aoh_p_david_design_p10 = yes
+		set_country_flag = PAL_law_all
+		add_ideas = PAL_s4_rights_all
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.413.b
+		set_temp_variable = { PAL_unity_d = -10 }
+		PAL_unity_add = yes
+		aoh_p_david_design_p10 = yes
+		set_country_flag = PAL_law_oath
+		add_ideas = PAL_s4_oath_only
+		if = {
+			limit = { has_country_flag = PAL_path_covenant }
+			add_ideas = PAL_s4_levy_oath
+			country_event = aoh_pal.451
+		}
+		else = { add_stability = -0.05 }
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.413.c
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_law_temp
+		add_ideas = PAL_s4_temp_law
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.410
+	title = aoh_pal.410.t
+	desc = aoh_pal.410.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.410.a
+		aoh_p_david_design_p5 = yes
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sanhedrin_advisory
+		add_ideas = PAL_s4_sanhedrin_advice
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.410.b
+		aoh_p_david_design_p5 = yes
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sanhedrin_court
+		add_ideas = PAL_s4_sanhedrin_court
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.410.c
+		add_political_power = 25
+		set_country_flag = PAL_sanhedrin_none
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.411
+	title = aoh_pal.411.t
+	desc = aoh_pal.411.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.411.a
+		set_country_flag = PAL_name_israel
+		set_cosmetic_tag = ISR
+		aoh_p_david_design_p5 = yes
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.411.b
+		set_country_flag = PAL_name_israel
+		set_cosmetic_tag = ISR
+		aoh_p_david_design_p5 = yes
+		add_stability = 0.05
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.411.c
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_david_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_david
+		}
+		set_country_flag = PAL_name_israel
+		set_cosmetic_tag = ISR
+		aoh_p_david_design_p5 = yes
+		add_war_support = 0.05
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.412
+	title = aoh_pal.412.t
+	desc = aoh_pal.412.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.412.a
+		trigger = {
+			has_country_flag = PAL_path_covenant
+			453 = { is_owned_by = ROOT }
+		}
+		if = {
+			limit = { owns_state = 453 }
+			EGY = { transfer_state = 453 }
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_pal_crown_renounce }
+			}
+			set_global_flag = aoh_rk_pal_crown_renounce
+			aoh_res_m4 = yes
+		}
+		set_country_flag = PAL_crown_renounced
+		set_country_flag = PAL_crown_sinai
+		add_war_support = -0.05
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.412.b
+		trigger = {
+			has_country_flag = PAL_path_covenant
+			OR = {
+				has_completed_focus = PAL_k_jordan
+				has_country_flag = aoh_fd_PAL_k_jordan
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_pal_crown_renounce }
+			}
+			set_global_flag = aoh_rk_pal_crown_renounce
+			aoh_res_m4 = yes
+		}
+		set_country_flag = PAL_crown_renounced
+		set_country_flag = PAL_jordan_claim_dropped
+		remove_state_claim = 455
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.412.c
+		trigger = {
+			NOT = { has_country_flag = PAL_path_covenant }
+		}
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		add_stability = 0.03
+		set_country_flag = PAL_crown_gesture
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.412.d_opt
+		trigger = { has_country_flag = PAL_path_covenant }
+		set_country_flag = PAL_crown_kept
+		add_war_support = 0.05
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.414
+	title = aoh_pal.414.t
+	desc = aoh_pal.414.d
+	picture = GFX_report_event_generic_rom_political_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.414.a
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_moriah_status
+		add_ideas = PAL_s4_status_quo
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.414.b
+		set_temp_variable = { PAL_unity_d = 10 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_moriah_council
+		add_ideas = PAL_s4_holy_council
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.414.c
+		set_temp_variable = { PAL_unity_d = -15 }
+		PAL_unity_add = yes
+		aoh_p_david_design_p5 = yes
+		set_country_flag = PAL_moriah_claim
+		add_ideas = PAL_s4_moriah_claim
+		country_event = aoh_pal.450
+		ai_chance = {
+			factor = 0
+			modifier = {
+				factor = 20
+				has_country_flag = PAL_path_covenant
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.450
+	title = aoh_pal.450.t
+	desc = aoh_pal.450.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.450.a
+		add_stability = -0.05
+		set_country_flag = PAL_moriah_cordon
+		add_manpower = 2000
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.450.b
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_stability = 0.03
+		set_country_flag = PAL_moriah_silence
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.451
+	title = aoh_pal.451.t
+	desc = aoh_pal.451.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.451.a
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_manpower = 3000
+		set_country_flag = PAL_oath_forced
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.451.b
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_oath_eased
+		remove_ideas = PAL_s4_oath_only
+		add_ideas = PAL_s4_temp_law
+		clr_country_flag = PAL_law_oath
+		set_country_flag = PAL_law_temp
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.417
+	title = aoh_pal.417.t
+	desc = aoh_pal.417.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.417.a
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_son_council
+		aoh_chr_on_PAL_s4_son = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.417.b
+		set_country_flag = PAL_son_north
+		add_war_support = 0.03
+		add_manpower = 3000
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.417.c
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_son_removed
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.430
+	title = aoh_pal.430.t
+	desc = aoh_pal.430.d
+	picture = GFX_report_event_generic_rom_political_3
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.430.a
+		aoh_p_david_design_p5 = yes
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_heir_lands
+		add_ideas = PAL_s4_throne_lands
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.430.b
+		aoh_p_david_design_p5 = yes
+		add_stability = 0.05
+		set_country_flag = PAL_heir_elders
+		add_ideas = PAL_s4_throne_elders
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.430.c
+		trigger = {
+			NOT = { has_country_flag = PAL_son_removed }
+		}
+		aoh_p_david_design_p5 = yes
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_heir_son
+		add_ideas = PAL_s4_throne_son
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 4
+				has_country_flag = PAL_path_covenant
+				has_country_flag = PAL_son_council
+			}
+		}
+	}
+}
+country_event = {
+	id = aoh_pal.421
+	title = aoh_pal.421.t
+	desc = aoh_pal.421.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.421.a
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_law_temp_kept
+		country_event = aoh_pal.420
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.421.b
+		remove_ideas = PAL_s4_temp_law
+		add_ideas = PAL_s4_rights_all
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_law_all
+		clr_country_flag = PAL_law_temp
+		country_event = aoh_pal.420
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.421.c
+		remove_ideas = PAL_s4_temp_law
+		add_ideas = PAL_s4_oath_only
+		set_temp_variable = { PAL_unity_d = -8 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_law_oath
+		clr_country_flag = PAL_law_temp
+		country_event = aoh_pal.420
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.420
+	title = aoh_pal.420.t
+	desc = aoh_pal.420.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.420.a
+		add_manpower = 2000
+		add_political_power = 15
+		add_ideas = PAL_s4_census_civil
+		set_country_flag = PAL_census_civil
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.420.b
+		add_manpower = 5000
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s4_census_tribes
+		set_country_flag = PAL_census_tribes
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_law_oath
+			}
+		}
+	}
+	option = {
+		name = aoh_pal.420.c
+		add_stability = -0.03
+		set_country_flag = PAL_census_refused
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.416
+	title = aoh_pal.416.t
+	desc = aoh_pal.416.d
+	picture = GFX_report_event_generic_stock_traders
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		check_variable = {
+			var = global.aoh_p_david_life
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_p_david_role
+			value = 1
+			compare = equals
+		}
+		has_country_flag = aoh_hosts_david
+		check_variable = {
+			var = global.aoh_p_david_drift
+			value = 75
+			compare = greater_than_or_equals
+		}
+	}
+	option = {
+		name = aoh_pal.416.a
+		aoh_p_david_legend_accept = yes
+		set_country_flag = PAL_s4_census_ordered
+		set_country_flag = PAL_census_legend
+		add_manpower = 5000
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.416.b
+		add_stability = -0.01
+		set_country_flag = PAL_census_refused
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.422
+	title = aoh_pal.422.t
+	desc = aoh_pal.422.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_s4_census_ordered
+	}
+	option = {
+		name = aoh_pal.422.a
+		add_stability = -0.02
+		add_political_power = 10
+		set_country_flag = PAL_angel_sanitation
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.422.b
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		add_war_support = 0.03
+		set_country_flag = PAL_angel_sign
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.440
+	title = aoh_pal.440.t
+	desc = aoh_pal.440.d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.440.a
+		aoh_p_david_abdicate = yes
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s4_abdicated
+		add_ideas = PAL_s4_crown_laid
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_adullam_disbanded }
+			}
+			set_country_flag = PAL_s4_w11k_open
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.440.b
+		set_country_flag = PAL_s4_david_stays
+		add_war_support = 0.05
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.441
+	title = aoh_pal.441.t
+	desc = aoh_pal.441.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.441.a
+		aoh_p_david_abdicate = yes
+		add_stability = 0.03
+		set_country_flag = PAL_s4_abdicated
+		add_ideas = PAL_s4_crown_laid
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_adullam_disbanded }
+			}
+			set_country_flag = PAL_s4_w11k_open
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.441.b
+		set_country_flag = PAL_s4_david_stays
+		add_manpower = 3000
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.442
+	title = aoh_pal.442.t
+	desc = aoh_pal.442.d
+	picture = GFX_report_event_generic_soldiers_surrendering
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.442.a
+		aoh_p_david_abdicate = yes
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s4_abdicated
+		add_ideas = PAL_s4_crown_laid
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_adullam_disbanded }
+			}
+			set_country_flag = PAL_s4_w11k_open
+		}
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.442.b
+		set_country_flag = PAL_s4_david_stays
+		add_stability = -0.03
+		add_war_support = 0.05
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.443
+	title = aoh_pal.443.t
+	desc = aoh_pal.443.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.443.a
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s4_legacy_assembly
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.443.b
+		add_stability = 0.05
+		set_country_flag = PAL_s4_legacy_elders
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.460
+	title = aoh_pal.460.t
+	desc = aoh_pal.460.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.460.a
+		set_country_flag = PAL_x_law_read_aloud
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.460.b
+		set_country_flag = PAL_x_law_printed
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.460.c
+		set_country_flag = PAL_x_law_postponed
+		set_temp_variable = { PAL_unity_d = -1 }
+		PAL_unity_add = yes
+		add_stability = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.461
+	title = aoh_pal.461.t
+	desc = aoh_pal.461.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.461.a
+		trigger = { has_country_flag = PAL_law_all }
+		set_country_flag = PAL_x_trial_equal
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.461.b
+		trigger = { has_country_flag = PAL_law_oath }
+		set_country_flag = PAL_x_trial_oath
+		add_stability = 0.01
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.461.c
+		trigger = { has_country_flag = PAL_law_temp }
+		set_country_flag = PAL_x_trial_adjourned
+		set_temp_variable = { PAL_unity_d = -1 }
+		PAL_unity_add = yes
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.461.d
+		trigger = {
+			NOT = { has_country_flag = PAL_law_all }
+			NOT = { has_country_flag = PAL_law_oath }
+			NOT = { has_country_flag = PAL_law_temp }
+		}
+		set_country_flag = PAL_x_trial_elders
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.462
+	title = aoh_pal.462.t
+	desc = aoh_pal.462.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.462.a
+		trigger = { has_country_flag = PAL_moriah_status }
+		set_country_flag = PAL_x_keys_old
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.462.b
+		trigger = { has_country_flag = PAL_moriah_council }
+		set_country_flag = PAL_x_keys_turn
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.462.c
+		trigger = { has_country_flag = PAL_moriah_claim }
+		set_country_flag = PAL_x_keys_guard
+		add_stability = -0.02
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.462.d
+		trigger = {
+			NOT = { has_country_flag = PAL_moriah_status }
+			NOT = { has_country_flag = PAL_moriah_council }
+			NOT = { has_country_flag = PAL_moriah_claim }
+		}
+		set_country_flag = PAL_x_keys_late
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+news_event = {
+	id = aoh_pal.463
+	title = aoh_pal.463.t
+	desc = aoh_pal.463.d
+	picture = GFX_news_event_generic_parliament
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_pal.463.a
+		set_country_flag = PAL_x_law_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.500
+	title = aoh_pal.500.t
+	desc = aoh_pal.500.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.500.a
+		set_country_flag = PAL_x_bread_houses
+		add_political_power = -10
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.500.b
+		set_country_flag = PAL_x_bread_tribes
+		add_political_power = 5
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.500.c
+		set_country_flag = PAL_x_bread_communities
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.501
+	title = aoh_pal.501.t
+	desc = aoh_pal.501.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.501.a
+		set_country_flag = PAL_x_gate_son_free
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.501.b
+		set_country_flag = PAL_x_gate_son_watched
+		add_political_power = -5
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.501.c
+		set_country_flag = PAL_x_gate_son_ordered
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_stability = 0.02
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.502
+	title = aoh_pal.502.t
+	desc = aoh_pal.502.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.502.a
+		set_country_flag = PAL_x_census_bread
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_political_power = -5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.502.b
+		set_country_flag = PAL_x_census_halted
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -1 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.502.c
+		set_country_flag = PAL_x_census_guarded
+		add_manpower = 1000
+		set_temp_variable = { PAL_unity_d = -4 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 0 }
+	}
+}
+news_event = {
+	id = aoh_pal.503
+	title = aoh_pal.503.t
+	desc = aoh_pal.503.d
+	picture = GFX_news_event_generic_read_write
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_pal.503.a
+		set_country_flag = PAL_x_census_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.504
+	title = aoh_pal.504.t
+	desc = aoh_pal.504.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.504.a
+		set_country_flag = PAL_x_crown_guarded
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.504.b
+		set_country_flag = PAL_x_crown_boxed
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.504.c
+		set_country_flag = PAL_x_crown_open
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.620
+	title = aoh_pal.620.t
+	desc = aoh_pal.620.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.620.a
+		add_stability = -0.05
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_s6_city_given
+		country_event = aoh_pal.622
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.620.b
+		add_stability = -0.02
+		add_war_support = -0.03
+		set_country_flag = PAL_s6_guard_stays
+		country_event = aoh_pal.622
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.620.c
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		add_political_power = -20
+		set_country_flag = PAL_s6_barefoot
+		country_event = aoh_pal.622
+		ai_chance = { factor = 3 }
+	}
+}
+country_event = {
+	id = aoh_pal.622
+	title = aoh_pal.622.t
+	desc = aoh_pal.622.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.622.a
+		aoh_p_david_depart = yes
+		set_country_flag = PAL_s6_absalom_done
+		set_country_flag = PAL_s6_mourn_public
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		add_stability = -0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.622.b
+		aoh_p_david_depart = yes
+		set_country_flag = PAL_s6_absalom_done
+		set_country_flag = PAL_s6_mourn_silent
+		add_stability = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.622.c
+		aoh_p_david_depart = yes
+		set_country_flag = PAL_s6_absalom_done
+		set_country_flag = PAL_s6_mourn_hushed
+		set_temp_variable = { PAL_unity_d = -10 }
+		PAL_unity_add = yes
+		add_stability = 0.03
+		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.621
+	title = aoh_pal.621.t
+	desc = aoh_pal.621.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.621.a
+		set_country_flag = PAL_s6_w11_jerusalem
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_war_support = 0.05
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.621.b
+		set_country_flag = PAL_s6_w11_hebron
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		add_stability = 0.03
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.624
+	title = aoh_pal.624.t
+	desc = aoh_pal.624.d
+	picture = GFX_report_event_merchant_ship_01
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = {
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+			set_country_flag = PAL_s6_ships_david
+		}
+	}
+	option = {
+		name = aoh_pal.624.a
+		add_manpower = 3000
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s6_open_harbor
+		set_country_flag = PAL_s6_ships_open
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.624.b
+		add_manpower = 1000
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s6_quota
+		set_country_flag = PAL_s6_ships_quota
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.624.c
+		add_stability = 0.03
+		set_temp_variable = { PAL_unity_d = -5 }
+		PAL_unity_add = yes
+		add_ideas = PAL_s6_sent_away
+		set_country_flag = PAL_s6_ships_away
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.630
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = {
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				446 = { is_owned_by = ENG }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.631
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				446 = { is_owned_by = FRA }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.632
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				446 = { is_owned_by = ITA }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.633
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				446 = { is_owned_by = GER }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.634
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				446 = { is_owned_by = USA }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.635
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				183 = { is_owned_by = ENG }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.631
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				183 = { is_owned_by = FRA }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.632
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				183 = { is_owned_by = ITA }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.633
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				183 = { is_owned_by = GER }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.634
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+				183 = { is_owned_by = USA }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.635
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_sea_routed }
+			}
+			set_country_flag = PAL_s6_sea_routed
+			country_event = aoh_pal.636
+		}
+	}
+	option = {
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.631
+	title = aoh_pal.631.t
+	desc = aoh_pal.631.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.631.a
+		add_ideas = PAL_s6_neutrality
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sea_neutral
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.631.b
+		add_ideas = PAL_s6_guarantees
+		add_political_power = -25
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sea_guaranteed
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.631.c
+		add_political_power = 25
+		add_stability = -0.03
+		set_country_flag = PAL_sea_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.632
+	title = aoh_pal.632.t
+	desc = aoh_pal.632.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.632.a
+		add_ideas = PAL_s6_neutrality
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.632.b
+		add_ideas = PAL_s6_guarantees
+		add_political_power = -25
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sea_guaranteed
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.632.c
+		add_political_power = 15
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sea_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.633
+	title = aoh_pal.633.t
+	desc = aoh_pal.633.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.633.a
+		add_ideas = PAL_s6_neutrality
+		add_war_support = -0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.633.b
+		add_ideas = PAL_s6_guarantees
+		add_political_power = -50
+		add_stability = 0.03
+		set_country_flag = PAL_sea_guaranteed
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.633.c
+		add_stability = -0.03
+		add_war_support = 0.03
+		set_country_flag = PAL_sea_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.634
+	title = aoh_pal.634.t
+	desc = aoh_pal.634.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.634.a
+		add_ideas = PAL_s6_neutrality
+		add_stability = 0.03
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.634.b
+		add_ideas = PAL_s6_guarantees
+		add_political_power = -25
+		add_war_support = 0.03
+		set_country_flag = PAL_sea_guaranteed
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.634.c
+		add_political_power = 25
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sea_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.635
+	title = aoh_pal.635.t
+	desc = aoh_pal.635.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.635.a
+		add_ideas = PAL_s6_neutrality
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.635.b
+		add_ideas = PAL_s6_guarantees
+		add_political_power = -25
+		add_manpower = 1000
+		set_country_flag = PAL_sea_guaranteed
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.635.c
+		add_stability = -0.02
+		set_country_flag = PAL_sea_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.636
+	title = aoh_pal.636.t
+	desc = aoh_pal.636.d
+	picture = GFX_report_event_generic_naval_treaty
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.636.a
+		add_ideas = PAL_s6_neutrality
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.636.b
+		add_ideas = PAL_s6_guarantees
+		add_political_power = -25
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		set_country_flag = PAL_sea_guaranteed
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.636.c
+		add_political_power = 25
+		add_stability = -0.02
+		set_country_flag = PAL_sea_silent
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.640
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = {
+		if = {
+			limit = { has_global_flag = aoh_ending_ash }
+			set_country_flag = PAL_s6_doors_routed
+			country_event = aoh_pal.641
+		}
+		if = {
+			limit = { has_global_flag = aoh_ending_age }
+			set_country_flag = PAL_s6_doors_routed
+			country_event = aoh_pal.642
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = aoh_ending_ash
+					has_global_flag = aoh_ending_age
+				}
+			}
+			set_country_flag = PAL_s6_doors_routed
+			country_event = aoh_pal.643
+		}
+	}
+	option = {
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.641
+	title = aoh_pal.641.t
+	desc = aoh_pal.641.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.641.a
+		set_country_flag = PAL_s6_doors_voiced
+		set_country_flag = PAL_s6_harp_plays
+		add_stability = -0.05
+		add_war_support = 0.05
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.641.b
+		set_country_flag = PAL_s6_doors_voiced
+		set_country_flag = PAL_s6_harp_silent
+		add_stability = 0.05
+		add_war_support = -0.05
+		ai_chance = { factor = 2 }
+	}
+}
+country_event = {
+	id = aoh_pal.642
+	title = aoh_pal.642.t
+	desc = aoh_pal.642.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.642.a
+		set_country_flag = PAL_s6_doors_voiced
+		set_country_flag = PAL_s6_harp_sleeps_closed
+		add_stability = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.642.b
+		set_country_flag = PAL_s6_doors_voiced
+		set_country_flag = PAL_s6_harp_sleeps_open
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.643
+	title = aoh_pal.643.t
+	desc = aoh_pal.643.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.643.a
+		set_country_flag = PAL_s6_silence_done
+		set_country_flag = PAL_s6_box_hebron
+		add_stability = 0.03
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.643.b
+		set_country_flag = PAL_s6_silence_done
+		set_country_flag = PAL_s6_box_jerusalem
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.643.c
+		set_country_flag = PAL_s6_silence_done
+		set_country_flag = PAL_s6_box_open
+		set_temp_variable = { PAL_unity_d = 5 }
+		PAL_unity_add = yes
+		add_stability = -0.03
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.644
+	title = aoh_pal.644.t
+	desc = aoh_pal.644.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_s6_silence_done
+		NOT = { has_country_flag = PAL_s6_doors_voiced }
+	}
+	option = {
+		name = aoh_pal.644.a
+		set_country_flag = PAL_s6_doors_voiced
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.645
+	title = aoh_pal.645.t
+	desc = aoh_pal.645.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_s6_silence_done
+		NOT = { has_country_flag = PAL_s6_doors_voiced }
+	}
+	option = {
+		name = aoh_pal.645.a
+		set_country_flag = PAL_s6_doors_voiced
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.650
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	immediate = {
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_st_set }
+				has_country_flag = PAL_split_open
+			}
+			set_country_flag = PAL_s6_st_set
+			set_country_flag = PAL_s6_st_split
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_st_set }
+				has_global_flag = aoh_war_W4_won_B
+				check_variable = {
+					var = global.aoh_war_W4_tier_PAL
+					value = 3
+					compare = greater_than_or_equals
+				}
+				NOT = {
+					OR = {
+						has_global_flag = aoh_war_W11k_won_A
+						has_global_flag = aoh_war_W11k_USA_won_A
+						has_global_flag = aoh_war_W11k_FRA_won_A
+						has_global_flag = aoh_war_W11k_GER_won_A
+						has_global_flag = aoh_war_W11k_ITA_won_A
+					}
+				}
+			}
+			set_country_flag = PAL_s6_st_set
+			set_country_flag = PAL_s6_st_auto
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_st_set }
+				has_global_flag = aoh_war_W4_won_B
+				check_variable = {
+					var = global.aoh_war_W4_tier_PAL
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = {
+					OR = {
+						has_global_flag = aoh_war_W11k_won_A
+						has_global_flag = aoh_war_W11k_USA_won_A
+						has_global_flag = aoh_war_W11k_FRA_won_A
+						has_global_flag = aoh_war_W11k_GER_won_A
+						has_global_flag = aoh_war_W11k_ITA_won_A
+					}
+				}
+			}
+			set_country_flag = PAL_s6_st_set
+			set_country_flag = PAL_s6_st_cut
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+				has_global_flag = aoh_p_david_w11
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_returned_died
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+				has_country_flag = PAL_david_captive
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_dead_captive
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_dead
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 3
+					compare = equals
+				}
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_abdicated
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 4
+					compare = equals
+				}
+				has_country_flag = PAL_s6_absalom_done
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_absalom
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 4
+					compare = equals
+				}
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_age_left
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				has_global_flag = aoh_p_david_captive
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_captive
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 2
+					compare = equals
+				}
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_desert
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+				has_country_flag = PAL_david_under_watch
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_watch
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = PAL_s6_pe_set }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+			set_country_flag = PAL_s6_pe_set
+			set_country_flag = PAL_s6_pe_ruler
+		}
+		if = {
+			limit = { has_global_flag = aoh_ending_ash }
+			set_country_flag = PAL_s6_we_ash
+		}
+		if = {
+			limit = { has_global_flag = aoh_ending_age }
+			set_country_flag = PAL_s6_we_age
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = aoh_ending_ash
+					has_global_flag = aoh_ending_age
+				}
+			}
+			set_country_flag = PAL_s6_we_none
+		}
+	}
+	option = {
+		country_event = aoh_pal.651
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.651
+	title = aoh_pal.651.t
+	desc = aoh_pal.651.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.651.a
+		set_country_flag = PAL_s6_epilogue
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.660
+	title = aoh_pal.660.t
+	desc = aoh_pal.660.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.660.a
+		set_country_flag = PAL_x_refugee_recorded
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.660.b
+		set_country_flag = PAL_x_refugee_intel
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.660.c
+		set_country_flag = PAL_x_refugee_unasked
+		add_stability = 0.01
+		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.661
+	title = aoh_pal.661.t
+	desc = aoh_pal.661.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.661.a
+		set_country_flag = PAL_x_grain_banned
+		add_stability = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.661.b
+		set_country_flag = PAL_x_grain_quota
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		add_political_power = 5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.661.c
+		set_country_flag = PAL_x_grain_sold
+		add_political_power = 20
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_stability = -0.02
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.662
+	title = aoh_pal.662.t
+	desc = aoh_pal.662.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.662.a
+		set_country_flag = PAL_x_hebron_open
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.662.b
+		set_country_flag = PAL_x_hebron_held
+		add_war_support = 0.03
+		add_manpower = 1500
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.662.c
+		set_country_flag = PAL_x_hebron_left
+		add_stability = 0.01
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.663
+	title = aoh_pal.663.t
+	desc = aoh_pal.663.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.663.a
+		set_country_flag = PAL_x_names_all
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.663.b
+		set_country_flag = PAL_x_names_gradual
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_stability = 0.01
+		ai_chance = { factor = 2 }
+	}
+}
+news_event = {
+	id = aoh_pal.664
+	title = aoh_pal.664.t
+	desc = aoh_pal.664.d
+	picture = GFX_news_event_generic_rally2
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_pal.664.a
+		set_country_flag = PAL_x_road_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.680
+	title = aoh_pal.680.t
+	desc = aoh_pal.680.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.680.a
+		set_country_flag = PAL_x_silence_announced
+		set_temp_variable = { PAL_unity_d = 3 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.680.b
+		set_country_flag = PAL_x_silence_kept
+		add_stability = 0.02
+		set_temp_variable = { PAL_unity_d = -1 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.680.c
+		set_country_flag = PAL_x_silence_recorded
+		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.681
+	title = aoh_pal.681.t
+	desc = aoh_pal.681.d
+	picture = GFX_report_event_generic_construction_site
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.681.a
+		set_country_flag = PAL_x_chest_old
+		add_stability = 0.01
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_pal.681.b
+		set_country_flag = PAL_x_chest_new
+		add_political_power = -5
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.681.c
+		set_country_flag = PAL_x_chest_none
+		set_temp_variable = { PAL_unity_d = -2 }
+		PAL_unity_add = yes
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_pal.682
+	title = aoh_pal.682.t
+	desc = aoh_pal.682.d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAL }
+	option = {
+		name = aoh_pal.682.a
+		set_country_flag = PAL_x_chronicle_will
+		set_temp_variable = { PAL_unity_d = 2 }
+		PAL_unity_add = yes
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.682.b
+		set_country_flag = PAL_x_chronicle_three
+		set_temp_variable = { PAL_unity_d = 1 }
+		PAL_unity_add = yes
+		add_political_power = 5
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_pal.682.c
+		set_country_flag = PAL_x_chronicle_exile
+		set_temp_variable = { PAL_unity_d = -3 }
+		PAL_unity_add = yes
+		add_stability = 0.01
+		ai_chance = { factor = 0 }
+	}
+}
+news_event = {
+	id = aoh_pal.683
+	title = aoh_pal.683.t
+	desc = aoh_pal.683.d
+	picture = GFX_news_event_generic_ruins
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = aoh_pal.683.a
+		set_country_flag = PAL_x_end_news
+		ai_chance = { factor = 1 }
+	}
+}

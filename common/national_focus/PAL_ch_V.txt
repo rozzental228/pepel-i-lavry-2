@@ -1,0 +1,231 @@
+focus_tree = {
+	id = PAL_ch_V
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PAL
+			check_variable = {
+				var = aoh_tree
+				value = 5
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = PAL_f_gate
+		icon = GFX_focus_PAL_f_gate
+		x = 0
+		y = 0
+		cost = 6
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_A
+			OR = {
+				has_country_flag = aoh_fd_PAL_IV_end
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		bypass = {
+			has_global_flag = aoh_war_W4_won_A
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_david_role
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_PAL_IV_end
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		completion_reward = { country_event = aoh_pal.417 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_f_census
+		icon = GFX_focus_PAL_f_census
+		x = 2
+		y = 1
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_PAL_IV_end
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_PAL_IV_end
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_david_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_david
+					check_variable = {
+						var = global.aoh_p_david_drift
+						value = 75
+						compare = greater_than_or_equals
+					}
+				}
+				country_event = aoh_pal.416
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = PAL_law_temp }
+					country_event = aoh_pal.421
+				}
+				else = { country_event = aoh_pal.420 }
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_r_abdication
+		icon = GFX_focus_PAL_r_abdication
+		x = 4
+		y = 1
+		cost = 6
+		allow_branch = {
+			has_global_flag = aoh_war_W4_won_B
+			OR = {
+				has_country_flag = aoh_fd_PAL_IV_end
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		available = {
+			has_global_flag = aoh_war_W4_won_B
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_PAL_IV_end
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_david_life
+							value = 2
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_david_life
+							value = 3
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_david_life
+							value = 4
+							compare = equals
+						}
+					}
+				}
+				country_event = aoh_pal.443
+			}
+			else = {
+				if = {
+					limit = {
+						OR = {
+							has_global_flag = aoh_p_david_captive
+							has_country_flag = PAL_david_captive
+						}
+					}
+					country_event = aoh_pal.442
+				}
+				else = {
+					if = {
+						limit = { has_country_flag = PAL_david_desert }
+						country_event = aoh_pal.441
+					}
+					else = { country_event = aoh_pal.440 }
+				}
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_f_heir
+		icon = GFX_goal_generic_alliance
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = PAL_f_gate }
+		allow_branch = { has_global_flag = aoh_war_W4_won_A }
+		available = {
+			has_global_flag = aoh_war_W4_won_A
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_pal.430 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = PAL_V_end
+		icon = GFX_focus_PAL_V_end
+		x = 2
+		y = 2
+		cost = 5
+		prerequisite = { focus = PAL_f_census }
+		prerequisite = {
+			focus = PAL_f_heir
+			focus = PAL_r_abdication
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			aoh_chapter_6_close = yes
+			if = {
+				limit = { has_country_flag = PAL_s4_census_ordered }
+				country_event = aoh_pal.422
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+}

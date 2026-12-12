@@ -1,0 +1,19 @@
+SOV_congress_ready = {
+	check_variable = {
+		var = SOV_party_support
+		value = 60
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = SOV_nkvd_pressure
+		value = 40
+		compare = less_than_or_equals
+	}
+}
+SOV_force_lenin_leads = {
+	check_variable = {
+		var = SOV_force_lenin
+		value = SOV_force_marx
+		compare = greater_than
+	}
+}

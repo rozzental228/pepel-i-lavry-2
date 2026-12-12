@@ -1,0 +1,3810 @@
+aoh_notify_arrive_arthur = { log = "AOH|notify|arrive_arthur|subs=0" }
+aoh_notify_arrive_augustus = {
+	log = "AOH|notify|arrive_augustus|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.904 }
+		}
+	}
+}
+aoh_notify_arrive_bismarck = {
+	log = "AOH|notify|arrive_bismarck|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.104 }
+		}
+	}
+}
+aoh_notify_arrive_caesar = {
+	log = "AOH|notify|arrive_caesar|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.903 }
+		}
+	}
+}
+aoh_notify_arrive_david = {
+	log = "AOH|notify|arrive_david|subs=2"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = ENG_p1_david_invited
+				NOT = { has_country_flag = ENG_p1_david_answered }
+			}
+			country_event = { id = aoh_eng.112 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.700 }
+		}
+	}
+}
+aoh_notify_arrive_lenin = { log = "AOH|notify|arrive_lenin|subs=0" }
+aoh_notify_arrive_lincoln = {
+	log = "AOH|notify|arrive_lincoln|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_arrive_marx = { log = "AOH|notify|arrive_marx|subs=0" }
+aoh_notify_arrive_monomakh = {
+	log = "AOH|notify|arrive_monomakh|subs=3"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.170 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = UKR_debate_done
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+				NOT = { has_country_flag = UKR_mono_form_coup }
+				NOT = { has_country_flag = UKR_mono_form_banner }
+				NOT = { has_country_flag = UKR_mono_form_charter }
+			}
+			country_event = { id = aoh_ukr.500 }
+		}
+	}
+}
+aoh_notify_arrive_napoleon = { log = "AOH|notify|arrive_napoleon|subs=0" }
+aoh_notify_arrive_qin = {
+	log = "AOH|notify|arrive_qin|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.910 }
+		}
+	}
+}
+aoh_notify_death_arthur = { log = "AOH|notify|death_arthur|subs=0" }
+aoh_notify_death_augustus = {
+	log = "AOH|notify|death_augustus|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.908 }
+		}
+	}
+}
+aoh_notify_death_bismarck = { log = "AOH|notify|death_bismarck|subs=0" }
+aoh_notify_death_caesar = {
+	log = "AOH|notify|death_caesar|subs=2"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.908 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.756 }
+		}
+	}
+}
+aoh_notify_death_david = {
+	log = "AOH|notify|death_david|subs=2"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.700 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_pal.319 }
+		}
+	}
+}
+aoh_notify_death_lenin = { log = "AOH|notify|death_lenin|subs=0" }
+aoh_notify_death_lincoln = {
+	log = "AOH|notify|death_lincoln|subs=2"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.313 }
+		}
+	}
+}
+aoh_notify_death_marx = { log = "AOH|notify|death_marx|subs=0" }
+aoh_notify_death_monomakh = {
+	log = "AOH|notify|death_monomakh|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.528 }
+		}
+	}
+}
+aoh_notify_death_napoleon = { log = "AOH|notify|death_napoleon|subs=0" }
+aoh_notify_death_qin = {
+	log = "AOH|notify|death_qin|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.911 }
+		}
+	}
+}
+aoh_notify_declined_bismarck = {
+	log = "AOH|notify|declined_bismarck|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.310 }
+		}
+	}
+}
+aoh_notify_drift_arthur_1 = { log = "AOH|notify|drift_arthur_1|subs=0" }
+aoh_notify_drift_arthur_2 = { log = "AOH|notify|drift_arthur_2|subs=0" }
+aoh_notify_drift_arthur_3 = { log = "AOH|notify|drift_arthur_3|subs=0" }
+aoh_notify_drift_augustus_1 = { log = "AOH|notify|drift_augustus_1|subs=0" }
+aoh_notify_drift_augustus_2 = { log = "AOH|notify|drift_augustus_2|subs=0" }
+aoh_notify_drift_augustus_3 = { log = "AOH|notify|drift_augustus_3|subs=0" }
+aoh_notify_drift_bismarck_1 = { log = "AOH|notify|drift_bismarck_1|subs=0" }
+aoh_notify_drift_bismarck_2 = { log = "AOH|notify|drift_bismarck_2|subs=0" }
+aoh_notify_drift_bismarck_3 = { log = "AOH|notify|drift_bismarck_3|subs=0" }
+aoh_notify_drift_caesar_1 = { log = "AOH|notify|drift_caesar_1|subs=0" }
+aoh_notify_drift_caesar_2 = { log = "AOH|notify|drift_caesar_2|subs=0" }
+aoh_notify_drift_caesar_3 = { log = "AOH|notify|drift_caesar_3|subs=0" }
+aoh_notify_drift_david_1 = {
+	log = "AOH|notify|drift_david_1|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.115 }
+		}
+	}
+}
+aoh_notify_drift_david_2 = {
+	log = "AOH|notify|drift_david_2|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.123 }
+		}
+	}
+}
+aoh_notify_drift_david_3 = { log = "AOH|notify|drift_david_3|subs=0" }
+aoh_notify_drift_lenin_1 = {
+	log = "AOH|notify|drift_lenin_1|subs=1"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = aoh_hosts_lenin
+			}
+			country_event = { id = aoh_sov.1150 }
+		}
+	}
+}
+aoh_notify_drift_lenin_2 = {
+	log = "AOH|notify|drift_lenin_2|subs=1"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = aoh_hosts_lenin
+			}
+			country_event = { id = aoh_sov.1151 }
+		}
+	}
+}
+aoh_notify_drift_lenin_3 = {
+	log = "AOH|notify|drift_lenin_3|subs=1"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = aoh_hosts_lenin
+			}
+			country_event = { id = aoh_sov.1154 }
+		}
+	}
+}
+aoh_notify_drift_lincoln_1 = {
+	log = "AOH|notify|drift_lincoln_1|subs=1"
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 2
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_usa.311 }
+		}
+	}
+}
+aoh_notify_drift_lincoln_2 = {
+	log = "AOH|notify|drift_lincoln_2|subs=1"
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_lincoln
+			}
+			country_event = { id = aoh_usa.310 }
+		}
+	}
+}
+aoh_notify_drift_lincoln_3 = {
+	log = "AOH|notify|drift_lincoln_3|subs=1"
+	USA = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_lincoln_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_lincoln
+			}
+			country_event = { id = aoh_usa.312 }
+		}
+	}
+}
+aoh_notify_drift_marx_1 = {
+	log = "AOH|notify|drift_marx_1|subs=1"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = aoh_hosts_marx
+			}
+			country_event = { id = aoh_sov.1152 }
+		}
+	}
+}
+aoh_notify_drift_marx_2 = {
+	log = "AOH|notify|drift_marx_2|subs=1"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = aoh_hosts_marx
+			}
+			country_event = { id = aoh_sov.1153 }
+		}
+	}
+}
+aoh_notify_drift_marx_3 = {
+	log = "AOH|notify|drift_marx_3|subs=1"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = aoh_hosts_marx
+			}
+			country_event = { id = aoh_sov.1155 }
+		}
+	}
+}
+aoh_notify_drift_monomakh_1 = {
+	log = "AOH|notify|drift_monomakh_1|subs=1"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_ukr.507 }
+		}
+	}
+}
+aoh_notify_drift_monomakh_2 = {
+	log = "AOH|notify|drift_monomakh_2|subs=1"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_ukr.507 }
+		}
+	}
+}
+aoh_notify_drift_monomakh_3 = {
+	log = "AOH|notify|drift_monomakh_3|subs=1"
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_ukr.508 }
+		}
+	}
+}
+aoh_notify_drift_napoleon_1 = { log = "AOH|notify|drift_napoleon_1|subs=0" }
+aoh_notify_drift_napoleon_2 = { log = "AOH|notify|drift_napoleon_2|subs=0" }
+aoh_notify_drift_napoleon_3 = { log = "AOH|notify|drift_napoleon_3|subs=0" }
+aoh_notify_drift_qin_1 = {
+	log = "AOH|notify|drift_qin_1|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.929 }
+		}
+	}
+}
+aoh_notify_drift_qin_2 = {
+	log = "AOH|notify|drift_qin_2|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.929 }
+		}
+	}
+}
+aoh_notify_drift_qin_3 = {
+	log = "AOH|notify|drift_qin_3|subs=1"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+				NOT = { has_global_flag = aoh_p_qin_soft }
+			}
+			country_event = { id = aoh_chi.202 }
+		}
+	}
+}
+aoh_notify_ending_age = {
+	log = "AOH|notify|ending_age|subs=8"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_s7_containment
+			}
+			country_event = { id = aoh_chi.362 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = PAL_s6_silence_done
+				NOT = { has_country_flag = PAL_s6_doors_voiced }
+			}
+			country_event = { id = aoh_pal.645 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1315 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1110 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = SOV_vii_epilogue_done
+				has_country_flag = SOV_vii_contained
+			}
+			country_event = { id = aoh_sov.1171 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.529 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.761 }
+		}
+	}
+}
+aoh_notify_ending_ash = {
+	log = "AOH|notify|ending_ash|subs=9"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_s7_containment
+			}
+			country_event = { id = aoh_chi.361 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = PAL_s6_silence_done
+				NOT = { has_country_flag = PAL_s6_doors_voiced }
+			}
+			country_event = { id = aoh_pal.644 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1314 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				219 = { is_owned_by = ROOT }
+				has_global_flag = aoh_ending_ash
+			}
+			country_event = { id = aoh_sov.1100 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					219 = { is_owned_by = ROOT }
+				}
+				has_global_flag = aoh_ending_ash
+			}
+			country_event = { id = aoh_sov.1103 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = SOV_vii_epilogue_done
+				has_country_flag = SOV_vii_contained
+			}
+			country_event = { id = aoh_sov.1171 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.531 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.760 }
+		}
+	}
+}
+aoh_notify_fulfilled_arthur = { log = "AOH|notify|fulfilled_arthur|subs=0" }
+aoh_notify_fulfilled_augustus = {
+	log = "AOH|notify|fulfilled_augustus|subs=3"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.908 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.205 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.757 }
+		}
+	}
+}
+aoh_notify_fulfilled_bismarck = { log = "AOH|notify|fulfilled_bismarck|subs=0" }
+aoh_notify_fulfilled_caesar = {
+	log = "AOH|notify|fulfilled_caesar|subs=2"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.908 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.205 }
+		}
+	}
+}
+aoh_notify_fulfilled_david = {
+	log = "AOH|notify|fulfilled_david|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.700 }
+		}
+	}
+}
+aoh_notify_fulfilled_lenin = { log = "AOH|notify|fulfilled_lenin|subs=0" }
+aoh_notify_fulfilled_lincoln = {
+	log = "AOH|notify|fulfilled_lincoln|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_fulfilled_marx = { log = "AOH|notify|fulfilled_marx|subs=0" }
+aoh_notify_fulfilled_monomakh = { log = "AOH|notify|fulfilled_monomakh|subs=0" }
+aoh_notify_fulfilled_napoleon = { log = "AOH|notify|fulfilled_napoleon|subs=0" }
+aoh_notify_fulfilled_qin = {
+	log = "AOH|notify|fulfilled_qin|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.911 }
+		}
+	}
+}
+aoh_notify_res_100 = {
+	log = "AOH|notify|res_100|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.923 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.23 }
+		}
+	}
+}
+aoh_notify_res_25 = {
+	log = "AOH|notify|res_25|subs=6"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.922 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.930 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.907 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.145 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = SOV_barkenko_closed
+				NOT = { has_country_flag = SOV_hyp_open }
+			}
+			country_event = { id = aoh_sov.171 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.111 }
+		}
+	}
+}
+aoh_notify_res_50 = {
+	log = "AOH|notify|res_50|subs=5"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.922 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+				NOT = { has_global_flag = aoh_p_qin_soft }
+			}
+			country_event = { id = aoh_chi.203 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.907 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.146 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.202 }
+		}
+	}
+}
+aoh_notify_res_75 = {
+	log = "AOH|notify|res_75|subs=4"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.922 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.907 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.125 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.224 }
+		}
+	}
+}
+aoh_notify_role_arthur = { log = "AOH|notify|role_arthur|subs=0" }
+aoh_notify_role_augustus = {
+	log = "AOH|notify|role_augustus|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.901 }
+		}
+	}
+}
+aoh_notify_role_bismarck = {
+	log = "AOH|notify|role_bismarck|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.380 }
+		}
+	}
+}
+aoh_notify_role_caesar = {
+	log = "AOH|notify|role_caesar|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.901 }
+		}
+	}
+}
+aoh_notify_role_david = { log = "AOH|notify|role_david|subs=0" }
+aoh_notify_role_lenin = { log = "AOH|notify|role_lenin|subs=0" }
+aoh_notify_role_lincoln = {
+	log = "AOH|notify|role_lincoln|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_role_marx = { log = "AOH|notify|role_marx|subs=0" }
+aoh_notify_role_monomakh = {
+	log = "AOH|notify|role_monomakh|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.532 }
+		}
+	}
+}
+aoh_notify_role_napoleon = { log = "AOH|notify|role_napoleon|subs=0" }
+aoh_notify_role_qin = { log = "AOH|notify|role_qin|subs=0" }
+aoh_notify_step_2 = {
+	log = "AOH|notify|step_2|subs=4"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.902 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.230 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_step_3 = {
+	log = "AOH|notify|step_3|subs=6"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.911 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.602 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.902 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.234 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_step_4 = {
+	log = "AOH|notify|step_4|subs=7"
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.602 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 1
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_eng.14 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_arthur_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+			country_event = { id = aoh_eng.214 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.902 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.330 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_step_5 = {
+	log = "AOH|notify|step_5|subs=6"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.911 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.602 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.902 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.460 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_step_6 = {
+	log = "AOH|notify|step_6|subs=5"
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.602 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.902 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.500 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_step_7 = {
+	log = "AOH|notify|step_7|subs=6"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.911 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.602 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.902 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.630 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_step_8 = {
+	log = "AOH|notify|step_8|subs=5"
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.602 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.902 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.680 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.810 }
+		}
+	}
+}
+aoh_notify_war_BALK_start = { log = "AOH|notify|war_BALK_start|subs=0" }
+aoh_notify_war_BALK_won_A = { log = "AOH|notify|war_BALK_won_A|subs=0" }
+aoh_notify_war_BALK_won_B = { log = "AOH|notify|war_BALK_won_B|subs=0" }
+aoh_notify_war_P1_start = { log = "AOH|notify|war_P1_start|subs=0" }
+aoh_notify_war_P1_won_A = { log = "AOH|notify|war_P1_won_A|subs=0" }
+aoh_notify_war_P1_won_B = { log = "AOH|notify|war_P1_won_B|subs=0" }
+aoh_notify_war_P2_start = { log = "AOH|notify|war_P2_start|subs=0" }
+aoh_notify_war_P2_won_A = { log = "AOH|notify|war_P2_won_A|subs=0" }
+aoh_notify_war_P2_won_B = { log = "AOH|notify|war_P2_won_B|subs=0" }
+aoh_notify_war_P3_start = { log = "AOH|notify|war_P3_start|subs=0" }
+aoh_notify_war_P3_won_A = { log = "AOH|notify|war_P3_won_A|subs=0" }
+aoh_notify_war_P3_won_B = { log = "AOH|notify|war_P3_won_B|subs=0" }
+aoh_notify_war_P4C_start = { log = "AOH|notify|war_P4C_start|subs=0" }
+aoh_notify_war_P4C_won_A = { log = "AOH|notify|war_P4C_won_A|subs=0" }
+aoh_notify_war_P4C_won_B = { log = "AOH|notify|war_P4C_won_B|subs=0" }
+aoh_notify_war_P4_start = { log = "AOH|notify|war_P4_start|subs=0" }
+aoh_notify_war_P4_won_A = {
+	log = "AOH|notify|war_P4_won_A|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.220 }
+		}
+	}
+}
+aoh_notify_war_P4_won_B = { log = "AOH|notify|war_P4_won_B|subs=0" }
+aoh_notify_war_P5U_start = { log = "AOH|notify|war_P5U_start|subs=0" }
+aoh_notify_war_P5U_won_A = { log = "AOH|notify|war_P5U_won_A|subs=0" }
+aoh_notify_war_P5U_won_B = { log = "AOH|notify|war_P5U_won_B|subs=0" }
+aoh_notify_war_P5_start = { log = "AOH|notify|war_P5_start|subs=0" }
+aoh_notify_war_P5_won_A = {
+	log = "AOH|notify|war_P5_won_A|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.221 }
+		}
+	}
+}
+aoh_notify_war_P5_won_B = { log = "AOH|notify|war_P5_won_B|subs=0" }
+aoh_notify_war_P5a_start = { log = "AOH|notify|war_P5a_start|subs=0" }
+aoh_notify_war_P5a_won_A = { log = "AOH|notify|war_P5a_won_A|subs=0" }
+aoh_notify_war_P5a_won_B = { log = "AOH|notify|war_P5a_won_B|subs=0" }
+aoh_notify_war_P6_start = { log = "AOH|notify|war_P6_start|subs=0" }
+aoh_notify_war_P6_won_A = {
+	log = "AOH|notify|war_P6_won_A|subs=2"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.800 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				73 = { is_owned_by = GER }
+				has_global_flag = aoh_war_P6_settled_CZE
+				NOT = { has_country_flag = UKR_carpathia_asked }
+				NOT = { has_country_flag = UKR_carpathia_silent }
+			}
+			country_event = { id = aoh_ukr.210 }
+		}
+	}
+}
+aoh_notify_war_P6_won_B = {
+	log = "AOH|notify|war_P6_won_B|subs=2"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.801 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1300 }
+		}
+	}
+}
+aoh_notify_war_P6aU_start = { log = "AOH|notify|war_P6aU_start|subs=0" }
+aoh_notify_war_P6aU_won_A = {
+	log = "AOH|notify|war_P6aU_won_A|subs=2"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.829 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.841 }
+		}
+	}
+}
+aoh_notify_war_P6aU_won_B = {
+	log = "AOH|notify|war_P6aU_won_B|subs=2"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.829 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.841 }
+		}
+	}
+}
+aoh_notify_war_P6a_start = { log = "AOH|notify|war_P6a_start|subs=0" }
+aoh_notify_war_P6a_won_A = {
+	log = "AOH|notify|war_P6a_won_A|subs=3"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.829 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.841 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.222 }
+		}
+	}
+}
+aoh_notify_war_P6a_won_B = {
+	log = "AOH|notify|war_P6a_won_B|subs=2"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.829 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.841 }
+		}
+	}
+}
+aoh_notify_war_P7_start = { log = "AOH|notify|war_P7_start|subs=0" }
+aoh_notify_war_P7_won_A = {
+	log = "AOH|notify|war_P7_won_A|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.802 }
+		}
+	}
+}
+aoh_notify_war_P7_won_B = {
+	log = "AOH|notify|war_P7_won_B|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.803 }
+		}
+	}
+}
+aoh_notify_war_P8_start = { log = "AOH|notify|war_P8_start|subs=0" }
+aoh_notify_war_P8_won_A = { log = "AOH|notify|war_P8_won_A|subs=0" }
+aoh_notify_war_P8_won_B = { log = "AOH|notify|war_P8_won_B|subs=0" }
+aoh_notify_war_RomeFall_start = { log = "AOH|notify|war_RomeFall_start|subs=0" }
+aoh_notify_war_RomeFall_won_A = {
+	log = "AOH|notify|war_RomeFall_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.399 }
+		}
+	}
+}
+aoh_notify_war_RomeFall_won_B = {
+	log = "AOH|notify|war_RomeFall_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.327 }
+		}
+	}
+}
+aoh_notify_war_T1_start = { log = "AOH|notify|war_T1_start|subs=0" }
+aoh_notify_war_T1_won_A = { log = "AOH|notify|war_T1_won_A|subs=0" }
+aoh_notify_war_T1_won_B = { log = "AOH|notify|war_T1_won_B|subs=0" }
+aoh_notify_war_T2_start = { log = "AOH|notify|war_T2_start|subs=0" }
+aoh_notify_war_T2_won_A = { log = "AOH|notify|war_T2_won_A|subs=0" }
+aoh_notify_war_T2_won_B = { log = "AOH|notify|war_T2_won_B|subs=0" }
+aoh_notify_war_T3_start = { log = "AOH|notify|war_T3_start|subs=0" }
+aoh_notify_war_T3_won_A = { log = "AOH|notify|war_T3_won_A|subs=0" }
+aoh_notify_war_T3_won_B = { log = "AOH|notify|war_T3_won_B|subs=0" }
+aoh_notify_war_T4_start = { log = "AOH|notify|war_T4_start|subs=0" }
+aoh_notify_war_T4_won_A = { log = "AOH|notify|war_T4_won_A|subs=0" }
+aoh_notify_war_T4_won_B = { log = "AOH|notify|war_T4_won_B|subs=0" }
+aoh_notify_war_T5_start = { log = "AOH|notify|war_T5_start|subs=0" }
+aoh_notify_war_T5_won_A = { log = "AOH|notify|war_T5_won_A|subs=0" }
+aoh_notify_war_T5_won_B = { log = "AOH|notify|war_T5_won_B|subs=0" }
+aoh_notify_war_T6_start = { log = "AOH|notify|war_T6_start|subs=0" }
+aoh_notify_war_T6_won_A = { log = "AOH|notify|war_T6_won_A|subs=0" }
+aoh_notify_war_T6_won_B = { log = "AOH|notify|war_T6_won_B|subs=0" }
+aoh_notify_war_W11a_GER_start = {
+	log = "AOH|notify|war_W11a_GER_start|subs=1"
+	FRA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_fra.641 }
+		}
+	}
+}
+aoh_notify_war_W11a_GER_won_A = {
+	log = "AOH|notify|war_W11a_GER_won_A|subs=1"
+	FRA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_fra.22 }
+		}
+	}
+}
+aoh_notify_war_W11a_GER_won_B = {
+	log = "AOH|notify|war_W11a_GER_won_B|subs=1"
+	FRA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_fra.22 }
+		}
+	}
+}
+aoh_notify_war_W11a_ITA_start = {
+	log = "AOH|notify|war_W11a_ITA_start|subs=1"
+	FRA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_fra.641 }
+		}
+	}
+}
+aoh_notify_war_W11a_ITA_won_A = {
+	log = "AOH|notify|war_W11a_ITA_won_A|subs=1"
+	FRA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_fra.22 }
+		}
+	}
+}
+aoh_notify_war_W11a_ITA_won_B = {
+	log = "AOH|notify|war_W11a_ITA_won_B|subs=1"
+	FRA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_fra.22 }
+		}
+	}
+}
+aoh_notify_war_W11b_EQ_start = { log = "AOH|notify|war_W11b_EQ_start|subs=0" }
+aoh_notify_war_W11b_EQ_won_A = {
+	log = "AOH|notify|war_W11b_EQ_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.622 }
+		}
+	}
+}
+aoh_notify_war_W11b_EQ_won_B = {
+	log = "AOH|notify|war_W11b_EQ_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.620 }
+		}
+	}
+}
+aoh_notify_war_W11b_FRA_start = { log = "AOH|notify|war_W11b_FRA_start|subs=0" }
+aoh_notify_war_W11b_FRA_won_A = {
+	log = "AOH|notify|war_W11b_FRA_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.622 }
+		}
+	}
+}
+aoh_notify_war_W11b_FRA_won_B = {
+	log = "AOH|notify|war_W11b_FRA_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.620 }
+		}
+	}
+}
+aoh_notify_war_W11b_GER_start = { log = "AOH|notify|war_W11b_GER_start|subs=0" }
+aoh_notify_war_W11b_GER_won_A = { log = "AOH|notify|war_W11b_GER_won_A|subs=0" }
+aoh_notify_war_W11b_GER_won_B = { log = "AOH|notify|war_W11b_GER_won_B|subs=0" }
+aoh_notify_war_W11b_UKR_start = { log = "AOH|notify|war_W11b_UKR_start|subs=0" }
+aoh_notify_war_W11b_UKR_won_A = {
+	log = "AOH|notify|war_W11b_UKR_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.622 }
+		}
+	}
+}
+aoh_notify_war_W11b_UKR_won_B = {
+	log = "AOH|notify|war_W11b_UKR_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.620 }
+		}
+	}
+}
+aoh_notify_war_W11b_USA_start = { log = "AOH|notify|war_W11b_USA_start|subs=0" }
+aoh_notify_war_W11b_USA_won_A = {
+	log = "AOH|notify|war_W11b_USA_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.622 }
+		}
+	}
+}
+aoh_notify_war_W11b_USA_won_B = {
+	log = "AOH|notify|war_W11b_USA_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.620 }
+		}
+	}
+}
+aoh_notify_war_W11c_EQ_start = { log = "AOH|notify|war_W11c_EQ_start|subs=0" }
+aoh_notify_war_W11c_EQ_won_A = {
+	log = "AOH|notify|war_W11c_EQ_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.623 }
+		}
+	}
+}
+aoh_notify_war_W11c_EQ_won_B = {
+	log = "AOH|notify|war_W11c_EQ_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.621 }
+		}
+	}
+}
+aoh_notify_war_W11c_FRA_start = { log = "AOH|notify|war_W11c_FRA_start|subs=0" }
+aoh_notify_war_W11c_FRA_won_A = {
+	log = "AOH|notify|war_W11c_FRA_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.623 }
+		}
+	}
+}
+aoh_notify_war_W11c_FRA_won_B = {
+	log = "AOH|notify|war_W11c_FRA_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.621 }
+		}
+	}
+}
+aoh_notify_war_W11c_GER_start = { log = "AOH|notify|war_W11c_GER_start|subs=0" }
+aoh_notify_war_W11c_GER_won_A = { log = "AOH|notify|war_W11c_GER_won_A|subs=0" }
+aoh_notify_war_W11c_GER_won_B = { log = "AOH|notify|war_W11c_GER_won_B|subs=0" }
+aoh_notify_war_W11c_UKR_start = { log = "AOH|notify|war_W11c_UKR_start|subs=0" }
+aoh_notify_war_W11c_UKR_won_A = {
+	log = "AOH|notify|war_W11c_UKR_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.623 }
+		}
+	}
+}
+aoh_notify_war_W11c_UKR_won_B = {
+	log = "AOH|notify|war_W11c_UKR_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.621 }
+		}
+	}
+}
+aoh_notify_war_W11c_USA_start = { log = "AOH|notify|war_W11c_USA_start|subs=0" }
+aoh_notify_war_W11c_USA_won_A = {
+	log = "AOH|notify|war_W11c_USA_won_A|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.623 }
+		}
+	}
+}
+aoh_notify_war_W11c_USA_won_B = {
+	log = "AOH|notify|war_W11c_USA_won_B|subs=1"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.621 }
+		}
+	}
+}
+aoh_notify_war_W11d_ENG_start = { log = "AOH|notify|war_W11d_ENG_start|subs=0" }
+aoh_notify_war_W11d_ENG_won_A = {
+	log = "AOH|notify|war_W11d_ENG_won_A|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.824 }
+		}
+	}
+}
+aoh_notify_war_W11d_ENG_won_B = {
+	log = "AOH|notify|war_W11d_ENG_won_B|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.825 }
+		}
+	}
+}
+aoh_notify_war_W11d_FRA_start = { log = "AOH|notify|war_W11d_FRA_start|subs=0" }
+aoh_notify_war_W11d_FRA_won_A = {
+	log = "AOH|notify|war_W11d_FRA_won_A|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.820 }
+		}
+	}
+}
+aoh_notify_war_W11d_FRA_won_B = {
+	log = "AOH|notify|war_W11d_FRA_won_B|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.821 }
+		}
+	}
+}
+aoh_notify_war_W11d_ITA_start = { log = "AOH|notify|war_W11d_ITA_start|subs=0" }
+aoh_notify_war_W11d_ITA_won_A = {
+	log = "AOH|notify|war_W11d_ITA_won_A|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.822 }
+		}
+	}
+}
+aoh_notify_war_W11d_ITA_won_B = {
+	log = "AOH|notify|war_W11d_ITA_won_B|subs=1"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.823 }
+		}
+	}
+}
+aoh_notify_war_W11e_start = { log = "AOH|notify|war_W11e_start|subs=0" }
+aoh_notify_war_W11e_won_A = { log = "AOH|notify|war_W11e_won_A|subs=0" }
+aoh_notify_war_W11e_won_B = { log = "AOH|notify|war_W11e_won_B|subs=0" }
+aoh_notify_war_W11f_FRA_start = { log = "AOH|notify|war_W11f_FRA_start|subs=0" }
+aoh_notify_war_W11f_FRA_won_A = {
+	log = "AOH|notify|war_W11f_FRA_won_A|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.526 }
+		}
+	}
+}
+aoh_notify_war_W11f_FRA_won_B = {
+	log = "AOH|notify|war_W11f_FRA_won_B|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.527 }
+		}
+	}
+}
+aoh_notify_war_W11f_GER_start = { log = "AOH|notify|war_W11f_GER_start|subs=0" }
+aoh_notify_war_W11f_GER_won_A = {
+	log = "AOH|notify|war_W11f_GER_won_A|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.526 }
+		}
+	}
+}
+aoh_notify_war_W11f_GER_won_B = {
+	log = "AOH|notify|war_W11f_GER_won_B|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.527 }
+		}
+	}
+}
+aoh_notify_war_W11f_ITA_start = { log = "AOH|notify|war_W11f_ITA_start|subs=0" }
+aoh_notify_war_W11f_ITA_won_A = {
+	log = "AOH|notify|war_W11f_ITA_won_A|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.526 }
+		}
+	}
+}
+aoh_notify_war_W11f_ITA_won_B = {
+	log = "AOH|notify|war_W11f_ITA_won_B|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.527 }
+		}
+	}
+}
+aoh_notify_war_W11f_SOV_start = {
+	log = "AOH|notify|war_W11f_SOV_start|subs=1"
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = SOV_shapka_former_victor
+			}
+			country_event = { id = aoh_sov.1200 }
+		}
+	}
+}
+aoh_notify_war_W11f_SOV_won_A = {
+	log = "AOH|notify|war_W11f_SOV_won_A|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.526 }
+		}
+	}
+}
+aoh_notify_war_W11f_SOV_won_B = {
+	log = "AOH|notify|war_W11f_SOV_won_B|subs=1"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.527 }
+		}
+	}
+}
+aoh_notify_war_W11g_CHI_start = { log = "AOH|notify|war_W11g_CHI_start|subs=0" }
+aoh_notify_war_W11g_CHI_won_A = {
+	log = "AOH|notify|war_W11g_CHI_won_A|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1206 }
+		}
+	}
+}
+aoh_notify_war_W11g_CHI_won_B = {
+	log = "AOH|notify|war_W11g_CHI_won_B|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1207 }
+		}
+	}
+}
+aoh_notify_war_W11g_UKR_start = { log = "AOH|notify|war_W11g_UKR_start|subs=0" }
+aoh_notify_war_W11g_UKR_won_A = {
+	log = "AOH|notify|war_W11g_UKR_won_A|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1206 }
+		}
+	}
+}
+aoh_notify_war_W11g_UKR_won_B = {
+	log = "AOH|notify|war_W11g_UKR_won_B|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1207 }
+		}
+	}
+}
+aoh_notify_war_W11h_CHI_start = { log = "AOH|notify|war_W11h_CHI_start|subs=0" }
+aoh_notify_war_W11h_CHI_won_A = {
+	log = "AOH|notify|war_W11h_CHI_won_A|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1208 }
+		}
+	}
+}
+aoh_notify_war_W11h_CHI_won_B = {
+	log = "AOH|notify|war_W11h_CHI_won_B|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1209 }
+		}
+	}
+}
+aoh_notify_war_W11h_UKR_start = { log = "AOH|notify|war_W11h_UKR_start|subs=0" }
+aoh_notify_war_W11h_UKR_won_A = {
+	log = "AOH|notify|war_W11h_UKR_won_A|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1208 }
+		}
+	}
+}
+aoh_notify_war_W11h_UKR_won_B = {
+	log = "AOH|notify|war_W11h_UKR_won_B|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1209 }
+		}
+	}
+}
+aoh_notify_war_W11iM_start = { log = "AOH|notify|war_W11iM_start|subs=0" }
+aoh_notify_war_W11iM_won_A = { log = "AOH|notify|war_W11iM_won_A|subs=0" }
+aoh_notify_war_W11iM_won_B = { log = "AOH|notify|war_W11iM_won_B|subs=0" }
+aoh_notify_war_W11iR_start = {
+	log = "AOH|notify|war_W11iR_start|subs=1"
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1201 }
+		}
+	}
+}
+aoh_notify_war_W11iR_won_A = { log = "AOH|notify|war_W11iR_won_A|subs=0" }
+aoh_notify_war_W11iR_won_B = { log = "AOH|notify|war_W11iR_won_B|subs=0" }
+aoh_notify_war_W11j_ENG_start = { log = "AOH|notify|war_W11j_ENG_start|subs=0" }
+aoh_notify_war_W11j_ENG_won_A = {
+	log = "AOH|notify|war_W11j_ENG_won_A|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.506 }
+		}
+	}
+}
+aoh_notify_war_W11j_ENG_won_B = {
+	log = "AOH|notify|war_W11j_ENG_won_B|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.507 }
+		}
+	}
+}
+aoh_notify_war_W11j_FRA_start = { log = "AOH|notify|war_W11j_FRA_start|subs=0" }
+aoh_notify_war_W11j_FRA_won_A = {
+	log = "AOH|notify|war_W11j_FRA_won_A|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.506 }
+		}
+	}
+}
+aoh_notify_war_W11j_FRA_won_B = {
+	log = "AOH|notify|war_W11j_FRA_won_B|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.507 }
+		}
+	}
+}
+aoh_notify_war_W11j_GER_start = { log = "AOH|notify|war_W11j_GER_start|subs=0" }
+aoh_notify_war_W11j_GER_won_A = {
+	log = "AOH|notify|war_W11j_GER_won_A|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.506 }
+		}
+	}
+}
+aoh_notify_war_W11j_GER_won_B = {
+	log = "AOH|notify|war_W11j_GER_won_B|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.507 }
+		}
+	}
+}
+aoh_notify_war_W11j_ITA_start = { log = "AOH|notify|war_W11j_ITA_start|subs=0" }
+aoh_notify_war_W11j_ITA_won_A = {
+	log = "AOH|notify|war_W11j_ITA_won_A|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.506 }
+		}
+	}
+}
+aoh_notify_war_W11j_ITA_won_B = {
+	log = "AOH|notify|war_W11j_ITA_won_B|subs=1"
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.507 }
+		}
+	}
+}
+aoh_notify_war_W11k_FRA_start = {
+	log = "AOH|notify|war_W11k_FRA_start|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.662 }
+		}
+	}
+}
+aoh_notify_war_W11k_FRA_won_A = { log = "AOH|notify|war_W11k_FRA_won_A|subs=0" }
+aoh_notify_war_W11k_FRA_won_B = {
+	log = "AOH|notify|war_W11k_FRA_won_B|subs=1"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_pal.319 }
+		}
+	}
+}
+aoh_notify_war_W11k_GER_start = {
+	log = "AOH|notify|war_W11k_GER_start|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.662 }
+		}
+	}
+}
+aoh_notify_war_W11k_GER_won_A = { log = "AOH|notify|war_W11k_GER_won_A|subs=0" }
+aoh_notify_war_W11k_GER_won_B = {
+	log = "AOH|notify|war_W11k_GER_won_B|subs=1"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_pal.319 }
+		}
+	}
+}
+aoh_notify_war_W11k_ITA_start = {
+	log = "AOH|notify|war_W11k_ITA_start|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.662 }
+		}
+	}
+}
+aoh_notify_war_W11k_ITA_won_A = { log = "AOH|notify|war_W11k_ITA_won_A|subs=0" }
+aoh_notify_war_W11k_ITA_won_B = {
+	log = "AOH|notify|war_W11k_ITA_won_B|subs=1"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_pal.319 }
+		}
+	}
+}
+aoh_notify_war_W11k_USA_start = {
+	log = "AOH|notify|war_W11k_USA_start|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.662 }
+		}
+	}
+}
+aoh_notify_war_W11k_USA_won_A = { log = "AOH|notify|war_W11k_USA_won_A|subs=0" }
+aoh_notify_war_W11k_USA_won_B = {
+	log = "AOH|notify|war_W11k_USA_won_B|subs=1"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_pal.319 }
+		}
+	}
+}
+aoh_notify_war_W11k_start = {
+	log = "AOH|notify|war_W11k_start|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.662 }
+		}
+	}
+}
+aoh_notify_war_W11k_won_A = {
+	log = "AOH|notify|war_W11k_won_A|subs=2"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.700 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.664 }
+		}
+	}
+}
+aoh_notify_war_W11k_won_B = {
+	log = "AOH|notify|war_W11k_won_B|subs=1"
+	PAL = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 2
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_pal.319 }
+		}
+	}
+}
+aoh_notify_war_W1_L_MRX_start = { log = "AOH|notify|war_W1_L_MRX_start|subs=0" }
+aoh_notify_war_W1_L_MRX_won_A = { log = "AOH|notify|war_W1_L_MRX_won_A|subs=0" }
+aoh_notify_war_W1_L_MRX_won_B = { log = "AOH|notify|war_W1_L_MRX_won_B|subs=0" }
+aoh_notify_war_W1_L_SM_start = { log = "AOH|notify|war_W1_L_SM_start|subs=0" }
+aoh_notify_war_W1_L_SM_won_A = { log = "AOH|notify|war_W1_L_SM_won_A|subs=0" }
+aoh_notify_war_W1_L_SM_won_B = { log = "AOH|notify|war_W1_L_SM_won_B|subs=0" }
+aoh_notify_war_W1_L_STL_start = { log = "AOH|notify|war_W1_L_STL_start|subs=0" }
+aoh_notify_war_W1_L_STL_won_A = { log = "AOH|notify|war_W1_L_STL_won_A|subs=0" }
+aoh_notify_war_W1_L_STL_won_B = { log = "AOH|notify|war_W1_L_STL_won_B|subs=0" }
+aoh_notify_war_W1_M_LEN_start = { log = "AOH|notify|war_W1_M_LEN_start|subs=0" }
+aoh_notify_war_W1_M_LEN_won_A = { log = "AOH|notify|war_W1_M_LEN_won_A|subs=0" }
+aoh_notify_war_W1_M_LEN_won_B = { log = "AOH|notify|war_W1_M_LEN_won_B|subs=0" }
+aoh_notify_war_W1_M_SL_start = { log = "AOH|notify|war_W1_M_SL_start|subs=0" }
+aoh_notify_war_W1_M_SL_won_A = { log = "AOH|notify|war_W1_M_SL_won_A|subs=0" }
+aoh_notify_war_W1_M_SL_won_B = { log = "AOH|notify|war_W1_M_SL_won_B|subs=0" }
+aoh_notify_war_W1_M_STL_start = { log = "AOH|notify|war_W1_M_STL_start|subs=0" }
+aoh_notify_war_W1_M_STL_won_A = { log = "AOH|notify|war_W1_M_STL_won_A|subs=0" }
+aoh_notify_war_W1_M_STL_won_B = { log = "AOH|notify|war_W1_M_STL_won_B|subs=0" }
+aoh_notify_war_W1_S_LEN_start = { log = "AOH|notify|war_W1_S_LEN_start|subs=0" }
+aoh_notify_war_W1_S_LEN_won_A = { log = "AOH|notify|war_W1_S_LEN_won_A|subs=0" }
+aoh_notify_war_W1_S_LEN_won_B = { log = "AOH|notify|war_W1_S_LEN_won_B|subs=0" }
+aoh_notify_war_W1_S_LM_start = { log = "AOH|notify|war_W1_S_LM_start|subs=0" }
+aoh_notify_war_W1_S_LM_won_A = { log = "AOH|notify|war_W1_S_LM_won_A|subs=0" }
+aoh_notify_war_W1_S_LM_won_B = { log = "AOH|notify|war_W1_S_LM_won_B|subs=0" }
+aoh_notify_war_W1_S_MRX_start = { log = "AOH|notify|war_W1_S_MRX_start|subs=0" }
+aoh_notify_war_W1_S_MRX_won_A = { log = "AOH|notify|war_W1_S_MRX_won_A|subs=0" }
+aoh_notify_war_W1_S_MRX_won_B = { log = "AOH|notify|war_W1_S_MRX_won_B|subs=0" }
+aoh_notify_war_W2_start = {
+	log = "AOH|notify|war_W2_start|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.915 }
+		}
+	}
+}
+aoh_notify_war_W2_won_A = {
+	log = "AOH|notify|war_W2_won_A|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.916 }
+		}
+	}
+}
+aoh_notify_war_W2_won_B = {
+	log = "AOH|notify|war_W2_won_B|subs=1"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.917 }
+		}
+	}
+}
+aoh_notify_war_W3M_start = {
+	log = "AOH|notify|war_W3M_start|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.919 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1301 }
+		}
+	}
+}
+aoh_notify_war_W3M_won_A = {
+	log = "AOH|notify|war_W3M_won_A|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.920 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1303 }
+		}
+	}
+}
+aoh_notify_war_W3M_won_B = {
+	log = "AOH|notify|war_W3M_won_B|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.921 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1302 }
+		}
+	}
+}
+aoh_notify_war_W3_start = {
+	log = "AOH|notify|war_W3_start|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.918 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1301 }
+		}
+	}
+}
+aoh_notify_war_W3_won_A = {
+	log = "AOH|notify|war_W3_won_A|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.920 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1302 }
+		}
+	}
+}
+aoh_notify_war_W3_won_B = {
+	log = "AOH|notify|war_W3_won_B|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.921 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1303 }
+		}
+	}
+}
+aoh_notify_war_W4_start = {
+	log = "AOH|notify|war_W4_start|subs=1"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.231 }
+		}
+	}
+}
+aoh_notify_war_W4_won_A = {
+	log = "AOH|notify|war_W4_won_A|subs=3"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.700 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.212 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.333 }
+		}
+	}
+}
+aoh_notify_war_W4_won_B = {
+	log = "AOH|notify|war_W4_won_B|subs=2"
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.700 }
+		}
+	}
+	PAL = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_pal.213 }
+		}
+	}
+}
+aoh_notify_war_W5_start = { log = "AOH|notify|war_W5_start|subs=0" }
+aoh_notify_war_W5_won_A = {
+	log = "AOH|notify|war_W5_won_A|subs=3"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.837 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.905 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.303 }
+		}
+	}
+}
+aoh_notify_war_W5_won_B = {
+	log = "AOH|notify|war_W5_won_B|subs=3"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.837 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.905 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.304 }
+		}
+	}
+}
+aoh_notify_war_W6G_start = {
+	log = "AOH|notify|war_W6G_start|subs=2"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				NOT = { has_country_flag = ENG_staff_pact }
+				NOT = { has_country_flag = ENG_staff_lone }
+			}
+			country_event = { id = aoh_eng.201 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					AND = {
+						check_variable = {
+							var = global.aoh_p_bismarck_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_bismarck_role
+							value = 1
+							compare = equals
+						}
+					}
+				}
+				NOT = { has_country_flag = ENG_staff_pact }
+				NOT = { has_country_flag = ENG_staff_lone }
+			}
+			country_event = { id = aoh_eng.208 }
+		}
+	}
+}
+aoh_notify_war_W6G_won_A = {
+	log = "AOH|notify|war_W6G_won_A|subs=4"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.808 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.906 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.307 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.226 }
+		}
+	}
+}
+aoh_notify_war_W6G_won_B = {
+	log = "AOH|notify|war_W6G_won_B|subs=4"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.809 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.906 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.308 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.227 }
+		}
+	}
+}
+aoh_notify_war_W6_FRA_start = {
+	log = "AOH|notify|war_W6_FRA_start|subs=3"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				NOT = { has_country_flag = ENG_staff_pact }
+				NOT = { has_country_flag = ENG_staff_lone }
+			}
+			country_event = { id = aoh_eng.201 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					AND = {
+						check_variable = {
+							var = global.aoh_p_bismarck_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_bismarck_role
+							value = 1
+							compare = equals
+						}
+					}
+				}
+				NOT = { has_country_flag = ENG_staff_pact }
+				NOT = { has_country_flag = ENG_staff_lone }
+			}
+			country_event = { id = aoh_eng.208 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.836 }
+		}
+	}
+}
+aoh_notify_war_W6_FRA_won_A = {
+	log = "AOH|notify|war_W6_FRA_won_A|subs=2"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.806 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.226 }
+		}
+	}
+}
+aoh_notify_war_W6_FRA_won_B = {
+	log = "AOH|notify|war_W6_FRA_won_B|subs=2"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.807 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.227 }
+		}
+	}
+}
+aoh_notify_war_W6_ITA_start = {
+	log = "AOH|notify|war_W6_ITA_start|subs=3"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				NOT = { has_country_flag = ENG_staff_pact }
+				NOT = { has_country_flag = ENG_staff_lone }
+			}
+			country_event = { id = aoh_eng.201 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					AND = {
+						check_variable = {
+							var = global.aoh_p_bismarck_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_bismarck_role
+							value = 1
+							compare = equals
+						}
+					}
+				}
+				NOT = { has_country_flag = ENG_staff_pact }
+				NOT = { has_country_flag = ENG_staff_lone }
+			}
+			country_event = { id = aoh_eng.208 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.836 }
+		}
+	}
+}
+aoh_notify_war_W6_ITA_won_A = {
+	log = "AOH|notify|war_W6_ITA_won_A|subs=4"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.804 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.906 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.305 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.226 }
+		}
+	}
+}
+aoh_notify_war_W6_ITA_won_B = {
+	log = "AOH|notify|war_W6_ITA_won_B|subs=4"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.805 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.906 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.306 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.227 }
+		}
+	}
+}
+aoh_notify_war_W7_SOV_start = {
+	log = "AOH|notify|war_W7_SOV_start|subs=4"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.826 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.838 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1304 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.629 }
+		}
+	}
+}
+aoh_notify_war_W7_SOV_won_A = {
+	log = "AOH|notify|war_W7_SOV_won_A|subs=7"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.827 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.839 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1305 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				has_global_flag = aoh_war_W7_SOV_won_A
+				OR = {
+					has_country_flag = UKR_mono_form_banner
+					has_country_flag = UKR_mono_form_charter
+				}
+				NOT = { has_country_flag = UKR_regime_monomakh }
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+			}
+			country_event = { id = aoh_ukr.563 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.600 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.630 }
+		}
+	}
+}
+aoh_notify_war_W7_SOV_won_B = {
+	log = "AOH|notify|war_W7_SOV_won_B|subs=6"
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.828 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.840 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1306 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.601 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.631 }
+		}
+	}
+}
+aoh_notify_war_W8C_start = {
+	log = "AOH|notify|war_W8C_start|subs=5"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.900 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.902 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.901 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.810 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.220 }
+		}
+	}
+}
+aoh_notify_war_W8C_won_A = {
+	log = "AOH|notify|war_W8C_won_A|subs=4"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.903 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_war_W8C_tier_CHI
+					value = 1
+					compare = greater_than_or_equals
+				}
+			}
+			country_event = { id = aoh_chi.905 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_war_W8C_tier_CHI
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			country_event = { id = aoh_chi.906 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_war_W8C_tier_CHI
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			country_event = { id = aoh_chi.907 }
+		}
+	}
+}
+aoh_notify_war_W8C_won_B = {
+	log = "AOH|notify|war_W8C_won_B|subs=2"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.903 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.904 }
+		}
+	}
+}
+aoh_notify_war_W8U_start = {
+	log = "AOH|notify|war_W8U_start|subs=5"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.901 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.908 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.902 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.811 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.221 }
+		}
+	}
+}
+aoh_notify_war_W8U_won_A = {
+	log = "AOH|notify|war_W8U_won_A|subs=2"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.700 }
+		}
+	}
+}
+aoh_notify_war_W8U_won_B = {
+	log = "AOH|notify|war_W8U_won_B|subs=2"
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.701 }
+		}
+	}
+}
+aoh_notify_war_W9A_FRA_start = {
+	log = "AOH|notify|war_W9A_FRA_start|subs=8"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.351 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.830 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.842 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = { has_country_flag = aoh_role_eu_initiator }
+			}
+			country_event = { id = aoh_ita.634 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				UKR = { is_subject_of = SOV }
+			}
+			country_event = { id = aoh_sov.1040 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					UKR = { is_subject_of = SOV }
+				}
+			}
+			country_event = { id = aoh_sov.1050 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.530 }
+		}
+	}
+}
+aoh_notify_war_W9A_FRA_won_A = {
+	log = "AOH|notify|war_W9A_FRA_won_A|subs=10"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.352 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.832 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.843 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1311 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.702 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.531 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.250 }
+		}
+	}
+}
+aoh_notify_war_W9A_FRA_won_B = {
+	log = "AOH|notify|war_W9A_FRA_won_B|subs=10"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.353 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.833 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.843 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1313 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.703 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.531 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.251 }
+		}
+	}
+}
+aoh_notify_war_W9A_GER_start = {
+	log = "AOH|notify|war_W9A_GER_start|subs=7"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.351 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.831 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = { has_country_flag = aoh_role_eu_initiator }
+			}
+			country_event = { id = aoh_ita.634 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				UKR = { is_subject_of = SOV }
+			}
+			country_event = { id = aoh_sov.1040 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					UKR = { is_subject_of = SOV }
+				}
+			}
+			country_event = { id = aoh_sov.1050 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.530 }
+		}
+	}
+}
+aoh_notify_war_W9A_GER_won_A = {
+	log = "AOH|notify|war_W9A_GER_won_A|subs=10"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.352 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.832 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.817 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1310 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.702 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.531 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.250 }
+		}
+	}
+}
+aoh_notify_war_W9A_GER_won_B = {
+	log = "AOH|notify|war_W9A_GER_won_B|subs=10"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.353 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.833 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.818 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1313 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.703 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.531 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.251 }
+		}
+	}
+}
+aoh_notify_war_W9A_ITA_start = {
+	log = "AOH|notify|war_W9A_ITA_start|subs=6"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.351 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.830 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.842 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				UKR = { is_subject_of = SOV }
+			}
+			country_event = { id = aoh_sov.1040 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = {
+					UKR = { is_subject_of = SOV }
+				}
+			}
+			country_event = { id = aoh_sov.1050 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.530 }
+		}
+	}
+}
+aoh_notify_war_W9A_ITA_won_A = {
+	log = "AOH|notify|war_W9A_ITA_won_A|subs=10"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.352 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.832 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.843 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1312 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.702 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.531 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.250 }
+		}
+	}
+}
+aoh_notify_war_W9A_ITA_won_B = {
+	log = "AOH|notify|war_W9A_ITA_won_B|subs=10"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				OR = {
+					has_country_flag = ENG_f056
+					has_country_flag = ENG_f057
+				}
+			}
+			country_event = { id = aoh_eng.353 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.833 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.843 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_sov.1313 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.910 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.703 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.531 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.251 }
+		}
+	}
+}
+aoh_notify_war_W9B_ENG_start = {
+	log = "AOH|notify|war_W9B_ENG_start|subs=3"
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = { has_country_flag = aoh_role_eu_initiator }
+			}
+			country_event = { id = aoh_ita.634 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.503 }
+		}
+	}
+}
+aoh_notify_war_W9B_ENG_won_A = {
+	log = "AOH|notify|war_W9B_ENG_won_A|subs=3"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.504 }
+		}
+	}
+}
+aoh_notify_war_W9B_ENG_won_B = {
+	log = "AOH|notify|war_W9B_ENG_won_B|subs=4"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.815 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.505 }
+		}
+	}
+}
+aoh_notify_war_W9B_FRA_start = {
+	log = "AOH|notify|war_W9B_FRA_start|subs=6"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = ENG_p3_w9b_lead_role
+			}
+			country_event = { id = aoh_eng.332 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				aoh_war_W9B_FRA_is_running = yes
+				NOT = { aoh_war_W9B_FRA_is_joined = yes }
+			}
+			country_event = { id = aoh_ger.960 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				aoh_war_W9B_FRA_is_running = yes
+				NOT = { aoh_war_W9B_FRA_is_joined = yes }
+			}
+			country_event = { id = aoh_ita.960 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = { has_country_flag = aoh_role_eu_initiator }
+			}
+			country_event = { id = aoh_ita.634 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.500 }
+		}
+	}
+}
+aoh_notify_war_W9B_FRA_won_A = {
+	log = "AOH|notify|war_W9B_FRA_won_A|subs=3"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.504 }
+		}
+	}
+}
+aoh_notify_war_W9B_FRA_won_B = {
+	log = "AOH|notify|war_W9B_FRA_won_B|subs=5"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.20 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.813 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.505 }
+		}
+	}
+}
+aoh_notify_war_W9B_GER_start = {
+	log = "AOH|notify|war_W9B_GER_start|subs=6"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = ENG_p3_w9b_lead_role
+			}
+			country_event = { id = aoh_eng.332 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				aoh_war_W9B_GER_is_running = yes
+				NOT = { aoh_war_W9B_GER_is_joined = yes }
+			}
+			country_event = { id = aoh_fra.960 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				aoh_war_W9B_GER_is_running = yes
+				NOT = { aoh_war_W9B_GER_is_joined = yes }
+			}
+			country_event = { id = aoh_ita.961 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				NOT = { has_country_flag = aoh_role_eu_initiator }
+			}
+			country_event = { id = aoh_ita.634 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.501 }
+		}
+	}
+}
+aoh_notify_war_W9B_GER_won_A = {
+	log = "AOH|notify|war_W9B_GER_won_A|subs=4"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.816 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.504 }
+		}
+	}
+}
+aoh_notify_war_W9B_GER_won_B = {
+	log = "AOH|notify|war_W9B_GER_won_B|subs=5"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.20 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.812 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.505 }
+		}
+	}
+}
+aoh_notify_war_W9B_ITA_start = {
+	log = "AOH|notify|war_W9B_ITA_start|subs=4"
+	ENG = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = ENG_p3_w9b_lead_role
+			}
+			country_event = { id = aoh_eng.332 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				exists = yes
+				aoh_war_W9B_ITA_is_running = yes
+				NOT = { aoh_war_W9B_ITA_is_joined = yes }
+			}
+			country_event = { id = aoh_fra.961 }
+		}
+	}
+	GER = {
+		if = {
+			limit = {
+				exists = yes
+				aoh_war_W9B_ITA_is_running = yes
+				NOT = { aoh_war_W9B_ITA_is_joined = yes }
+			}
+			country_event = { id = aoh_ger.961 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.502 }
+		}
+	}
+}
+aoh_notify_war_W9B_ITA_won_A = {
+	log = "AOH|notify|war_W9B_ITA_won_A|subs=3"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.504 }
+		}
+	}
+}
+aoh_notify_war_W9B_ITA_won_B = {
+	log = "AOH|notify|war_W9B_ITA_won_B|subs=5"
+	CHI = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_chi.909 }
+		}
+	}
+	ENG = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_eng.20 }
+		}
+	}
+	GER = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ger.814 }
+		}
+	}
+	ITA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ita.600 }
+		}
+	}
+	USA = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_usa.505 }
+		}
+	}
+}
+aoh_notify_wave_0 = { log = "AOH|notify|wave_0|subs=0" }
+aoh_notify_wave_1 = {
+	log = "AOH|notify|wave_1|subs=1"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = ITA_path_modern
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_caesar_life
+						value = 1
+						compare = equals
+					}
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_augustus_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+			country_event = { id = aoh_ita.124 }
+		}
+	}
+}
+aoh_notify_wave_2 = { log = "AOH|notify|wave_2|subs=0" }
+aoh_notify_wave_3 = { log = "AOH|notify|wave_3|subs=0" }
+aoh_notify_wave_4 = { log = "AOH|notify|wave_4|subs=0" }
+aoh_notify_wave_5 = { log = "AOH|notify|wave_5|subs=0" }

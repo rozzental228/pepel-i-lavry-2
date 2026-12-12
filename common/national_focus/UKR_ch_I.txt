@@ -1,0 +1,701 @@
+focus_tree = {
+	id = UKR_ch_I
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = UKR
+			NOT = {
+				check_variable = {
+					var = aoh_tree
+					value = 1
+					compare = greater_than
+				}
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = UKR_cos_root
+		icon = GFX_focus_UKR_cos_root
+		x = 0
+		y = 4
+		cost = 6
+		prerequisite = { focus = UKR_great_debate }
+		mutually_exclusive = {
+			focus = UKR_civ_root
+			focus = UKR_het_root
+		}
+		available = { has_country_flag = UKR_path_cossack }
+		completion_reward = {
+			set_country_flag = UKR_regime_cossack
+			UKR_x_crown_cossack = yes
+			add_ideas = UKR_cos_bulava
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 5
+				has_country_flag = UKR_path_cossack
+			}
+		}
+	}
+	focus = {
+		id = UKR_prolog
+		icon = GFX_goal_generic_national_unity
+		x = 16
+		y = 0
+		cost = 4
+		completion_reward = {
+			add_ideas = UKR_s1_peace_stood
+			country_event = aoh_ukr.100
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_mono_caves
+		icon = GFX_focus_UKR_mono_caves
+		x = 24
+		y = 2
+		cost = 3
+		allow_branch = { has_country_flag = UKR_lavra_seen }
+		available = { has_country_flag = UKR_lavra_seen }
+		completion_reward = {
+			set_country_flag = UKR_mono_chain
+			country_event = aoh_ukr.509
+			country_event = aoh_ukr.564
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 3
+				has_country_flag = UKR_lavra_academy
+			}
+		}
+	}
+	focus = {
+		id = UKR_cos_circle
+		icon = GFX_goal_generic_propaganda
+		x = 0
+		y = 5
+		cost = 5
+		prerequisite = { focus = UKR_cos_root }
+		available = {
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = { country_event = aoh_ukr.350 }
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = UKR_brest_ledger
+		icon = GFX_goal_generic_improve_relations
+		x = 11
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_prolog }
+		completion_reward = { country_event = aoh_ukr.101 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_memory_deal
+			}
+		}
+	}
+	focus = {
+		id = UKR_census
+		icon = GFX_goal_generic_construct_civilian
+		x = 13
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_prolog }
+		completion_reward = { country_event = aoh_ukr.102 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_lavra
+		icon = GFX_focus_UKR_lavra
+		x = 21
+		y = 1
+		cost = 3
+		prerequisite = { focus = UKR_prolog }
+		completion_reward = {
+			aoh_se_UKR_se_lavra = yes
+			country_event = aoh_ukr.103
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = UKR_mono_two_caps
+		icon = GFX_focus_UKR_mono_two_caps
+		x = 24
+		y = 3
+		cost = 3
+		prerequisite = { focus = UKR_mono_caves }
+		allow_branch = { has_country_flag = UKR_lavra_seen }
+		completion_reward = {
+			country_event = aoh_ukr.510
+			country_event = aoh_ukr.565
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = UKR_cos_atamans
+		icon = GFX_goal_generic_position_armies
+		x = 0
+		y = 6
+		cost = 5
+		prerequisite = { focus = UKR_cos_circle }
+		available = {
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = { country_event = aoh_ukr.351 }
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = UKR_nine_lands
+		icon = GFX_goal_generic_demand_territory
+		x = 12
+		y = 2
+		cost = 6
+		prerequisite = { focus = UKR_brest_ledger }
+		prerequisite = { focus = UKR_census }
+		completion_reward = {
+			country_event = aoh_ukr.104
+			country_event = aoh_ukr.105
+			country_event = aoh_ukr.106
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_mono_receive
+		icon = GFX_focus_UKR_mono_receive
+		x = 21
+		y = 4
+		cost = 4
+		prerequisite = { focus = UKR_mono_two_caps }
+		prerequisite = { focus = UKR_great_debate }
+		allow_branch = { has_country_flag = UKR_lavra_seen }
+		available = { has_country_flag = UKR_debate_done }
+		completion_reward = {
+			set_country_flag = UKR_mono_receiver
+			country_event = aoh_ukr.511
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_monomakh_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_monomakh_called
+				}
+				aoh_p_monomakh_arrive_witness = yes
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = {
+					AND = {
+						has_country_flag = UKR_lavra_academy
+						has_country_flag = UKR_mono_caps_both
+					}
+				}
+			}
+			modifier = {
+				factor = 10
+				has_country_flag = UKR_lavra_academy
+				has_country_flag = UKR_mono_caps_both
+			}
+		}
+	}
+	focus = {
+		id = UKR_cos_s1
+		icon = GFX_goal_generic_military_sphere
+		x = 0
+		y = 7
+		cost = 5
+		prerequisite = { focus = UKR_cos_atamans }
+		available = {
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = { country_event = aoh_ukr.352 }
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = UKR_great_debate
+		icon = GFX_focus_UKR_great_debate
+		x = 12
+		y = 3
+		cost = 6
+		prerequisite = { focus = UKR_nine_lands }
+		completion_reward = { country_event = aoh_ukr.107 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_mono_root
+		icon = GFX_focus_UKR_mono_root
+		x = 11
+		y = 4
+		cost = 5
+		prerequisite = { focus = UKR_great_debate }
+		mutually_exclusive = {
+			focus = UKR_civ_root
+			focus = UKR_cos_root
+			focus = UKR_het_root
+		}
+		allow_branch = { has_country_flag = UKR_mono_form_coup }
+		available = { has_country_flag = UKR_mono_form_coup }
+		completion_reward = {
+			set_country_flag = UKR_regime_monomakh
+			aoh_p_monomakh_to_ruler = yes
+			add_ideas = UKR_mono_i_rule
+			aoh_p_monomakh_design_p10 = yes
+			country_event = aoh_ukr.514
+			country_event = aoh_ukr.515
+		}
+		ai_will_do = { factor = 60 }
+	}
+	focus = {
+		id = UKR_mono_banner
+		icon = GFX_goal_generic_national_unity
+		x = 13
+		y = 4
+		cost = 3
+		allow_branch = { has_country_flag = UKR_mono_form_banner }
+		available = { has_country_flag = UKR_mono_form_banner }
+		completion_reward = {
+			country_event = aoh_ukr.512
+			aoh_p_monomakh_design_p3 = yes
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_mono_charter
+		icon = GFX_goal_generic_political_pressure
+		x = 15
+		y = 4
+		cost = 3
+		allow_branch = { has_country_flag = UKR_mono_form_charter }
+		available = { has_country_flag = UKR_mono_form_charter }
+		completion_reward = {
+			country_event = aoh_ukr.513
+			aoh_p_monomakh_design_p5 = yes
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_het_root
+		icon = GFX_focus_UKR_het_root
+		x = 4
+		y = 4
+		cost = 5
+		prerequisite = { focus = UKR_great_debate }
+		mutually_exclusive = {
+			focus = UKR_civ_root
+			focus = UKR_cos_root
+		}
+		available = { has_country_flag = UKR_path_hetman }
+		completion_reward = {
+			set_country_flag = UKR_regime_hetman
+			UKR_x_crown_hetman = yes
+			add_ideas = UKR_het_state
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_civ_root
+		icon = GFX_focus_UKR_civ_root
+		x = 9
+		y = 4
+		cost = 5
+		prerequisite = { focus = UKR_great_debate }
+		mutually_exclusive = {
+			focus = UKR_cos_root
+			focus = UKR_het_root
+		}
+		available = {
+			has_country_flag = UKR_path_civic
+			NOT = { has_country_flag = UKR_mono_form_coup }
+		}
+		completion_reward = {
+			set_country_flag = UKR_regime_civic
+			add_ideas = UKR_civ_rada_voice
+			UKR_x_crown_civic = yes
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = UKR_s1_final
+		icon = GFX_focus_UKR_s1_final
+		x = 19
+		y = 4
+		cost = 4
+		prerequisite = { focus = UKR_great_debate }
+		available = {
+			OR = {
+				UKR_s1_form_ok = yes
+				NOT = {
+					NOT = {
+						AND = {
+							NOT = {
+								check_variable = {
+									var = global.aoh_p_monomakh_life
+									value = 1
+									compare = equals
+								}
+							}
+							UKR_s1_plain_ok = yes
+						}
+					}
+				}
+			}
+		}
+		completion_reward = {
+			aoh_chapter_1_close = yes
+			set_country_flag = UKR_stage1_done
+			add_ideas = UKR_s1_three_names
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_mono_kyiv
+		icon = GFX_focus_UKR_mono_kyiv
+		x = 11
+		y = 5
+		cost = 5
+		prerequisite = { focus = UKR_mono_root }
+		allow_branch = { has_country_flag = UKR_regime_monomakh }
+		available = { has_country_flag = UKR_regime_monomakh }
+		completion_reward = {
+			country_event = aoh_ukr.501
+			country_event = aoh_ukr.516
+			country_event = aoh_ukr.517
+			country_event = aoh_ukr.566
+			aoh_p_monomakh_design_p10 = yes
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = UKR_het_congress
+		icon = GFX_goal_generic_political_pressure
+		x = 4
+		y = 5
+		cost = 5
+		prerequisite = { focus = UKR_het_root }
+		available = {
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = { country_event = aoh_ukr.400 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_civ_land
+		icon = GFX_goal_generic_construct_civilian
+		x = 9
+		y = 5
+		cost = 5
+		prerequisite = { focus = UKR_civ_root }
+		available = {
+			NOT = { has_country_flag = UKR_mono_form_coup }
+		}
+		completion_reward = { country_event = aoh_ukr.300 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_het_land
+		icon = GFX_goal_generic_consumer_goods
+		x = 4
+		y = 6
+		cost = 5
+		prerequisite = { focus = UKR_het_congress }
+		available = {
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = { country_event = aoh_ukr.401 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_het_s1
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 4
+		y = 7
+		cost = 5
+		prerequisite = { focus = UKR_het_land }
+		available = {
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = { country_event = aoh_ukr.402 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_civ_oppo
+		icon = GFX_goal_generic_political_pressure
+		x = 9
+		y = 6
+		cost = 4
+		prerequisite = { focus = UKR_civ_land }
+		available = {
+			NOT = { has_country_flag = UKR_mono_form_coup }
+		}
+		completion_reward = {
+			country_event = aoh_ukr.301
+			country_event = aoh_ukr.318
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_civ_s1
+		icon = GFX_goal_generic_improve_relations
+		x = 9
+		y = 7
+		cost = 5
+		prerequisite = { focus = UKR_civ_oppo }
+		available = {
+			NOT = { has_country_flag = UKR_mono_form_coup }
+		}
+		completion_reward = {
+			add_ideas = UKR_civ_urban_base
+			country_event = aoh_ukr.302
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_het_w7win
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 2
+		y = 5
+		cost = 5
+		prerequisite = { focus = UKR_het_root }
+		mutually_exclusive = { focus = UKR_het_w7loss }
+		available = {
+			has_global_flag = UKR_w7_win
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = UKR_w7_t1 }
+				if = {
+					limit = {
+						224 = {
+							owner = {
+								OR = {
+									tag = UKR
+									tag = SOV
+									is_subject_of = UKR
+									is_subject_of = SOV
+								}
+							}
+							NOT = { is_owned_by = ROOT }
+						}
+					}
+					transfer_state = 224
+					log = "AOH|diplo|take|by=[THIS.GetTag] state=224"
+				}
+				if = {
+					limit = {
+						222 = {
+							owner = {
+								OR = {
+									tag = UKR
+									tag = SOV
+									is_subject_of = UKR
+									is_subject_of = SOV
+								}
+							}
+							NOT = { is_owned_by = ROOT }
+						}
+					}
+					transfer_state = 222
+					log = "AOH|diplo|take|by=[THIS.GetTag] state=222"
+				}
+				set_country_flag = UKR_het_bryansk
+				country_event = aoh_ukr.414
+			}
+			if = {
+				limit = { has_global_flag = UKR_w7_t2 }
+				if = {
+					limit = {
+						222 = {
+							owner = {
+								OR = {
+									tag = UKR
+									tag = SOV
+									is_subject_of = UKR
+									is_subject_of = SOV
+								}
+							}
+							NOT = { is_owned_by = ROOT }
+						}
+					}
+					transfer_state = 222
+					log = "AOH|diplo|take|by=[THIS.GetTag] state=222"
+				}
+				set_country_flag = UKR_het_bryansk
+				country_event = aoh_ukr.414
+			}
+			country_event = aoh_ukr.410
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_het_w7loss
+		icon = GFX_goal_generic_dangerous_deal
+		x = 6
+		y = 5
+		cost = 5
+		prerequisite = { focus = UKR_het_root }
+		mutually_exclusive = { focus = UKR_het_w7win }
+		available = {
+			has_global_flag = UKR_w7_loss
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_regime_monomakh }
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					OR = {
+						has_global_flag = UKR_w7_t0
+						has_global_flag = UKR_w7_t1
+					}
+				}
+				country_event = aoh_ukr.411
+			}
+			if = {
+				limit = { has_global_flag = UKR_w7_t2 }
+				country_event = aoh_ukr.412
+			}
+			if = {
+				limit = { has_global_flag = UKR_w7_t3 }
+				country_event = aoh_ukr.413
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_mono_lavra_leave
+		icon = GFX_focus_UKR_mono_lavra_leave
+		x = 17
+		y = 4
+		cost = 4
+		allow_branch = { has_global_flag = aoh_p_monomakh_fulfilled }
+		available = {
+			has_global_flag = aoh_p_monomakh_fulfilled
+			check_variable = {
+				var = global.aoh_p_monomakh_life
+				value = 1
+				compare = equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = UKR_mono_left
+			aoh_p_monomakh_depart = yes
+			remove_ideas = UKR_mono_i_rus
+			add_ideas = UKR_mono_i_falls
+			if = {
+				limit = {
+					219 = { is_owned_by = ROOT }
+				}
+				if = {
+					limit = { owns_state = 219 }
+					RUS = { transfer_state = 219 }
+				}
+			}
+			if = {
+				limit = {
+					247 = { is_owned_by = ROOT }
+				}
+				if = {
+					limit = { owns_state = 247 }
+					RUS = { transfer_state = 247 }
+				}
+			}
+			if = {
+				limit = {
+					219 = { is_owned_by = RUS }
+				}
+				if = {
+					limit = {
+						NOT = { tag = RUS }
+						RUS = {
+							exists = yes
+							is_subject = no
+							NOT = { has_war_with = PREV }
+						}
+					}
+					puppet = RUS
+					log = "AOH|diplo|puppet|by=[THIS.GetTag] tag=RUS"
+				}
+				else = { log = "AOH|diplo|puppet_skip|by=[THIS.GetTag] tag=RUS" }
+			}
+			if = {
+				limit = {
+					206 = { is_owned_by = ROOT }
+				}
+				if = {
+					limit = { owns_state = 206 }
+					BLR = { transfer_state = 206 }
+				}
+			}
+			if = {
+				limit = {
+					194 = { is_owned_by = ROOT }
+				}
+				if = {
+					limit = { owns_state = 194 }
+					BLR = { transfer_state = 194 }
+				}
+			}
+			if = {
+				limit = {
+					204 = { is_owned_by = ROOT }
+				}
+				if = {
+					limit = { owns_state = 204 }
+					BLR = { transfer_state = 204 }
+				}
+			}
+			if = {
+				limit = {
+					207 = { is_owned_by = ROOT }
+				}
+				if = {
+					limit = { owns_state = 207 }
+					BLR = { transfer_state = 207 }
+				}
+			}
+			if = {
+				limit = {
+					241 = { is_owned_by = ROOT }
+				}
+				if = {
+					limit = { owns_state = 241 }
+					BLR = { transfer_state = 241 }
+				}
+			}
+			if = {
+				limit = {
+					206 = { is_owned_by = BLR }
+				}
+				if = {
+					limit = {
+						NOT = { tag = BLR }
+						BLR = {
+							exists = yes
+							is_subject = no
+							NOT = { has_war_with = PREV }
+						}
+					}
+					puppet = BLR
+					log = "AOH|diplo|puppet|by=[THIS.GetTag] tag=BLR"
+				}
+				else = { log = "AOH|diplo|puppet_skip|by=[THIS.GetTag] tag=BLR" }
+			}
+			country_event = aoh_ukr.557
+			country_event = aoh_ukr.571
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

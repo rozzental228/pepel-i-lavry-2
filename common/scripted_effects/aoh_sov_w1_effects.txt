@@ -1,0 +1,1092 @@
+SOV_w1_army_split_stalin = {
+	if = {
+		limit = { has_country_flag = SOV_army_aside }
+		transfer_units_fraction = {
+			target = LEN
+			size = 0.33
+		}
+		transfer_units_fraction = {
+			target = MRX
+			size = 0.5
+		}
+	}
+	else = {
+		set_temp_variable = { SOV_t_x = SOV_force_lenin }
+		multiply_temp_variable = { SOV_t_x = 1 }
+		set_temp_variable = { SOV_t_y = SOV_force_marx }
+		multiply_temp_variable = { SOV_t_y = 100 }
+		set_temp_variable = { SOV_t_den = SOV_force_stalin }
+		add_to_temp_variable = { SOV_t_den = SOV_force_marx }
+		if = {
+			limit = {
+				check_variable = { SOV_t_den < 1 }
+			}
+			set_temp_variable = { SOV_t_den = 1 }
+		}
+		divide_temp_variable = { SOV_t_y = SOV_t_den }
+		if = {
+			limit = {
+				check_variable = { SOV_t_x > 87.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.9
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 82.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.85
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 77.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.8
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 72.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.75
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 67.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.7
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 62.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.65
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 57.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.6
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 52.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.55
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 47.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.5
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 42.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.45
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 37.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 32.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.35
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 27.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.3
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 22.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.25
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 17.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.2
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 12.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.15
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 7.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.1
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 2.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.05
+			}
+		}
+		else = {
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.05
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { SOV_t_y > 87.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.9
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 82.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.85
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 77.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.8
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 72.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.75
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 67.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.7
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 62.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.65
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 57.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.6
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 52.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.55
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 47.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.5
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 42.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.45
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 37.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 32.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.35
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 27.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.3
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 22.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.25
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 17.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.2
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 12.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.15
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 7.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.1
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 2.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.05
+			}
+		}
+		else = {
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.05
+			}
+		}
+	}
+}
+SOV_w1_army_split_lenin = {
+	if = {
+		limit = { has_country_flag = SOV_army_aside }
+		transfer_units_fraction = {
+			target = STL
+			size = 0.33
+		}
+		transfer_units_fraction = {
+			target = MRX
+			size = 0.5
+		}
+	}
+	else = {
+		set_temp_variable = { SOV_t_x = SOV_force_stalin }
+		multiply_temp_variable = { SOV_t_x = 1 }
+		set_temp_variable = { SOV_t_y = SOV_force_marx }
+		multiply_temp_variable = { SOV_t_y = 100 }
+		set_temp_variable = { SOV_t_den = SOV_force_lenin }
+		add_to_temp_variable = { SOV_t_den = SOV_force_marx }
+		if = {
+			limit = {
+				check_variable = { SOV_t_den < 1 }
+			}
+			set_temp_variable = { SOV_t_den = 1 }
+		}
+		divide_temp_variable = { SOV_t_y = SOV_t_den }
+		if = {
+			limit = {
+				check_variable = { SOV_t_x > 87.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.9
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 82.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.85
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 77.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.8
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 72.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.75
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 67.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.7
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 62.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.65
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 57.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.6
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 52.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.55
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 47.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.5
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 42.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.45
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 37.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 32.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.35
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 27.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.3
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 22.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.25
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 17.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.2
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 12.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.15
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 7.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.1
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 2.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.05
+			}
+		}
+		else = {
+			transfer_units_fraction = {
+				target = STL
+				size = 0.05
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { SOV_t_y > 87.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.9
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 82.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.85
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 77.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.8
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 72.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.75
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 67.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.7
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 62.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.65
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 57.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.6
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 52.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.55
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 47.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.5
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 42.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.45
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 37.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 32.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.35
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 27.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.3
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 22.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.25
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 17.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.2
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 12.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.15
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 7.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.1
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 2.49 }
+			}
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.05
+			}
+		}
+		else = {
+			transfer_units_fraction = {
+				target = MRX
+				size = 0.05
+			}
+		}
+	}
+}
+SOV_w1_army_split_marx = {
+	if = {
+		limit = { has_country_flag = SOV_army_aside }
+		transfer_units_fraction = {
+			target = STL
+			size = 0.33
+		}
+		transfer_units_fraction = {
+			target = LEN
+			size = 0.5
+		}
+	}
+	else = {
+		set_temp_variable = { SOV_t_x = SOV_force_stalin }
+		multiply_temp_variable = { SOV_t_x = 1 }
+		set_temp_variable = { SOV_t_y = SOV_force_lenin }
+		multiply_temp_variable = { SOV_t_y = 100 }
+		set_temp_variable = { SOV_t_den = SOV_force_marx }
+		add_to_temp_variable = { SOV_t_den = SOV_force_lenin }
+		if = {
+			limit = {
+				check_variable = { SOV_t_den < 1 }
+			}
+			set_temp_variable = { SOV_t_den = 1 }
+		}
+		divide_temp_variable = { SOV_t_y = SOV_t_den }
+		if = {
+			limit = {
+				check_variable = { SOV_t_x > 87.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.9
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 82.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.85
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 77.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.8
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 72.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.75
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 67.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.7
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 62.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.65
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 57.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.6
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 52.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.55
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 47.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.5
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 42.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.45
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 37.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 32.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.35
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 27.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.3
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 22.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.25
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 17.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.2
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 12.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.15
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 7.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.1
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_x > 2.49 }
+			}
+			transfer_units_fraction = {
+				target = STL
+				size = 0.05
+			}
+		}
+		else = {
+			transfer_units_fraction = {
+				target = STL
+				size = 0.05
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { SOV_t_y > 87.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.9
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 82.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.85
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 77.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.8
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 72.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.75
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 67.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.7
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 62.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.65
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 57.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.6
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 52.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.55
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 47.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.5
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 42.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.45
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 37.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.4
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 32.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.35
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 27.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.3
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 22.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.25
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 17.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.2
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 12.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.15
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 7.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.1
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { SOV_t_y > 2.49 }
+			}
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.05
+			}
+		}
+		else = {
+			transfer_units_fraction = {
+				target = LEN
+				size = 0.05
+			}
+		}
+	}
+}

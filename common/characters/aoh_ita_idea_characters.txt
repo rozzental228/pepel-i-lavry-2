@@ -1,0 +1,65 @@
+characters = {
+	ITA_char_mussolini_counsel = {
+		name = ITA_char_mussolini_counsel
+		advisor = {
+			slot = political_advisor
+			idea_token = ITA_char_mussolini_counsel
+			allowed = { original_tag = ITA }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_ITA_char_mussolini_counsel }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_ITA_char_mussolini_counsel
+				small = GFX_aoh_portrait_ITA_char_mussolini_counsel_small
+			}
+			army = {
+				large = GFX_aoh_portrait_ITA_char_mussolini_counsel
+				small = GFX_aoh_portrait_ITA_char_mussolini_counsel_small
+			}
+		}
+	}
+	ITA_char_king_counsel = {
+		name = ITA_char_king_counsel
+		advisor = {
+			slot = political_advisor
+			idea_token = ITA_char_king_counsel
+			allowed = { original_tag = ITA }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_ITA_char_king_counsel }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_ITA_char_king_counsel
+				small = GFX_aoh_portrait_ITA_char_king_counsel_small
+			}
+			army = {
+				large = GFX_aoh_portrait_ITA_char_king_counsel
+				small = GFX_aoh_portrait_ITA_char_king_counsel_small
+			}
+		}
+	}
+	ITA_char_nuncio = {
+		name = ITA_char_nuncio
+		advisor = {
+			slot = political_advisor
+			idea_token = ITA_char_nuncio
+			allowed = { original_tag = ITA }
+			traits = { }
+			cost = 50
+			visible = { has_global_flag = aoh_chr_ITA_char_nuncio }
+		}
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_ITA_char_nuncio
+				small = GFX_aoh_portrait_ITA_char_nuncio_small
+			}
+			army = {
+				large = GFX_aoh_portrait_ITA_char_nuncio
+				small = GFX_aoh_portrait_ITA_char_nuncio_small
+			}
+		}
+	}
+}

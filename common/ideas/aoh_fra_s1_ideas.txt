@@ -1,0 +1,52 @@
+ideas = {
+	country = {
+		FRA_s1_charter = {
+			picture = FRA_liberte_egalite_solidarite
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		FRA_s1_mandate = {
+			picture = FRA_national_mobilization_focus
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+		FRA_s1_chamber_control = {
+			picture = FRA_generic_1
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.1
+				mobilization_speed = -0.1
+			}
+		}
+		FRA_s1_mobil_commission = {
+			picture = FRA_generic_2
+			removal_cost = -1
+			modifier = {
+				mobilization_speed = 0.2
+				stability_factor = -0.03
+			}
+		}
+		FRA_s1_open_archive = {
+			picture = FRA_generic_3
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.1
+			}
+		}
+		FRA_s1_sealed_proofs = {
+			picture = FRA_undividable
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+	}
+}

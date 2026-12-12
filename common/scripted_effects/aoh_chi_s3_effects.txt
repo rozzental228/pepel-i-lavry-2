@@ -1,0 +1,44 @@
+CHI_s3_start_border_war = {
+	set_country_flag = CHI_s3_border_started
+	if = {
+		limit = {
+			NOT = { owns_state = 608 }
+		}
+		country_event = { id = aoh_chi.166 }
+	}
+	else_if = {
+		limit = { owns_state = 609 }
+		country_event = { id = aoh_chi.165 }
+	}
+	else = {
+		start_border_war = {
+			change_state_after_war = no
+			combat_width = 90
+			attacker = {
+				state = 608
+				num_provinces = 2
+				on_win = aoh_chi.165
+				on_lose = aoh_chi.166
+				on_cancel = aoh_chi.166
+			}
+			defender = {
+				state = 609
+				num_provinces = 2
+				on_win = aoh_chi.166
+				on_lose = aoh_chi.165
+				on_cancel = aoh_chi.166
+			}
+		}
+	}
+}
+CHI_s3_cancel_border_war = {
+	if = {
+		limit = {
+			608 = { has_border_war = yes }
+		}
+		cancel_border_war = {
+			attacker = 608
+			defender = 609
+		}
+	}
+}

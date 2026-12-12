@@ -1,0 +1,13 @@
+ITA_senate_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	scripted_gui = aoh_pn_ITA_senate
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = ITA }
+	}
+	visible = {
+		tag = ITA
+		has_country_flag = ITA_mech_open
+		NOT = { has_country_flag = ITA_mech_closed }
+	}
+}

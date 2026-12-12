@@ -1,0 +1,150 @@
+focus_tree = {
+	id = USA_ch_IIb
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USA
+			check_variable = {
+				var = aoh_tree
+				value = 3
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = USA_s2_refugee_ships
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 0
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_recession_ledger
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_recession_ledger
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = { country_event = aoh_usa.114 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_monroe_watch
+		icon = GFX_goal_generic_navy_anti_submarine
+		x = 2
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_recession_ledger
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_recession_ledger
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = { country_event = aoh_usa.116 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_frozen_gold
+		icon = GFX_goal_generic_trade
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s2_refugee_ships }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.115 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_ludlow_debate
+		icon = GFX_goal_generic_territory_or_war
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s2_monroe_watch }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.117 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_armaments_compromise
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 1
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s2_frozen_gold }
+		prerequisite = { focus = USA_s2_ludlow_debate }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_usa.118 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = USA_s2_sealed_envelope
+		icon = GFX_focus_USA_s2_sealed_envelope
+		x = 1
+		y = 3
+		cost = 8
+		prerequisite = { focus = USA_s2_armaments_compromise }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_quiet_hours
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_USA_s2_quiet_hours
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			country_event = aoh_usa.119
+			aoh_chapter_3_close = yes
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

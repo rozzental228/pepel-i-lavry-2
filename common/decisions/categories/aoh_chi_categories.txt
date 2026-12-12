@@ -1,0 +1,107 @@
+CHI_m_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	scripted_gui = aoh_pn_CHI_mandate
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = { tag = CHI }
+}
+CHI_s1_cat_ledger = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 2
+			compare = less_than
+		}
+	}
+}
+CHI_s2a_cat_provinces = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 2
+			compare = greater_than_or_equals
+		}
+	}
+}
+CHI_s2b_cat_two_measures = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 3
+			compare = greater_than_or_equals
+		}
+	}
+}
+CHI_s3_cat_measure = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 4
+			compare = greater_than_or_equals
+		}
+	}
+}
+CHI_s4_cat_north = {
+	icon = GFX_decision_category_generic_fortification
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 5
+			compare = greater_than_or_equals
+		}
+	}
+}
+CHI_s5_cat_north = {
+	icon = GFX_decision_category_generic_fortification
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 6
+			compare = greater_than_or_equals
+		}
+	}
+}
+CHI_s7_cat_measure = {
+	icon = GFX_decision_category_generic_fortification
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 8
+			compare = greater_than_or_equals
+		}
+	}
+}

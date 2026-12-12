@@ -1,0 +1,468 @@
+CHI_m_init = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = CHI_m_inited }
+		}
+		set_country_flag = CHI_m_inited
+		set_variable = { CHI_m_mandate = 40 }
+		set_variable = { CHI_m_measure = 10 }
+		set_variable = { CHI_m_shadow = 0 }
+		set_variable = { CHI_m_s_shx = 0 }
+		set_variable = { CHI_m_s_gxc = 0 }
+		set_variable = { CHI_m_s_yun = 0 }
+		set_variable = { CHI_m_s_xsm = 0 }
+		set_variable = { CHI_m_s_sik = 0 }
+		set_variable = { CHI_m_s_seal = 0 }
+	}
+}
+CHI_m_clamp = {
+	clamp_variable = {
+		var = CHI_m_mandate
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = CHI_m_measure
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = CHI_m_shadow
+		min = 0
+		max = 100
+	}
+	set_variable = { CHI_m_stab = CHI_m_mandate }
+	subtract_from_variable = { CHI_m_stab = 50 }
+	divide_variable = { CHI_m_stab = 1000 }
+	set_variable = { CHI_m_pp = CHI_m_measure }
+	subtract_from_variable = { CHI_m_pp = 30 }
+	divide_variable = { CHI_m_pp = 400 }
+	set_variable = { CHI_m_ws = CHI_m_shadow }
+	divide_variable = { CHI_m_ws = -1000 }
+}
+CHI_m_advance_clique = {
+	set_temp_variable = { CHI_m_done = 0 }
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_m_s_shx
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = CHI_m_done
+				value = 0
+				compare = equals
+			}
+		}
+		set_variable = { CHI_m_s_shx = 1 }
+		set_temp_variable = { CHI_m_done = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_m_s_gxc
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = CHI_m_done
+				value = 0
+				compare = equals
+			}
+		}
+		set_variable = { CHI_m_s_gxc = 1 }
+		set_temp_variable = { CHI_m_done = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_m_s_yun
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = CHI_m_done
+				value = 0
+				compare = equals
+			}
+		}
+		set_variable = { CHI_m_s_yun = 1 }
+		set_temp_variable = { CHI_m_done = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_m_s_xsm
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = CHI_m_done
+				value = 0
+				compare = equals
+			}
+		}
+		set_variable = { CHI_m_s_xsm = 1 }
+		set_temp_variable = { CHI_m_done = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_m_s_sik
+				value = 0
+				compare = equals
+			}
+			check_variable = {
+				var = CHI_m_done
+				value = 0
+				compare = equals
+			}
+		}
+		set_variable = { CHI_m_s_sik = 1 }
+		set_temp_variable = { CHI_m_done = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_m_done
+				value = 0
+				compare = equals
+			}
+			check_variable = { CHI_m_measure > 19 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = CHI_m_s_shx
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = CHI_m_done
+					value = 0
+					compare = equals
+				}
+			}
+			set_variable = { CHI_m_s_shx = 2 }
+			set_temp_variable = { CHI_m_done = 1 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = CHI_m_s_gxc
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = CHI_m_done
+					value = 0
+					compare = equals
+				}
+			}
+			set_variable = { CHI_m_s_gxc = 2 }
+			set_temp_variable = { CHI_m_done = 1 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = CHI_m_s_yun
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = CHI_m_done
+					value = 0
+					compare = equals
+				}
+			}
+			set_variable = { CHI_m_s_yun = 2 }
+			set_temp_variable = { CHI_m_done = 1 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = CHI_m_s_xsm
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = CHI_m_done
+					value = 0
+					compare = equals
+				}
+			}
+			set_variable = { CHI_m_s_xsm = 2 }
+			set_temp_variable = { CHI_m_done = 1 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = CHI_m_s_sik
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = CHI_m_done
+					value = 0
+					compare = equals
+				}
+			}
+			set_variable = { CHI_m_s_sik = 2 }
+			set_temp_variable = { CHI_m_done = 1 }
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_m_done
+				value = 0
+				compare = equals
+			}
+		}
+		set_country_flag = CHI_m_ladder_full
+	}
+}
+CHI_m_crush_cliques = {
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_shx
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_shx = 5 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_gxc
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_gxc = 5 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_yun
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_yun = 5 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_xsm
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_xsm = 5 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_sik
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_sik = 5 }
+	}
+}
+CHI_m_count_sworn = {
+	set_temp_variable = { CHI_m_cnt_sworn = 0 }
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_shx > 1 }
+			check_variable = { CHI_m_s_shx < 5 }
+		}
+		add_to_temp_variable = { CHI_m_cnt_sworn = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_gxc > 1 }
+			check_variable = { CHI_m_s_gxc < 5 }
+		}
+		add_to_temp_variable = { CHI_m_cnt_sworn = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_yun > 1 }
+			check_variable = { CHI_m_s_yun < 5 }
+		}
+		add_to_temp_variable = { CHI_m_cnt_sworn = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_xsm > 1 }
+			check_variable = { CHI_m_s_xsm < 5 }
+		}
+		add_to_temp_variable = { CHI_m_cnt_sworn = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_sik > 1 }
+			check_variable = { CHI_m_s_sik < 5 }
+		}
+		add_to_temp_variable = { CHI_m_cnt_sworn = 1 }
+	}
+}
+CHI_m_thresholds = {
+	if = {
+		limit = {
+			check_variable = { CHI_m_mandate < 11 }
+			NOT = { has_country_flag = CHI_m_lost_seen }
+		}
+		set_country_flag = CHI_m_lost_seen
+		country_event = { id = aoh_chi.924 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_mandate > 84 }
+			NOT = { has_country_flag = CHI_m_high_seen }
+		}
+		set_country_flag = CHI_m_high_seen
+		country_event = { id = aoh_chi.925 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_shadow > 69 }
+			NOT = { has_country_flag = CHI_m_shadow_seen }
+		}
+		set_country_flag = CHI_m_shadow_seen
+		country_event = { id = aoh_chi.926 }
+	}
+	CHI_m_count_sworn = yes
+	if = {
+		limit = {
+			check_variable = { CHI_m_cnt_sworn > 2 }
+			NOT = { has_country_flag = CHI_m_oath_seen }
+		}
+		set_country_flag = CHI_m_oath_seen
+		country_event = { id = aoh_chi.927 }
+	}
+}
+CHI_m_camps = {
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_shx
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_shx = 3 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_sik
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_sik = 3 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_gxc
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_gxc = 4 }
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = CHI_m_s_yun
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		set_variable = { CHI_m_s_yun = 4 }
+	}
+}
+CHI_m_crush_w2 = {
+	set_variable = { CHI_m_s_shx = 5 }
+	set_variable = { CHI_m_s_gxc = 5 }
+	set_variable = { CHI_m_s_yun = 5 }
+	set_variable = { CHI_m_s_sik = 5 }
+}
+CHI_m_w2_lost = {
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_shx < 3 }
+		}
+		set_variable = { CHI_m_s_shx = 0 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_gxc < 3 }
+		}
+		set_variable = { CHI_m_s_gxc = 0 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_yun < 3 }
+		}
+		set_variable = { CHI_m_s_yun = 0 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_m_s_sik < 3 }
+		}
+		set_variable = { CHI_m_s_sik = 0 }
+	}
+}
+CHI_m_seal_seat = {
+	set_variable = { CHI_m_s_seal = 0 }
+	if = {
+		limit = { has_country_flag = CHI_path_qin }
+		set_variable = { CHI_m_s_seal = 1 }
+	}
+	if = {
+		limit = { has_country_flag = CHI_path_mao }
+		set_variable = { CHI_m_s_seal = 1 }
+	}
+	if = {
+		limit = { has_country_flag = CHI_path_kmt }
+		set_variable = { CHI_m_s_seal = 1 }
+	}
+	if = {
+		limit = {
+			has_country_flag = CHI_ruler_mao
+			has_country_flag = CHI_seal_adviser
+		}
+		set_variable = { CHI_m_s_seal = 3 }
+	}
+	if = {
+		limit = { has_country_flag = CHI_seal_shards }
+		set_variable = { CHI_m_s_seal = 4 }
+	}
+}

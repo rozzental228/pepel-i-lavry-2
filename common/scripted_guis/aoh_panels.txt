@@ -1,0 +1,2059 @@
+scripted_gui = {
+	aoh_pn_CHI_mandate = {
+		context_type = decision_category
+		window_name = "aoh_pn_CHI_mandate_window"
+		visible = { tag = CHI }
+		effects = {
+			aoh_pn_CHI_mandate_silver_click = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = CHI_m_ladder_full }
+						NOT = { has_political_power < 40 }
+					}
+					add_political_power = -40
+					country_event = aoh_chi.912
+					aoh_pn_CHI_mandate_refresh = yes
+					log = "AOH|panel|click|mech=CHI_mandate btn=silver tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_mandate btn=silver tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_CHI_mandate_measure_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 25 }
+						check_variable = { CHI_m_measure < 100 }
+					}
+					add_political_power = -25
+					country_event = aoh_chi.913
+					aoh_pn_CHI_mandate_refresh = yes
+					log = "AOH|panel|click|mech=CHI_mandate btn=measure tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_mandate btn=measure tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_CHI_mandate_ritual_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 50 }
+						check_variable = { CHI_m_mandate < 85 }
+					}
+					add_political_power = -50
+					country_event = aoh_chi.914
+					aoh_pn_CHI_mandate_refresh = yes
+					log = "AOH|panel|click|mech=CHI_mandate btn=ritual tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_mandate btn=ritual tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_CHI_mandate_silver_visible = {
+				NOT = { has_country_flag = CHI_m_ladder_full }
+			}
+			aoh_pn_CHI_mandate_silver_click_enabled = {
+				NOT = { has_political_power < 40 }
+				NOT = { has_country_flag = CHI_m_ladder_full }
+			}
+			aoh_pn_CHI_mandate_measure_click_enabled = {
+				NOT = { has_political_power < 25 }
+				check_variable = { CHI_m_measure < 100 }
+			}
+			aoh_pn_CHI_mandate_ritual_click_enabled = {
+				NOT = { has_political_power < 50 }
+				check_variable = { CHI_m_mandate < 85 }
+			}
+		}
+		properties = {
+			aoh_pn_CHI_mandate_mandate_bar = { image = "[aoh_pn_CHI_mandate_mandate_img]" }
+			aoh_pn_CHI_mandate_measure_m_bar = { image = "[aoh_pn_CHI_mandate_measure_m_img]" }
+			aoh_pn_CHI_mandate_shadow_bar = { image = "[aoh_pn_CHI_mandate_shadow_img]" }
+			aoh_pn_CHI_mandate_seal_icon = { image = "[aoh_pn_CHI_mandate_seal_ic]" }
+			aoh_pn_CHI_mandate_shx_icon = { image = "[aoh_pn_CHI_mandate_shx_ic]" }
+			aoh_pn_CHI_mandate_gxc_icon = { image = "[aoh_pn_CHI_mandate_gxc_ic]" }
+			aoh_pn_CHI_mandate_yun_icon = { image = "[aoh_pn_CHI_mandate_yun_ic]" }
+			aoh_pn_CHI_mandate_xsm_icon = { image = "[aoh_pn_CHI_mandate_xsm_ic]" }
+			aoh_pn_CHI_mandate_sik_icon = { image = "[aoh_pn_CHI_mandate_sik_ic]" }
+		}
+		ai_enabled = { original_tag = CHI }
+		ai_check = { tag = CHI }
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_CHI_mandate_silver_click = {
+				ai_will_do = {
+					factor = 6
+					modifier = {
+						factor = 2
+						check_variable = {
+							var = global.aoh_step
+							value = 2
+							compare = less_than
+						}
+					}
+				}
+			}
+			aoh_pn_CHI_mandate_measure_click = {
+				ai_will_do = { factor = 5 }
+			}
+			aoh_pn_CHI_mandate_ritual_click = {
+				ai_will_do = {
+					factor = 3
+					modifier = {
+						factor = 3
+						check_variable = { CHI_m_mandate < 30 }
+					}
+				}
+			}
+		}
+	}
+	aoh_pn_ENG_crown = {
+		context_type = decision_category
+		window_name = "aoh_pn_ENG_crown_window"
+		visible = {
+			tag = ENG
+			has_country_flag = ENG_cm_live
+		}
+		effects = {
+			aoh_pn_ENG_crown_house_click = {
+				if = {
+					limit = {
+						has_country_flag = ENG_cm_live
+						NOT = { has_political_power < 40 }
+						check_variable = { ENG_cm_parl < 95 }
+					}
+					add_political_power = -40
+					add_war_support = -0.01
+					add_to_variable = { ENG_cm_parl = 10 }
+					country_event = aoh_eng.601
+					aoh_pn_ENG_crown_refresh = yes
+					log = "AOH|panel|click|mech=ENG_crown btn=house tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ENG_crown btn=house tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_ENG_crown_conf_click = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_step
+							value = 2
+							compare = greater_than_or_equals
+						}
+						NOT = { has_political_power < 60 }
+						check_variable = { ENG_cm_dom < 95 }
+					}
+					add_political_power = -60
+					add_to_variable = { ENG_cm_dom = 12 }
+					add_to_variable = { ENG_cm_parl = -3 }
+					set_variable = { ENG_cm_seat_conf = 1 }
+					country_event = aoh_eng.601
+					aoh_pn_ENG_crown_refresh = yes
+					log = "AOH|panel|click|mech=ENG_crown btn=conf tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ENG_crown btn=conf tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_ENG_crown_fleet_click = {
+				if = {
+					limit = {
+						has_country_flag = ENG_cm_live
+						NOT = { has_political_power < 10 }
+					}
+					add_political_power = -10
+					add_to_variable = { ENG_cm_seat_fleet = 1 }
+					if = {
+						limit = {
+							check_variable = { ENG_cm_seat_fleet > 3 }
+						}
+						set_variable = { ENG_cm_seat_fleet = 0 }
+					}
+					country_event = aoh_eng.601
+					aoh_pn_ENG_crown_refresh = yes
+					log = "AOH|panel|click|mech=ENG_crown btn=fleet tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ENG_crown btn=fleet tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_ENG_crown_inventory_click = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_step
+							value = 2
+							compare = greater_than_or_equals
+						}
+						NOT = { has_political_power < 30 }
+						check_variable = { ENG_cm_far > 5 }
+					}
+					add_political_power = -30
+					add_war_support = -0.02
+					add_to_variable = { ENG_cm_far = -8 }
+					add_to_variable = { ENG_cm_parl = 4 }
+					country_event = aoh_eng.601
+					aoh_pn_ENG_crown_refresh = yes
+					log = "AOH|panel|click|mech=ENG_crown btn=inventory tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ENG_crown btn=inventory tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_ENG_crown_house_visible = { has_country_flag = ENG_cm_live }
+			aoh_pn_ENG_crown_house_click_enabled = {
+				NOT = { has_political_power < 40 }
+				check_variable = { ENG_cm_parl < 95 }
+			}
+			aoh_pn_ENG_crown_conf_visible = {
+				check_variable = {
+					var = global.aoh_step
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			aoh_pn_ENG_crown_conf_click_enabled = {
+				NOT = { has_political_power < 60 }
+				check_variable = { ENG_cm_dom < 95 }
+			}
+			aoh_pn_ENG_crown_fleet_visible = { has_country_flag = ENG_cm_live }
+			aoh_pn_ENG_crown_fleet_click_enabled = {
+				NOT = { has_political_power < 10 }
+			}
+			aoh_pn_ENG_crown_inventory_visible = {
+				check_variable = {
+					var = global.aoh_step
+					value = 2
+					compare = greater_than_or_equals
+				}
+			}
+			aoh_pn_ENG_crown_inventory_click_enabled = {
+				NOT = { has_political_power < 30 }
+				check_variable = { ENG_cm_far > 5 }
+			}
+		}
+		properties = {
+			aoh_pn_ENG_crown_parl_bar = { image = "[aoh_pn_ENG_crown_parl_img]" }
+			aoh_pn_ENG_crown_dom_bar = { image = "[aoh_pn_ENG_crown_dom_img]" }
+			aoh_pn_ENG_crown_sea_bar = { image = "[aoh_pn_ENG_crown_sea_img]" }
+			aoh_pn_ENG_crown_far_bar = { image = "[aoh_pn_ENG_crown_far_img]" }
+			aoh_pn_ENG_crown_crown_icon = { image = "[aoh_pn_ENG_crown_crown_ic]" }
+			aoh_pn_ENG_crown_fleet_s_icon = { image = "[aoh_pn_ENG_crown_fleet_s_ic]" }
+			aoh_pn_ENG_crown_conf_s_icon = { image = "[aoh_pn_ENG_crown_conf_s_ic]" }
+			aoh_pn_ENG_crown_north_icon = { image = "[aoh_pn_ENG_crown_north_ic]" }
+		}
+		ai_enabled = { original_tag = ENG }
+		ai_check = {
+			tag = ENG
+			has_country_flag = ENG_cm_live
+		}
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_ENG_crown_house_click = {
+				ai_will_do = {
+					factor = 6
+					modifier = {
+						factor = 3
+						check_variable = { ENG_cm_parl < 35 }
+					}
+					modifier = {
+						factor = 0.2
+						check_variable = { ENG_cm_parl > 75 }
+					}
+				}
+			}
+			aoh_pn_ENG_crown_conf_click = {
+				ai_will_do = {
+					factor = 5
+					modifier = {
+						factor = 3
+						check_variable = { ENG_cm_dom < 40 }
+					}
+					modifier = {
+						factor = 0.2
+						check_variable = { ENG_cm_dom > 75 }
+					}
+				}
+			}
+			aoh_pn_ENG_crown_inventory_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 3
+						check_variable = { ENG_cm_far > 60 }
+					}
+					modifier = {
+						factor = 0.1
+						check_variable = { ENG_cm_far < 25 }
+					}
+				}
+			}
+		}
+	}
+	aoh_pn_FRA_republic = {
+		context_type = decision_category
+		window_name = "aoh_pn_FRA_republic_window"
+		visible = {
+			tag = FRA
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		effects = {
+			aoh_pn_FRA_republic_convene_click = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_step
+							value = 1
+							compare = greater_than_or_equals
+						}
+						NOT = { has_political_power < 30 }
+					}
+					add_political_power = -30
+					FRA_asm_p10 = yes
+					FRA_mar_m5 = yes
+					aoh_pn_FRA_republic_refresh = yes
+					log = "AOH|panel|click|mech=FRA_republic btn=convene tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=FRA_republic btn=convene tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_FRA_republic_review_click = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_step
+							value = 1
+							compare = greater_than_or_equals
+						}
+						NOT = { has_political_power < 30 }
+					}
+					add_political_power = -30
+					FRA_mar_p10 = yes
+					FRA_asm_m5 = yes
+					aoh_pn_FRA_republic_refresh = yes
+					log = "AOH|panel|click|mech=FRA_republic btn=review tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=FRA_republic btn=review tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_FRA_republic_correct_click = {
+				if = {
+					limit = {
+						has_country_flag = FRA_napoleon_seen
+						NOT = { has_political_power < 25 }
+						check_variable = { FRA_seat_record < 3 }
+					}
+					add_political_power = -25
+					FRA_asm_p5 = yes
+					FRA_legit_m5 = yes
+					set_variable = { FRA_seat_record = 1 }
+					aoh_pn_FRA_republic_refresh = yes
+					log = "AOH|panel|click|mech=FRA_republic btn=correct tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=FRA_republic btn=correct tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_FRA_republic_official_click = {
+				if = {
+					limit = {
+						has_country_flag = FRA_napoleon_seen
+						NOT = { has_political_power < 25 }
+						check_variable = { FRA_seat_record < 3 }
+					}
+					add_political_power = -25
+					FRA_legit_p5 = yes
+					FRA_asm_m5 = yes
+					set_variable = { FRA_seat_record = 2 }
+					aoh_pn_FRA_republic_refresh = yes
+					log = "AOH|panel|click|mech=FRA_republic btn=official tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=FRA_republic btn=official tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_FRA_republic_convene_visible = {
+				check_variable = {
+					var = global.aoh_step
+					value = 1
+					compare = greater_than_or_equals
+				}
+			}
+			aoh_pn_FRA_republic_convene_click_enabled = {
+				NOT = { has_political_power < 30 }
+			}
+			aoh_pn_FRA_republic_review_visible = {
+				check_variable = {
+					var = global.aoh_step
+					value = 1
+					compare = greater_than_or_equals
+				}
+			}
+			aoh_pn_FRA_republic_review_click_enabled = {
+				NOT = { has_political_power < 30 }
+			}
+			aoh_pn_FRA_republic_correct_visible = { has_country_flag = FRA_napoleon_seen }
+			aoh_pn_FRA_republic_correct_click_enabled = {
+				NOT = { has_political_power < 25 }
+				check_variable = { FRA_seat_record < 3 }
+			}
+			aoh_pn_FRA_republic_official_visible = { has_country_flag = FRA_napoleon_seen }
+			aoh_pn_FRA_republic_official_click_enabled = {
+				NOT = { has_political_power < 25 }
+				check_variable = { FRA_seat_record < 3 }
+			}
+		}
+		properties = {
+			aoh_pn_FRA_republic_legit_bar = { image = "[aoh_pn_FRA_republic_legit_img]" }
+			aoh_pn_FRA_republic_assembly_bar = { image = "[aoh_pn_FRA_republic_assembly_img]" }
+			aoh_pn_FRA_republic_marshals_bar = { image = "[aoh_pn_FRA_republic_marshals_img]" }
+			aoh_pn_FRA_republic_glory_bar = { image = "[aoh_pn_FRA_republic_glory_img]" }
+			aoh_pn_FRA_republic_head_icon = { image = "[aoh_pn_FRA_republic_head_ic]" }
+			aoh_pn_FRA_republic_chamber_icon = { image = "[aoh_pn_FRA_republic_chamber_ic]" }
+			aoh_pn_FRA_republic_council_icon = { image = "[aoh_pn_FRA_republic_council_ic]" }
+			aoh_pn_FRA_republic_record_icon = { image = "[aoh_pn_FRA_republic_record_ic]" }
+		}
+		ai_enabled = { original_tag = FRA }
+		ai_check = {
+			tag = FRA
+			check_variable = {
+				var = global.aoh_step
+				value = 1
+				compare = greater_than_or_equals
+			}
+		}
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_FRA_republic_convene_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 3
+						check_variable = { FRA_asm < 40 }
+					}
+					modifier = {
+						factor = 2
+						has_country_flag = FRA_charter
+					}
+				}
+			}
+			aoh_pn_FRA_republic_review_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 3
+						check_variable = { FRA_mar < 40 }
+					}
+					modifier = {
+						factor = 2
+						has_country_flag = FRA_revanche
+					}
+				}
+			}
+			aoh_pn_FRA_republic_correct_click = {
+				ai_will_do = {
+					factor = 2
+					modifier = {
+						factor = 3
+						has_country_flag = FRA_charter
+					}
+				}
+			}
+			aoh_pn_FRA_republic_official_click = {
+				ai_will_do = {
+					factor = 2
+					modifier = {
+						factor = 3
+						has_country_flag = FRA_revanche
+					}
+				}
+			}
+		}
+	}
+	aoh_pn_GER_front = {
+		context_type = decision_category
+		window_name = "aoh_pn_GER_front_window"
+		visible = {
+			tag = GER
+			OR = {
+				has_country_flag = GER_civil_war
+				has_country_flag = GER_mutiny_pending
+			}
+		}
+		effects = {
+			aoh_pn_GER_front_front_table_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_civil_war
+						GER_tr_cw_can_negotiate = yes
+						NOT = { has_country_flag = GER_front_refused }
+						NOT = { has_political_power < 100 }
+					}
+					add_political_power = -100
+					country_event = aoh_ger.313
+					aoh_pn_GER_front_refresh = yes
+					log = "AOH|panel|click|mech=GER_front btn=front_table tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_front btn=front_table tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_front_arbitrate_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_civil_war
+						has_country_flag = GER_war_busy
+					}
+					GER_pw_civil_arbitrate = yes
+					aoh_pn_GER_front_refresh = yes
+					log = "AOH|panel|click|mech=GER_front btn=arbitrate tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_front btn=arbitrate tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_GER_front_front_table_visible = { has_country_flag = GER_civil_war }
+			aoh_pn_GER_front_front_table_click_enabled = {
+				GER_tr_cw_can_negotiate = yes
+				NOT = { has_country_flag = GER_front_refused }
+				NOT = { has_political_power < 100 }
+			}
+			aoh_pn_GER_front_arbitrate_visible = { has_country_flag = GER_civil_war }
+			aoh_pn_GER_front_arbitrate_click_enabled = {
+				has_country_flag = GER_civil_war
+				has_country_flag = GER_war_busy
+			}
+		}
+		properties = {
+			aoh_pn_GER_front_war_icon = { image = "[aoh_pn_GER_front_war_ic]" }
+			aoh_pn_GER_front_berlin_icon = { image = "[aoh_pn_GER_front_berlin_ic]" }
+		}
+		ai_enabled = { original_tag = GER }
+		ai_check = {
+			tag = GER
+			OR = {
+				has_country_flag = GER_civil_war
+				has_country_flag = GER_mutiny_pending
+			}
+		}
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_GER_front_arbitrate_click = {
+				ai_will_do = { factor = 30 }
+			}
+		}
+	}
+	aoh_pn_GER_limit = {
+		context_type = decision_category
+		window_name = "aoh_pn_GER_limit_window"
+		visible = {
+			tag = GER
+			has_country_flag = GER_tbl_open
+		}
+		effects = {
+			aoh_pn_GER_limit_check_self_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_seat_bis_in
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						check_variable = {
+							var = global.aoh_p_bismarck_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_bismarck_role
+							value = 1
+							compare = equals
+						}
+						NOT = { has_political_power < 50 }
+					}
+					add_political_power = -50
+					GER_pw_check_bis = yes
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=check_self tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=check_self tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_check_commission_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_seat_hit_in
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						NOT = { has_political_power < 50 }
+					}
+					add_political_power = -50
+					GER_pw_check_hit = yes
+					add_stability = -0.01
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=check_commission tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=check_commission tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_check_oath_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_seat_kai_in
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						NOT = { has_country_flag = GER_kaiser_crowned }
+						NOT = { has_political_power < 50 }
+					}
+					add_political_power = -50
+					GER_pw_check_kai = yes
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=check_oath tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=check_oath tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_restore_table_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_restore_open
+						OR = {
+							has_country_flag = GER_over_bis
+							has_country_flag = GER_over_hit
+							has_country_flag = GER_over_kai
+						}
+						NOT = { has_political_power < 50 }
+					}
+					add_political_power = -50
+					GER_pw_restore_table = yes
+					clr_country_flag = GER_restore_open
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=restore_table tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=restore_table tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_shift_staff_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_doc_v
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						has_country_flag = GER_seat_hit_in
+						has_country_flag = GER_seat_kai_in
+						NOT = { has_political_power < 40 }
+					}
+					add_political_power = -40
+					GER_pw_shift_staff = yes
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=shift_staff tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=shift_staff tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_shift_party_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_doc_v
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						has_country_flag = GER_seat_hit_in
+						has_country_flag = GER_seat_kai_in
+						NOT = { has_political_power < 40 }
+					}
+					add_political_power = -40
+					GER_pw_shift_party = yes
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=shift_party tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=shift_party tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_unseat_hitler_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_f078
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						GER_tr_can_unseat_hit = yes
+						NOT = { has_political_power < 100 }
+					}
+					add_political_power = -100
+					GER_pw_unseat_hit = yes
+					set_country_flag = GER_k08_hit
+					if = {
+						limit = { has_country_flag = GER_seat_hit_shadow }
+						country_event = aoh_ger.308
+					}
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=unseat_hitler tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=unseat_hitler tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_unseat_kaiser_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_f078
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						GER_tr_can_unseat_kai = yes
+						NOT = { has_political_power < 100 }
+					}
+					add_political_power = -100
+					GER_pw_unseat_kai = yes
+					set_country_flag = GER_k08_kai
+					if = {
+						limit = { has_country_flag = GER_seat_kai_shadow }
+						country_event = aoh_ger.308
+					}
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=unseat_kaiser tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=unseat_kaiser tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_unseat_bismarck_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_seat_kai_in
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						has_country_flag = GER_seat_bis_in
+						OR = {
+							GER_tr_overweight_bis = yes
+							check_variable = {
+								var = GER_w_bis
+								value = 15
+								compare = less_than_or_equals
+							}
+						}
+						NOT = { has_political_power < 100 }
+					}
+					add_political_power = -100
+					country_event = aoh_ger.305
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=unseat_bismarck tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=unseat_bismarck tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_limit_reseat_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_f079
+						NOT = { has_country_flag = GER_civil_war }
+						OR = {
+							has_country_flag = GER_seat_bis_shadow
+							has_country_flag = GER_seat_hit_shadow
+							has_country_flag = GER_seat_kai_shadow
+							has_country_flag = GER_seat_bis_exile
+							has_country_flag = GER_seat_hit_exile
+							has_country_flag = GER_seat_kai_exile
+							has_global_flag = aoh_p_bismarck_captive
+						}
+						NOT = { has_political_power < 100 }
+					}
+					add_political_power = -100
+					add_stability = -0.05
+					country_event = aoh_ger.306
+					aoh_pn_GER_limit_refresh = yes
+					log = "AOH|panel|click|mech=GER_limit btn=reseat tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_limit btn=reseat tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_GER_limit_check_self_visible = { has_country_flag = GER_seat_bis_in }
+			aoh_pn_GER_limit_check_self_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				NOT = { has_political_power < 50 }
+			}
+			aoh_pn_GER_limit_check_commission_visible = { has_country_flag = GER_seat_hit_in }
+			aoh_pn_GER_limit_check_commission_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				has_country_flag = GER_seat_hit_in
+				NOT = { has_political_power < 50 }
+			}
+			aoh_pn_GER_limit_check_oath_visible = { has_country_flag = GER_seat_kai_in }
+			aoh_pn_GER_limit_check_oath_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				NOT = { has_country_flag = GER_kaiser_crowned }
+				NOT = { has_political_power < 50 }
+			}
+			aoh_pn_GER_limit_restore_table_visible = { has_country_flag = GER_restore_open }
+			aoh_pn_GER_limit_restore_table_click_enabled = {
+				has_country_flag = GER_restore_open
+				OR = {
+					has_country_flag = GER_over_bis
+					has_country_flag = GER_over_hit
+					has_country_flag = GER_over_kai
+				}
+				NOT = { has_political_power < 50 }
+			}
+			aoh_pn_GER_limit_shift_staff_visible = { has_country_flag = GER_doc_v }
+			aoh_pn_GER_limit_shift_staff_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				has_country_flag = GER_doc_v
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_kai_in
+				NOT = { has_political_power < 40 }
+			}
+			aoh_pn_GER_limit_shift_party_visible = { has_country_flag = GER_doc_v }
+			aoh_pn_GER_limit_shift_party_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				has_country_flag = GER_doc_v
+				has_country_flag = GER_seat_hit_in
+				has_country_flag = GER_seat_kai_in
+				NOT = { has_political_power < 40 }
+			}
+			aoh_pn_GER_limit_unseat_hitler_visible = { has_country_flag = GER_f078 }
+			aoh_pn_GER_limit_unseat_hitler_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				has_country_flag = GER_f078
+				GER_tr_can_unseat_hit = yes
+				NOT = { has_political_power < 100 }
+			}
+			aoh_pn_GER_limit_unseat_kaiser_visible = { has_country_flag = GER_f078 }
+			aoh_pn_GER_limit_unseat_kaiser_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				has_country_flag = GER_f078
+				GER_tr_can_unseat_kai = yes
+				NOT = { has_political_power < 100 }
+			}
+			aoh_pn_GER_limit_unseat_bismarck_visible = { has_country_flag = GER_seat_kai_in }
+			aoh_pn_GER_limit_unseat_bismarck_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				has_country_flag = GER_seat_kai_in
+				has_country_flag = GER_seat_bis_in
+				OR = {
+					GER_tr_overweight_bis = yes
+					check_variable = {
+						var = GER_w_bis
+						value = 15
+						compare = less_than_or_equals
+					}
+				}
+				NOT = { has_political_power < 100 }
+			}
+			aoh_pn_GER_limit_reseat_visible = { has_country_flag = GER_f079 }
+			aoh_pn_GER_limit_reseat_click_enabled = {
+				has_country_flag = GER_f079
+				NOT = { has_country_flag = GER_civil_war }
+				OR = {
+					has_country_flag = GER_seat_bis_shadow
+					has_country_flag = GER_seat_hit_shadow
+					has_country_flag = GER_seat_kai_shadow
+					has_country_flag = GER_seat_bis_exile
+					has_country_flag = GER_seat_hit_exile
+					has_country_flag = GER_seat_kai_exile
+					has_global_flag = aoh_p_bismarck_captive
+				}
+				NOT = { has_political_power < 100 }
+			}
+		}
+		properties = {
+			aoh_pn_GER_limit_peak_bar = { image = "[aoh_pn_GER_limit_peak_img]" }
+			aoh_pn_GER_limit_tilt_bar = { image = "[aoh_pn_GER_limit_tilt_img]" }
+		}
+		ai_enabled = { original_tag = GER }
+		ai_check = {
+			tag = GER
+			has_country_flag = GER_tbl_open
+		}
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_GER_limit_restore_table_click = {
+				ai_will_do = { factor = 20 }
+			}
+		}
+	}
+	aoh_pn_GER_table = {
+		context_type = decision_category
+		window_name = "aoh_pn_GER_table_window"
+		visible = {
+			tag = GER
+			OR = {
+				has_country_flag = GER_tbl_open
+				has_country_flag = GER_form_order
+			}
+		}
+		effects = {
+			aoh_pn_GER_table_lever_seal_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_seat_bis_in
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						check_variable = {
+							var = global.aoh_p_bismarck_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_bismarck_role
+							value = 1
+							compare = equals
+						}
+						NOT = { has_country_flag = GER_lever_used_bis }
+						NOT = { has_political_power < 25 }
+					}
+					add_political_power = -25
+					GER_pw_lever_bis = yes
+					aoh_pn_GER_table_refresh = yes
+					log = "AOH|panel|click|mech=GER_table btn=lever_seal tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_table btn=lever_seal tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_table_lever_apparatus_click = {
+				if = {
+					limit = {
+						OR = {
+							has_country_flag = GER_seat_hit_in
+							has_country_flag = GER_form_order
+						}
+						NOT = { has_country_flag = GER_civil_war }
+						NOT = { has_country_flag = GER_lever_used_hit }
+						NOT = { has_political_power < 25 }
+					}
+					add_political_power = -25
+					GER_pw_lever_hit = yes
+					aoh_pn_GER_table_refresh = yes
+					log = "AOH|panel|click|mech=GER_table btn=lever_apparatus tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_table btn=lever_apparatus tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_table_lever_oath_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_seat_kai_in
+						has_country_flag = GER_tbl_open
+						NOT = { has_country_flag = GER_civil_war }
+						NOT = { has_country_flag = GER_lever_used_kai }
+						NOT = { has_political_power < 25 }
+					}
+					add_political_power = -25
+					GER_pw_lever_kai = yes
+					aoh_pn_GER_table_refresh = yes
+					log = "AOH|panel|click|mech=GER_table btn=lever_oath tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_table btn=lever_oath tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_GER_table_present_limit_click = {
+				if = {
+					limit = {
+						has_country_flag = GER_tbl_open
+						has_country_flag = GER_tbl_balanced
+						check_variable = {
+							var = global.aoh_p_bismarck_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_bismarck_role
+							value = 1
+							compare = equals
+						}
+						OR = {
+							has_country_flag = GER_tbl_owed_022
+							has_country_flag = GER_tbl_owed_033
+							has_country_flag = GER_tbl_owed_039
+							has_country_flag = GER_tbl_owed_047
+							has_country_flag = GER_tbl_owed_074
+							has_country_flag = GER_tbl_owed_304
+						}
+					}
+					if = {
+						limit = { has_country_flag = GER_tbl_owed_022 }
+						aoh_p_bismarck_design_p20 = yes
+						clr_country_flag = GER_tbl_owed_022
+					}
+					if = {
+						limit = { has_country_flag = GER_tbl_owed_033 }
+						aoh_p_bismarck_design_p20 = yes
+						clr_country_flag = GER_tbl_owed_033
+					}
+					if = {
+						limit = { has_country_flag = GER_tbl_owed_039 }
+						aoh_p_bismarck_design_p20 = yes
+						clr_country_flag = GER_tbl_owed_039
+					}
+					if = {
+						limit = { has_country_flag = GER_tbl_owed_047 }
+						aoh_p_bismarck_design_p20 = yes
+						clr_country_flag = GER_tbl_owed_047
+					}
+					if = {
+						limit = { has_country_flag = GER_tbl_owed_074 }
+						aoh_p_bismarck_design_p20 = yes
+						clr_country_flag = GER_tbl_owed_074
+					}
+					if = {
+						limit = { has_country_flag = GER_tbl_owed_304 }
+						aoh_p_bismarck_design_p20 = yes
+						clr_country_flag = GER_tbl_owed_304
+					}
+					aoh_pn_GER_table_refresh = yes
+					log = "AOH|panel|click|mech=GER_table btn=present_limit tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=GER_table btn=present_limit tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_GER_table_lever_seal_visible = { has_country_flag = GER_seat_bis_in }
+			aoh_pn_GER_table_lever_seal_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				NOT = { has_country_flag = GER_lever_used_bis }
+				NOT = { has_political_power < 25 }
+			}
+			aoh_pn_GER_table_lever_apparatus_visible = {
+				OR = {
+					has_country_flag = GER_seat_hit_in
+					has_country_flag = GER_form_order
+				}
+			}
+			aoh_pn_GER_table_lever_apparatus_click_enabled = {
+				OR = {
+					has_country_flag = GER_seat_hit_in
+					has_country_flag = GER_form_order
+				}
+				NOT = { has_country_flag = GER_civil_war }
+				NOT = { has_country_flag = GER_lever_used_hit }
+				NOT = { has_political_power < 25 }
+			}
+			aoh_pn_GER_table_lever_oath_visible = { has_country_flag = GER_seat_kai_in }
+			aoh_pn_GER_table_lever_oath_click_enabled = {
+				has_country_flag = GER_tbl_open
+				NOT = { has_country_flag = GER_civil_war }
+				NOT = { has_country_flag = GER_lever_used_kai }
+				NOT = { has_political_power < 25 }
+			}
+			aoh_pn_GER_table_present_limit_visible = { has_country_flag = GER_tbl_open }
+			aoh_pn_GER_table_present_limit_click_enabled = {
+				has_country_flag = GER_tbl_balanced
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				OR = {
+					has_country_flag = GER_tbl_owed_022
+					has_country_flag = GER_tbl_owed_033
+					has_country_flag = GER_tbl_owed_039
+					has_country_flag = GER_tbl_owed_047
+					has_country_flag = GER_tbl_owed_074
+					has_country_flag = GER_tbl_owed_304
+				}
+			}
+		}
+		properties = {
+			aoh_pn_GER_table_bis_bar = { image = "[aoh_pn_GER_table_bis_img]" }
+			aoh_pn_GER_table_hit_bar = { image = "[aoh_pn_GER_table_hit_img]" }
+			aoh_pn_GER_table_kai_bar = { image = "[aoh_pn_GER_table_kai_img]" }
+			aoh_pn_GER_table_civ_bar = { image = "[aoh_pn_GER_table_civ_img]" }
+			aoh_pn_GER_table_bis_s_icon = { image = "[aoh_pn_GER_table_bis_s_ic]" }
+			aoh_pn_GER_table_hit_s_icon = { image = "[aoh_pn_GER_table_hit_s_ic]" }
+			aoh_pn_GER_table_kai_s_icon = { image = "[aoh_pn_GER_table_kai_s_ic]" }
+			aoh_pn_GER_table_form_icon = { image = "[aoh_pn_GER_table_form_ic]" }
+		}
+		ai_enabled = { original_tag = GER }
+		ai_check = {
+			tag = GER
+			OR = {
+				has_country_flag = GER_tbl_open
+				has_country_flag = GER_form_order
+			}
+		}
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_GER_table_present_limit_click = {
+				ai_will_do = { factor = 8 }
+			}
+		}
+	}
+	aoh_pn_ITA_senate = {
+		context_type = decision_category
+		window_name = "aoh_pn_ITA_senate_window"
+		visible = {
+			tag = ITA
+			has_country_flag = ITA_mech_open
+			NOT = { has_country_flag = ITA_mech_closed }
+		}
+		effects = {
+			aoh_pn_ITA_senate_sacrifice_click = {
+				if = {
+					limit = {
+						has_country_flag = ITA_mech_open
+						NOT = { has_political_power < 25 }
+					}
+					add_political_power = -25
+					add_to_variable = { ITA_auspices = 15 }
+					country_event = aoh_ita.901
+					aoh_pn_ITA_senate_refresh = yes
+					log = "AOH|panel|click|mech=ITA_senate btn=sacrifice tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ITA_senate btn=sacrifice tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_ITA_senate_convene_click = {
+				if = {
+					limit = {
+						has_country_flag = ITA_mech_open
+						NOT = { has_political_power < 40 }
+					}
+					add_political_power = -40
+					country_event = aoh_ita.920
+					aoh_pn_ITA_senate_refresh = yes
+					log = "AOH|panel|click|mech=ITA_senate btn=convene tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ITA_senate btn=convene tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_ITA_senate_demote_caesar_click = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_p_caesar_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_caesar_role
+							value = 1
+							compare = equals
+						}
+						has_country_flag = aoh_hosts_caesar
+						has_country_flag = aoh_hosts_augustus
+						NOT = { has_political_power < 75 }
+						check_variable = { ITA_auth_aug > ITA_auth_caes }
+					}
+					add_political_power = -75
+					aoh_p_augustus_to_ruler = yes
+					add_to_variable = { ITA_auth_caes = -20 }
+					add_to_variable = { ITA_auth_aug = 10 }
+					set_country_flag = ITA_mech_demoted_caesar
+					clr_country_flag = ITA_path_caesar
+					clr_country_flag = ITA_path_duum
+					set_country_flag = ITA_path_augustus
+					country_event = aoh_ita.922
+					country_event = aoh_ita.901
+					aoh_pn_ITA_senate_refresh = yes
+					log = "AOH|panel|click|mech=ITA_senate btn=demote_caesar tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ITA_senate btn=demote_caesar tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_ITA_senate_demote_augustus_click = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_p_augustus_life
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = global.aoh_p_augustus_role
+							value = 1
+							compare = equals
+						}
+						has_country_flag = aoh_hosts_augustus
+						has_country_flag = aoh_hosts_caesar
+						NOT = { has_political_power < 75 }
+						check_variable = { ITA_auth_caes > ITA_auth_aug }
+					}
+					add_political_power = -75
+					aoh_p_caesar_to_ruler = yes
+					add_to_variable = { ITA_auth_aug = -20 }
+					add_to_variable = { ITA_auth_caes = 10 }
+					set_country_flag = ITA_mech_demoted_augustus
+					clr_country_flag = ITA_path_augustus
+					clr_country_flag = ITA_path_duum
+					set_country_flag = ITA_path_caesar
+					country_event = aoh_ita.923
+					country_event = aoh_ita.901
+					aoh_pn_ITA_senate_refresh = yes
+					log = "AOH|panel|click|mech=ITA_senate btn=demote_augustus tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=ITA_senate btn=demote_augustus tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_ITA_senate_sacrifice_visible = { has_country_flag = ITA_mech_open }
+			aoh_pn_ITA_senate_sacrifice_click_enabled = {
+				NOT = { has_political_power < 25 }
+			}
+			aoh_pn_ITA_senate_convene_visible = { has_country_flag = ITA_mech_open }
+			aoh_pn_ITA_senate_convene_click_enabled = {
+				NOT = { has_political_power < 40 }
+			}
+			aoh_pn_ITA_senate_demote_caesar_visible = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_caesar
+				has_country_flag = aoh_hosts_augustus
+			}
+			aoh_pn_ITA_senate_demote_caesar_click_enabled = {
+				NOT = { has_political_power < 75 }
+				check_variable = { ITA_auth_aug > ITA_auth_caes }
+			}
+			aoh_pn_ITA_senate_demote_augustus_visible = {
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_augustus_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_augustus
+				has_country_flag = aoh_hosts_caesar
+			}
+			aoh_pn_ITA_senate_demote_augustus_click_enabled = {
+				NOT = { has_political_power < 75 }
+				check_variable = { ITA_auth_caes > ITA_auth_aug }
+			}
+		}
+		properties = {
+			aoh_pn_ITA_senate_auth_caes_bar = { image = "[aoh_pn_ITA_senate_auth_caes_img]" }
+			aoh_pn_ITA_senate_auth_aug_bar = { image = "[aoh_pn_ITA_senate_auth_aug_img]" }
+			aoh_pn_ITA_senate_auspices_bar = { image = "[aoh_pn_ITA_senate_auspices_img]" }
+			aoh_pn_ITA_senate_concord_bar = { image = "[aoh_pn_ITA_senate_concord_img]" }
+			aoh_pn_ITA_senate_imperium_icon = { image = "[aoh_pn_ITA_senate_imperium_ic]" }
+			aoh_pn_ITA_senate_tribunate_icon = { image = "[aoh_pn_ITA_senate_tribunate_ic]" }
+			aoh_pn_ITA_senate_curia_icon = { image = "[aoh_pn_ITA_senate_curia_ic]" }
+			aoh_pn_ITA_senate_praetors_icon = { image = "[aoh_pn_ITA_senate_praetors_ic]" }
+		}
+		ai_enabled = { original_tag = ITA }
+		ai_check = {
+			tag = ITA
+			has_country_flag = ITA_mech_open
+			NOT = { has_country_flag = ITA_mech_closed }
+		}
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_ITA_senate_sacrifice_click = {
+				ai_will_do = {
+					factor = 6
+					modifier = {
+						factor = 4
+						check_variable = { ITA_auspices < 40 }
+					}
+					modifier = {
+						factor = 0
+						check_variable = { ITA_auspices > 70 }
+					}
+				}
+			}
+			aoh_pn_ITA_senate_convene_click = {
+				ai_will_do = {
+					factor = 5
+					modifier = {
+						factor = 3
+						check_variable = { ITA_concord < 40 }
+					}
+					modifier = {
+						factor = 0.2
+						check_variable = { ITA_concord > 75 }
+					}
+				}
+			}
+			aoh_pn_ITA_senate_demote_caesar_click = {
+				ai_will_do = {
+					factor = 2
+					modifier = {
+						factor = 3
+						check_variable = { ITA_auth_caes < 25 }
+					}
+				}
+			}
+			aoh_pn_ITA_senate_demote_augustus_click = {
+				ai_will_do = {
+					factor = 2
+					modifier = {
+						factor = 3
+						check_variable = { ITA_auth_aug < 25 }
+					}
+				}
+			}
+		}
+	}
+	aoh_pn_PAL_tribes = {
+		context_type = decision_category
+		window_name = "aoh_pn_PAL_tribes_window"
+		visible = { tag = PAL }
+		effects = {
+			aoh_pn_PAL_tribes_assembly_click = {
+				if = {
+					limit = {
+						has_country_flag = PAL_path_council
+						NOT = { has_political_power < 30 }
+						check_variable = {
+							var = PAL_unity
+							value = 85
+							compare = less_than
+						}
+					}
+					add_political_power = -30
+					set_temp_variable = { PAL_unity_d = 4 }
+					PAL_unity_add = yes
+					aoh_pn_PAL_tribes_refresh = yes
+					log = "AOH|panel|click|mech=PAL_tribes btn=assembly tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=PAL_tribes btn=assembly tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_PAL_tribes_horn_click = {
+				if = {
+					limit = {
+						has_country_flag = PAL_path_covenant
+						NOT = { has_political_power < 30 }
+						check_variable = {
+							var = PAL_unity
+							value = 30
+							compare = greater_than
+						}
+					}
+					add_political_power = -30
+					add_war_support = 0.03
+					add_manpower = 1500
+					set_temp_variable = { PAL_unity_d = -3 }
+					PAL_unity_add = yes
+					aoh_pn_PAL_tribes_refresh = yes
+					log = "AOH|panel|click|mech=PAL_tribes btn=horn tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=PAL_tribes btn=horn tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_PAL_tribes_gate_click = {
+				if = {
+					limit = {
+						tag = PAL
+						NOT = { has_political_power < 20 }
+						has_stability < 0.8
+					}
+					add_political_power = -20
+					add_stability = 0.01
+					set_temp_variable = { PAL_unity_d = 2 }
+					PAL_unity_add = yes
+					aoh_pn_PAL_tribes_refresh = yes
+					log = "AOH|panel|click|mech=PAL_tribes btn=gate tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=PAL_tribes btn=gate tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_PAL_tribes_shechem_click = {
+				if = {
+					limit = {
+						has_country_flag = PAL_split_open
+						NOT = { has_political_power < 50 }
+					}
+					add_political_power = -50
+					clr_country_flag = PAL_split_open
+					clr_country_flag = PAL_north_revolt
+					set_temp_variable = { PAL_unity_d = 30 }
+					PAL_unity_floor = yes
+					aoh_pn_PAL_tribes_refresh = yes
+					log = "AOH|panel|click|mech=PAL_tribes btn=shechem tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=PAL_tribes btn=shechem tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_PAL_tribes_assembly_visible = { has_country_flag = PAL_path_council }
+			aoh_pn_PAL_tribes_assembly_click_enabled = {
+				NOT = { has_political_power < 30 }
+				check_variable = {
+					var = PAL_unity
+					value = 85
+					compare = less_than
+				}
+			}
+			aoh_pn_PAL_tribes_horn_visible = { has_country_flag = PAL_path_covenant }
+			aoh_pn_PAL_tribes_horn_click_enabled = {
+				NOT = { has_political_power < 30 }
+				check_variable = {
+					var = PAL_unity
+					value = 30
+					compare = greater_than
+				}
+			}
+			aoh_pn_PAL_tribes_gate_visible = { tag = PAL }
+			aoh_pn_PAL_tribes_gate_click_enabled = {
+				NOT = { has_political_power < 20 }
+				has_stability < 0.8
+			}
+			aoh_pn_PAL_tribes_shechem_visible = { has_country_flag = PAL_split_open }
+			aoh_pn_PAL_tribes_shechem_click_enabled = {
+				NOT = { has_political_power < 50 }
+				has_country_flag = PAL_split_open
+			}
+		}
+		properties = {
+			aoh_pn_PAL_tribes_unity_bar = { image = "[aoh_pn_PAL_tribes_unity_img]" }
+			aoh_pn_PAL_tribes_lands_bar = { image = "[aoh_pn_PAL_tribes_lands_img]" }
+			aoh_pn_PAL_tribes_path_icon = { image = "[aoh_pn_PAL_tribes_path_ic]" }
+			aoh_pn_PAL_tribes_throne_icon = { image = "[aoh_pn_PAL_tribes_throne_ic]" }
+			aoh_pn_PAL_tribes_law_icon = { image = "[aoh_pn_PAL_tribes_law_ic]" }
+			aoh_pn_PAL_tribes_heir_icon = { image = "[aoh_pn_PAL_tribes_heir_ic]" }
+			aoh_pn_PAL_tribes_sanh_icon = { image = "[aoh_pn_PAL_tribes_sanh_ic]" }
+			aoh_pn_PAL_tribes_moriah_icon = { image = "[aoh_pn_PAL_tribes_moriah_ic]" }
+		}
+		ai_enabled = { original_tag = PAL }
+		ai_check = { tag = PAL }
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_PAL_tribes_assembly_click = {
+				ai_will_do = {
+					factor = 6
+					modifier = {
+						factor = 3
+						check_variable = {
+							var = PAL_unity
+							value = 45
+							compare = less_than
+						}
+					}
+				}
+			}
+			aoh_pn_PAL_tribes_horn_click = {
+				ai_will_do = { factor = 3 }
+			}
+			aoh_pn_PAL_tribes_gate_click = {
+				ai_will_do = { factor = 4 }
+			}
+			aoh_pn_PAL_tribes_shechem_click = {
+				ai_will_do = { factor = 10 }
+			}
+		}
+	}
+	aoh_pn_SOV_mausoleum = {
+		context_type = decision_category
+		window_name = "aoh_pn_SOV_mausoleum_window"
+		visible = {
+			tag = SOV
+			has_country_flag = SOV_state_init
+		}
+		effects = {
+			aoh_pn_SOV_mausoleum_check_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 25 }
+						check_variable = { SOV_inventory < 100 }
+					}
+					add_political_power = -25
+					add_to_variable = { SOV_inventory = 10 }
+					set_variable = { SOV_seat_mausoleum = 0 }
+					if = {
+						limit = {
+							OR = {
+								has_country_flag = aoh_hosts_lenin
+								has_country_flag = aoh_hosts_marx
+							}
+						}
+						set_variable = { SOV_seat_mausoleum = 1 }
+					}
+					if = {
+						limit = {
+							OR = {
+								has_global_flag = aoh_a_body_sealed
+								has_global_flag = aoh_a_manuscripts_sealed
+							}
+						}
+						set_variable = { SOV_seat_mausoleum = 2 }
+					}
+					if = {
+						limit = {
+							OR = {
+								check_variable = {
+									var = global.aoh_a_body_st
+									value = 2
+									compare = equals
+								}
+								check_variable = {
+									var = global.aoh_a_body_st
+									value = 3
+									compare = equals
+								}
+								check_variable = {
+									var = global.aoh_a_manuscripts_st
+									value = 2
+									compare = equals
+								}
+								check_variable = {
+									var = global.aoh_a_manuscripts_st
+									value = 3
+									compare = equals
+								}
+							}
+						}
+						set_variable = { SOV_seat_mausoleum = 3 }
+					}
+					set_variable = { SOV_seat_marshal = 0 }
+					if = {
+						limit = { has_country_flag = SOV_marshal_arrested }
+						set_variable = { SOV_seat_marshal = 1 }
+					}
+					if = {
+						limit = { has_country_flag = SOV_succ_marshal }
+						set_variable = { SOV_seat_marshal = 2 }
+					}
+					SOV_clamp_state = yes
+					aoh_pn_SOV_mausoleum_refresh = yes
+					log = "AOH|panel|click|mech=SOV_mausoleum btn=check tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=SOV_mausoleum btn=check tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_SOV_mausoleum_protocol_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 50 }
+						check_variable = { SOV_inventory < 90 }
+					}
+					add_political_power = -50
+					add_to_variable = { SOV_inventory = 15 }
+					add_to_variable = { SOV_nkvd_pressure = 5 }
+					add_to_variable = { SOV_party_support = -2 }
+					if = {
+						limit = {
+							NOT = { has_country_flag = SOV_mech_protocol_seen }
+						}
+						set_country_flag = SOV_mech_protocol_seen
+						country_event = aoh_sov.1401
+					}
+					SOV_clamp_state = yes
+					aoh_pn_SOV_mausoleum_refresh = yes
+					log = "AOH|panel|click|mech=SOV_mausoleum btn=protocol tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=SOV_mausoleum btn=protocol tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_SOV_mausoleum_session_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 40 }
+					}
+					add_political_power = -40
+					country_event = aoh_sov.1402
+					aoh_pn_SOV_mausoleum_refresh = yes
+					log = "AOH|panel|click|mech=SOV_mausoleum btn=session tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=SOV_mausoleum btn=session tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_SOV_mausoleum_check_click_enabled = {
+				NOT = { has_political_power < 25 }
+				check_variable = { SOV_inventory < 100 }
+			}
+			aoh_pn_SOV_mausoleum_protocol_click_enabled = {
+				NOT = { has_political_power < 50 }
+				check_variable = { SOV_inventory < 90 }
+			}
+			aoh_pn_SOV_mausoleum_session_click_enabled = {
+				NOT = { has_political_power < 40 }
+			}
+		}
+		properties = {
+			aoh_pn_SOV_mausoleum_stalin_bar = { image = "[aoh_pn_SOV_mausoleum_stalin_img]" }
+			aoh_pn_SOV_mausoleum_lenin_bar = { image = "[aoh_pn_SOV_mausoleum_lenin_img]" }
+			aoh_pn_SOV_mausoleum_marx_bar = { image = "[aoh_pn_SOV_mausoleum_marx_img]" }
+			aoh_pn_SOV_mausoleum_inventory_bar = { image = "[aoh_pn_SOV_mausoleum_inventory_img]" }
+			aoh_pn_SOV_mausoleum_support_bar = { image = "[aoh_pn_SOV_mausoleum_support_img]" }
+			aoh_pn_SOV_mausoleum_nkvd_bar = { image = "[aoh_pn_SOV_mausoleum_nkvd_img]" }
+			aoh_pn_SOV_mausoleum_ruler_icon = { image = "[aoh_pn_SOV_mausoleum_ruler_ic]" }
+			aoh_pn_SOV_mausoleum_mausoleum_icon = { image = "[aoh_pn_SOV_mausoleum_mausoleum_ic]" }
+			aoh_pn_SOV_mausoleum_marshal_icon = { image = "[aoh_pn_SOV_mausoleum_marshal_ic]" }
+		}
+		ai_enabled = { original_tag = SOV }
+		ai_check = {
+			tag = SOV
+			has_country_flag = SOV_state_init
+		}
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_SOV_mausoleum_check_click = {
+				ai_will_do = {
+					factor = 6
+					modifier = {
+						factor = 3
+						check_variable = { SOV_inventory < 40 }
+					}
+				}
+			}
+			aoh_pn_SOV_mausoleum_protocol_click = {
+				ai_will_do = {
+					factor = 3
+					modifier = {
+						factor = 3
+						has_country_flag = SOV_rule_stalin
+					}
+					modifier = {
+						factor = 0.2
+						check_variable = { SOV_party_support < 30 }
+					}
+				}
+			}
+			aoh_pn_SOV_mausoleum_session_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 2
+						check_variable = { SOV_force_stalin < 40 }
+					}
+				}
+			}
+		}
+	}
+	aoh_pn_UKR_rada = {
+		context_type = decision_category
+		window_name = "aoh_pn_UKR_rada_window"
+		visible = { tag = UKR }
+		effects = {
+			aoh_pn_UKR_rada_abdicate_click = {
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_p_monomakh_life
+							value = 1
+							compare = equals
+						}
+						OR = {
+							has_country_flag = UKR_regime_monomakh
+							has_country_flag = UKR_mono_form_banner
+							has_country_flag = UKR_mono_form_charter
+						}
+						NOT = { has_political_power < 40 }
+						has_global_flag = UKR_w7_win
+						NOT = { has_country_flag = UKR_mono_abdicated }
+						NOT = { has_country_flag = UKR_mono_left }
+						NOT = { has_country_flag = UKR_mono_removed }
+					}
+					add_political_power = -40
+					country_event = aoh_ukr.560
+					aoh_pn_UKR_rada_refresh = yes
+					log = "AOH|panel|click|mech=UKR_rada btn=abdicate tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=UKR_rada btn=abdicate tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_UKR_rada_session_click = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = UKR_regime_monomakh }
+						NOT = { has_political_power < 40 }
+						check_variable = { UKR_unity < 90 }
+					}
+					add_political_power = -40
+					add_to_variable = { UKR_unity = 6 }
+					add_to_variable = { UKR_mace = -2 }
+					UKR_mech_refresh = yes
+					aoh_pn_UKR_rada_refresh = yes
+					log = "AOH|panel|click|mech=UKR_rada btn=session tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=UKR_rada btn=session tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_UKR_rada_circle_click = {
+				if = {
+					limit = {
+						OR = {
+							has_country_flag = UKR_regime_cossack
+							has_country_flag = UKR_regime_hetman
+							has_country_flag = UKR_regime_civic
+						}
+						NOT = { has_political_power < 30 }
+						check_variable = { UKR_mace < 95 }
+					}
+					add_political_power = -30
+					add_war_support = 0.02
+					add_to_variable = { UKR_mace = 6 }
+					add_to_variable = { UKR_unity = -3 }
+					UKR_mech_refresh = yes
+					aoh_pn_UKR_rada_refresh = yes
+					log = "AOH|panel|click|mech=UKR_rada btn=circle tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=UKR_rada btn=circle tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_UKR_rada_lavra_click = {
+				if = {
+					limit = {
+						has_country_flag = UKR_lavra_seen
+						NOT = { has_political_power < 30 }
+						NOT = { has_country_flag = UKR_mono_removed }
+						check_variable = { UKR_cap < 90 }
+					}
+					add_political_power = -30
+					add_to_variable = { UKR_cap = 6 }
+					add_to_variable = { UKR_unity = -2 }
+					UKR_mech_refresh = yes
+					aoh_pn_UKR_rada_refresh = yes
+					log = "AOH|panel|click|mech=UKR_rada btn=lavra tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=UKR_rada btn=lavra tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_UKR_rada_reconcile_click = {
+				if = {
+					limit = {
+						has_country_flag = UKR_lavra_seen
+						NOT = { has_political_power < 60 }
+						check_variable = { UKR_mace > 19 }
+						check_variable = { UKR_cap > 19 }
+					}
+					add_political_power = -60
+					country_event = aoh_ukr.906
+					add_to_variable = { UKR_unity = 8 }
+					add_to_variable = { UKR_mace = -4 }
+					add_to_variable = { UKR_cap = -4 }
+					UKR_mech_refresh = yes
+					aoh_pn_UKR_rada_refresh = yes
+					log = "AOH|panel|click|mech=UKR_rada btn=reconcile tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=UKR_rada btn=reconcile tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_UKR_rada_abdicate_visible = {
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+				OR = {
+					has_country_flag = UKR_regime_monomakh
+					has_country_flag = UKR_mono_form_banner
+					has_country_flag = UKR_mono_form_charter
+				}
+			}
+			aoh_pn_UKR_rada_abdicate_click_enabled = {
+				NOT = { has_political_power < 40 }
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+				has_global_flag = UKR_w7_win
+				NOT = { has_country_flag = UKR_mono_abdicated }
+				NOT = { has_country_flag = UKR_mono_left }
+				NOT = { has_country_flag = UKR_mono_removed }
+			}
+			aoh_pn_UKR_rada_session_visible = {
+				NOT = { has_country_flag = UKR_regime_monomakh }
+			}
+			aoh_pn_UKR_rada_session_click_enabled = {
+				NOT = { has_political_power < 40 }
+				check_variable = { UKR_unity < 90 }
+			}
+			aoh_pn_UKR_rada_circle_visible = {
+				OR = {
+					has_country_flag = UKR_regime_cossack
+					has_country_flag = UKR_regime_hetman
+					has_country_flag = UKR_regime_civic
+				}
+			}
+			aoh_pn_UKR_rada_circle_click_enabled = {
+				NOT = { has_political_power < 30 }
+				check_variable = { UKR_mace < 95 }
+			}
+			aoh_pn_UKR_rada_lavra_visible = { has_country_flag = UKR_lavra_seen }
+			aoh_pn_UKR_rada_lavra_click_enabled = {
+				NOT = { has_political_power < 30 }
+				NOT = { has_country_flag = UKR_mono_removed }
+				check_variable = { UKR_cap < 90 }
+			}
+			aoh_pn_UKR_rada_reconcile_visible = { has_country_flag = UKR_lavra_seen }
+			aoh_pn_UKR_rada_reconcile_click_enabled = {
+				NOT = { has_political_power < 60 }
+				check_variable = { UKR_mace > 19 }
+				check_variable = { UKR_cap > 19 }
+			}
+		}
+		properties = {
+			aoh_pn_UKR_rada_mace_bar = { image = "[aoh_pn_UKR_rada_mace_img]" }
+			aoh_pn_UKR_rada_cap_bar = { image = "[aoh_pn_UKR_rada_cap_img]" }
+			aoh_pn_UKR_rada_unity_bar = { image = "[aoh_pn_UKR_rada_unity_img]" }
+			aoh_pn_UKR_rada_rada_icon = { image = "[aoh_pn_UKR_rada_rada_ic]" }
+			aoh_pn_UKR_rada_kyiv_icon = { image = "[aoh_pn_UKR_rada_kyiv_ic]" }
+			aoh_pn_UKR_rada_lavra_s_icon = { image = "[aoh_pn_UKR_rada_lavra_s_ic]" }
+			aoh_pn_UKR_rada_crown_icon = { image = "[aoh_pn_UKR_rada_crown_ic]" }
+		}
+		ai_enabled = { original_tag = UKR }
+		ai_check = { tag = UKR }
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_UKR_rada_session_click = {
+				ai_will_do = {
+					factor = 8
+					modifier = {
+						factor = 3
+						check_variable = { UKR_unity < 35 }
+					}
+					modifier = {
+						factor = 0.2
+						check_variable = { UKR_unity > 70 }
+					}
+				}
+			}
+			aoh_pn_UKR_rada_circle_click = {
+				ai_will_do = {
+					factor = 5
+					modifier = {
+						factor = 2
+						check_variable = { UKR_cap > 60 }
+					}
+					modifier = {
+						factor = 0.2
+						check_variable = { UKR_mace > 75 }
+					}
+				}
+			}
+			aoh_pn_UKR_rada_lavra_click = {
+				ai_will_do = {
+					factor = 3
+					modifier = {
+						factor = 3
+						has_country_flag = UKR_regime_monomakh
+					}
+					modifier = {
+						factor = 0.1
+						check_variable = { UKR_cap > 55 }
+					}
+				}
+			}
+			aoh_pn_UKR_rada_reconcile_click = {
+				ai_will_do = {
+					factor = 10
+					modifier = {
+						factor = 3
+						check_variable = { UKR_tension > 39 }
+					}
+					modifier = {
+						factor = 0
+						check_variable = { UKR_tension < 15 }
+					}
+				}
+			}
+		}
+	}
+	aoh_pn_USA_congress = {
+		context_type = decision_category
+		window_name = "aoh_pn_USA_congress_window"
+		visible = { tag = USA }
+		effects = {
+			aoh_pn_USA_congress_north_click = {
+				if = {
+					limit = {
+						tag = USA
+						NOT = { has_political_power < 25 }
+						check_variable = { USA_cong_north < 95 }
+					}
+					add_political_power = -25
+					add_to_variable = { USA_cong_north = 10 }
+					add_to_variable = { USA_cong_south = -5 }
+					USA_cong_apply = yes
+					if = {
+						limit = {
+							check_variable = { USA_cong_south < 16 }
+							NOT = { has_country_flag = USA_cong_walkout }
+						}
+						set_country_flag = USA_cong_walkout
+						country_event = aoh_usa.806
+					}
+					aoh_pn_USA_congress_refresh = yes
+					log = "AOH|panel|click|mech=USA_congress btn=north tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=USA_congress btn=north tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_USA_congress_south_click = {
+				if = {
+					limit = {
+						tag = USA
+						NOT = { has_political_power < 25 }
+						check_variable = { USA_cong_south < 95 }
+					}
+					add_political_power = -25
+					add_to_variable = { USA_cong_south = 10 }
+					add_to_variable = { USA_cong_north = -5 }
+					USA_cong_apply = yes
+					if = {
+						limit = {
+							check_variable = { USA_cong_north < 16 }
+							NOT = { has_country_flag = USA_cong_northrev }
+						}
+						set_country_flag = USA_cong_northrev
+						country_event = aoh_usa.807
+					}
+					aoh_pn_USA_congress_refresh = yes
+					log = "AOH|panel|click|mech=USA_congress btn=south tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=USA_congress btn=south tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_USA_congress_whip_click = {
+				if = {
+					limit = {
+						tag = USA
+						NOT = { has_political_power < 40 }
+						NOT = { has_stability < 0.3 }
+					}
+					add_political_power = -40
+					add_stability = -0.01
+					add_to_variable = { USA_cong_north = 5 }
+					add_to_variable = { USA_cong_south = 5 }
+					USA_cong_apply = yes
+					aoh_pn_USA_congress_refresh = yes
+					log = "AOH|panel|click|mech=USA_congress btn=whip tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=USA_congress btn=whip tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_USA_congress_session_click = {
+				if = {
+					limit = {
+						tag = USA
+						NOT = { has_political_power < 35 }
+						NOT = { has_country_flag = USA_cong_busy }
+					}
+					add_political_power = -35
+					set_country_flag = USA_cong_busy
+					if = {
+						limit = {
+							check_variable = {
+								var = global.aoh_p_lincoln_life
+								value = 1
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_p_lincoln_role
+								value = 1
+								compare = equals
+							}
+							NOT = { has_country_flag = USA_cong_amended }
+							check_variable = { USA_cong_design < 100 }
+						}
+						country_event = aoh_usa.803
+					}
+					else = {
+						if = {
+							limit = {
+								check_variable = {
+									var = global.aoh_step
+									value = 4
+									compare = less_than
+								}
+							}
+							country_event = aoh_usa.804
+						}
+						else = {
+							if = {
+								limit = {
+									OR = {
+										check_variable = { USA_cong_south > 49 }
+										check_variable = {
+											var = USA_cong_lastbill
+											value = 1
+											compare = equals
+										}
+									}
+								}
+								country_event = aoh_usa.802
+							}
+							else = { country_event = aoh_usa.801 }
+						}
+					}
+					aoh_pn_USA_congress_refresh = yes
+					log = "AOH|panel|click|mech=USA_congress btn=session tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=USA_congress btn=session tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_USA_congress_north_visible = { tag = USA }
+			aoh_pn_USA_congress_north_click_enabled = {
+				NOT = { has_political_power < 25 }
+				check_variable = { USA_cong_north < 95 }
+			}
+			aoh_pn_USA_congress_south_visible = { tag = USA }
+			aoh_pn_USA_congress_south_click_enabled = {
+				NOT = { has_political_power < 25 }
+				check_variable = { USA_cong_south < 95 }
+			}
+			aoh_pn_USA_congress_whip_visible = { tag = USA }
+			aoh_pn_USA_congress_whip_click_enabled = {
+				NOT = { has_political_power < 40 }
+				NOT = { has_stability < 0.3 }
+			}
+			aoh_pn_USA_congress_session_visible = { tag = USA }
+			aoh_pn_USA_congress_session_click_enabled = {
+				NOT = { has_political_power < 35 }
+				NOT = { has_country_flag = USA_cong_busy }
+			}
+		}
+		properties = {
+			aoh_pn_USA_congress_votes_bar = { image = "[aoh_pn_USA_congress_votes_img]" }
+			aoh_pn_USA_congress_design_bar = { image = "[aoh_pn_USA_congress_design_img]" }
+			aoh_pn_USA_congress_north_m_bar = { image = "[aoh_pn_USA_congress_north_m_img]" }
+			aoh_pn_USA_congress_south_m_bar = { image = "[aoh_pn_USA_congress_south_m_img]" }
+			aoh_pn_USA_congress_speaker_icon = { image = "[aoh_pn_USA_congress_speaker_ic]" }
+			aoh_pn_USA_congress_court_icon = { image = "[aoh_pn_USA_congress_court_ic]" }
+			aoh_pn_USA_congress_lincoln_icon = { image = "[aoh_pn_USA_congress_lincoln_ic]" }
+			aoh_pn_USA_congress_veto_icon = { image = "[aoh_pn_USA_congress_veto_ic]" }
+		}
+		ai_enabled = { original_tag = USA }
+		ai_check = { tag = USA }
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_USA_congress_north_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 3
+						check_variable = { USA_cong_north < 45 }
+					}
+				}
+			}
+			aoh_pn_USA_congress_south_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 3
+						check_variable = { USA_cong_south < 45 }
+					}
+				}
+			}
+			aoh_pn_USA_congress_whip_click = {
+				ai_will_do = { factor = 2 }
+			}
+			aoh_pn_USA_congress_session_click = {
+				ai_will_do = {
+					factor = 6
+					modifier = {
+						factor = 0.3
+						check_variable = { USA_cong_votes < 40 }
+					}
+				}
+			}
+		}
+	}
+}

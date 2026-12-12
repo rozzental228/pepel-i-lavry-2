@@ -1,0 +1,26 @@
+ENG_crown_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	scripted_gui = aoh_pn_ENG_crown
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = ENG }
+	}
+	visible = {
+		tag = ENG
+		has_country_flag = ENG_cm_live
+	}
+}
+ENG_cat_archive = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = ENG }
+	}
+	visible = {
+		tag = ENG
+		check_variable = {
+			var = global.aoh_step
+			value = 2
+			compare = greater_than_or_equals
+		}
+	}
+}

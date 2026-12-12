@@ -1,0 +1,723 @@
+focus_tree = {
+	id = SOV_ch_II
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SOV
+			check_variable = {
+				var = aoh_tree
+				value = 2
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = SOV_h_institute
+		icon = GFX_goal_generic_scientific_exchange
+		x = 9
+		y = 0
+		cost = 4
+		allow_branch = {
+			has_country_flag = SOV_hyp_open
+			OR = {
+				has_country_flag = aoh_fd_SOV_h_expedition
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_hyp_expedition
+			OR = {
+				has_country_flag = aoh_fd_SOV_h_expedition
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		completion_reward = { country_event = aoh_sov.720 }
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = SOV_h_sounds
+		icon = GFX_goal_generic_radar
+		x = 9
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_h_institute }
+		allow_branch = { has_country_flag = SOV_hyp_open }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = SOV_hyp_nkvd
+				has_country_flag = SOV_hyp_academy
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_hyp_clue_weapon
+			set_country_flag = SOV_hyp_clue_book
+			set_country_flag = SOV_hyp_clue_place
+			country_event = aoh_sov.730
+			country_event = aoh_sov.786
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = SOV_c_plenum
+		icon = GFX_goal_generic_national_unity
+		x = 1
+		y = 0
+		cost = 4
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_i_three_forces
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_path_congress
+			OR = {
+				has_country_flag = aoh_fd_SOV_i_three_forces
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		completion_reward = { country_event = aoh_sov.200 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+	focus = {
+		id = SOV_c_marshal
+		icon = GFX_goal_generic_position_armies
+		x = 0
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_c_plenum }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_path_congress
+		}
+		completion_reward = { country_event = aoh_sov.201 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+	focus = {
+		id = SOV_c_narkom
+		icon = GFX_goal_generic_political_pressure
+		x = 2
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_c_plenum }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_path_congress
+		}
+		completion_reward = { country_event = aoh_sov.202 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+	focus = {
+		id = SOV_w_speeches
+		icon = GFX_focus_SOV_w_speeches
+		x = 4
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_SOV_i_three_forces
+				has_country_flag = aoh_tskip_1
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_i_three_forces
+				has_country_flag = aoh_tskip_1
+				has_country_flag = aoh_fd_SOV_c_congress
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			tag = SOV
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_path_flags
+			aoh_war_W1_S_LEN_is_waiting = yes
+			aoh_war_W1_L_STL_is_waiting = yes
+			aoh_war_W1_M_STL_is_waiting = yes
+			OR = {
+				has_country_flag = aoh_fd_SOV_i_three_forces
+				has_country_flag = aoh_tskip_1
+			}
+			OR = {
+				has_country_flag = aoh_fd_SOV_i_three_forces
+				has_country_flag = aoh_tskip_1
+				has_country_flag = aoh_fd_SOV_c_congress
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			country_event = aoh_sov.300
+			country_event = aoh_sov.330
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_c_congress
+		icon = GFX_focus_SOV_c_congress
+		x = 1
+		y = 2
+		cost = 6
+		prerequisite = { focus = SOV_c_marshal }
+		prerequisite = { focus = SOV_c_narkom }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_path_congress
+		}
+		completion_reward = { country_event = aoh_sov.203 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_w_hostages
+		icon = GFX_goal_generic_fortify_city
+		x = 5
+		y = 1
+		cost = 4
+		prerequisite = { focus = SOV_w_speeches }
+		bypass = {
+			OR = {
+				has_global_flag = aoh_war_W1_S_LEN_won_A
+				has_global_flag = aoh_war_W1_S_LEN_won_B
+				has_global_flag = aoh_war_W1_L_STL_won_A
+				has_global_flag = aoh_war_W1_L_STL_won_B
+				has_global_flag = aoh_war_W1_M_STL_won_A
+				has_global_flag = aoh_war_W1_M_STL_won_B
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			OR = {
+				aoh_war_W1_S_LEN_is_running = yes
+				aoh_war_W1_L_STL_is_running = yes
+				aoh_war_W1_M_STL_is_running = yes
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = SOV_w1_follow_stalin }
+				country_event = aoh_sov.310
+			}
+			else = { country_event = aoh_sov.311 }
+			country_event = aoh_sov.331
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_w_victors
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 4
+		cost = 4
+		prerequisite = { focus = SOV_w_speeches }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_w1_started
+			aoh_war_W1_S_LEN_is_done = yes
+			aoh_war_W1_S_MRX_is_done = yes
+			aoh_war_W1_S_LM_is_done = yes
+			aoh_war_W1_L_STL_is_done = yes
+			aoh_war_W1_L_MRX_is_done = yes
+			aoh_war_W1_L_SM_is_done = yes
+			aoh_war_W1_M_STL_is_done = yes
+			aoh_war_W1_M_LEN_is_done = yes
+			aoh_war_W1_M_SL_is_done = yes
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_stalin
+					OR = {
+						has_global_flag = aoh_war_W1_S_LEN_won_B
+						has_global_flag = aoh_war_W1_S_MRX_won_B
+					}
+				}
+				set_country_flag = SOV_w1_el_stalin
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_stalin
+					OR = {
+						has_global_flag = aoh_war_W1_S_LEN_won_A
+						has_global_flag = aoh_war_W1_S_LM_won_B
+					}
+				}
+				set_country_flag = SOV_w1_el_lenin
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_stalin
+					OR = {
+						has_global_flag = aoh_war_W1_S_MRX_won_A
+						has_global_flag = aoh_war_W1_S_LM_won_A
+					}
+				}
+				set_country_flag = SOV_w1_el_marx
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_lenin
+					OR = {
+						has_global_flag = aoh_war_W1_L_STL_won_A
+						has_global_flag = aoh_war_W1_L_SM_won_B
+					}
+				}
+				set_country_flag = SOV_w1_el_stalin
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_lenin
+					OR = {
+						has_global_flag = aoh_war_W1_L_STL_won_B
+						has_global_flag = aoh_war_W1_L_MRX_won_B
+					}
+				}
+				set_country_flag = SOV_w1_el_lenin
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_lenin
+					OR = {
+						has_global_flag = aoh_war_W1_L_MRX_won_A
+						has_global_flag = aoh_war_W1_L_SM_won_A
+					}
+				}
+				set_country_flag = SOV_w1_el_marx
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_marx
+					OR = {
+						has_global_flag = aoh_war_W1_M_STL_won_A
+						has_global_flag = aoh_war_W1_M_SL_won_B
+					}
+				}
+				set_country_flag = SOV_w1_el_stalin
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_marx
+					OR = {
+						has_global_flag = aoh_war_W1_M_LEN_won_A
+						has_global_flag = aoh_war_W1_M_SL_won_A
+					}
+				}
+				set_country_flag = SOV_w1_el_lenin
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_w1_follow_marx
+					OR = {
+						has_global_flag = aoh_war_W1_M_STL_won_B
+						has_global_flag = aoh_war_W1_M_LEN_won_B
+					}
+				}
+				set_country_flag = SOV_w1_el_marx
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_el_stalin }
+				}
+				set_country_flag = SOV_w1_win_stalin
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_el_lenin }
+					NOT = { has_country_flag = SOV_w1_win_stalin }
+				}
+				set_country_flag = SOV_w1_win_lenin
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_el_marx }
+					NOT = { has_country_flag = SOV_w1_win_stalin }
+					NOT = { has_country_flag = SOV_w1_win_lenin }
+				}
+				set_country_flag = SOV_w1_win_marx
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_win_stalin }
+					NOT = { has_country_flag = SOV_w1_win_lenin }
+					NOT = { has_country_flag = SOV_w1_win_marx }
+					has_country_flag = SOV_w1_follow_stalin
+				}
+				set_country_flag = SOV_w1_win_stalin
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_win_stalin }
+					NOT = { has_country_flag = SOV_w1_win_lenin }
+					NOT = { has_country_flag = SOV_w1_win_marx }
+					has_country_flag = SOV_w1_follow_lenin
+				}
+				set_country_flag = SOV_w1_win_lenin
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_win_stalin }
+					NOT = { has_country_flag = SOV_w1_win_lenin }
+					NOT = { has_country_flag = SOV_w1_win_marx }
+					has_country_flag = SOV_w1_follow_marx
+				}
+				set_country_flag = SOV_w1_win_marx
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_win_stalin }
+				}
+				set_country_flag = SOV_net_stalin
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_win_lenin }
+				}
+				set_country_flag = SOV_net_lenin
+				if = {
+					limit = { has_country_flag = aoh_hosts_lenin }
+					set_country_flag = SOV_ug_lenin
+				}
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = SOV_w1_win_marx }
+				}
+				set_country_flag = SOV_net_marx
+				if = {
+					limit = { has_country_flag = aoh_hosts_marx }
+					set_country_flag = SOV_ug_marx
+				}
+			}
+			if = {
+				limit = { has_country_flag = SOV_w1_win_stalin }
+				add_to_variable = { SOV_force_stalin = 15 }
+			}
+			if = {
+				limit = { has_country_flag = SOV_w1_win_lenin }
+				add_to_variable = { SOV_force_lenin = 15 }
+			}
+			if = {
+				limit = { has_country_flag = SOV_w1_win_marx }
+				add_to_variable = { SOV_force_marx = 15 }
+			}
+			SOV_clamp_state = yes
+			if = {
+				limit = {
+					STL = { exists = yes }
+				}
+				if = {
+					limit = {
+						NOT = { tag = STL }
+						STL = { exists = yes }
+					}
+					annex_country = {
+						target = STL
+						transfer_troops = yes
+					}
+					log = "AOH|diplo|merge|by=[THIS.GetTag] tag=STL"
+				}
+				else = { log = "AOH|diplo|merge_skip|by=[THIS.GetTag] tag=STL" }
+			}
+			if = {
+				limit = {
+					LEN = { exists = yes }
+				}
+				if = {
+					limit = {
+						NOT = { tag = LEN }
+						LEN = { exists = yes }
+					}
+					annex_country = {
+						target = LEN
+						transfer_troops = yes
+					}
+					log = "AOH|diplo|merge|by=[THIS.GetTag] tag=LEN"
+				}
+				else = { log = "AOH|diplo|merge_skip|by=[THIS.GetTag] tag=LEN" }
+			}
+			if = {
+				limit = {
+					MRX = { exists = yes }
+				}
+				if = {
+					limit = {
+						NOT = { tag = MRX }
+						MRX = { exists = yes }
+					}
+					annex_country = {
+						target = MRX
+						transfer_troops = yes
+					}
+					log = "AOH|diplo|merge|by=[THIS.GetTag] tag=MRX"
+				}
+				else = { log = "AOH|diplo|merge_skip|by=[THIS.GetTag] tag=MRX" }
+			}
+			set_country_flag = SOV_w1_done
+			if = {
+				limit = { has_country_flag = SOV_w1_win_stalin }
+				country_event = aoh_sov.320
+			}
+			if = {
+				limit = { has_country_flag = SOV_w1_win_lenin }
+				country_event = aoh_sov.321
+			}
+			if = {
+				limit = { has_country_flag = SOV_w1_win_marx }
+				country_event = aoh_sov.322
+			}
+			country_event = aoh_sov.334
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_c_dacha
+		icon = GFX_goal_generic_improve_relations
+		x = 1
+		y = 3
+		cost = 3
+		prerequisite = { focus = SOV_c_congress }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_congress_won
+		}
+		completion_reward = { country_event = aoh_sov.205 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_s2_last_word
+			}
+		}
+	}
+	focus = {
+		id = SOV_c_council
+		icon = GFX_goal_generic_alliance
+		x = 1
+		y = 4
+		cost = 4
+		prerequisite = { focus = SOV_c_dacha }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		bypass = {
+			check_variable = {
+				var = global.aoh_p_lenin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lenin_role
+				value = 2
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_marx_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_marx_role
+				value = 2
+				compare = equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			has_country_flag = SOV_congress_won
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_lenin_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_lenin_called
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_p_marx_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_marx_called
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = SOV_cp_lenin }
+				aoh_p_marx_arrive_witness = yes
+				set_country_flag = SOV_counselor_marx
+			}
+			else = {
+				aoh_p_lenin_arrive_witness = yes
+				set_country_flag = SOV_counselor_lenin
+			}
+			country_event = aoh_sov.212
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_ii_order
+		icon = GFX_goal_generic_soviet_construction
+		x = 2
+		y = 5
+		cost = 4
+		prerequisite = {
+			focus = SOV_c_council
+			focus = SOV_w_victors
+		}
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = SOV_order_done
+			country_event = aoh_sov.210
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = SOV_ii_underground
+		icon = GFX_focus_SOV_ii_underground
+		x = 2
+		y = 6
+		cost = 4
+		prerequisite = { focus = SOV_ii_order }
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_sov.211
+			aoh_chapter_2_close = yes
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+}

@@ -1,0 +1,33 @@
+UKR_x_crown_civic = {
+	log = "AOH|chr|already|c=UKR_char_grushevsky tag=[ROOT.GetTag]"
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = no
+	}
+	promote_character = {
+		character = UKR_char_grushevsky
+		ideology = liberalism
+	}
+}
+UKR_x_crown_cossack = {
+	log = "AOH|chr|already|c=UKR_char_petliura tag=[ROOT.GetTag]"
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = no
+	}
+	promote_character = {
+		character = UKR_char_petliura
+		ideology = populism
+	}
+}
+UKR_x_crown_hetman = {
+	log = "AOH|chr|already|c=UKR_char_skoropadsky tag=[ROOT.GetTag]"
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	promote_character = {
+		character = UKR_char_skoropadsky
+		ideology = oligarchism
+	}
+}

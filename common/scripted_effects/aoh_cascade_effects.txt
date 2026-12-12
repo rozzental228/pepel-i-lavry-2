@@ -1,0 +1,1054 @@
+aoh_cascade_init = {
+	set_variable = { global.aoh_wave_0 = 0 }
+	set_variable = { global.aoh_wave_1 = 0 }
+	set_variable = { global.aoh_wave_2 = 0 }
+	set_variable = { global.aoh_wave_3 = 0 }
+	set_variable = { global.aoh_wave_4 = 0 }
+	set_variable = { global.aoh_wave_5 = 0 }
+}
+aoh_cascade_on_arrive_napoleon = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_napoleon_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=napoleon"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=napoleon" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_caesar = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_caesar_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=caesar"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=caesar" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_augustus = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_augustus_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=augustus"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=augustus" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_monomakh = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_monomakh_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=monomakh"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=monomakh" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_david = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_david_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=david"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=david" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_qin = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_qin_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=qin"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=qin" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_bismarck = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_bismarck_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=bismarck"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=bismarck" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_arthur = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_arthur_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=arthur"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=arthur" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_lenin = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_lenin_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=lenin"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=lenin" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_marx = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_marx_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=marx"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=marx" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_on_arrive_lincoln = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_lincoln_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=lincoln"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=lincoln" }
+	aoh_cascade_step = yes
+}
+aoh_cascade_decline_bismarck = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_bismarck_life
+				value = 0
+				compare = equals
+			}
+			NOT = { has_global_flag = aoh_p_bismarck_declined }
+		}
+		set_global_flag = aoh_p_bismarck_declined
+		clr_global_flag = aoh_p_bismarck_called
+		clr_global_flag = aoh_p_bismarck_deferred
+		log = "AOH|cascade|declined|p=bismarck tag=[THIS.GetTag]"
+		aoh_notify_declined_bismarck = yes
+		aoh_cascade_step = yes
+	}
+	else = { log = "AOH|cascade|declined_skip|p=bismarck reason=state" }
+}
+aoh_cascade_step = {
+	if = {
+		limit = {
+			has_global_flag = aoh_cascade_started
+			NOT = { has_global_flag = aoh_cascade_busy }
+		}
+		set_global_flag = aoh_cascade_busy
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 0
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_wave_0
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_wave_1 = 1 }
+			log = "AOH|cascade|wave_open|n=1"
+			aoh_notify_wave_1 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_napoleon_first }
+				NOT = { has_global_flag = aoh_p_napoleon_called }
+				check_variable = {
+					var = global.aoh_p_napoleon_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_eagle_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_eagle_sealed }
+				NOT = { has_global_flag = aoh_p_napoleon_fulfilled }
+			}
+			if = {
+				limit = { country_exists = FRA }
+				clr_global_flag = aoh_p_napoleon_deferred
+				set_global_flag = aoh_p_napoleon_called
+				log = "AOH|cascade|call|p=napoleon host=FRA"
+				FRA = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.1 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=napoleon host=FRA" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_napoleon_deferred }
+					}
+					set_global_flag = aoh_p_napoleon_deferred
+					log = "AOH|cascade|deferred|p=napoleon"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_caesar_called }
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_laurel_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_laurel_sealed }
+				NOT = { has_global_flag = aoh_p_caesar_fulfilled }
+			}
+			if = {
+				limit = { country_exists = ITA }
+				clr_global_flag = aoh_p_caesar_deferred
+				set_global_flag = aoh_p_caesar_called
+				log = "AOH|cascade|call|p=caesar host=ITA"
+				ITA = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.2 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=caesar host=ITA" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_caesar_deferred }
+					}
+					set_global_flag = aoh_p_caesar_deferred
+					log = "AOH|cascade|deferred|p=caesar"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_augustus_called }
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_fasces_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_fasces_sealed }
+				NOT = { has_global_flag = aoh_p_augustus_fulfilled }
+			}
+			if = {
+				limit = { country_exists = ITA }
+				clr_global_flag = aoh_p_augustus_deferred
+				set_global_flag = aoh_p_augustus_called
+				log = "AOH|cascade|call|p=augustus host=ITA"
+				ITA = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.3 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=augustus host=ITA" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_augustus_deferred }
+					}
+					set_global_flag = aoh_p_augustus_deferred
+					log = "AOH|cascade|deferred|p=augustus"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_monomakh_called }
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_cap_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_cap_sealed }
+				NOT = { has_global_flag = aoh_p_monomakh_fulfilled }
+			}
+			if = {
+				limit = { country_exists = UKR }
+				clr_global_flag = aoh_p_monomakh_deferred
+				set_global_flag = aoh_p_monomakh_called
+				log = "AOH|cascade|call|p=monomakh host=UKR"
+				UKR = {
+					country_event = { id = aoh_cascade.4 }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_monomakh_deferred }
+					}
+					set_global_flag = aoh_p_monomakh_deferred
+					log = "AOH|cascade|deferred|p=monomakh"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 1
+					compare = equals
+				}
+				AND = {
+					OR = {
+						has_global_flag = aoh_p_napoleon_first
+						AND = {
+							OR = {
+								check_variable = {
+									var = global.aoh_p_napoleon_life
+									value = 1
+									compare = greater_than_or_equals
+								}
+								has_global_flag = aoh_p_napoleon_fulfilled
+								check_variable = {
+									var = global.aoh_a_eagle_st
+									value = 2
+									compare = greater_than_or_equals
+								}
+								has_global_flag = aoh_a_eagle_sealed
+								has_global_flag = aoh_p_napoleon_deferred
+							}
+						}
+					}
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_caesar_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_caesar_fulfilled
+						check_variable = {
+							var = global.aoh_a_laurel_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_laurel_sealed
+						has_global_flag = aoh_p_caesar_deferred
+					}
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_augustus_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_augustus_fulfilled
+						check_variable = {
+							var = global.aoh_a_fasces_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_fasces_sealed
+						has_global_flag = aoh_p_augustus_deferred
+					}
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_monomakh_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_monomakh_fulfilled
+						check_variable = {
+							var = global.aoh_a_cap_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_cap_sealed
+						has_global_flag = aoh_p_monomakh_deferred
+					}
+				}
+			}
+			set_variable = { global.aoh_wave_1 = 2 }
+			log = "AOH|cascade|wave_done|n=1"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_2
+					value = 0
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_wave_2 = 1 }
+			log = "AOH|cascade|wave_open|n=2"
+			aoh_notify_wave_2 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_2
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_david_called }
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_harp_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_harp_sealed }
+				NOT = { has_global_flag = aoh_p_david_fulfilled }
+			}
+			if = {
+				limit = { country_exists = PAL }
+				clr_global_flag = aoh_p_david_deferred
+				set_global_flag = aoh_p_david_called
+				log = "AOH|cascade|call|p=david host=PAL"
+				PAL = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.5 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=david host=PAL" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_david_deferred }
+					}
+					set_global_flag = aoh_p_david_deferred
+					log = "AOH|cascade|deferred|p=david"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_2
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_qin_called }
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_jade_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_jade_sealed }
+				NOT = { has_global_flag = aoh_p_qin_fulfilled }
+			}
+			if = {
+				limit = { country_exists = CHI }
+				clr_global_flag = aoh_p_qin_deferred
+				set_global_flag = aoh_p_qin_called
+				log = "AOH|cascade|call|p=qin host=CHI"
+				CHI = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.6 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=qin host=CHI" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_qin_deferred }
+					}
+					set_global_flag = aoh_p_qin_deferred
+					log = "AOH|cascade|deferred|p=qin"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_2
+					value = 1
+					compare = equals
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_david_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_david_fulfilled
+						check_variable = {
+							var = global.aoh_a_harp_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_harp_sealed
+						has_global_flag = aoh_p_david_deferred
+					}
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_qin_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_qin_fulfilled
+						check_variable = {
+							var = global.aoh_a_jade_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_jade_sealed
+						has_global_flag = aoh_p_qin_deferred
+					}
+				}
+			}
+			set_variable = { global.aoh_wave_2 = 2 }
+			log = "AOH|cascade|wave_done|n=2"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_3
+					value = 0
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_wave_3 = 1 }
+			log = "AOH|cascade|wave_open|n=3"
+			aoh_notify_wave_3 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_3
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_bismarck_called }
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_iron_seal_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_iron_seal_sealed }
+				NOT = { has_global_flag = aoh_p_bismarck_fulfilled }
+				NOT = { has_global_flag = aoh_p_bismarck_declined }
+			}
+			if = {
+				limit = { country_exists = GER }
+				clr_global_flag = aoh_p_bismarck_deferred
+				set_global_flag = aoh_p_bismarck_called
+				log = "AOH|cascade|call|p=bismarck host=GER"
+				GER = {
+					country_event = { id = aoh_cascade.7 }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_bismarck_deferred }
+					}
+					set_global_flag = aoh_p_bismarck_deferred
+					log = "AOH|cascade|deferred|p=bismarck"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_3
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_arthur_called }
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_sword_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_sword_sealed }
+				NOT = { has_global_flag = aoh_p_arthur_fulfilled }
+			}
+			if = {
+				limit = { country_exists = ENG }
+				clr_global_flag = aoh_p_arthur_deferred
+				set_global_flag = aoh_p_arthur_called
+				log = "AOH|cascade|call|p=arthur host=ENG"
+				ENG = {
+					country_event = { id = aoh_cascade.8 }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_arthur_deferred }
+					}
+					set_global_flag = aoh_p_arthur_deferred
+					log = "AOH|cascade|deferred|p=arthur"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_3
+					value = 1
+					compare = equals
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_bismarck_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_bismarck_fulfilled
+						has_global_flag = aoh_p_bismarck_declined
+						check_variable = {
+							var = global.aoh_a_iron_seal_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_iron_seal_sealed
+						has_global_flag = aoh_p_bismarck_deferred
+					}
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_arthur_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_arthur_fulfilled
+						check_variable = {
+							var = global.aoh_a_sword_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_sword_sealed
+						has_global_flag = aoh_p_arthur_deferred
+					}
+				}
+			}
+			set_variable = { global.aoh_wave_3 = 2 }
+			log = "AOH|cascade|wave_done|n=3"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_4
+					value = 0
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 2
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_wave_4 = 1 }
+			log = "AOH|cascade|wave_open|n=4"
+			aoh_notify_wave_4 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_4
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_lenin_called }
+				check_variable = {
+					var = global.aoh_p_lenin_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_body_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_body_sealed }
+				NOT = { has_global_flag = aoh_p_lenin_fulfilled }
+			}
+			if = {
+				limit = { country_exists = SOV }
+				clr_global_flag = aoh_p_lenin_deferred
+				set_global_flag = aoh_p_lenin_called
+				log = "AOH|cascade|call|p=lenin host=SOV"
+				SOV = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.9 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=lenin host=SOV" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_lenin_deferred }
+					}
+					set_global_flag = aoh_p_lenin_deferred
+					log = "AOH|cascade|deferred|p=lenin"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_4
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_marx_called }
+				check_variable = {
+					var = global.aoh_p_marx_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_manuscripts_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_manuscripts_sealed }
+				NOT = { has_global_flag = aoh_p_marx_fulfilled }
+			}
+			if = {
+				limit = { country_exists = SOV }
+				clr_global_flag = aoh_p_marx_deferred
+				set_global_flag = aoh_p_marx_called
+				log = "AOH|cascade|call|p=marx host=SOV"
+				SOV = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.10 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=marx host=SOV" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_marx_deferred }
+					}
+					set_global_flag = aoh_p_marx_deferred
+					log = "AOH|cascade|deferred|p=marx"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_4
+					value = 1
+					compare = equals
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_lenin_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_lenin_fulfilled
+						check_variable = {
+							var = global.aoh_a_body_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_body_sealed
+						has_global_flag = aoh_p_lenin_deferred
+					}
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_marx_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_marx_fulfilled
+						check_variable = {
+							var = global.aoh_a_manuscripts_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_manuscripts_sealed
+						has_global_flag = aoh_p_marx_deferred
+					}
+				}
+			}
+			set_variable = { global.aoh_wave_4 = 2 }
+			log = "AOH|cascade|wave_done|n=4"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_5
+					value = 0
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_wave_1
+					value = 2
+					compare = equals
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_step
+						value = 7
+						compare = greater_than_or_equals
+					}
+				}
+			}
+			set_variable = { global.aoh_wave_5 = 1 }
+			log = "AOH|cascade|wave_open|n=5"
+			aoh_notify_wave_5 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_5
+					value = 1
+					compare = greater_than_or_equals
+				}
+				NOT = { has_global_flag = aoh_p_lincoln_called }
+				check_variable = {
+					var = global.aoh_p_lincoln_life
+					value = 0
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_a_hat_st
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				NOT = { has_global_flag = aoh_a_hat_sealed }
+				NOT = { has_global_flag = aoh_p_lincoln_fulfilled }
+				OR = {
+					AND = {
+						check_variable = {
+							var = global.AOH_resonance
+							value = 60
+							compare = greater_than_or_equals
+						}
+					}
+					AND = { has_global_flag = aoh_ms_w6_empire_atlantic }
+					AND = { has_global_flag = aoh_ms_w9b_started }
+				}
+			}
+			if = {
+				limit = { country_exists = USA }
+				clr_global_flag = aoh_p_lincoln_deferred
+				set_global_flag = aoh_p_lincoln_called
+				log = "AOH|cascade|call|p=lincoln host=USA"
+				USA = {
+					if = {
+						limit = { is_ai = yes }
+						country_event = { id = aoh_cascade.11 }
+					}
+					else = { log = "AOH|cascade|focus_wait|p=lincoln host=USA" }
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_global_flag = aoh_p_lincoln_deferred }
+					}
+					set_global_flag = aoh_p_lincoln_deferred
+					log = "AOH|cascade|deferred|p=lincoln"
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_wave_5
+					value = 1
+					compare = equals
+				}
+				AND = {
+					OR = {
+						check_variable = {
+							var = global.aoh_p_lincoln_life
+							value = 1
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_p_lincoln_fulfilled
+						check_variable = {
+							var = global.aoh_a_hat_st
+							value = 2
+							compare = greater_than_or_equals
+						}
+						has_global_flag = aoh_a_hat_sealed
+						has_global_flag = aoh_p_lincoln_deferred
+					}
+				}
+			}
+			set_variable = { global.aoh_wave_5 = 2 }
+			log = "AOH|cascade|wave_done|n=5"
+		}
+		clr_global_flag = aoh_cascade_busy
+	}
+}
+aoh_cascade_snapshot = {
+	log = "AOH|state|wave|n=0 st=[?global.aoh_wave_0]"
+	log = "AOH|state|wave|n=1 st=[?global.aoh_wave_1]"
+	log = "AOH|state|wave|n=2 st=[?global.aoh_wave_2]"
+	log = "AOH|state|wave|n=3 st=[?global.aoh_wave_3]"
+	log = "AOH|state|wave|n=4 st=[?global.aoh_wave_4]"
+	log = "AOH|state|wave|n=5 st=[?global.aoh_wave_5]"
+	if = {
+		limit = { has_global_flag = aoh_cascade_started }
+		set_variable = { global.aoh_cs_started = 1 }
+	}
+	else = {
+		set_variable = { global.aoh_cs_started = 0 }
+	}
+	log = "AOH|state|cascade|started=[?global.aoh_cs_started]"
+}

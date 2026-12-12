@@ -1,0 +1,195 @@
+focus_tree = {
+	id = ENG_ch_II
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ENG
+			check_variable = {
+				var = aoh_tree
+				value = 2
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = ENG_013
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 3
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ENG_012
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_ENG_012
+				has_country_flag = aoh_tskip_1
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_f013
+			country_event = aoh_eng.7
+			country_event = aoh_eng.130
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_014
+		icon = GFX_goal_generic_scientific_exchange
+		x = 3
+		y = 1
+		cost = 5
+		prerequisite = { focus = ENG_013 }
+		completion_reward = {
+			set_country_flag = ENG_f014
+			country_event = aoh_eng.131
+			if = {
+				limit = {
+					NOT = { has_country_flag = ENG_p1_david_answered }
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_p_david_life
+							value = 1
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = global.aoh_p_arthur_life
+								value = 1
+								compare = equals
+							}
+						}
+						country_event = aoh_eng.4
+					}
+					else = { country_event = aoh_eng.105 }
+				}
+				else = { country_event = aoh_eng.104 }
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_015
+		icon = GFX_goal_generic_position_armies
+		x = 3
+		y = 2
+		cost = 6
+		prerequisite = { focus = ENG_014 }
+		completion_reward = {
+			set_country_flag = ENG_f015
+			country_event = aoh_eng.109
+			country_event = aoh_eng.132
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_016
+		icon = GFX_focus_ENG_harp
+		x = 1
+		y = 3
+		cost = 5
+		prerequisite = { focus = ENG_015 }
+		available = {
+			OR = {
+				aoh_war_W4_is_running = yes
+				aoh_war_W4_is_done = yes
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_f016
+			set_country_flag = ENG_p1_w4_answered
+			country_event = aoh_eng.133
+			aoh_se_ENG_se_mandate = yes
+			if = {
+				limit = {
+					JOR = { exists = yes }
+					NOT = { has_country_flag = ENG_p1_jor_note }
+				}
+				set_country_flag = ENG_p1_jor_note
+				if = {
+					limit = {
+						JOR = { is_subject_of = ROOT }
+					}
+					country_event = aoh_eng.107
+				}
+				else = { country_event = aoh_eng.108 }
+			}
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = ENG_019
+		icon = GFX_goal_generic_political_pressure
+		x = 4
+		y = 3
+		cost = 6
+		prerequisite = { focus = ENG_015 }
+		completion_reward = {
+			set_country_flag = ENG_f019
+			country_event = aoh_eng.106
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_017
+		icon = GFX_goal_generic_forceful_treaty
+		x = 0
+		y = 4
+		cost = 5
+		prerequisite = { focus = ENG_016 }
+		available = { has_global_flag = aoh_war_W4_won_B }
+		completion_reward = {
+			set_country_flag = ENG_f017
+			set_country_flag = ENG_p1_w4_held
+			add_stability = 0.02
+			add_war_support = 0.03
+			country_event = aoh_eng.134
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = ENG_018
+		icon = GFX_goal_generic_alliance
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = { focus = ENG_016 }
+		available = { has_global_flag = aoh_war_W4_won_A }
+		completion_reward = {
+			set_country_flag = ENG_f018
+			set_country_flag = ENG_p1_w4_lost
+			add_stability = -0.03
+			country_event = aoh_eng.135
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = ENG_020
+		icon = GFX_goal_generic_national_unity
+		x = 4
+		y = 4
+		cost = 10
+		prerequisite = { focus = ENG_019 }
+		completion_reward = {
+			aoh_chapter_2_close = yes
+			set_country_flag = ENG_f020
+			country_event = aoh_eng.110
+			country_event = aoh_eng.136
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

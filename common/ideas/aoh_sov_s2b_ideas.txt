@@ -1,0 +1,28 @@
+ideas = {
+	country = {
+		SOV_s2b_leningrad_bridgehead = {
+			picture = generic_logistics
+			allowed_civil_war = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.1
+				army_attack_factor = 0.05
+			}
+		}
+		SOV_s2b_winter_defense = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.15
+				conscription_factor = 0.05
+			}
+		}
+		SOV_s2b_baltic_militia = {
+			picture = citizen_militia_1
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.08
+				conscription_factor = 0.05
+			}
+		}
+	}
+}

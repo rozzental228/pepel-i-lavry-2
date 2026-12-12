@@ -1,0 +1,14 @@
+UKR_monow_restore_ruler = {
+	if = {
+		limit = { has_country_flag = UKR_regime_civic }
+		UKR_x_crown_civic = yes
+	}
+	else_if = {
+		limit = { has_country_flag = UKR_regime_cossack }
+		UKR_x_crown_cossack = yes
+	}
+	else_if = {
+		limit = { has_country_flag = UKR_regime_hetman }
+		UKR_x_crown_hetman = yes
+	}
+}

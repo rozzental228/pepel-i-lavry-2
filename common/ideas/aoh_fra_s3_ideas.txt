@@ -1,0 +1,25 @@
+ideas = {
+	country = {
+		FRA_s3_w5_limits = {
+			picture = FRA_generic_3
+			removal_cost = -1
+			modifier = {
+				war_support_factor = -0.1
+				political_power_gain = -0.05
+			}
+		}
+		FRA_s3_w6_victor = {
+			picture = FRA_liberte_egalite_solidarite
+			removal_cost = -1
+			modifier = { stability_factor = 0.05 }
+		}
+		FRA_s3_w6_constitution = {
+			picture = FRA_undividable
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+				conscription_factor = -0.1
+			}
+		}
+	}
+}

@@ -1,0 +1,2137 @@
+aoh_res_p1 = {
+	set_variable = { global.aoh_res_w_g = 0.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=1 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p2 = {
+	set_variable = { global.aoh_res_w_g = 1 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=2 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p3 = {
+	set_variable = { global.aoh_res_w_g = 1.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=3 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p4 = {
+	set_variable = { global.aoh_res_w_g = 2 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=4 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p5 = {
+	set_variable = { global.aoh_res_w_g = 2.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=5 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p6 = {
+	set_variable = { global.aoh_res_w_g = 3 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=6 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p7 = {
+	set_variable = { global.aoh_res_w_g = 3.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=7 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p8 = {
+	set_variable = { global.aoh_res_w_g = 4 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=8 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p9 = {
+	set_variable = { global.aoh_res_w_g = 4.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=9 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p10 = {
+	set_variable = { global.aoh_res_w_g = 5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=10 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p11 = {
+	set_variable = { global.aoh_res_w_g = 5.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=11 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p12 = {
+	set_variable = { global.aoh_res_w_g = 6 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=12 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p13 = {
+	set_variable = { global.aoh_res_w_g = 6.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=13 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p14 = {
+	set_variable = { global.aoh_res_w_g = 7 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=14 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p15 = {
+	set_variable = { global.aoh_res_w_g = 7.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=15 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p16 = {
+	set_variable = { global.aoh_res_w_g = 8 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=16 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p17 = {
+	set_variable = { global.aoh_res_w_g = 8.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=17 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p18 = {
+	set_variable = { global.aoh_res_w_g = 9 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=18 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p19 = {
+	set_variable = { global.aoh_res_w_g = 9.5 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=19 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_p20 = {
+	set_variable = { global.aoh_res_w_g = 10 }
+	set_variable = { global.aoh_res_w_paid = global.aoh_res_w_g }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_paid
+				value = global.aoh_res_budget
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_paid = global.aoh_res_budget }
+	}
+	set_variable = { global.aoh_res_w_cut = global.aoh_res_w_g }
+	subtract_from_variable = { global.aoh_res_w_cut = global.aoh_res_w_paid }
+	add_to_variable = { global.aoh_res_cut_m = global.aoh_res_w_cut }
+	add_to_variable = { global.aoh_res_cut_total = global.aoh_res_w_cut }
+	subtract_from_variable = { global.aoh_res_budget = global.aoh_res_w_paid }
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+		}
+		set_variable = { global.aoh_res_w_room = 99 }
+		subtract_from_variable = { global.aoh_res_w_room = global.AOH_resonance }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_room
+					value = 0
+					compare = less_than
+				}
+			}
+			set_variable = { global.aoh_res_w_room = 0 }
+		}
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_toR
+					value = global.aoh_res_w_room
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_res_w_toR = global.aoh_res_w_room }
+		}
+		set_variable = { global.aoh_res_w_toP = global.aoh_res_w_paid }
+		subtract_from_variable = { global.aoh_res_w_toP = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_toR }
+		add_to_variable = { global.AOH_pressure = global.aoh_res_w_toP }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_toR = global.aoh_res_w_paid }
+		set_variable = { global.aoh_res_w_toP = 0 }
+		add_to_variable = { global.AOH_resonance = global.aoh_res_w_paid }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+	}
+	log = "AOH|res|plus|n=20 gain=[?global.aoh_res_w_g] paid=[?global.aoh_res_w_paid] cut=[?global.aoh_res_w_cut] R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget]"
+	aoh_res_thresholds = yes
+}
+aoh_res_m1 = {
+	set_variable = { global.aoh_res_w_d = 1 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 1 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=1 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m2 = {
+	set_variable = { global.aoh_res_w_d = 2 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 2 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=2 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m3 = {
+	set_variable = { global.aoh_res_w_d = 3 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 3 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=3 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m4 = {
+	set_variable = { global.aoh_res_w_d = 4 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 4 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=4 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m5 = {
+	set_variable = { global.aoh_res_w_d = 5 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 5 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=5 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m6 = {
+	set_variable = { global.aoh_res_w_d = 6 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 6 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=6 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m7 = {
+	set_variable = { global.aoh_res_w_d = 7 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 7 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=7 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m8 = {
+	set_variable = { global.aoh_res_w_d = 8 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 8 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=8 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m9 = {
+	set_variable = { global.aoh_res_w_d = 9 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 9 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=9 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m10 = {
+	set_variable = { global.aoh_res_w_d = 10 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 10 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=10 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m11 = {
+	set_variable = { global.aoh_res_w_d = 11 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 11 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=11 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m12 = {
+	set_variable = { global.aoh_res_w_d = 12 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 12 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=12 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m13 = {
+	set_variable = { global.aoh_res_w_d = 13 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 13 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=13 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m14 = {
+	set_variable = { global.aoh_res_w_d = 14 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 14 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=14 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m15 = {
+	set_variable = { global.aoh_res_w_d = 15 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 15 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=15 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m16 = {
+	set_variable = { global.aoh_res_w_d = 16 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 16 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=16 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m17 = {
+	set_variable = { global.aoh_res_w_d = 17 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 17 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=17 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m18 = {
+	set_variable = { global.aoh_res_w_d = 18 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 18 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=18 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m19 = {
+	set_variable = { global.aoh_res_w_d = 19 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 19 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=19 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_m20 = {
+	set_variable = { global.aoh_res_w_d = 20 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_w_d
+				value = global.AOH_pressure
+				compare = greater_than
+			}
+		}
+		set_variable = { global.aoh_res_w_d = global.AOH_pressure }
+	}
+	subtract_from_variable = { global.AOH_pressure = global.aoh_res_w_d }
+	set_variable = { global.aoh_res_w_rest = 20 }
+	subtract_from_variable = { global.aoh_res_w_rest = global.aoh_res_w_d }
+	subtract_from_variable = { global.AOH_resonance = global.aoh_res_w_rest }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 0
+				compare = less_than
+			}
+		}
+		set_variable = { global.AOH_resonance = 0 }
+	}
+	log = "AOH|res|minus|n=20 fromP=[?global.aoh_res_w_d] R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+}
+aoh_res_gate_open = {
+	if = {
+		limit = { has_global_flag = aoh_res_gate }
+		log = "AOH|res|gate_skip|R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+	}
+	else = {
+		set_global_flag = aoh_res_gate
+		set_variable = { global.aoh_res_w_pwas = global.AOH_pressure }
+		add_to_variable = { global.AOH_resonance = global.AOH_pressure }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+			set_variable = { global.AOH_resonance = 100 }
+		}
+		set_variable = { global.AOH_pressure = 0 }
+		log = "AOH|res|gate|R=[?global.AOH_resonance] P_was=[?global.aoh_res_w_pwas]"
+		aoh_res_thresholds = yes
+	}
+}
+aoh_res_thresholds = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 25
+				compare = greater_than_or_equals
+			}
+			NOT = { has_global_flag = aoh_res_25 }
+		}
+		set_global_flag = aoh_res_25
+		log = "AOH|res|threshold|t=25 R=[?global.AOH_resonance]"
+		every_country = {
+			news_event = { id = aoh_res.25 }
+		}
+		aoh_notify_res_25 = yes
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			NOT = { has_global_flag = aoh_res_50 }
+		}
+		set_global_flag = aoh_res_50
+		log = "AOH|res|threshold|t=50 R=[?global.AOH_resonance]"
+		every_country = {
+			news_event = { id = aoh_res.50 }
+		}
+		aoh_p_all_drift_p10 = yes
+		aoh_notify_res_50 = yes
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 75
+				compare = greater_than_or_equals
+			}
+			NOT = { has_global_flag = aoh_res_75 }
+		}
+		set_global_flag = aoh_res_75
+		log = "AOH|res|threshold|t=75 R=[?global.AOH_resonance]"
+		every_country = {
+			news_event = { id = aoh_res.75 }
+		}
+		aoh_p_all_drift_p10 = yes
+		aoh_notify_res_75 = yes
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = greater_than_or_equals
+			}
+			NOT = { has_global_flag = aoh_res_100 }
+		}
+		set_global_flag = aoh_res_100
+		log = "AOH|res|threshold|t=100 R=[?global.AOH_resonance]"
+		set_variable = { global.aoh_res_w_doors = 0 }
+		every_country = {
+			limit = { has_country_flag = aoh_role_contour }
+			add_to_variable = { global.aoh_res_w_doors = 1 }
+			country_event = { id = aoh_res.100 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_res_w_doors
+					value = 0
+					compare = equals
+				}
+			}
+			log = "AOH|res|doors_holder|none=1 to=humans"
+			every_country = {
+				limit = { is_ai = no }
+				country_event = { id = aoh_res.100 }
+			}
+		}
+		aoh_notify_res_100 = yes
+		aoh_se_doors = yes
+	}
+}
+aoh_res_suppress = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_supp_cd
+				value = 0
+				compare = less_than_or_equals
+			}
+		}
+		aoh_res_m3 = yes
+		set_variable = { global.aoh_res_supp_cd = 4 }
+		log = "AOH|res|suppress|R=[?global.AOH_resonance] P=[?global.AOH_pressure] cd=[?global.aoh_res_supp_cd]"
+	}
+	else = { log = "AOH|res|suppress_skip|cd=[?global.aoh_res_supp_cd]" }
+}
+aoh_res_init = {
+	set_variable = { global.AOH_resonance = 0 }
+	set_variable = { global.AOH_pressure = 0 }
+	set_variable = { global.aoh_res_cut_m = 0 }
+	set_variable = { global.aoh_res_cut_total = 0 }
+	set_variable = { global.aoh_res_supp_cd = 0 }
+	set_variable = { global.aoh_res_w_g = 0 }
+	set_variable = { global.aoh_res_w_paid = 0 }
+	set_variable = { global.aoh_res_w_cut = 0 }
+	set_variable = { global.aoh_res_w_room = 0 }
+	set_variable = { global.aoh_res_w_toR = 0 }
+	set_variable = { global.aoh_res_w_toP = 0 }
+	set_variable = { global.aoh_res_w_d = 0 }
+	set_variable = { global.aoh_res_w_rest = 0 }
+	set_variable = { global.aoh_res_w_pwas = 0 }
+	set_variable = { global.aoh_res_w_gate = 0 }
+	set_variable = { global.aoh_res_w_doors = 0 }
+	set_variable = { global.aoh_res_budget = 6 }
+	log = "AOH|res|init|R=0 P=0 budget=6"
+}
+aoh_res_month = {
+	log = "AOH|res|month|R=[?global.AOH_resonance] P=[?global.AOH_pressure] cut_prev=[?global.aoh_res_cut_m]"
+	set_variable = { global.aoh_res_budget = 6 }
+	set_variable = { global.aoh_res_cut_m = 0 }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_res_supp_cd
+				value = 0
+				compare = greater_than
+			}
+		}
+		subtract_from_variable = { global.aoh_res_supp_cd = 1 }
+	}
+}
+aoh_res_snapshot = {
+	if = {
+		limit = { has_global_flag = aoh_res_gate }
+		set_variable = { global.aoh_res_w_gate = 1 }
+	}
+	else = {
+		set_variable = { global.aoh_res_w_gate = 0 }
+	}
+	log = "AOH|state|res|R=[?global.AOH_resonance] P=[?global.AOH_pressure] budget=[?global.aoh_res_budget] cut_m=[?global.aoh_res_cut_m] cut_total=[?global.aoh_res_cut_total] gate=[?global.aoh_res_w_gate]"
+}
+aoh_res_invariants = {
+	if = {
+		limit = {
+			OR = {
+				check_variable = {
+					var = global.AOH_resonance
+					value = 0
+					compare = less_than
+				}
+				check_variable = {
+					var = global.AOH_resonance
+					value = 100
+					compare = greater_than
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=res_range R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.AOH_pressure
+				value = 0
+				compare = less_than
+			}
+		}
+		log = "AOH|inv|fail|what=res_pressure R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_res_gate }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 99
+				compare = greater_than
+			}
+		}
+		log = "AOH|inv|fail|what=res_gate R=[?global.AOH_resonance] P=[?global.AOH_pressure]"
+	}
+	if = {
+		limit = {
+			has_global_flag = aoh_ending_ash
+			has_global_flag = aoh_ending_age
+		}
+		log = "AOH|inv|fail|what=res_ending_xor"
+	}
+}

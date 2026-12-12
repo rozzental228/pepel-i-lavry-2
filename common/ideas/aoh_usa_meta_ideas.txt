@@ -1,0 +1,290 @@
+ideas = {
+	country = {
+		USA_s1_neutrality_act = {
+			picture = isolation
+			modifier = {
+				war_support_factor = -0.1
+				conscription_factor = -0.05
+				stability_factor = 0.05
+				generate_wargoal_tension = -0.5
+			}
+		}
+		USA_new_deal_deepened = {
+			picture = new_deal
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				consumer_goods_factor = 0.03
+				political_power_gain = -0.1
+			}
+		}
+		USA_austerity = {
+			picture = civilian_economy
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.1
+				research_speed_factor = -0.05
+			}
+		}
+		USA_refugee_scientists = {
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.08
+				stability_factor = -0.03
+			}
+		}
+		USA_frozen_gold_fund = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				political_power_gain = 0.1
+				war_support_factor = 0.03
+			}
+		}
+		USA_monroe_patrol = {
+			picture = escort_effort_focus
+			modifier = {
+				convoy_escort_efficiency = 0.15
+				navy_max_range_factor = 0.1
+			}
+		}
+		USA_union_labor_pact = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.05
+				production_factory_max_efficiency_factor = 0.03
+			}
+		}
+		USA_defense_lobby = {
+			picture = generic_industrial_concern_1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				stability_factor = -0.02
+			}
+		}
+		USA_two_ocean_fleet = {
+			picture = fleet_defense_navy_spirit
+			modifier = {
+				naval_speed_factor = 0.05
+				navy_max_range_factor = 0.15
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		USA_iron_coastline = {
+			picture = generic_coastal_defense_ships
+			modifier = {
+				coastal_bunker_effectiveness_factor = 0.25
+				land_bunker_effectiveness_factor = 0.1
+				amphibious_invasion_defence = 0.2
+			}
+		}
+		USA_peacetime_draft = {
+			picture = low_economic_mobilisation
+			modifier = {
+				conscription_factor = 0.03
+				stability_factor = -0.03
+			}
+		}
+		USA_caribbean_zone = {
+			picture = ast_volunteer_defence_corps
+			modifier = {
+				coastal_bunker_effectiveness_factor = 0.2
+				stability_factor = -0.04
+			}
+		}
+		USA_caribbean_pact = {
+			picture = generic_political_advisor_europe_1
+			modifier = {
+				stability_factor = 0.02
+				coastal_bunker_effectiveness_factor = 0.1
+			}
+		}
+		USA_coalition_cabinet = {
+			picture = generic_political_advisor_europe_2
+			modifier = {
+				stability_factor = 0.08
+				political_power_gain = -0.1
+			}
+		}
+		USA_atlantic_shield = {
+			picture = generic_radar
+			modifier = {
+				coastal_bunker_effectiveness_factor = 0.2
+				amphibious_invasion_defence = 0.15
+			}
+		}
+		USA_port_command = {
+			picture = generic_secret_police
+			modifier = {
+				stability_factor = -0.05
+				amphibious_invasion_defence = 0.25
+			}
+		}
+		USA_port_councils = {
+			picture = brooklyn_naval_yard
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				amphibious_invasion_defence = -0.1
+			}
+		}
+		USA_evac_archives = {
+			picture = generic_improved_industries
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+		USA_evac_civil = {
+			picture = civilian_economy
+			modifier = {
+				stability_factor = 0.04
+				production_factory_max_efficiency_factor = -0.03
+			}
+		}
+		USA_witness_voice = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		USA_union_emergency = {
+			picture = tot_economic_mobilisation
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = -0.05
+				war_support_factor = 0.05
+			}
+		}
+		USA_union_guard = {
+			picture = ast_volunteer_defence_corps
+			modifier = {
+				land_reinforce_rate = 0.05
+				army_defence_factor = 0.05
+			}
+		}
+		USA_total_mobilization = {
+			picture = tot_economic_mobilisation
+			modifier = {
+				conscription_factor = 0.1
+				production_factory_max_efficiency_factor = 0.08
+				consumer_goods_factor = 0.1
+			}
+		}
+		USA_union_indivisible = {
+			picture = chi_chinese_unity
+			modifier = {
+				army_defence_factor = 0.1
+				army_attack_factor = 0.05
+				war_support_factor = 0.1
+			}
+		}
+		USA_civil_rights_act = {
+			picture = wilkies_new_deal
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.03
+				political_power_gain = -0.05
+			}
+		}
+		USA_wartime_new_deal = {
+			picture = new_deal
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				stability_factor = 0.04
+			}
+		}
+		USA_new_birth = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				war_support_factor = 0.08
+				stability_factor = 0.06
+			}
+		}
+		USA_hemisphere_fortress = {
+			picture = generic_coastal_defense_ships2
+			modifier = {
+				army_defence_factor = 0.1
+				coastal_bunker_effectiveness_factor = 0.2
+			}
+		}
+		USA_state_militias = {
+			picture = citizen_militia_1
+			modifier = {
+				army_defence_factor = 0.05
+				dig_in_speed_factor = 0.15
+			}
+		}
+		USA_threshold_doctrine = {
+			picture = undisturbed_isolation
+			modifier = {
+				army_defence_factor = 0.08
+				stability_factor = 0.03
+			}
+		}
+		USA_security_regime = {
+			picture = generic_secret_police
+			modifier = {
+				industrial_capacity_dockyard = -0.3
+				navy_max_range_factor = -0.3
+				stability_factor = -0.05
+			}
+		}
+		USA_underground_net = {
+			picture = chi_war_of_resistance
+			modifier = {
+				army_defence_factor = 0.05
+				war_support_factor = 0.1
+				weekly_manpower = 200
+			}
+		}
+		USA_atlantic_peace = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.08
+				war_support_factor = 0.05
+				political_power_gain = 0.1
+			}
+		}
+		USA_war_economy = {
+			picture = war_economy
+			modifier = {
+				conversion_cost_civ_to_mil_factor = -0.3
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		USA_ash_reconstruction = {
+			picture = ger_rebuild_the_nation
+			modifier = {
+				production_speed_buildings_factor = 0.2
+				stability_factor = 0.03
+			}
+		}
+		USA_ash_fortress_states = {
+			picture = ast_volunteer_defence_corps
+			modifier = {
+				army_defence_factor = 0.1
+				political_power_gain = -0.1
+			}
+		}
+		USA_ash_regional_councils = {
+			picture = generic_political_advisor_europe_3
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = -0.2
+			}
+		}
+		USA_memory_archive_open = {
+			picture = generic_research_bonus
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = 0.05
+			}
+		}
+		USA_memory_archive_sealed = {
+			picture = generic_secret_police
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = 0.02
+			}
+		}
+	}
+}

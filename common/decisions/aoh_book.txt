@@ -1,0 +1,13 @@
+aoh_book_category = {
+	aoh_book_open = {
+		icon = generic_research
+		cost = 0
+		fire_only_once = no
+		visible = { is_ai = no }
+		complete_effect = {
+			log = "AOH|book|open|tag=[ROOT.GetTag]"
+			country_event = { id = aoh_book.1 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

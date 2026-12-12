@@ -1,0 +1,181 @@
+ideas = {
+	country = {
+		ENG_idea_round_charter = {
+			picture = ENG_generic_1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+		ENG_idea_watch_mandate = {
+			picture = ENG_generic_2
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+		ENG_idea_modern_council = {
+			picture = ENG_generic_3
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = { stability_factor = 0.05 }
+		}
+		ENG_idea_oath_island = {
+			picture = ENG_generic_1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = { stability_factor = 0.05 }
+		}
+		ENG_idea_northern_hearings = {
+			picture = ENG_generic_3
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				political_power_factor = 0.03
+			}
+		}
+		ENG_idea_northern_commands = {
+			picture = ENG_generic_2
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+		ENG_idea_pact_staff = {
+			picture = ENG_generic_1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = { political_power_factor = 0.05 }
+		}
+		ENG_idea_lone_island = {
+			picture = ENG_generic_2
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+		ENG_idea_open_archive = {
+			picture = ENG_generic_3
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = { political_power_factor = 0.03 }
+		}
+		ENG_idea_closed_archive = {
+			picture = ENG_generic_1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				political_power_factor = -0.03
+			}
+		}
+		ENG_idea_north_guardianship = {
+			picture = ENG_generic_2
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.02
+				political_power_factor = -0.03
+				consumer_goods_factor = 0.02
+			}
+		}
+		ENG_idea_irish_question = {
+			picture = ENG_generic_3
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.03
+				war_support_factor = 0.03
+			}
+		}
+		ENG_idea_island_after_cessions = {
+			picture = ENG_generic_1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.03
+				political_power_factor = 0.05
+			}
+		}
+		ENG_idea_foreign_seal = {
+			picture = ENG_generic_2
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.05
+				war_support_factor = 0.03
+			}
+		}
+		ENG_idea_chamber_review = {
+			picture = ENG_generic_3
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = -0.03
+			}
+		}
+		ENG_idea_constitution_record = {
+			picture = ENG_generic_1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.03
+				stability_factor = 0.02
+			}
+		}
+		ENG_idea_sword_sleeps = {
+			picture = ENG_generic_2
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = -0.05
+			}
+		}
+		ENG_idea_dominion_inventory = {
+			picture = ENG_generic_3
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.03
+				stability_factor = 0.02
+				war_support_factor = -0.02
+			}
+		}
+		ENG_idea_canterbury_witness = {
+			picture = ENG_generic_1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = { stability_factor = 0.03 }
+		}
+	}
+}

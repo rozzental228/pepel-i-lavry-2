@@ -1,0 +1,451 @@
+focus_tree = {
+	id = ENG_ch_VI
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ENG
+			check_variable = {
+				var = aoh_tree
+				value = 7
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = ENG_055
+		icon = GFX_goal_generic_political_pressure
+		x = 3
+		y = 0
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ENG_054
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_global_flag = ENG_dir_china
+				has_global_flag = ENG_dir_ukraine
+			}
+			OR = {
+				has_country_flag = aoh_fd_ENG_054
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_f055
+			country_event = aoh_eng.321
+			if = {
+				limit = { aoh_war_W9B_ENG_is_waiting = yes }
+				aoh_war_W9B_ENG_skip = yes
+			}
+			country_event = aoh_eng.382
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_056
+		icon = GFX_goal_support_democracy
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = ENG_055 }
+		mutually_exclusive = { focus = ENG_057 }
+		available = { has_global_flag = ENG_dir_china }
+		completion_reward = {
+			set_country_flag = ENG_f056
+			if = {
+				limit = {
+					NOT = { has_country_flag = ENG_p3_d_protest }
+				}
+				aoh_p_arthur_design_p15 = yes
+				set_country_flag = ENG_p3_d_protest
+			}
+			country_event = aoh_eng.19
+			country_event = aoh_eng.383
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_057
+		icon = GFX_goal_generic_attack_allies
+		x = 2
+		y = 1
+		cost = 6
+		prerequisite = { focus = ENG_055 }
+		mutually_exclusive = { focus = ENG_056 }
+		available = { has_global_flag = ENG_dir_china }
+		completion_reward = {
+			set_country_flag = ENG_f057
+			country_event = aoh_eng.19
+			country_event = aoh_eng.384
+			if = {
+				limit = {
+					aoh_war_W9A_GER_is_running = yes
+					NOT = { aoh_war_W9A_GER_is_joined = yes }
+				}
+				aoh_war_W9A_GER_join = yes
+			}
+			if = {
+				limit = {
+					aoh_war_W9A_FRA_is_running = yes
+					NOT = { aoh_war_W9A_FRA_is_joined = yes }
+				}
+				aoh_war_W9A_FRA_join = yes
+			}
+			if = {
+				limit = {
+					aoh_war_W9A_ITA_is_running = yes
+					NOT = { aoh_war_W9A_ITA_is_joined = yes }
+				}
+				aoh_war_W9A_ITA_join = yes
+			}
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = ENG_058
+		icon = GFX_goal_support_democracy
+		x = 4
+		y = 1
+		cost = 6
+		prerequisite = { focus = ENG_055 }
+		mutually_exclusive = { focus = ENG_059 }
+		available = { has_global_flag = ENG_dir_ukraine }
+		completion_reward = {
+			set_country_flag = ENG_f058
+			if = {
+				limit = {
+					NOT = { has_country_flag = ENG_p3_d_protest }
+				}
+				aoh_p_arthur_design_p15 = yes
+				set_country_flag = ENG_p3_d_protest
+			}
+			country_event = aoh_eng.331
+			country_event = aoh_eng.385
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_059
+		icon = GFX_goal_generic_attack_allies
+		x = 6
+		y = 1
+		cost = 6
+		prerequisite = { focus = ENG_055 }
+		mutually_exclusive = { focus = ENG_058 }
+		available = { has_global_flag = ENG_dir_ukraine }
+		completion_reward = {
+			set_country_flag = ENG_f059
+			country_event = aoh_eng.331
+			country_event = aoh_eng.386
+		}
+		ai_will_do = { factor = 40 }
+	}
+	focus = {
+		id = ENG_060
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 2
+		cost = 10
+		prerequisite = {
+			focus = ENG_056
+			focus = ENG_057
+			focus = ENG_058
+			focus = ENG_059
+		}
+		available = { has_global_flag = aoh_ms_w9_done }
+		completion_reward = {
+			aoh_chapter_7_close = yes
+			set_country_flag = ENG_f060
+			if = {
+				limit = { has_country_flag = ENG_shattered }
+				country_event = aoh_eng.342
+			}
+			else = { country_event = aoh_eng.341 }
+			country_event = aoh_eng.387
+			aoh_se_ENG_se_far_shore = yes
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_061
+		icon = GFX_goal_generic_secret_weapon
+		x = 10
+		y = 0
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ENG_054
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			OR = {
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 4
+					compare = equals
+				}
+			}
+			NOT = { has_global_flag = aoh_p_arthur_fulfilled }
+			NOT = { has_global_flag = aoh_p_arthur_w11 }
+			OR = {
+				has_country_flag = aoh_fd_ENG_054
+				has_country_flag = aoh_tskip_6
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_f061
+			country_event = aoh_eng.21
+			country_event = aoh_eng.430
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ENG_062
+		icon = GFX_goal_generic_fortify_city
+		x = 12
+		y = 1
+		cost = 6
+		prerequisite = { focus = ENG_061 }
+		available = {
+			NOT = {
+				check_variable = {
+					var = global.aoh_a_sword_st
+					value = 3
+					compare = equals
+				}
+			}
+			NOT = { has_global_flag = aoh_a_sword_sealed }
+			NOT = { has_country_flag = ENG_p4_refuse }
+			OR = {
+				123 = { is_controlled_by = ROOT }
+				has_country_flag = ENG_p4_cache
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_f062
+			set_country_flag = ENG_p4_site_held
+			country_event = aoh_eng.431
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ENG_063
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 11
+		y = 2
+		cost = 6
+		prerequisite = { focus = ENG_062 }
+		available = {
+			check_variable = {
+				var = global.aoh_a_sword_st
+				value = 2
+				compare = equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_shards_ok
+			country_event = aoh_eng.403
+			if = {
+				limit = { has_country_flag = ENG_p4_site_held }
+				country_event = aoh_eng.432
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ENG_064
+		icon = GFX_goal_generic_scientific_exchange
+		x = 9
+		y = 2
+		cost = 13
+		prerequisite = { focus = ENG_062 }
+		available = {
+			OR = {
+				check_variable = {
+					var = global.aoh_a_sword_st
+					value = 0
+					compare = equals
+				}
+				has_country_flag = ENG_shards_ok
+			}
+		}
+		completion_reward = {
+			set_country_flag = ENG_w11_ready
+			country_event = aoh_eng.401
+			country_event = aoh_eng.433
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ENG_065
+		icon = GFX_focus_ENG_sleeping_king
+		x = 9
+		y = 3
+		cost = 7
+		prerequisite = { focus = ENG_064 }
+		available = {
+			tag = ENG
+			aoh_war_W11e_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = ENG_w11_ready
+			NOT = { has_country_flag = ENG_w11_closed }
+			check_variable = {
+				var = global.AOH_resonance
+				value = 50
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.AOH_resonance
+				value = 100
+				compare = less_than
+			}
+			NOT = { has_stability < 0.5 }
+			NOT = { has_country_flag = ENG_p4_refuse }
+			NOT = { has_global_flag = aoh_p_arthur_fulfilled }
+			NOT = { has_global_flag = aoh_p_arthur_w11 }
+			NOT = { has_global_flag = aoh_a_sword_sealed }
+			NOT = {
+				check_variable = {
+					var = global.aoh_a_sword_st
+					value = 3
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 1
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_p_arthur_life
+					value = 4
+					compare = equals
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = global.aoh_a_sword_st
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		completion_reward = {
+			country_event = aoh_eng.402
+			aoh_p_arthur_return_again = yes
+			aoh_war_W11e_start = yes
+			set_country_flag = ENG_w11_started
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 0.1
+				has_country_flag = ENG_p4_keeper_only
+			}
+		}
+	}
+	focus = {
+		id = ENG_066
+		icon = GFX_goal_support_democracy
+		x = 6
+		y = 4
+		cost = 6
+		prerequisite = { focus = ENG_065 }
+		available = { has_global_flag = aoh_war_W11e_won_A }
+		completion_reward = {
+			set_country_flag = ENG_f066
+			set_country_flag = ENG_p4_ban_lifted
+			add_stability = 0.03
+			country_event = aoh_eng.22
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = ENG_p4_access_control
+						has_country_flag = ENG_p4_access_hold
+					}
+				}
+				country_event = aoh_eng.435
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_067
+		icon = GFX_goal_generic_defence
+		x = 8
+		y = 4
+		cost = 6
+		prerequisite = { focus = ENG_065 }
+		available = { has_global_flag = aoh_war_W11e_won_B }
+		completion_reward = {
+			set_country_flag = ENG_f067
+			set_country_flag = ENG_p4_w11_lost
+			aoh_a_sword_annihilate = yes
+			country_event = aoh_eng.422
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = ENG_p4_inv_copy
+						has_country_flag = ENG_p4_ban_known
+					}
+				}
+				country_event = aoh_eng.436
+			}
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ENG_068
+		icon = GFX_goal_generic_national_unity
+		x = 9
+		y = 5
+		cost = 6
+		prerequisite = {
+			focus = ENG_061
+			focus = ENG_066
+			focus = ENG_067
+		}
+		available = {
+			NOT = { aoh_war_W11e_is_running = yes }
+		}
+		completion_reward = {
+			set_country_flag = ENG_w11_closed
+			if = {
+				limit = { has_country_flag = ENG_p4_ban_lifted }
+				add_war_support = 0.03
+			}
+			else = { add_stability = 0.02 }
+			country_event = aoh_eng.434
+		}
+		ai_will_do = { factor = 60 }
+	}
+}

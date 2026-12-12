@@ -1,0 +1,433 @@
+UKR_mech_init = {
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_unity }
+		}
+		set_variable = { UKR_unity = 50 }
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_mace }
+		}
+		set_variable = { UKR_mace = 50 }
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_cap }
+		}
+		set_variable = { UKR_cap = 10 }
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_mech_stab }
+		}
+		set_variable = { UKR_mech_stab = 0 }
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = UKR_mech_pp }
+		}
+		set_variable = { UKR_mech_pp = 0 }
+	}
+}
+UKR_mech_refresh = {
+	UKR_mech_init = yes
+	if = {
+		limit = {
+			has_country_flag = UKR_regime_civic
+			NOT = { has_country_flag = UKR_mech_o_civic }
+		}
+		set_country_flag = UKR_mech_o_civic
+		add_to_variable = { UKR_mace = 10 }
+		add_to_variable = { UKR_unity = 10 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_regime_cossack
+			NOT = { has_country_flag = UKR_mech_o_cossack }
+		}
+		set_country_flag = UKR_mech_o_cossack
+		add_to_variable = { UKR_mace = 20 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_mech_o_hetman }
+		}
+		set_country_flag = UKR_mech_o_hetman
+		add_to_variable = { UKR_mace = 30 }
+		add_to_variable = { UKR_unity = -10 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_regime_monomakh
+			NOT = { has_country_flag = UKR_mech_o_monomakh }
+		}
+		set_country_flag = UKR_mech_o_monomakh
+		add_to_variable = { UKR_cap = 30 }
+		add_to_variable = { UKR_mace = -15 }
+		add_to_variable = { UKR_unity = 5 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_form_banner
+			NOT = { has_country_flag = UKR_mech_o_banner }
+		}
+		set_country_flag = UKR_mech_o_banner
+		add_to_variable = { UKR_cap = 10 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_form_charter
+			NOT = { has_country_flag = UKR_mech_o_charter }
+		}
+		set_country_flag = UKR_mech_o_charter
+		add_to_variable = { UKR_cap = 15 }
+		add_to_variable = { UKR_mace = -5 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_form_coup
+			NOT = { has_country_flag = UKR_mech_o_coup }
+		}
+		set_country_flag = UKR_mech_o_coup
+		add_to_variable = { UKR_cap = 25 }
+		add_to_variable = { UKR_mace = -20 }
+		add_to_variable = { UKR_unity = -5 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_lavra_academy
+			NOT = { has_country_flag = UKR_mech_o_academy }
+		}
+		set_country_flag = UKR_mech_o_academy
+		add_to_variable = { UKR_cap = 5 }
+		add_to_variable = { UKR_unity = 3 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_lavra_sealed
+			NOT = { has_country_flag = UKR_mech_o_sealed }
+		}
+		set_country_flag = UKR_mech_o_sealed
+		add_to_variable = { UKR_cap = -4 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_lavra_silent
+			NOT = { has_country_flag = UKR_mech_o_silent }
+		}
+		set_country_flag = UKR_mech_o_silent
+		add_to_variable = { UKR_cap = 3 }
+		add_to_variable = { UKR_unity = -2 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_chain
+			NOT = { has_country_flag = UKR_mech_o_chain }
+		}
+		set_country_flag = UKR_mech_o_chain
+		add_to_variable = { UKR_cap = 5 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_caps_both
+			NOT = { has_country_flag = UKR_mech_o_capsboth }
+		}
+		set_country_flag = UKR_mech_o_capsboth
+		add_to_variable = { UKR_cap = 6 }
+		add_to_variable = { UKR_unity = -3 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_caps_fake
+			NOT = { has_country_flag = UKR_mech_o_capsfake }
+		}
+		set_country_flag = UKR_mech_o_capsfake
+		add_to_variable = { UKR_cap = -6 }
+		add_to_variable = { UKR_unity = 3 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_stage1_done
+			NOT = { has_country_flag = UKR_mech_o_stage1 }
+		}
+		set_country_flag = UKR_mech_o_stage1
+		add_to_variable = { UKR_unity = 5 }
+	}
+	if = {
+		limit = {
+			has_global_flag = UKR_w7_win
+			NOT = { has_country_flag = UKR_mech_o_w7win }
+		}
+		set_country_flag = UKR_mech_o_w7win
+		add_to_variable = { UKR_unity = 10 }
+		add_to_variable = { UKR_mace = 5 }
+	}
+	if = {
+		limit = {
+			has_global_flag = UKR_w7_loss
+			NOT = { has_country_flag = UKR_mech_o_w7loss }
+		}
+		set_country_flag = UKR_mech_o_w7loss
+		add_to_variable = { UKR_unity = -15 }
+		add_to_variable = { UKR_mace = -5 }
+	}
+	if = {
+		limit = {
+			AND = {
+				has_global_flag = UKR_w7_loss
+				has_global_flag = UKR_w7_t3
+			}
+			NOT = { has_country_flag = UKR_mech_o_w7loss3 }
+		}
+		set_country_flag = UKR_mech_o_w7loss3
+		add_to_variable = { UKR_unity = -10 }
+		add_to_variable = { UKR_mace = -10 }
+	}
+	if = {
+		limit = {
+			has_global_flag = UKR_w8u_win
+			NOT = { has_country_flag = UKR_mech_o_w8uwin }
+		}
+		set_country_flag = UKR_mech_o_w8uwin
+		add_to_variable = { UKR_unity = 8 }
+	}
+	if = {
+		limit = {
+			has_global_flag = UKR_w8u_loss
+			NOT = { has_country_flag = UKR_mech_o_w8uloss }
+		}
+		set_country_flag = UKR_mech_o_w8uloss
+		add_to_variable = { UKR_unity = -10 }
+	}
+	if = {
+		limit = {
+			has_global_flag = UKR_w9a_win
+			NOT = { has_country_flag = UKR_mech_o_w9awin }
+		}
+		set_country_flag = UKR_mech_o_w9awin
+		add_to_variable = { UKR_unity = 8 }
+	}
+	if = {
+		limit = {
+			has_global_flag = UKR_w9a_loss
+			NOT = { has_country_flag = UKR_mech_o_w9aloss }
+		}
+		set_country_flag = UKR_mech_o_w9aloss
+		add_to_variable = { UKR_unity = -10 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_dependent
+			NOT = { has_country_flag = UKR_mech_o_dependent }
+		}
+		set_country_flag = UKR_mech_o_dependent
+		add_to_variable = { UKR_mace = -15 }
+		add_to_variable = { UKR_unity = -10 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_abdicated
+			NOT = { has_country_flag = UKR_mech_o_abdicated }
+		}
+		set_country_flag = UKR_mech_o_abdicated
+		add_to_variable = { UKR_cap = -25 }
+		add_to_variable = { UKR_mace = 10 }
+		add_to_variable = { UKR_unity = 3 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_left
+			NOT = { has_country_flag = UKR_mech_o_left }
+		}
+		set_country_flag = UKR_mech_o_left
+		add_to_variable = { UKR_cap = -10 }
+		add_to_variable = { UKR_unity = -5 }
+	}
+	if = {
+		limit = {
+			has_country_flag = UKR_mono_removed
+			NOT = { has_country_flag = UKR_mech_o_removed }
+		}
+		set_country_flag = UKR_mech_o_removed
+		add_to_variable = { UKR_cap = -30 }
+		add_to_variable = { UKR_unity = -5 }
+	}
+	clamp_variable = {
+		var = UKR_unity
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = UKR_mace
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = UKR_cap
+		min = 0
+		max = 100
+	}
+	set_variable = { UKR_seat_rada = 0 }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_cos_circle_first
+				has_country_flag = UKR_cos_committees
+				has_country_flag = UKR_regime_cossack
+			}
+		}
+		set_variable = { UKR_seat_rada = 3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_het_coup_veiled
+				has_country_flag = UKR_cos_rada_first
+				has_country_flag = UKR_regime_hetman
+			}
+		}
+		set_variable = { UKR_seat_rada = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_het_coup_open
+				has_country_flag = UKR_mono_rada_dissolved
+				has_country_flag = UKR_mono_form_coup
+			}
+		}
+		set_variable = { UKR_seat_rada = 2 }
+	}
+	set_variable = { UKR_seat_kyiv = 0 }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_regime_cossack
+				has_country_flag = UKR_regime_hetman
+			}
+		}
+		set_variable = { UKR_seat_kyiv = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_mono_form_banner
+				has_country_flag = UKR_mono_form_charter
+			}
+			NOT = { has_country_flag = UKR_mono_removed }
+			NOT = { has_country_flag = UKR_mono_abdicated }
+		}
+		set_variable = { UKR_seat_kyiv = 3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_regime_monomakh
+				has_country_flag = UKR_mono_form_coup
+			}
+		}
+		set_variable = { UKR_seat_kyiv = 2 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_dependent
+				AND = {
+					has_global_flag = UKR_w7_loss
+					has_global_flag = UKR_w7_t3
+				}
+				has_global_flag = UKR_w8u_loss
+			}
+		}
+		set_variable = { UKR_seat_kyiv = 4 }
+	}
+	set_variable = { UKR_seat_lavra = 0 }
+	if = {
+		limit = { has_country_flag = UKR_lavra_silent }
+		set_variable = { UKR_seat_lavra = 1 }
+	}
+	if = {
+		limit = { has_country_flag = UKR_lavra_sealed }
+		set_variable = { UKR_seat_lavra = 2 }
+	}
+	if = {
+		limit = { has_country_flag = UKR_lavra_academy }
+		set_variable = { UKR_seat_lavra = 3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_mono_form_banner
+				has_country_flag = UKR_mono_form_charter
+				has_country_flag = UKR_mono_form_coup
+				has_country_flag = UKR_regime_monomakh
+			}
+		}
+		set_variable = { UKR_seat_lavra = 4 }
+	}
+	if = {
+		limit = { has_country_flag = UKR_mono_removed }
+		set_variable = { UKR_seat_lavra = 5 }
+	}
+	set_variable = { UKR_seat_crown = 0 }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_lavra_seen
+				has_country_flag = UKR_mono_chain
+			}
+		}
+		set_variable = { UKR_seat_crown = 1 }
+	}
+	if = {
+		limit = { has_country_flag = UKR_mono_caps_both }
+		set_variable = { UKR_seat_crown = 2 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_mono_form_banner
+				has_country_flag = UKR_mono_form_charter
+				has_country_flag = UKR_mono_form_coup
+				has_country_flag = UKR_regime_monomakh
+			}
+		}
+		set_variable = { UKR_seat_crown = 3 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_mono_abdicated
+				has_country_flag = UKR_mono_left
+			}
+		}
+		set_variable = { UKR_seat_crown = 4 }
+	}
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = UKR_cap_shards
+				has_country_flag = UKR_cap_sealed
+				has_country_flag = UKR_cap_trophy
+			}
+		}
+		set_variable = { UKR_seat_crown = 5 }
+	}
+	set_variable = { UKR_tension = UKR_mace }
+	subtract_from_variable = { UKR_tension = UKR_cap }
+	if = {
+		limit = {
+			check_variable = { UKR_tension < 0 }
+		}
+		multiply_variable = { UKR_tension = -1 }
+	}
+	set_variable = { UKR_mech_stab = UKR_unity }
+	subtract_from_variable = { UKR_mech_stab = 50 }
+	divide_variable = { UKR_mech_stab = 400 }
+	set_variable = { UKR_mech_pp = 50 }
+	subtract_from_variable = { UKR_mech_pp = UKR_tension }
+	divide_variable = { UKR_mech_pp = 250 }
+	country_event = { id = aoh_ukr.900 }
+}

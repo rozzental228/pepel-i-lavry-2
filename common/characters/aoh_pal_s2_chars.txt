@@ -1,0 +1,15 @@
+characters = {
+	PAL_s2_commander_thirty = {
+		name = PAL_s2_commander_thirty
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_PAL_s2_commander_thirty
+				small = GFX_aoh_portrait_PAL_s2_commander_thirty_small
+			}
+			army = {
+				large = GFX_aoh_portrait_PAL_s2_commander_thirty
+				small = GFX_aoh_portrait_PAL_s2_commander_thirty_small
+			}
+		}
+	}
+}

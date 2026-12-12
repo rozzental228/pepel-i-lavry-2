@@ -1,0 +1,20 @@
+scripted_gui = {
+	aoh_superevent = {
+		context_type = player_context
+		window_name = "aoh_superevent_window"
+		visible = {
+			check_variable = {
+				var = aoh_se_cur
+				value = 0
+				compare = greater_than
+			}
+		}
+		effects = {
+			aoh_se_close_btn_click = { aoh_se_close = yes }
+		}
+		properties = {
+			aoh_se_picture = { image = "[aoh_se_pic]" }
+		}
+		ai_enabled = { always = no }
+	}
+}

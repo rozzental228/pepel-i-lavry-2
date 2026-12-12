@@ -1,0 +1,40 @@
+ideas = {
+	country = {
+		SOV_s4_sejm_reserves = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.08
+				max_dig_in_factor = 0.1
+				war_support_factor = 0.03
+			}
+		}
+		SOV_s4_st_rear = {
+			picture = generic_production_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+				army_morale_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+		SOV_s4_ln_soviets = {
+			picture = generic_communist_army
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_morale_factor = 0.1
+				experience_gain_army_factor = 0.1
+				command_power_gain = -0.1
+			}
+		}
+		SOV_s4_mx_brigades = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.05
+				army_defence_factor = 0.05
+				training_time_factor = -0.1
+			}
+		}
+	}
+}

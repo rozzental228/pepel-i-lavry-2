@@ -1,0 +1,46 @@
+ideas = {
+	country = {
+		PAL_s6_open_harbor = {
+			picture = generic_convoys
+			allowed_civil_war = { always = no }
+			modifier = {
+				weekly_manpower = 200
+				stability_factor = -0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		PAL_s6_quota = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				weekly_manpower = 80
+				stability_factor = 0.02
+				consumer_goods_factor = 0.01
+			}
+		}
+		PAL_s6_sent_away = {
+			picture = volunteer_only
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.03
+			}
+		}
+		PAL_s6_neutrality = {
+			picture = neutrality_idea
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		PAL_s6_guarantees = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = -0.02
+			}
+		}
+	}
+}

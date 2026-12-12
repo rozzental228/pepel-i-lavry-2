@@ -1,0 +1,40 @@
+PAL_unity_init = {
+	if = {
+		limit = {
+			NOT = { has_variable = PAL_unity }
+		}
+		set_variable = { PAL_unity = 50 }
+	}
+}
+PAL_unity_add = {
+	PAL_unity_init = yes
+	add_to_variable = { PAL_unity = PAL_unity_d }
+	clamp_variable = {
+		var = PAL_unity
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = PAL_unity
+				value = 25
+				compare = less_than
+			}
+			NOT = { has_country_flag = PAL_split_open }
+		}
+		set_country_flag = PAL_split_open
+		country_event = { id = aoh_pal.12 }
+	}
+	PAL_panel_sync = yes
+}
+PAL_unity_floor = {
+	PAL_unity_init = yes
+	if = {
+		limit = {
+			check_variable = { PAL_unity < PAL_unity_d }
+		}
+		set_variable = { PAL_unity = PAL_unity_d }
+	}
+	PAL_panel_sync = yes
+}

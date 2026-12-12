@@ -1,0 +1,419 @@
+focus_tree = {
+	id = UKR_ch_III
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = UKR
+			check_variable = {
+				var = aoh_tree
+				value = 4
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = UKR_cos_claims
+		icon = GFX_goal_generic_demand_territory
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = UKR_red_dossier }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_cos_tavria
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_cos_tavria
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			add_ideas = UKR_cos_stanitsa_charters
+			country_event = aoh_ukr.356
+		}
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = UKR_red_dossier
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 5
+		y = 0
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_s2_final
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_UKR_s2_final
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			country_event = aoh_ukr.610
+			if = {
+				limit = { has_global_flag = SOV_letter_nations }
+				country_event = aoh_ukr.611
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = UKR_civ_claims
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 4
+		y = 1
+		cost = 6
+		prerequisite = { focus = UKR_red_dossier }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_civ_minor
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = UKR_mono_form_coup }
+			OR = {
+				has_country_flag = aoh_fd_UKR_civ_minor
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			add_state_claim = 241
+			add_state_claim = 194
+			add_state_claim = 204
+			add_state_claim = 206
+			add_state_claim = 207
+			set_country_flag = UKR_civ_belarus_vote
+			add_ideas = UKR_civ_i_lists
+			country_event = aoh_ukr.307
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_beyond_seym
+		icon = GFX_goal_generic_position_armies
+		x = 6
+		y = 1
+		cost = 5
+		prerequisite = { focus = UKR_red_dossier }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_ukr.612
+			if = {
+				limit = { has_global_flag = SOV_letter_nations }
+				country_event = aoh_ukr.611
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = UKR_concrete_ring
+		icon = GFX_goal_generic_fortify_city
+		x = 8
+		y = 1
+		cost = 8
+		prerequisite = { focus = UKR_red_dossier }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			country_event = aoh_ukr.613
+			if = {
+				limit = { has_global_flag = SOV_letter_nations }
+				country_event = aoh_ukr.611
+			}
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_eco_steel
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_eco_grain
+			}
+		}
+	}
+	focus = {
+		id = UKR_two_blocs
+		icon = GFX_goal_generic_neutrality_focus
+		x = 15
+		y = 0
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_s2_final
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_UKR_s2_final
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = { country_event = aoh_ukr.614 }
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = UKR_mono_gather
+		icon = GFX_focus_UKR_mono_gather
+		x = 10
+		y = 1
+		cost = 6
+		prerequisite = { focus = UKR_red_dossier }
+		allow_branch = {
+			has_country_flag = UKR_regime_monomakh
+			OR = {
+				has_country_flag = aoh_fd_UKR_mono_lubech
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			has_country_flag = UKR_regime_monomakh
+			OR = {
+				has_country_flag = aoh_fd_UKR_mono_lubech
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			add_state_claim = 242
+			add_state_claim = 243
+			add_state_claim = 219
+			add_state_claim = 247
+			add_state_claim = 263
+			country_event = aoh_ukr.550
+			country_event = aoh_ukr.551
+			country_event = aoh_ukr.552
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_david_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_david_role
+						value = 1
+						compare = equals
+					}
+				}
+				country_event = aoh_ukr.553
+			}
+			add_ideas = UKR_mono_i_gathering
+			aoh_p_monomakh_design_p20 = yes
+		}
+		ai_will_do = { factor = 15 }
+	}
+	focus = {
+		id = UKR_het_claims
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 2
+		y = 1
+		cost = 6
+		prerequisite = { focus = UKR_red_dossier }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_polissia
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_polissia
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			add_state_claim = 241
+			add_state_claim = 194
+			add_state_claim = 204
+			add_state_claim = 206
+			add_state_claim = 207
+			set_country_flag = UKR_het_belarus_force
+			add_ideas = UKR_het_mobilization
+			if = {
+				limit = { has_country_flag = UKR_dossier_public }
+				add_stability = 0.02
+			}
+			if = {
+				limit = { has_country_flag = UKR_dossier_secret }
+				add_political_power = 10
+			}
+			if = {
+				limit = { has_country_flag = UKR_dossier_shared }
+				add_war_support = 0.02
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = UKR_lavra_commission
+		icon = GFX_goal_generic_scientific_exchange
+		x = 14
+		y = 1
+		cost = 5
+		prerequisite = { focus = UKR_two_blocs }
+		mutually_exclusive = { focus = UKR_closed_gates }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_ukr.615 }
+		ai_will_do = {
+			factor = 12
+			modifier = {
+				factor = 4
+				has_country_flag = UKR_lavra_academy
+			}
+			modifier = {
+				factor = 2
+				OR = {
+					has_country_flag = UKR_path_civic
+					has_country_flag = UKR_path_cossack
+				}
+			}
+			modifier = {
+				factor = 0.3
+				has_country_flag = UKR_lavra_sealed
+			}
+		}
+	}
+	focus = {
+		id = UKR_closed_gates
+		icon = GFX_goal_generic_defence
+		x = 16
+		y = 1
+		cost = 4
+		prerequisite = { focus = UKR_two_blocs }
+		mutually_exclusive = { focus = UKR_lavra_commission }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_global_flag = aoh_rk_ukr_t1_gates }
+				}
+				set_global_flag = aoh_rk_ukr_t1_gates
+				aoh_res_m3 = yes
+			}
+			clr_country_flag = UKR_lavra_cache_known
+			country_event = aoh_ukr.616
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 5
+				has_country_flag = UKR_lavra_sealed
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_path_hetman
+			}
+			modifier = {
+				factor = 0.3
+				has_country_flag = UKR_lavra_academy
+			}
+		}
+	}
+	focus = {
+		id = UKR_s3_final
+		icon = GFX_focus_UKR_s3_final
+		x = 5
+		y = 2
+		cost = 4
+		prerequisite = { focus = UKR_concrete_ring }
+		prerequisite = {
+			focus = UKR_civ_claims
+			focus = UKR_cos_claims
+			focus = UKR_het_claims
+			focus = UKR_mono_gather
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = UKR_bloc_empire }
+					NOT = { has_country_flag = UKR_bloc_balance }
+					NOT = { has_country_flag = UKR_bloc_none }
+				}
+				set_country_flag = UKR_bloc_none
+				set_country_flag = UKR_w6_neutral
+			}
+			if = {
+				limit = { has_global_flag = SOV_letter_nations }
+				country_event = aoh_ukr.611
+			}
+			set_country_flag = UKR_s3_done
+			country_event = aoh_ukr.625
+			country_event = aoh_ukr.617
+			aoh_chapter_4_close = yes
+		}
+		ai_will_do = { factor = 20 }
+	}
+}

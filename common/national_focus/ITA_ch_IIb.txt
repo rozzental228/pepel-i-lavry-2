@@ -1,0 +1,533 @@
+focus_tree = {
+	id = ITA_ch_IIb
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ITA
+			check_variable = {
+				var = aoh_tree
+				value = 3
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = ITA_s2b_ultimatum_p3
+		icon = GFX_focus_ITA_s2b_ultimatum_p3
+		x = 3
+		y = 0
+		cost = 5
+		mutually_exclusive = { focus = ITA_s2b_p3_skip }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2_finale_two_roads
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			tag = ITA
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P3_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2_finale_two_roads
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			aoh_war_P3_start = yes
+			set_country_flag = ITA_p3_started
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_p3_skip
+		icon = GFX_goal_generic_neutrality_focus
+		x = 5
+		y = 0
+		cost = 1
+		mutually_exclusive = { focus = ITA_s2b_ultimatum_p3 }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2_finale_two_roads
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P3_is_waiting = yes
+			NOT = {
+				YUG = { exists = yes }
+			}
+			NOT = {
+				ALB = { exists = yes }
+			}
+			NOT = {
+				GRE = { exists = yes }
+			}
+			OR = {
+				has_country_flag = aoh_fd_ITA_s2_finale_two_roads
+				has_country_flag = aoh_tskip_2
+			}
+		}
+		completion_reward = {
+			aoh_war_P3_skip = yes
+			set_country_flag = ITA_p3_skipped
+			country_event = aoh_ita.265
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_illyricum_order
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 4
+		y = 1
+		cost = 4
+		prerequisite = {
+			focus = ITA_s2b_ultimatum_p3
+			focus = ITA_s2b_p3_skip
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P3_is_done = yes
+		}
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = aoh_war_P3_won_A }
+				country_event = aoh_ita.260
+			}
+			if = {
+				limit = { has_global_flag = aoh_war_P3_won_B }
+				country_event = aoh_ita.261
+			}
+			if = {
+				limit = { has_global_flag = aoh_war_P3_won_A }
+				country_event = aoh_ita.258
+			}
+			if = {
+				limit = { has_global_flag = aoh_war_P3_won_B }
+				country_event = aoh_ita.259
+			}
+			if = {
+				limit = { has_global_flag = aoh_war_P3_skipped }
+				country_event = aoh_ita.262
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_balkan_diplomacy
+		icon = GFX_goal_generic_improve_relations
+		x = 4
+		y = 2
+		cost = 3
+		prerequisite = { focus = ITA_s2b_illyricum_order }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_ita.270 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_balkan_cede
+		icon = GFX_goal_generic_defence
+		x = 4
+		y = 3
+		cost = 2
+		prerequisite = { focus = ITA_s2b_balkan_diplomacy }
+		mutually_exclusive = {
+			focus = ITA_s2b_ultimatum_p5
+			focus = ITA_s2b_join_p5
+			focus = ITA_s2b_balkan_accord
+			focus = ITA_s2b_balkan_dispute
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = ITA_p3_closed
+				NOT = {
+					HUN = { exists = yes }
+				}
+				has_country_flag = ITA_balkan_ceded
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_balkan_ceded
+			country_event = aoh_ita.273
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s2b_ultimatum_p5
+		icon = GFX_focus_ITA_s2b_ultimatum_p5
+		x = 6
+		y = 3
+		cost = 5
+		prerequisite = { focus = ITA_s2b_balkan_diplomacy }
+		mutually_exclusive = {
+			focus = ITA_s2b_join_p5
+			focus = ITA_s2b_balkan_cede
+		}
+		available = {
+			tag = ITA
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P5_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			has_country_flag = ITA_p5_route
+			NOT = { has_country_flag = ITA_p3_closed }
+			HUN = { exists = yes }
+		}
+		completion_reward = {
+			aoh_war_P5_start = yes
+			set_country_flag = ITA_p5_started
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = ITA_s2b_join_p5
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 8
+		y = 3
+		cost = 3
+		prerequisite = { focus = ITA_s2b_balkan_diplomacy }
+		mutually_exclusive = {
+			focus = ITA_s2b_ultimatum_p5
+			focus = ITA_s2b_balkan_cede
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P5_is_running = yes
+			NOT = { aoh_war_P5_is_joined = yes }
+			has_country_flag = ITA_p5_route
+			NOT = { has_country_flag = ITA_p3_closed }
+		}
+		completion_reward = {
+			aoh_war_P5_join = yes
+			set_country_flag = ITA_p5_joined
+			country_event = aoh_ita.267
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = ITA_s2b_balkan_accord
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 0
+		y = 3
+		cost = 3
+		prerequisite = { focus = ITA_s2b_balkan_diplomacy }
+		mutually_exclusive = {
+			focus = ITA_s2b_balkan_dispute
+			focus = ITA_s2b_balkan_cede
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			has_country_flag = ITA_p5_route
+			NOT = { has_country_flag = ITA_balkan_ceded }
+			aoh_war_P5_is_done = yes
+		}
+		completion_reward = {
+			set_country_flag = ITA_balkan_treaty
+			country_event = aoh_ita.271
+			country_event = aoh_ita.268
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_balkan_dispute
+		icon = GFX_goal_generic_territory_or_war
+		x = 2
+		y = 3
+		cost = 3
+		prerequisite = { focus = ITA_s2b_balkan_diplomacy }
+		mutually_exclusive = {
+			focus = ITA_s2b_balkan_accord
+			focus = ITA_s2b_balkan_cede
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			has_country_flag = ITA_p5_route
+			NOT = { has_country_flag = ITA_balkan_ceded }
+			NOT = { has_country_flag = ITA_p3_closed }
+			aoh_war_P5_is_done = yes
+			OR = {
+				155 = { is_owned_by = UKR }
+				974 = { is_owned_by = UKR }
+				973 = { is_owned_by = UKR }
+				43 = { is_owned_by = ITA }
+				154 = { is_owned_by = ITA }
+				NOT = {
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.aoh_p_caesar_life
+								value = 1
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_p_caesar_role
+								value = 1
+								compare = equals
+							}
+							has_country_flag = aoh_hosts_caesar
+							check_variable = {
+								var = global.aoh_p_monomakh_life
+								value = 1
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_p_monomakh_role
+								value = 1
+								compare = equals
+							}
+						}
+					}
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_balkan_dispute
+			country_event = aoh_ita.272
+			country_event = aoh_ita.263
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 20
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_caesar
+				check_variable = {
+					var = global.aoh_p_monomakh_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_monomakh_role
+					value = 1
+					compare = equals
+				}
+			}
+		}
+	}
+	focus = {
+		id = ITA_s2b_ultimatum_p5a
+		icon = GFX_focus_ITA_s2b_ultimatum_p5a
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = ITA_s2b_balkan_accord
+			focus = ITA_s2b_balkan_dispute
+		}
+		mutually_exclusive = { focus = ITA_s2b_p5a_skip }
+		available = {
+			tag = ITA
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P5a_is_waiting = yes
+			NOT = { has_country_flag = aoh_slot_busy }
+			NOT = { has_country_flag = ITA_p3_closed }
+			NOT = { has_country_flag = ITA_balkan_ceded }
+			NOT = { has_country_flag = ITA_dacia_settled }
+			NOT = { has_country_flag = ITA_dacia_protocol }
+			ROM = { exists = yes }
+			82 = { is_owned_by = ROM }
+			NOT = { aoh_war_BALK_is_running = yes }
+		}
+		completion_reward = {
+			aoh_war_P5a_start = yes
+			set_country_flag = ITA_p5a_started
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_p5a_skip
+		icon = GFX_goal_generic_neutrality_focus
+		x = 4
+		y = 4
+		cost = 1
+		prerequisite = {
+			focus = ITA_s2b_balkan_accord
+			focus = ITA_s2b_balkan_dispute
+			focus = ITA_s2b_balkan_cede
+		}
+		mutually_exclusive = { focus = ITA_s2b_ultimatum_p5a }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P5a_is_waiting = yes
+			OR = {
+				has_country_flag = ITA_p3_closed
+				has_country_flag = ITA_balkan_ceded
+				has_country_flag = ITA_dacia_protocol
+				NOT = {
+					ROM = { exists = yes }
+				}
+				NOT = {
+					82 = { is_owned_by = ROM }
+				}
+			}
+		}
+		completion_reward = {
+			aoh_war_P5a_skip = yes
+			set_country_flag = ITA_dacia_settled
+			country_event = aoh_ita.276
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_danube_integration
+		icon = GFX_goal_generic_fortify_city
+		x = 3
+		y = 5
+		cost = 4
+		prerequisite = {
+			focus = ITA_s2b_ultimatum_p5a
+			focus = ITA_s2b_p5a_skip
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			OR = {
+				aoh_war_P5a_is_done = yes
+				has_country_flag = ITA_dacia_settled
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = aoh_war_P5a_won_A }
+				country_event = aoh_ita.274
+			}
+			if = {
+				limit = { has_global_flag = aoh_war_P5a_won_B }
+				country_event = aoh_ita.275
+			}
+			if = {
+				limit = {
+					NOT = { has_global_flag = aoh_war_P5a_won_A }
+					NOT = { has_global_flag = aoh_war_P5a_won_B }
+				}
+				country_event = aoh_ita.277
+			}
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_fallback_west
+		icon = GFX_goal_generic_military_sphere
+		x = 3
+		y = 6
+		cost = 3
+		prerequisite = { focus = ITA_s2b_danube_integration }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = { country_event = aoh_ita.280 }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = ITA_s2b_finale_spheres
+		icon = GFX_focus_ITA_s2b_finale_spheres
+		x = 3
+		y = 7
+		cost = 3
+		prerequisite = { focus = ITA_s2b_fallback_west }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 3
+				compare = greater_than_or_equals
+			}
+			aoh_war_P3_is_done = yes
+			OR = {
+				aoh_war_P5_is_done = yes
+				has_country_flag = ITA_balkan_ceded
+				has_country_flag = ITA_p3_closed
+			}
+			OR = {
+				aoh_war_P5a_is_done = yes
+				has_country_flag = ITA_dacia_settled
+			}
+			OR = {
+				has_country_flag = ITA_w5_required
+				has_country_flag = ITA_w5_alliance
+				NOT = {
+					FRA = { exists = yes }
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { aoh_war_P3_is_waiting = yes }
+				aoh_war_P3_skip = yes
+			}
+			if = {
+				limit = { aoh_war_P5a_is_waiting = yes }
+				aoh_war_P5a_skip = yes
+			}
+			aoh_chapter_3_close = yes
+			set_country_flag = ITA_s2b_done
+			country_event = aoh_ita.290
+		}
+		ai_will_do = { factor = 10 }
+	}
+}

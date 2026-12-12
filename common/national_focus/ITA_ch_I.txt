@@ -1,0 +1,479 @@
+focus_tree = {
+	id = ITA_ch_I
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ITA
+			NOT = {
+				check_variable = {
+					var = aoh_tree
+					value = 1
+					compare = greater_than
+				}
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = ITA_s1_forum_excavation
+		icon = GFX_focus_ITA_s1_forum_excavation
+		x = 12
+		y = 0
+		cost = 3
+		completion_reward = {
+			set_country_flag = ITA_s1_excavated
+			add_political_power = 5
+			country_event = aoh_ita.140
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ITA_s1_two_relics
+		icon = GFX_focus_ITA_s1_two_relics
+		x = 12
+		y = 1
+		cost = 4
+		prerequisite = { focus = ITA_s1_forum_excavation }
+		completion_reward = { country_event = aoh_ita.100 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ITA_s1_call_rome
+		icon = GFX_focus_ITA_s1_call_rome
+		x = 12
+		y = 2
+		cost = 5
+		prerequisite = { focus = ITA_s1_two_relics }
+		available = {
+			OR = {
+				NOT = { has_global_flag = aoh_cascade_started }
+				AND = {
+					check_variable = {
+						var = global.aoh_p_caesar_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_caesar_called
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_p_augustus_life
+						value = 0
+						compare = equals
+					}
+					has_global_flag = aoh_p_augustus_called
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		completion_reward = { country_event = aoh_ita.120 }
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ITA_s1_cabinet_vatican
+		icon = GFX_goal_generic_political_pressure
+		x = 12
+		y = 3
+		cost = 6
+		prerequisite = { focus = ITA_s1_call_rome }
+		available = {
+			OR = {
+				has_country_flag = ITA_path_caesar
+				has_country_flag = ITA_path_augustus
+				has_country_flag = ITA_path_duum
+				has_country_flag = ITA_path_modern
+			}
+		}
+		completion_reward = {
+			country_event = aoh_ita.121
+			country_event = aoh_ita.142
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ITA_s1_caesar_rubicon
+		icon = GFX_focus_ITA_s1_caesar_rubicon
+		x = 0
+		y = 4
+		cost = 5
+		prerequisite = { focus = ITA_s1_cabinet_vatican }
+		mutually_exclusive = {
+			focus = ITA_s1_augustus_principate
+			focus = ITA_s1_duum_two_consuls
+		}
+		available = { has_country_flag = ITA_path_caesar }
+		completion_reward = {
+			set_country_flag = ITA_s1_rubicon
+			aoh_p_caesar_design_p5 = yes
+			add_war_support = 0.05
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ITA_s1_augustus_principate
+		icon = GFX_focus_ITA_s1_augustus_principate
+		x = 4
+		y = 4
+		cost = 6
+		prerequisite = { focus = ITA_s1_cabinet_vatican }
+		mutually_exclusive = {
+			focus = ITA_s1_caesar_rubicon
+			focus = ITA_s1_duum_two_consuls
+		}
+		available = { has_country_flag = ITA_path_augustus }
+		completion_reward = {
+			set_country_flag = ITA_s1_principate
+			add_stability = 0.03
+			add_ideas = ITA_idea_principate
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_augustus_life
+						value = 1
+						compare = equals
+					}
+				}
+				aoh_p_augustus_design_p5 = yes
+			}
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ITA_s1_duum_two_consuls
+		icon = GFX_focus_ITA_s1_duum_two_consuls
+		x = 8
+		y = 4
+		cost = 6
+		prerequisite = { focus = ITA_s1_cabinet_vatican }
+		mutually_exclusive = {
+			focus = ITA_s1_caesar_rubicon
+			focus = ITA_s1_augustus_principate
+		}
+		available = {
+			has_country_flag = ITA_path_duum
+			NOT = { has_country_flag = ITA_split }
+		}
+		completion_reward = {
+			set_country_flag = ITA_s1_two_consuls
+			add_ideas = ITA_idea_two_consuls
+			add_political_power = 20
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ITA_s1_modern_seal_forum
+		icon = GFX_goal_generic_defence
+		x = 14
+		y = 6
+		cost = 5
+		prerequisite = { focus = ITA_s1_cabinet_vatican }
+		available = { has_country_flag = ITA_path_modern }
+		completion_reward = {
+			set_country_flag = ITA_s1_forum_sealed
+			add_stability = 0.03
+			add_ideas = ITA_idea_forum_seal
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ITA_s1_caesar_populares
+		icon = GFX_goal_generic_army_doctrines
+		x = 0
+		y = 5
+		cost = 6
+		prerequisite = { focus = ITA_s1_caesar_rubicon }
+		available = { has_country_flag = ITA_path_caesar }
+		completion_reward = {
+			set_country_flag = ITA_s1_veterans_land
+			add_manpower = 25000
+			add_war_support = 0.05
+			add_stability = -0.03
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_caesar_expanded_senate
+		icon = GFX_goal_generic_political_pressure
+		x = 2
+		y = 5
+		cost = 6
+		prerequisite = { focus = ITA_s1_caesar_rubicon }
+		available = { has_country_flag = ITA_path_caesar }
+		completion_reward = {
+			set_country_flag = ITA_s1_senate_expanded
+			add_political_power = 40
+			add_stability = -0.04
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_augustus_concordat
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 4
+		y = 5
+		cost = 6
+		prerequisite = { focus = ITA_s1_augustus_principate }
+		available = { has_country_flag = ITA_path_augustus }
+		completion_reward = {
+			if = {
+				limit = { has_country_flag = ITA_vatican_cold }
+				add_stability = 0.02
+				set_country_flag = ITA_s1_concordat_thin
+			}
+			else = {
+				set_country_flag = ITA_vatican_concordat
+				add_stability = 0.05
+				add_ideas = ITA_idea_concordat
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = ITA_king_pressed }
+				}
+				set_country_flag = ITA_king_kept
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_augustus_fiscus
+		icon = GFX_goal_generic_consumer_goods
+		x = 6
+		y = 5
+		cost = 6
+		prerequisite = { focus = ITA_s1_augustus_principate }
+		available = { has_country_flag = ITA_path_augustus }
+		completion_reward = { country_event = aoh_ita.131 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_duum_joint_edicts
+		icon = GFX_goal_generic_dangerous_deal
+		x = 8
+		y = 5
+		cost = 6
+		prerequisite = { focus = ITA_s1_duum_two_consuls }
+		available = {
+			has_country_flag = ITA_path_duum
+			NOT = { has_country_flag = ITA_split }
+		}
+		completion_reward = {
+			set_country_flag = ITA_s1_edicts_done
+			country_event = aoh_ita.132
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_duum_rivalry
+		icon = GFX_goal_generic_position_armies
+		x = 10
+		y = 5
+		cost = 6
+		prerequisite = { focus = ITA_s1_duum_two_consuls }
+		available = {
+			has_country_flag = ITA_path_duum
+			NOT = { has_country_flag = ITA_split }
+		}
+		completion_reward = {
+			set_country_flag = ITA_s1_rivalry_done
+			set_country_flag = ITA_duum_tension_1
+			add_stability = -0.02
+			army_experience = 10
+			country_event = aoh_ita.143
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_caesar_life
+						value = 1
+						compare = equals
+					}
+				}
+				aoh_p_caesar_design_p5 = yes
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_augustus_life
+						value = 1
+						compare = equals
+					}
+				}
+				aoh_p_augustus_design_p5 = yes
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_modern_italian_order
+		icon = GFX_goal_generic_construction2
+		x = 14
+		y = 7
+		cost = 6
+		prerequisite = { focus = ITA_s1_modern_seal_forum }
+		available = { has_country_flag = ITA_path_modern }
+		completion_reward = {
+			set_country_flag = ITA_s1_modern_order
+			add_stability = 0.05
+			add_political_power = 25
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = ITA_s1_caesar_clemency
+		icon = GFX_goal_generic_improve_relations
+		x = 0
+		y = 6
+		cost = 6
+		prerequisite = { focus = ITA_s1_caesar_populares }
+		prerequisite = { focus = ITA_s1_caesar_expanded_senate }
+		available = { has_country_flag = ITA_path_caesar }
+		completion_reward = { country_event = aoh_ita.130 }
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_augustus_praetorians
+		icon = GFX_goal_generic_fortify_city
+		x = 4
+		y = 6
+		cost = 7
+		prerequisite = { focus = ITA_s1_augustus_concordat }
+		prerequisite = { focus = ITA_s1_augustus_fiscus }
+		available = { has_country_flag = ITA_path_augustus }
+		completion_reward = {
+			set_country_flag = ITA_s1_praetorians
+			add_manpower = 15000
+			army_experience = 10
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_duum_split_resolution
+		icon = GFX_goal_generic_territory_or_war
+		x = 8
+		y = 6
+		cost = 6
+		prerequisite = { focus = ITA_s1_cabinet_vatican }
+		available = {
+			OR = {
+				has_country_flag = ITA_split
+				AND = {
+					has_country_flag = ITA_s1_edicts_done
+					has_country_flag = ITA_s1_rivalry_done
+				}
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s1_resolution_done
+			if = {
+				limit = { has_country_flag = ITA_split }
+				country_event = aoh_ita.122
+			}
+			else = {
+				set_country_flag = ITA_s1_duum_oath
+				add_stability = 0.02
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_caesar_dictator_perpetuo
+		icon = GFX_goal_generic_dangerous_deal
+		x = 0
+		y = 7
+		cost = 8
+		prerequisite = { focus = ITA_s1_caesar_clemency }
+		available = { has_country_flag = ITA_path_caesar }
+		completion_reward = {
+			set_country_flag = ITA_s1_dictator_perpetuo
+			add_ideas = ITA_idea_dictator
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_caesar_life
+						value = 1
+						compare = equals
+					}
+				}
+				aoh_p_caesar_design_p10 = yes
+				aoh_p_caesar_drift_p5 = yes
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_augustus_ara_pacis
+		icon = GFX_goal_generic_neutrality_focus
+		x = 4
+		y = 7
+		cost = 8
+		prerequisite = { focus = ITA_s1_augustus_praetorians }
+		available = { has_country_flag = ITA_path_augustus }
+		completion_reward = {
+			set_country_flag = ITA_s1_ara_pacis
+			aoh_res_suppress = yes
+			add_stability = 0.03
+			country_event = aoh_ita.144
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_augustus_life
+						value = 1
+						compare = equals
+					}
+				}
+				aoh_p_augustus_design_p10 = yes
+			}
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_duum_shared_senate
+		icon = GFX_goal_generic_national_unity
+		x = 8
+		y = 7
+		cost = 6
+		prerequisite = { focus = ITA_s1_duum_split_resolution }
+		completion_reward = {
+			set_country_flag = ITA_s1_shared_senate
+			add_stability = 0.03
+			add_political_power = 20
+		}
+		ai_will_do = { factor = 20 }
+	}
+	focus = {
+		id = ITA_s1_finale_rome_speaks
+		icon = GFX_focus_ITA_s1_finale_rome_speaks
+		x = 12
+		y = 8
+		cost = 6
+		prerequisite = {
+			focus = ITA_s1_caesar_dictator_perpetuo
+			focus = ITA_s1_augustus_ara_pacis
+			focus = ITA_s1_duum_shared_senate
+			focus = ITA_s1_modern_italian_order
+		}
+		completion_reward = {
+			aoh_chapter_1_close = yes
+			country_event = aoh_ita.125
+		}
+		ai_will_do = { factor = 100 }
+	}
+}

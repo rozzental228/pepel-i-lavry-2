@@ -1,0 +1,213 @@
+focus_tree = {
+	id = ITA_ch_IV
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ITA
+			check_variable = {
+				var = aoh_tree
+				value = 5
+				compare = equals
+			}
+		}
+	}
+	default = no
+	focus = {
+		id = ITA_s4_overextension_crisis
+		icon = GFX_goal_generic_defence
+		x = 0
+		y = 0
+		cost = 6
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ITA_s3_finale_europe_decided
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_country_flag = ITA_s3_w6_free_victor
+			OR = {
+				has_country_flag = aoh_fd_ITA_s3_finale_europe_decided
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s4_overext_seen
+			country_event = aoh_ita.400
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s4_quiet_senate
+		icon = GFX_goal_generic_neutrality_focus
+		x = 2
+		y = 1
+		cost = 5
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_ITA_s3_finale_europe_decided
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			OR = {
+				NOT = { has_country_flag = ITA_s3_w6_free_victor }
+				has_country_flag = ITA_s3_rome_fell
+			}
+			OR = {
+				has_country_flag = aoh_fd_ITA_s3_finale_europe_decided
+				has_country_flag = aoh_tskip_4
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s4_senate_seen
+			country_event = aoh_ita.403
+			country_event = aoh_ita.421
+			if = {
+				limit = {
+					NOT = { has_country_flag = ITA_s3_w6_free_victor }
+				}
+				country_event = aoh_ita.422
+			}
+		}
+		ai_will_do = { factor = 150 }
+	}
+	focus = {
+		id = ITA_s4_provinces_africa_egypt
+		icon = GFX_goal_generic_construction
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = ITA_s4_overextension_crisis }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s4_provinces_done
+			if = {
+				limit = {
+					458 = { is_owned_by = ROOT }
+				}
+				set_country_flag = ITA_s4_tunis_held
+				add_political_power = 20
+			}
+			if = {
+				limit = {
+					446 = { is_owned_by = ROOT }
+				}
+				set_country_flag = ITA_s4_suez_held
+				add_political_power = 30
+			}
+			if = {
+				limit = {
+					183 = { is_owned_by = ROOT }
+				}
+				set_country_flag = ITA_s4_cyprus_held
+				add_political_power = 10
+			}
+			if = {
+				limit = {
+					NOT = {
+						446 = { is_owned_by = ROOT }
+					}
+					NOT = {
+						183 = { is_owned_by = ROOT }
+					}
+				}
+				set_country_flag = ITA_s4_no_british_keys
+			}
+			country_event = aoh_ita.401
+			country_event = aoh_ita.421
+		}
+		ai_will_do = { factor = 140 }
+	}
+	focus = {
+		id = ITA_s4_underground_capitol
+		icon = GFX_goal_generic_special_forces
+		x = 4
+		y = 2
+		cost = 5
+		prerequisite = { focus = ITA_s4_quiet_senate }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s4_underground_seen
+			country_event = aoh_ita.404
+		}
+		ai_will_do = { factor = 100 }
+	}
+	focus = {
+		id = ITA_s4_limes_east
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = { focus = ITA_s4_provinces_africa_egypt }
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			set_country_flag = ITA_s4_limes_done
+			country_event = aoh_ita.402
+			if = {
+				limit = {
+					has_country_flag = ITA_s3_w6_free_victor
+					has_country_flag = ITA_s4_overext_seen
+				}
+				country_event = aoh_ita.423
+			}
+		}
+		ai_will_do = { factor = 130 }
+	}
+	focus = {
+		id = ITA_s4_finale_east_fractured
+		icon = GFX_focus_ITA_s4_finale_east_fractured
+		x = 1
+		y = 3
+		cost = 6
+		prerequisite = {
+			focus = ITA_s4_limes_east
+			focus = ITA_s4_underground_capitol
+			focus = ITA_s4_quiet_senate
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_global_flag = aoh_ms_w7_done
+		}
+		completion_reward = {
+			aoh_chapter_5_close = yes
+			set_country_flag = ITA_s4_chapter_closed
+			country_event = aoh_ita.406
+			country_event = aoh_ita.420
+		}
+		ai_will_do = { factor = 200 }
+	}
+}

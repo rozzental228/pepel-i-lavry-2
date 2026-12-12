@@ -1,0 +1,65 @@
+aoh_pn_CHI_mandate = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = CHI_m_stab
+	political_power_gain = CHI_m_pp
+	war_support_factor = CHI_m_ws
+}
+aoh_pn_ENG_crown = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = ENG_cm_mod_stab
+	political_power_gain = ENG_cm_mod_pp
+	war_support_factor = ENG_cm_mod_ws
+	naval_defense_factor = ENG_cm_mod_chan
+	naval_coordination = ENG_cm_mod_med
+	naval_detection = ENG_cm_mod_north
+	convoy_escort_efficiency = ENG_cm_mod_atl
+}
+aoh_pn_FRA_republic = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = FRA_mech_stab
+	political_power_gain = FRA_mech_pp
+	army_morale_factor = FRA_mech_morale
+}
+aoh_pn_GER_table = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = GER_pn_stab
+	political_power_factor = GER_pn_pp
+}
+aoh_pn_ITA_senate = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = ITA_mod_stab
+	war_support_factor = ITA_mod_ws
+	political_power_gain = ITA_mod_pp
+}
+aoh_pn_PAL_tribes = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = PAL_mech_stab
+	war_support_factor = PAL_mech_ws
+	political_power_gain = 0.1
+}
+aoh_pn_SOV_mausoleum = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = SOV_mech_stab
+	political_power_gain = SOV_mech_ppg
+	war_support_factor = SOV_mech_war
+}
+aoh_pn_UKR_rada = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = UKR_mech_stab
+	political_power_gain = UKR_mech_pp
+}
+aoh_pn_USA_congress = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = USA_cong_stab
+	political_power_gain = USA_cong_ppg
+	war_support_factor = USA_cong_ws
+}

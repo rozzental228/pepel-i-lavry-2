@@ -1,0 +1,363 @@
+UKR_x_cat_ledger = {
+	UKR_x_dec_grain_schedule = {
+		icon = GFX_decision_generic_civil_support
+		cost = 25
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_country_flag = UKR_berlin_paid
+				has_country_flag = UKR_berlin_haggled
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = UKR_berlin_paid
+				has_country_flag = UKR_berlin_haggled
+			}
+			NOT = { has_country_flag = UKR_x_grain_sent }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_grain_sent
+			add_ideas = UKR_x_grain_schedule
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = UKR_berlin_paid
+			}
+		}
+	}
+	UKR_x_dec_grain_revise = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_x_grain_sent }
+		available = {
+			has_country_flag = UKR_x_grain_sent
+			NOT = { has_country_flag = UKR_x_grain_revised }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_grain_revised
+			remove_ideas = UKR_x_grain_schedule
+			add_war_support = -0.02
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = UKR_memory_price
+			}
+		}
+	}
+	UKR_x_dec_granaries = {
+		icon = GFX_decision_generic_construction
+		cost = 40
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_eco_grain }
+		available = {
+			has_country_flag = UKR_eco_grain
+			NOT = { has_country_flag = UKR_x_granaries_built }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_granaries_built
+			add_ideas = UKR_x_granaries
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_grain_store
+			}
+		}
+	}
+	UKR_x_dec_registry_audit = {
+		icon = GFX_decision_generic_protection
+		cost = 35
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_country_flag = UKR_registry_volost
+				has_country_flag = UKR_registry_dvor
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = UKR_registry_volost
+				has_country_flag = UKR_registry_dvor
+			}
+			NOT = { has_country_flag = UKR_x_registry_audited }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_registry_audited
+			add_ideas = UKR_x_registry_audit
+			army_experience = 15
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_registry_dvor
+			}
+		}
+	}
+	UKR_x_dec_registry_resume = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_registry_postponed }
+		available = {
+			has_country_flag = UKR_registry_postponed
+			NOT = { has_country_flag = UKR_x_registry_resumed }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_registry_resumed
+			army_experience = 10
+			add_stability = -0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	UKR_x_dec_land_survey = {
+		icon = GFX_decision_generic_construction
+		cost = 45
+		fire_only_once = yes
+		visible = {
+			OR = {
+				has_country_flag = UKR_regime_civic
+				has_country_flag = UKR_regime_cossack
+				has_country_flag = UKR_regime_hetman
+			}
+		}
+		available = {
+			OR = {
+				has_country_flag = UKR_regime_civic
+				has_country_flag = UKR_regime_cossack
+				has_country_flag = UKR_regime_hetman
+			}
+			NOT = { has_country_flag = UKR_x_land_surveyed }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_land_surveyed
+			add_ideas = UKR_x_land_survey
+		}
+		ai_will_do = { factor = 2 }
+	}
+}
+UKR_x_cat_lavra = {
+	UKR_x_dec_lavra_funding = {
+		icon = GFX_decision_generic_research
+		cost = 40
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_lavra_academy }
+		available = {
+			has_country_flag = UKR_lavra_academy
+			NOT = { has_country_flag = UKR_x_lavra_funded }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_lavra_funded
+			add_ideas = UKR_x_commission_funded
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = UKR_memory_salvation
+			}
+		}
+	}
+	UKR_x_dec_lavra_publish = {
+		icon = GFX_decision_generic_speech
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_lavra_academy }
+		available = {
+			has_country_flag = UKR_lavra_academy
+			NOT = { has_country_flag = UKR_x_lavra_published }
+			NOT = { has_country_flag = UKR_x_lavra_shelved }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_lavra_published
+			add_ideas = UKR_x_commission_open
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_memory_salvation
+			}
+			modifier = {
+				factor = 0
+				has_country_flag = UKR_memory_deal
+			}
+		}
+	}
+	UKR_x_dec_lavra_shelve = {
+		icon = GFX_decision_generic_protection
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_lavra_academy }
+		available = {
+			has_country_flag = UKR_lavra_academy
+			NOT = { has_country_flag = UKR_x_lavra_published }
+			NOT = { has_country_flag = UKR_x_lavra_shelved }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_lavra_shelved
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_country_flag = UKR_memory_deal
+			}
+		}
+	}
+	UKR_x_dec_lavra_reseal = {
+		icon = GFX_decision_generic_protection
+		cost = 30
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_lavra_sealed }
+		available = {
+			has_country_flag = UKR_lavra_sealed
+			NOT = { has_country_flag = UKR_x_lavra_resealed }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_lavra_resealed
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = UKR_memory_price
+			}
+		}
+	}
+	UKR_x_dec_lavra_log = {
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_lavra_silent }
+		available = {
+			has_country_flag = UKR_lavra_silent
+			NOT = { has_country_flag = UKR_x_lavra_logged }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_lavra_logged
+			add_political_power = 15
+			add_tech_bonus = {
+				bonus = 0.05
+				uses = 1
+				category = land_doctrine
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+UKR_x_cat_state = {
+	UKR_x_dec_rada_session = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = no
+		visible = { has_country_flag = UKR_regime_civic }
+		available = {
+			has_country_flag = UKR_regime_civic
+			has_stability < 0.8
+		}
+		complete_effect = {
+			add_stability = 0.02
+			add_to_variable = { UKR_unity = 5 }
+			add_to_variable = { UKR_mace = -2 }
+			UKR_mech_refresh = yes
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+		}
+	}
+	UKR_x_dec_cossack_circle = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = no
+		visible = { has_country_flag = UKR_regime_cossack }
+		available = {
+			has_country_flag = UKR_regime_cossack
+			has_war_support < 0.8
+		}
+		complete_effect = {
+			add_war_support = 0.03
+			add_to_variable = { UKR_mace = 5 }
+			add_to_variable = { UKR_unity = -2 }
+			UKR_mech_refresh = yes
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				has_war_support < 0.5
+			}
+		}
+	}
+	UKR_x_dec_hetman_chancery = {
+		icon = GFX_decision_generic_political_address
+		cost = 50
+		fire_only_once = yes
+		visible = { has_country_flag = UKR_regime_hetman }
+		available = {
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_x_chancery_built }
+		}
+		complete_effect = {
+			set_country_flag = UKR_x_chancery_built
+			add_ideas = UKR_x_hetman_chancery
+			add_to_variable = { UKR_mace = 8 }
+			add_to_variable = { UKR_unity = -4 }
+			UKR_mech_refresh = yes
+		}
+		ai_will_do = { factor = 2 }
+	}
+}
+UKR_x_cat_cap = {
+	UKR_x_dec_mono_abdicate = {
+		icon = GFX_decision_generic_political_address
+		cost = 40
+		fire_only_once = yes
+		visible = {
+			check_variable = {
+				var = global.aoh_p_monomakh_life
+				value = 1
+				compare = equals
+			}
+			OR = {
+				has_country_flag = UKR_regime_monomakh
+				has_country_flag = UKR_mono_form_banner
+				has_country_flag = UKR_mono_form_charter
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_p_monomakh_life
+				value = 1
+				compare = equals
+			}
+			has_global_flag = UKR_w7_win
+			NOT = { has_country_flag = UKR_mono_abdicated }
+			NOT = { has_country_flag = UKR_mono_left }
+			NOT = { has_country_flag = UKR_mono_removed }
+		}
+		complete_effect = { country_event = aoh_ukr.560 }
+		ai_will_do = { factor = 0 }
+	}
+}

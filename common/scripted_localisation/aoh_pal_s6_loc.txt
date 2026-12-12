@@ -1,0 +1,96 @@
+defined_text = {
+	name = PAL_s6_epi_state
+	text = {
+		trigger = { has_country_flag = PAL_s6_st_split }
+		localization_key = PAL_s6_epi_st_split
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_st_auto }
+		localization_key = PAL_s6_epi_st_auto
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_st_cut }
+		localization_key = PAL_s6_epi_st_cut
+	}
+	text = { localization_key = PAL_s6_epi_st_free }
+}
+defined_text = {
+	name = PAL_s6_epi_person
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_returned_died }
+		localization_key = PAL_s6_epi_pe_returned_died
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_dead_captive }
+		localization_key = PAL_s6_epi_pe_dead_captive
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_dead }
+		localization_key = PAL_s6_epi_pe_dead
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_abdicated }
+		localization_key = PAL_s6_epi_pe_abdicated
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_absalom }
+		localization_key = PAL_s6_epi_pe_absalom
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_age_left }
+		localization_key = PAL_s6_epi_pe_age_left
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_captive }
+		localization_key = PAL_s6_epi_pe_captive
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_desert }
+		localization_key = PAL_s6_epi_pe_desert
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_watch }
+		localization_key = PAL_s6_epi_pe_watch
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_pe_ruler }
+		localization_key = PAL_s6_epi_pe_ruler
+	}
+	text = { localization_key = PAL_s6_epi_pe_none }
+}
+defined_text = {
+	name = PAL_s6_epi_ships
+	text = {
+		trigger = { has_country_flag = PAL_s6_ships_open }
+		localization_key = PAL_s6_epi_sh_open
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_ships_quota }
+		localization_key = PAL_s6_epi_sh_quota
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_ships_away }
+		localization_key = PAL_s6_epi_sh_away
+	}
+	text = { localization_key = PAL_s6_epi_sh_none }
+}
+defined_text = {
+	name = PAL_s6_epi_world
+	text = {
+		trigger = { has_country_flag = PAL_s6_we_ash }
+		localization_key = PAL_s6_epi_we_ash
+	}
+	text = {
+		trigger = { has_country_flag = PAL_s6_we_age }
+		localization_key = PAL_s6_epi_we_age
+	}
+	text = { localization_key = PAL_s6_epi_we_none }
+}
+defined_text = {
+	name = PAL_s6_ships_david
+	text = {
+		trigger = { has_country_flag = PAL_s6_ships_david }
+		localization_key = PAL_s6_ships_david_yes
+	}
+	text = { localization_key = PAL_s6_ships_david_no }
+}

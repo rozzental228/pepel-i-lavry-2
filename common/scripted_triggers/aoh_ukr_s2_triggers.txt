@@ -1,0 +1,9 @@
+UKR_s2_balkan_forced = {
+	OR = {
+		43 = { is_controlled_by = ITA }
+		154 = { is_controlled_by = ITA }
+		155 = { is_controlled_by = UKR }
+		974 = { is_controlled_by = UKR }
+		973 = { is_controlled_by = UKR }
+	}
+}

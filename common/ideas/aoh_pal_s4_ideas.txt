@@ -1,0 +1,116 @@
+ideas = {
+	country = {
+		PAL_s4_rights_all = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				conscription_factor = -0.05
+			}
+		}
+		PAL_s4_oath_only = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+		PAL_s4_temp_law = {
+			picture = generic_disjointed_gov
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = -0.03
+			}
+		}
+		PAL_s4_levy_oath = {
+			picture = generic_manpower_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.1
+				war_support_factor = 0.05
+			}
+		}
+		PAL_s4_sanhedrin_advice = {
+			picture = generic_conference
+			allowed_civil_war = { always = no }
+			modifier = { political_power_gain = 0.1 }
+		}
+		PAL_s4_sanhedrin_court = {
+			picture = generic_commission
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		PAL_s4_status_quo = {
+			picture = generic_local_self_management
+			allowed_civil_war = { always = no }
+			modifier = { stability_factor = 0.02 }
+		}
+		PAL_s4_holy_council = {
+			picture = generic_flexible_foreign_policy
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+			}
+		}
+		PAL_s4_moriah_claim = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = 0.1
+			}
+		}
+		PAL_s4_census_civil = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = 0.02
+			}
+		}
+		PAL_s4_census_tribes = {
+			picture = generic_reserve_divisions
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.1
+				stability_factor = -0.03
+			}
+		}
+		PAL_s4_throne_lands = {
+			picture = generic_democratic_opposition
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.03
+			}
+		}
+		PAL_s4_throne_elders = {
+			picture = generic_king_handled
+			allowed_civil_war = { always = no }
+			modifier = { stability_factor = 0.05 }
+		}
+		PAL_s4_throne_son = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+		PAL_s4_crown_laid = {
+			picture = generic_economic_recovery
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = 0.05
+			}
+		}
+	}
+}

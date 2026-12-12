@@ -7937,6 +7937,30 @@ aoh_ladder_limited_month = {
 				value = 2
 				compare = less_than_or_equals
 			}
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_rung
+				value = 2
+				compare = equals
+			}
+			AND = {
+				158 = { aoh_war_W11a_ITA_ctl_A = yes }
+				2 = { aoh_war_W11a_ITA_ctl_A = yes }
+			}
+		}
+		add_to_variable = { global.aoh_war_W11a_ITA_hold_A = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_state
+				value = 2
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_state
+				value = 2
+				compare = less_than_or_equals
+			}
 		}
 		set_variable = { global.aoh_war_W11a_ITA_hold_A = 0 }
 	}
@@ -10488,7 +10512,6 @@ aoh_ladder_limited_month = {
 				259 = { aoh_war_W8U_ctl_A = yes }
 				834 = { aoh_war_W8U_ctl_A = yes }
 				92 = { aoh_war_W8U_ctl_A = yes }
-				94 = { aoh_war_W8U_ctl_A = yes }
 			}
 		}
 		add_to_variable = { global.aoh_war_W8U_hold_A = 1 }
@@ -12025,7 +12048,6 @@ aoh_ladder_limited_month = {
 				compare = equals
 			}
 			AND = {
-				94 = { aoh_war_P6a_ctl_A = yes }
 				97 = { aoh_war_P6a_ctl_A = yes }
 			}
 		}
@@ -12049,11 +12071,8 @@ aoh_ladder_limited_month = {
 				compare = equals
 			}
 			AND = {
-				94 = { aoh_war_P6a_ctl_A = yes }
 				97 = { aoh_war_P6a_ctl_A = yes }
 				92 = { aoh_war_P6a_ctl_A = yes }
-				95 = { aoh_war_P6a_ctl_A = yes }
-				96 = { aoh_war_P6a_ctl_A = yes }
 			}
 		}
 		add_to_variable = { global.aoh_war_P6a_hold_A = 1 }
@@ -12106,30 +12125,6 @@ aoh_ladder_limited_month = {
 				compare = equals
 			}
 			AND = {
-				94 = { aoh_war_P6aU_ctl_A = yes }
-			}
-		}
-		add_to_variable = { global.aoh_war_P6aU_hold_A = 1 }
-	}
-	else_if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_P6aU_state
-				value = 2
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_P6aU_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_P6aU_rung
-				value = 2
-				compare = equals
-			}
-			AND = {
-				94 = { aoh_war_P6aU_ctl_A = yes }
 				92 = { aoh_war_P6aU_ctl_A = yes }
 			}
 		}
@@ -12461,7 +12456,6 @@ aoh_ladder_limited_month = {
 			}
 			AND = {
 				92 = { aoh_war_W9A_GER_ctl_A = yes }
-				94 = { aoh_war_W9A_GER_ctl_A = yes }
 				93 = { aoh_war_W9A_GER_ctl_A = yes }
 				91 = { aoh_war_W9A_GER_ctl_A = yes }
 			}
@@ -12487,7 +12481,6 @@ aoh_ladder_limited_month = {
 			}
 			AND = {
 				92 = { aoh_war_W9A_GER_ctl_A = yes }
-				94 = { aoh_war_W9A_GER_ctl_A = yes }
 				93 = { aoh_war_W9A_GER_ctl_A = yes }
 				91 = { aoh_war_W9A_GER_ctl_A = yes }
 				43 = { aoh_war_W9A_GER_ctl_A = yes }
@@ -12609,7 +12602,6 @@ aoh_ladder_limited_month = {
 			}
 			AND = {
 				92 = { aoh_war_W9A_FRA_ctl_A = yes }
-				94 = { aoh_war_W9A_FRA_ctl_A = yes }
 				93 = { aoh_war_W9A_FRA_ctl_A = yes }
 				91 = { aoh_war_W9A_FRA_ctl_A = yes }
 			}
@@ -12635,7 +12627,6 @@ aoh_ladder_limited_month = {
 			}
 			AND = {
 				92 = { aoh_war_W9A_FRA_ctl_A = yes }
-				94 = { aoh_war_W9A_FRA_ctl_A = yes }
 				93 = { aoh_war_W9A_FRA_ctl_A = yes }
 				91 = { aoh_war_W9A_FRA_ctl_A = yes }
 				43 = { aoh_war_W9A_FRA_ctl_A = yes }
@@ -12738,7 +12729,6 @@ aoh_ladder_limited_month = {
 				80 = { aoh_war_W9A_ITA_ctl_A = yes }
 				78 = { aoh_war_W9A_ITA_ctl_A = yes }
 				92 = { aoh_war_W9A_ITA_ctl_A = yes }
-				94 = { aoh_war_W9A_ITA_ctl_A = yes }
 				93 = { aoh_war_W9A_ITA_ctl_A = yes }
 				91 = { aoh_war_W9A_ITA_ctl_A = yes }
 				89 = { aoh_war_W9A_ITA_ctl_A = yes }

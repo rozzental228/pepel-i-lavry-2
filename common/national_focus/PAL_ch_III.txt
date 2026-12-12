@@ -14,9 +14,354 @@ focus_tree = {
 	}
 	default = no
 	focus = {
+		id = PAL_dvIII_root
+		icon = GFX_focus_PAL_dvIII_root
+		x = 12
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = PAL_k_zion
+			focus = PAL_d_engedi
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			PAL_dvIII_ideas = yes
+			add_stability = 0.02
+			add_political_power = 15
+		}
+		ai_will_do = {
+			factor = 14
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_salt_pans
+		icon = GFX_focus_PAL_dvIII_salt_pans
+		x = 0
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvIII_root }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 15
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_jar_scrolls
+		icon = GFX_focus_PAL_dvIII_jar_scrolls
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvIII_root }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = electronics
+			}
+			add_political_power = 5
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.6 }
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_faithful_lists
+		icon = GFX_focus_PAL_dvIII_faithful_lists
+		x = 14
+		y = 2
+		cost = 5
+		prerequisite = { focus = PAL_dvIII_root }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_path_council
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_cave_watch
+		icon = GFX_focus_PAL_dvIII_cave_watch
+		x = 18
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvIII_root }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 15
+			add_manpower = 1200
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_covenant
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_desert_survey
+		icon = GFX_focus_PAL_dvIII_desert_survey
+		x = 20
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvIII_root }
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		completion_reward = {
+			air_experience = 10
+			add_tech_bonus = {
+				bonus = 0.1
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.6 }
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_water_pipe
+		icon = GFX_focus_PAL_dvIII_water_pipe
+		x = 0
+		y = 3
+		cost = 7
+		prerequisite = { focus = PAL_dvIII_salt_pans }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_manpower = 1000
+		}
+		ai_will_do = {
+			factor = 9
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_shepherd_cipher
+		icon = GFX_focus_PAL_dvIII_shepherd_cipher
+		x = 8
+		y = 3
+		cost = 7
+		prerequisite = { focus = PAL_dvIII_jar_scrolls }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = land_doctrine
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_cellar_oath
+		icon = GFX_focus_PAL_dvIII_cellar_oath
+		x = 10
+		y = 3
+		cost = 6
+		prerequisite = { focus = PAL_dvIII_faithful_lists }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.04
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 9
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+			modifier = {
+				factor = 1.5
+				has_stability < 0.55
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_wadi_ambush
+		icon = GFX_focus_PAL_dvIII_wadi_ambush
+		x = 18
+		y = 3
+		cost = 7
+		prerequisite = { focus = PAL_dvIII_cave_watch }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 20
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_path_covenant
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_air_post
+		icon = GFX_focus_PAL_dvIII_air_post
+		x = 20
+		y = 3
+		cost = 7
+		prerequisite = { focus = PAL_dvIII_desert_survey }
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		completion_reward = {
+			air_experience = 15
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvIII_lachish_quarry
+		icon = GFX_focus_PAL_dvIII_lachish_quarry
+		x = 0
+		y = 4
+		cost = 6
+		prerequisite = { focus = PAL_dvIII_water_pipe }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	focus = {
 		id = PAL_k_zion
 		icon = GFX_focus_PAL_k_zion
-		x = 4
+		x = 10
 		y = 0
 		cost = 8
 		allow_branch = {
@@ -63,13 +408,34 @@ focus_tree = {
 				}
 			}
 			country_event = aoh_pal.300
+			PAL_dvIII_ideas = yes
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
 	}
 	focus = {
 		id = PAL_d_engedi
 		icon = GFX_focus_PAL_d_engedi
-		x = 8
+		x = 14
 		y = 0
 		cost = 6
 		allow_branch = {
@@ -131,13 +497,24 @@ focus_tree = {
 				set_country_flag = PAL_david_under_watch
 				country_event = aoh_pal.310
 			}
+			PAL_dvIII_ideas = yes
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_david_desert
+			}
+		}
 	}
 	focus = {
 		id = PAL_k_hebron_pact
 		icon = GFX_goal_generic_national_unity
-		x = 2
+		x = 7
 		y = 1
 		cost = 7
 		prerequisite = { focus = PAL_k_zion }
@@ -155,12 +532,36 @@ focus_tree = {
 			PAL_unity_add = yes
 			country_event = aoh_pal.301
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
 	}
 	focus = {
 		id = PAL_k_lands
 		icon = GFX_goal_generic_political_pressure
-		x = 4
+		x = 10
 		y = 2
 		cost = 8
 		prerequisite = { focus = PAL_k_zion }
@@ -172,24 +573,68 @@ focus_tree = {
 			set_variable = { PAL_lands_near = 0 }
 			country_event = aoh_pal.302
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
 	}
 	focus = {
 		id = PAL_k_sinai
 		icon = GFX_focus_PAL_k_sinai
-		x = 6
+		x = 12
 		y = 2
 		cost = 6
 		prerequisite = { focus = PAL_k_zion }
 		allow_branch = { has_global_flag = aoh_war_W4_won_A }
 		available = { has_global_flag = aoh_war_W4_won_A }
 		completion_reward = { country_event = aoh_pal.304 }
-		ai_will_do = { factor = 15 }
+		ai_will_do = {
+			factor = 15
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
 	}
 	focus = {
 		id = PAL_d_council
 		icon = GFX_goal_generic_construct_civilian
-		x = 7
+		x = 15
 		y = 1
 		cost = 6
 		prerequisite = { focus = PAL_d_engedi }
@@ -206,12 +651,26 @@ focus_tree = {
 			else = { add_ideas = PAL_s3_admin_lands }
 			country_event = aoh_pal.313
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_david_desert
+			}
+		}
 	}
 	focus = {
 		id = PAL_d_adullam
 		icon = GFX_focus_PAL_d_adullam
-		x = 9
+		x = 17
 		y = 1
 		cost = 6
 		prerequisite = { focus = PAL_d_engedi }
@@ -227,12 +686,20 @@ focus_tree = {
 				factor = 2
 				has_country_flag = PAL_david_desert
 			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_david_desert
+			}
 		}
 	}
 	focus = {
 		id = PAL_k_neighbors
 		icon = GFX_goal_generic_improve_relations
-		x = -2
+		x = 4
 		y = 2
 		cost = 7
 		prerequisite = { focus = PAL_k_hebron_pact }
@@ -252,12 +719,32 @@ focus_tree = {
 			country_event = aoh_pal.306
 			country_event = aoh_pal.322
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
 	}
 	focus = {
 		id = PAL_k_jordan
 		icon = GFX_focus_PAL_k_jordan
-		x = 0
+		x = 6
 		y = 2
 		cost = 7
 		prerequisite = { focus = PAL_k_hebron_pact }
@@ -274,12 +761,32 @@ focus_tree = {
 			aoh_p_david_design_p10 = yes
 			country_event = aoh_pal.322
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = {
+					var = global.aoh_p_david_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_david_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_david
+			}
+		}
 	}
 	focus = {
 		id = PAL_III_end_d
 		icon = GFX_focus_PAL_III_end_d
-		x = 8
+		x = 16
 		y = 2
 		cost = 8
 		prerequisite = { focus = PAL_d_council }
@@ -293,12 +800,22 @@ focus_tree = {
 			aoh_chapter_4_close = yes
 			country_event = aoh_pal.314
 		}
-		ai_will_do = { factor = 40 }
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = PAL_david_desert
+			}
+		}
 	}
 	focus = {
 		id = PAL_III_end_k
 		icon = GFX_focus_PAL_III_end_k
-		x = 3
+		x = 12
 		y = 3
 		cost = 10
 		prerequisite = { focus = PAL_k_lands }
@@ -317,6 +834,16 @@ focus_tree = {
 			aoh_chapter_4_close = yes
 			country_event = aoh_pal.315
 		}
-		ai_will_do = { factor = 40 }
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.6 }
+			}
+		}
 	}
 }

@@ -1,0 +1,143 @@
+﻿division_template = {
+	name = "Jalkaväkidivisioona (mobilisaatio)"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+		infantry = {
+			x = 1
+			y = 2
+		}
+		artillery_brigade = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		location = 9206
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 3122
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11105
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 3083
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 9206
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 66
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6009
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 3117
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 9206
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6013
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11211
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 169
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 9206
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6141
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11105
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 3083
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 9206
+		division_template = "Jalkaväkidivisioona (mobilisaatio)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}

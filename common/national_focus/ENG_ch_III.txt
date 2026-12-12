@@ -46,8 +46,55 @@ focus_tree = {
 			add_war_support = 0.03
 			country_event = aoh_eng.11
 			country_event = aoh_eng.231
+			if = {
+				limit = { has_country_flag = ENG_path_round }
+				if = {
+					limit = { has_idea = ENG_idea_round_IIb }
+					swap_ideas = {
+						remove_idea = ENG_idea_round_IIb
+						add_idea = ENG_idea_round_III
+					}
+				}
+				else = { add_ideas = ENG_idea_round_III }
+			}
+			if = {
+				limit = { has_country_flag = ENG_path_watch }
+				if = {
+					limit = { has_idea = ENG_idea_watch_IIb }
+					swap_ideas = {
+						remove_idea = ENG_idea_watch_IIb
+						add_idea = ENG_idea_watch_III
+					}
+				}
+				else = { add_ideas = ENG_idea_watch_III }
+			}
+			if = {
+				limit = { has_country_flag = ENG_modern }
+				if = {
+					limit = { has_idea = ENG_idea_modern_IIb }
+					swap_ideas = {
+						remove_idea = ENG_idea_modern_IIb
+						add_idea = ENG_idea_modern_III
+					}
+				}
+				else = { add_ideas = ENG_idea_modern_III }
+			}
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.5
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ENG_033
@@ -94,7 +141,21 @@ focus_tree = {
 			country_event = aoh_eng.11
 			country_event = aoh_eng.230
 		}
-		ai_will_do = { factor = 60 }
+		ai_will_do = {
+			factor = 60
+			modifier = {
+				factor = 1.5
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ENG_035
@@ -118,7 +179,23 @@ focus_tree = {
 			set_country_flag = ENG_p2_w6_won
 			country_event = aoh_eng.12
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ENG_037
@@ -173,7 +250,27 @@ focus_tree = {
 			add_war_support = -0.05
 			country_event = aoh_eng.232
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 0.5
+				has_stability < 0.4
+			}
+			modifier = {
+				factor = 0.6
+				has_war_support < 0.35
+			}
+		}
 	}
 	focus = {
 		id = ENG_038
@@ -209,7 +306,27 @@ focus_tree = {
 			add_political_power = -10
 			country_event = aoh_eng.233
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 0.5
+				has_stability < 0.4
+			}
+			modifier = {
+				factor = 0.6
+				has_political_power < 25
+			}
+		}
 	}
 	focus = {
 		id = ENG_036
@@ -231,7 +348,23 @@ focus_tree = {
 				add_stability = -0.02
 			}
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ENG_039
@@ -258,7 +391,23 @@ focus_tree = {
 			set_country_flag = ENG_p2_avalon
 			country_event = aoh_eng.13
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ENG_040
@@ -280,7 +429,23 @@ focus_tree = {
 			}
 			country_event = aoh_eng.236
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ENG_041
@@ -296,7 +461,23 @@ focus_tree = {
 			set_country_flag = ENG_p2_protocol
 			country_event = aoh_eng.205
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ENG_042
@@ -310,6 +491,492 @@ focus_tree = {
 			aoh_chapter_4_close = yes
 			country_event = aoh_eng.206
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.3
+				has_country_flag = ENG_path_watch
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_round
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_channel_forts
+		icon = GFX_focus_ENG_dvIII_channel_forts
+		x = 8
+		y = 1
+		cost = 7
+		prerequisite = { focus = ENG_034 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = -10
+		}
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 1.6
+				has_country_flag = ENG_modern
+			}
+			modifier = {
+				factor = 0.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.5
+				has_political_power < 30
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_home_guard
+		icon = GFX_focus_ENG_dvIII_home_guard
+		x = 10
+		y = 1
+		cost = 6
+		prerequisite = { focus = ENG_034 }
+		completion_reward = {
+			add_manpower = 10000
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 25
+			modifier = {
+				factor = 0.7
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war_support < 0.4
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_dover_patrol
+		icon = GFX_focus_ENG_dvIII_dover_patrol
+		x = 12
+		y = 1
+		cost = 7
+		prerequisite = { focus = ENG_034 }
+		completion_reward = {
+			navy_experience = 20
+			add_ideas = ENG_idea_dvIII_dover
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 25
+			modifier = {
+				factor = 0.7
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war_support < 0.4
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_radar_chain
+		icon = GFX_focus_ENG_dvIII_radar_chain
+		x = 14
+		y = 2
+		cost = 6
+		prerequisite = { focus = ENG_dvIII_dover_patrol }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = light_fighter
+			}
+			air_experience = 15
+		}
+		ai_will_do = {
+			factor = 25
+			modifier = {
+				factor = 0.7
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.1
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_operations_lab
+		icon = GFX_focus_ENG_dvIII_operations_lab
+		x = 16
+		y = 3
+		cost = 6
+		prerequisite = { focus = ENG_dvIII_spitfire_plant }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = electronics
+			}
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 35
+			modifier = {
+				factor = 1.5
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_modern
+			}
+			modifier = {
+				factor = 0.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.1
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_rationing
+		icon = GFX_focus_ENG_dvIII_rationing
+		x = 18
+		y = 1
+		cost = 6
+		prerequisite = { focus = ENG_034 }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 10
+			add_war_support = -0.01
+		}
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 0.8
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_modern
+			}
+			modifier = {
+				factor = 0.7
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 0.6
+				NOT = { has_stability < 0.75 }
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 0.5
+				has_country_flag = ENG_path_watch
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_spitfire_plant
+		icon = GFX_focus_ENG_dvIII_spitfire_plant
+		x = 8
+		y = 2
+		cost = 7
+		prerequisite = { focus = ENG_dvIII_channel_forts }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = industry
+			}
+			add_ideas = ENG_idea_dvIII_spitfire
+		}
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 1.6
+				has_country_flag = ENG_modern
+			}
+			modifier = {
+				factor = 0.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.1
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_bunkers
+		icon = GFX_focus_ENG_dvIII_bunkers
+		x = 10
+		y = 2
+		cost = 7
+		prerequisite = { focus = ENG_dvIII_home_guard }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 100
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 300
+			}
+			army_experience = 15
+		}
+		ai_will_do = {
+			factor = 25
+			modifier = {
+				factor = 0.7
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.1
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_fighter_command
+		icon = GFX_focus_ENG_dvIII_fighter_command
+		x = 14
+		y = 3
+		cost = 7
+		prerequisite = { focus = ENG_dvIII_radar_chain }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_1
+				amount = 100
+			}
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 25
+			modifier = {
+				factor = 0.7
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.1
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ENG_dvIII_cipher_room
+		icon = GFX_focus_ENG_dvIII_cipher_room
+		x = 16
+		y = 4
+		cost = 7
+		prerequisite = { focus = ENG_dvIII_operations_lab }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = naval_doctrine
+			}
+			navy_experience = 10
+		}
+		ai_will_do = {
+			factor = 35
+			modifier = {
+				factor = 1.5
+				has_country_flag = ENG_path_round
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = ENG_path_watch
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = ENG_modern
+			}
+			modifier = {
+				factor = 0.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.1
+				has_war = no
+			}
+		}
 	}
 }

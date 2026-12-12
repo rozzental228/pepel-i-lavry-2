@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		id = USA_s3_ocean_no_wall
 		icon = GFX_goal_generic_navy_anti_submarine
-		x = 1
+		x = 5
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -42,8 +42,37 @@ focus_tree = {
 				country_event = aoh_usa.200
 			}
 			else = { country_event = aoh_usa.201 }
+			if = {
+				limit = { has_idea = USA_c2b_compromise }
+				remove_ideas = USA_c2b_compromise
+			}
+			if = {
+				limit = { has_idea = USA_c2b_rights_front }
+				remove_ideas = USA_c2b_rights_front
+			}
+			if = {
+				limit = { has_idea = USA_c2b_quiet_ledger }
+				remove_ideas = USA_c2b_quiet_ledger
+			}
+			if = {
+				limit = { has_country_flag = USA_refugees_open }
+				add_ideas = USA_c3_open_harbors
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = USA_refugees_closed }
+					add_ideas = USA_c3_closed_harbors
+				}
+				else = { add_ideas = USA_c3_two_shores }
+			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_two_ocean_fleet
@@ -54,7 +83,17 @@ focus_tree = {
 		prerequisite = { focus = USA_s3_ocean_no_wall }
 		mutually_exclusive = { focus = USA_s3_iron_coastline }
 		completion_reward = { country_event = aoh_usa.203 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_cabinet_roosevelt
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_iron_coastline
@@ -65,7 +104,17 @@ focus_tree = {
 		prerequisite = { focus = USA_s3_ocean_no_wall }
 		mutually_exclusive = { focus = USA_s3_two_ocean_fleet }
 		completion_reward = { country_event = aoh_usa.204 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_cabinet_coalition
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_peacetime_draft
@@ -78,7 +127,13 @@ focus_tree = {
 			focus = USA_s3_iron_coastline
 		}
 		completion_reward = { country_event = aoh_usa.205 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_caribbean_belt
@@ -91,7 +146,13 @@ focus_tree = {
 			focus = USA_s3_iron_coastline
 		}
 		completion_reward = { country_event = aoh_usa.206 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_war_cabinet_split
@@ -101,7 +162,13 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = USA_s3_peacetime_draft }
 		completion_reward = { country_event = aoh_usa.207 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_lincoln_league
@@ -111,7 +178,13 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = USA_s3_war_cabinet_split }
 		completion_reward = { country_event = aoh_usa.208 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_europe_verdict
@@ -135,7 +208,13 @@ focus_tree = {
 				else = { country_event = aoh_usa.212 }
 			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s3_two_shores
@@ -148,6 +227,456 @@ focus_tree = {
 			country_event = aoh_usa.213
 			aoh_chapter_4_close = yes
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_arsenal_democracy
+		icon = GFX_focus_USA_dvIII_arsenal_democracy
+		x = 6
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s3_ocean_no_wall }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = USA_dv_arsenal
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_doctrine_coast
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_strategic_stockpile
+		icon = GFX_focus_USA_dvIII_strategic_stockpile
+		x = 6
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvIII_arsenal_democracy }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_doctrine_coast
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_army_expansion
+		icon = GFX_focus_USA_dvIII_army_expansion
+		x = 4
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s3_ocean_no_wall }
+		completion_reward = {
+			add_manpower = 10000
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 2.5
+				has_country_flag = USA_doctrine_coast
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_coast_artillery
+		icon = GFX_focus_USA_dvIII_coast_artillery
+		x = 4
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvIII_army_expansion }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 600
+				producer = USA
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 2.5
+				has_country_flag = USA_doctrine_coast
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_carrier_program
+		icon = GFX_focus_USA_dvIII_carrier_program
+		x = 8
+		y = 1
+		cost = 8
+		prerequisite = { focus = USA_s3_ocean_no_wall }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+			modifier = {
+				factor = 2.5
+				has_country_flag = USA_doctrine_fleet
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_convoy_escorts
+		icon = GFX_focus_USA_dvIII_convoy_escorts
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvIII_carrier_program }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy_1
+				amount = 60
+				producer = USA
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = dd_tech
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+			modifier = {
+				factor = 2.5
+				has_country_flag = USA_doctrine_fleet
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_bomber_tests
+		icon = GFX_focus_USA_dvIII_bomber_tests
+		x = 4
+		y = 3
+		cost = 7
+		prerequisite = { focus = USA_dvIII_coast_artillery }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = tactical_bomber
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_doctrine_fleet
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_ordnance_research
+		icon = GFX_focus_USA_dvIII_ordnance_research
+		x = 8
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_dvIII_convoy_escorts }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = artillery
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = armor
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_neutrality_revision
+		icon = GFX_focus_USA_dvIII_neutrality_revision
+		x = 10
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s3_ocean_no_wall }
+		completion_reward = {
+			add_war_support = 0.03
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+		}
+	}
+	focus = {
+		id = USA_dvIII_bipartisan_cabinet
+		icon = GFX_focus_USA_dvIII_bipartisan_cabinet
+		x = 10
+		y = 2
+		cost = 7
+		prerequisite = { focus = USA_dvIII_neutrality_revision }
+		completion_reward = { add_stability = 0.03 }
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+		}
 	}
 }

@@ -1,0 +1,458 @@
+ideas = {
+	country = {
+		ITA_idea_dvI_roman_roads = {
+			picture = generic_railroads
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.05
+				production_speed_buildings_factor = 0.08
+			}
+		}
+		ITA_idea_dvI_public_order = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = -0.02
+			}
+		}
+		ITA_idea_dvI_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				production_speed_buildings_factor = 0.03
+			}
+		}
+		ITA_idea_dvI_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.09
+				consumer_goods_factor = -0.02
+			}
+		}
+		ITA_idea_dvI_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.03
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+				production_speed_buildings_factor = 0.03
+			}
+		}
+		ITA_idea_dvI_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+				production_speed_buildings_factor = 0.03
+			}
+		}
+		ITA_idea_dvII_annona = {
+			picture = generic_logistics
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.05
+				stability_factor = -0.02
+			}
+		}
+		ITA_idea_dvII_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				army_org_factor = 0.02
+			}
+		}
+		ITA_idea_dvII_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.06
+				consumer_goods_factor = -0.02
+				army_org_factor = 0.02
+			}
+		}
+		ITA_idea_dvII_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.05
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+			}
+		}
+		ITA_idea_dvII_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+				army_org_factor = 0.02
+			}
+		}
+		ITA_idea_dvIIb_adriatic_supply = {
+			picture = generic_convoys
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.05
+				navy_org_factor = 0.05
+			}
+		}
+		ITA_idea_dvIIb_client_levy = {
+			picture = generic_manpower_bonus
+			removal_cost = -1
+			modifier = {
+				land_reinforce_rate = 0.1
+				stability_factor = -0.03
+			}
+		}
+		ITA_idea_dvIIb_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				supply_consumption_factor = -0.03
+			}
+		}
+		ITA_idea_dvIIb_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.06
+				consumer_goods_factor = -0.02
+				supply_consumption_factor = -0.03
+			}
+		}
+		ITA_idea_dvIIb_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.03
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+				supply_consumption_factor = -0.03
+			}
+		}
+		ITA_idea_dvIIb_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+				supply_consumption_factor = -0.03
+			}
+		}
+		ITA_idea_dvIII_alpine_wall = {
+			picture = generic_fortify_the_borders
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.05
+				supply_consumption_factor = -0.03
+			}
+		}
+		ITA_idea_dvIII_home_overload = {
+			picture = generic_war_preparation
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = 0.08
+				stability_factor = -0.03
+				war_support_factor = 0.05
+			}
+		}
+		ITA_idea_dvIII_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				land_reinforce_rate = 0.03
+			}
+		}
+		ITA_idea_dvIII_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.06
+				consumer_goods_factor = -0.02
+				land_reinforce_rate = 0.03
+			}
+		}
+		ITA_idea_dvIII_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.03
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+				land_reinforce_rate = 0.03
+			}
+		}
+		ITA_idea_dvIII_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+				land_reinforce_rate = 0.03
+			}
+		}
+		ITA_idea_dvIV_garrison_fatigue = {
+			picture = generic_reserve_divisions
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				stability_factor = -0.02
+			}
+		}
+		ITA_idea_dvIV_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				army_defence_factor = 0.04
+			}
+		}
+		ITA_idea_dvIV_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.06
+				consumer_goods_factor = -0.02
+				army_defence_factor = 0.04
+			}
+		}
+		ITA_idea_dvIV_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.03
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+				army_defence_factor = 0.04
+			}
+		}
+		ITA_idea_dvIV_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+				army_defence_factor = 0.04
+			}
+		}
+		ITA_idea_dvV_barkenko_index = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.03
+			}
+		}
+		ITA_idea_dvV_eastern_watch = {
+			picture = generic_fortify_the_borders
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+		ITA_idea_dvV_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				research_speed_factor = 0.03
+			}
+		}
+		ITA_idea_dvV_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.06
+				consumer_goods_factor = -0.02
+				research_speed_factor = 0.03
+			}
+		}
+		ITA_idea_dvV_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.03
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+				research_speed_factor = 0.03
+			}
+		}
+		ITA_idea_dvV_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.09
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+			}
+		}
+		ITA_idea_dvVI_long_lines = {
+			picture = generic_supply_lines
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = 0.05
+				army_speed_factor = -0.05
+			}
+		}
+		ITA_idea_dvVI_exhausted_rear = {
+			picture = generic_secret_police
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.03
+				consumer_goods_factor = 0.05
+			}
+		}
+		ITA_idea_dvVI_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				navy_org_factor = 0.03
+			}
+		}
+		ITA_idea_dvVI_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.06
+				consumer_goods_factor = -0.02
+				navy_org_factor = 0.03
+			}
+		}
+		ITA_idea_dvVI_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.03
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+				navy_org_factor = 0.03
+			}
+		}
+		ITA_idea_dvVI_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+				navy_org_factor = 0.03
+			}
+		}
+		ITA_idea_dvVII_containment = {
+			picture = generic_fortify_the_borders
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.06
+				stability_factor = -0.02
+			}
+		}
+		ITA_idea_dvVII_path_c = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+				conscription_factor = 0.03
+				political_power_factor = 0.03
+			}
+		}
+		ITA_idea_dvVII_path_a = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = 0.03
+				production_speed_buildings_factor = 0.06
+				consumer_goods_factor = -0.02
+				political_power_factor = 0.03
+			}
+		}
+		ITA_idea_dvVII_path_d = {
+			picture = generic_political_support
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				army_org_factor = 0.03
+				industrial_capacity_factory = 0.03
+				stability_factor = -0.03
+				political_power_factor = 0.03
+			}
+		}
+		ITA_idea_dvVII_path_m = {
+			picture = generic_research_bonus
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.05
+				war_support_factor = -0.03
+				political_power_factor = 0.03
+			}
+		}
+	}
+}

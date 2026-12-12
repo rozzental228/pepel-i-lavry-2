@@ -1,3 +1,10 @@
+ITA_cat_return = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = ITA }
+	}
+	visible = { tag = ITA }
+}
 ITA_senate_cat = {
 	icon = GFX_decision_category_generic_political_actions
 	scripted_gui = aoh_pn_ITA_senate

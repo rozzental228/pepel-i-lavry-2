@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		id = CHI_3_1a_qin_great_roads
 		icon = GFX_goal_generic_construct_infrastructure
-		x = 1
+		x = 4
 		y = 0
 		cost = 8
 		mutually_exclusive = { focus = CHI_3_1b_mao_agrarian_republic }
@@ -39,13 +39,43 @@ focus_tree = {
 				has_country_flag = aoh_tskip_3
 			}
 		}
-		completion_reward = { country_event = aoh_chi.150 }
-		ai_will_do = { factor = 100 }
+		completion_reward = {
+			country_event = aoh_chi.150
+			remove_ideas = CHI_dv_q_IIb
+			remove_ideas = CHI_dv_m_IIb
+			remove_ideas = CHI_dv_k_IIb
+			if = {
+				limit = { has_country_flag = CHI_path_kmt }
+				add_ideas = CHI_dv_k_III
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = CHI_path_qin }
+					add_ideas = CHI_dv_q_III
+				}
+				else = { add_ideas = CHI_dv_m_III }
+			}
+		}
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_1b_mao_agrarian_republic
 		icon = GFX_goal_generic_construct_infrastructure
-		x = 5
+		x = 8
 		y = 0
 		cost = 8
 		mutually_exclusive = { focus = CHI_3_1a_qin_great_roads }
@@ -68,13 +98,43 @@ focus_tree = {
 				has_country_flag = aoh_tskip_3
 			}
 		}
-		completion_reward = { country_event = aoh_chi.156 }
-		ai_will_do = { factor = 100 }
+		completion_reward = {
+			country_event = aoh_chi.156
+			remove_ideas = CHI_dv_q_IIb
+			remove_ideas = CHI_dv_m_IIb
+			remove_ideas = CHI_dv_k_IIb
+			if = {
+				limit = { has_country_flag = CHI_path_kmt }
+				add_ideas = CHI_dv_k_III
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = CHI_path_qin }
+					add_ideas = CHI_dv_q_III
+				}
+				else = { add_ideas = CHI_dv_m_III }
+			}
+		}
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_2a_qin_new_wall
 		icon = GFX_goal_generic_fortify_city
-		x = 0
+		x = 4
 		y = 1
 		cost = 8
 		prerequisite = { focus = CHI_3_1a_qin_great_roads }
@@ -86,12 +146,26 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_chi.151 }
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_3a_qin_bureau_of_weights
 		icon = GFX_goal_generic_scientific_exchange
-		x = 2
+		x = 6
 		y = 1
 		cost = 7
 		prerequisite = { focus = CHI_3_1a_qin_great_roads }
@@ -106,12 +180,26 @@ focus_tree = {
 			country_event = aoh_chi.152
 			country_event = aoh_chi.167
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_6_watching_europe_burn
 		icon = GFX_goal_generic_political_pressure
-		x = 7
+		x = 18
 		y = 2
 		cost = 6
 		allow_branch = {
@@ -136,12 +224,26 @@ focus_tree = {
 			country_event = aoh_chi.163
 			country_event = aoh_chi.168
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_2b_mao_peoples_militia
 		icon = GFX_goal_generic_defence
-		x = 4
+		x = 8
 		y = 1
 		cost = 7
 		prerequisite = { focus = CHI_3_1b_mao_agrarian_republic }
@@ -153,12 +255,26 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_chi.157 }
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_3b_mao_rectification
 		icon = GFX_goal_generic_scientific_exchange
-		x = 6
+		x = 10
 		y = 1
 		cost = 7
 		prerequisite = { focus = CHI_3_1b_mao_agrarian_republic }
@@ -173,12 +289,26 @@ focus_tree = {
 			country_event = aoh_chi.158
 			country_event = aoh_chi.167
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_4a_qin_drift_census
 		icon = GFX_goal_generic_intelligence_exchange
-		x = 1
+		x = 4
 		y = 2
 		cost = 6
 		prerequisite = { focus = CHI_3_2a_qin_new_wall }
@@ -215,12 +345,26 @@ focus_tree = {
 			}
 			else = { country_event = aoh_chi.154 }
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_7_eastern_border_watch
 		icon = GFX_focus_CHI_3_7_eastern_border_watch
-		x = 7
+		x = 18
 		y = 3
 		cost = 5
 		prerequisite = { focus = CHI_3_6_watching_europe_burn }
@@ -232,12 +376,26 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_chi.164 }
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_4b_mao_ghosts_of_xian
 		icon = GFX_goal_generic_secret_weapon
-		x = 5
+		x = 8
 		y = 2
 		cost = 7
 		prerequisite = { focus = CHI_3_2b_mao_peoples_militia }
@@ -260,12 +418,26 @@ focus_tree = {
 				country_event = aoh_chi.161
 			}
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_5a_qin_price_of_terror
 		icon = GFX_goal_generic_political_pressure
-		x = 1
+		x = 4
 		y = 3
 		cost = 7
 		prerequisite = { focus = CHI_3_4a_qin_drift_census }
@@ -280,12 +452,26 @@ focus_tree = {
 			country_event = aoh_chi.155
 			set_country_flag = CHI_s3_inner_line_done
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_5b_mao_red_industry
 		icon = GFX_goal_generic_construct_infrastructure
-		x = 5
+		x = 8
 		y = 3
 		cost = 8
 		prerequisite = { focus = CHI_3_4b_mao_ghosts_of_xian }
@@ -300,12 +486,26 @@ focus_tree = {
 			country_event = aoh_chi.162
 			set_country_flag = CHI_s3_inner_line_done
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = CHI_3_8_eastern_armistice_tally
 		icon = GFX_focus_CHI_3_8_eastern_armistice_tally
-		x = 4
+		x = 20
 		y = 4
 		cost = 5
 		prerequisite = { focus = CHI_3_7_eastern_border_watch }
@@ -333,6 +533,582 @@ focus_tree = {
 			}
 			else = { add_stability = 0.02 }
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_jap_border_done
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_rail_trunks
+		icon = GFX_focus_CHI_dvIII_rail_trunks
+		x = 0
+		y = 1
+		cost = 7
+		prerequisite = {
+			focus = CHI_3_1a_qin_great_roads
+			focus = CHI_3_1b_mao_agrarian_republic
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 24
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 60 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_county_stations
+		icon = GFX_focus_CHI_dvIII_county_stations
+		x = 0
+		y = 2
+		cost = 7
+		prerequisite = { focus = CHI_dvIII_rail_trunks }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = CHI_dv_county_posts
+		}
+		ai_will_do = {
+			factor = 24
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 60 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_heavy_works
+		icon = GFX_focus_CHI_dvIII_heavy_works
+		x = 2
+		y = 2
+		cost = 9
+		prerequisite = { focus = CHI_dvIII_rail_trunks }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+		}
+		ai_will_do = {
+			factor = 24
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 60 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_new_army_corps
+		icon = GFX_focus_CHI_dvIII_new_army_corps
+		x = 12
+		y = 1
+		cost = 7
+		prerequisite = {
+			focus = CHI_3_1a_qin_great_roads
+			focus = CHI_3_1b_mao_agrarian_republic
+		}
+		completion_reward = {
+			add_manpower = 50000
+			army_experience = 15
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_wall_engineers
+		icon = GFX_focus_CHI_dvIII_wall_engineers
+		x = 12
+		y = 2
+		cost = 8
+		prerequisite = { focus = CHI_dvIII_new_army_corps }
+		completion_reward = {
+			army_experience = 20
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_frontier_rifles
+		icon = GFX_focus_CHI_dvIII_frontier_rifles
+		x = 14
+		y = 2
+		cost = 7
+		prerequisite = { focus = CHI_dvIII_new_army_corps }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 600
+				producer = CHI
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment_1
+				amount = 80
+				producer = CHI
+			}
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_air_district
+		icon = GFX_focus_CHI_dvIII_air_district
+		x = 16
+		y = 3
+		cost = 7
+		prerequisite = {
+			focus = CHI_dvIII_wall_engineers
+			focus = CHI_dvIII_frontier_rifles
+		}
+		completion_reward = {
+			air_experience = 20
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_0
+				amount = 40
+				producer = CHI
+			}
+		}
+		ai_will_do = {
+			factor = 14
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 60 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_factory_aviation
+		icon = GFX_focus_CHI_dvIII_factory_aviation
+		x = 16
+		y = 4
+		cost = 9
+		prerequisite = { focus = CHI_dvIII_air_district }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = light_fighter
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 14
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 60 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_chemistry_inst
+		icon = GFX_focus_CHI_dvIII_chemistry_inst
+		x = 22
+		y = 3
+		cost = 6
+		prerequisite = {
+			focus = CHI_dvIII_county_stations
+			focus = CHI_dvIII_heavy_works
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = industry
+			}
+			add_ideas = CHI_dv_war_chemistry
+		}
+		ai_will_do = {
+			factor = 18
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_radio_works
+		icon = GFX_focus_CHI_dvIII_radio_works
+		x = 22
+		y = 4
+		cost = 7
+		prerequisite = { focus = CHI_dvIII_chemistry_inst }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = electronics
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+		ai_will_do = {
+			factor = 18
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_academy_unified
+		icon = GFX_focus_CHI_dvIII_academy_unified
+		x = 22
+		y = 5
+		cost = 8
+		prerequisite = { focus = CHI_dvIII_radio_works }
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = armor
+			}
+		}
+		ai_will_do = {
+			factor = 18
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = CHI_path_qin
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_tax_reform
+		icon = GFX_focus_CHI_dvIII_tax_reform
+		x = 24
+		y = 1
+		cost = 6
+		prerequisite = {
+			focus = CHI_3_1a_qin_great_roads
+			focus = CHI_3_1b_mao_agrarian_republic
+		}
+		completion_reward = {
+			add_political_power = 30
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = { CHI_m_mandate < 40 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_clique_oaths
+		icon = GFX_focus_CHI_dvIII_clique_oaths
+		x = 24
+		y = 2
+		cost = 8
+		prerequisite = { focus = CHI_dvIII_tax_reform }
+		completion_reward = {
+			CHI_m_init = yes
+			add_to_variable = { CHI_m_mandate = 6 }
+			CHI_m_clamp = yes
+			CHI_m_init = yes
+			CHI_m_advance_clique = yes
+			CHI_m_clamp = yes
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = CHI_path_kmt
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = CHI_path_mao
+			}
+			modifier = {
+				factor = 1.5
+				check_variable = { CHI_m_mandate < 40 }
+			}
+		}
 	}
 }

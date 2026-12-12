@@ -811,6 +811,7 @@ aoh_war_W11e_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = FRA
+									has_country_flag = aoh_war_W11e_pre_guar_FRA
 								}
 							}
 						}
@@ -1023,6 +1024,7 @@ aoh_war_W11e_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = FRA
+										has_country_flag = aoh_war_W11e_pre_guar_FRA
 									}
 								}
 							}
@@ -1255,6 +1257,7 @@ aoh_war_W11e_ai_step = {
 						}
 						is_in_faction_with = FRA
 						has_guaranteed = FRA
+						has_country_flag = aoh_war_W11e_pre_guar_FRA
 					}
 					aoh_war_W11e_can_intervene_B = yes
 				}
@@ -1450,6 +1453,7 @@ aoh_war_P1_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = SPR
+									has_country_flag = aoh_war_P1_pre_guar_SPR
 								}
 							}
 						}
@@ -1662,6 +1666,7 @@ aoh_war_P1_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = SPR
+										has_country_flag = aoh_war_P1_pre_guar_SPR
 									}
 								}
 							}
@@ -1894,6 +1899,7 @@ aoh_war_P1_ai_step = {
 						}
 						is_in_faction_with = SPR
 						has_guaranteed = SPR
+						has_country_flag = aoh_war_P1_pre_guar_SPR
 					}
 					aoh_war_P1_can_intervene_B = yes
 				}
@@ -2089,6 +2095,7 @@ aoh_war_P2_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = BEL
+									has_country_flag = aoh_war_P2_pre_guar_BEL
 								}
 							}
 						}
@@ -2301,6 +2308,7 @@ aoh_war_P2_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = BEL
+										has_country_flag = aoh_war_P2_pre_guar_BEL
 									}
 								}
 							}
@@ -2533,6 +2541,7 @@ aoh_war_P2_ai_step = {
 						}
 						is_in_faction_with = BEL
 						has_guaranteed = BEL
+						has_country_flag = aoh_war_P2_pre_guar_BEL
 					}
 					aoh_war_P2_can_intervene_B = yes
 				}
@@ -3367,6 +3376,7 @@ aoh_war_W11a_GER_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = GER
+									has_country_flag = aoh_war_W11a_GER_pre_guar_GER
 								}
 							}
 						}
@@ -3489,6 +3499,7 @@ aoh_war_W11a_GER_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = GER
+										has_country_flag = aoh_war_W11a_GER_pre_guar_GER
 									}
 								}
 							}
@@ -3631,6 +3642,7 @@ aoh_war_W11a_GER_ai_step = {
 						}
 						is_in_faction_with = GER
 						has_guaranteed = GER
+						has_country_flag = aoh_war_W11a_GER_pre_guar_GER
 					}
 					aoh_war_W11a_GER_can_intervene_B = yes
 				}
@@ -3826,6 +3838,7 @@ aoh_war_W11a_ITA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = ITA
+									has_country_flag = aoh_war_W11a_ITA_pre_guar_ITA
 								}
 							}
 						}
@@ -3948,6 +3961,7 @@ aoh_war_W11a_ITA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = ITA
+										has_country_flag = aoh_war_W11a_ITA_pre_guar_ITA
 									}
 								}
 							}
@@ -4090,6 +4104,7 @@ aoh_war_W11a_ITA_ai_step = {
 						}
 						is_in_faction_with = ITA
 						has_guaranteed = ITA
+						has_country_flag = aoh_war_W11a_ITA_pre_guar_ITA
 					}
 					aoh_war_W11a_ITA_can_intervene_B = yes
 				}
@@ -4285,6 +4300,7 @@ aoh_war_P6_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = AUS
+									has_country_flag = aoh_war_P6_pre_guar_AUS
 								}
 							}
 						}
@@ -4497,6 +4513,7 @@ aoh_war_P6_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = AUS
+										has_country_flag = aoh_war_P6_pre_guar_AUS
 									}
 								}
 							}
@@ -4729,6 +4746,7 @@ aoh_war_P6_ai_step = {
 						}
 						is_in_faction_with = AUS
 						has_guaranteed = AUS
+						has_country_flag = aoh_war_P6_pre_guar_AUS
 					}
 					aoh_war_P6_can_intervene_B = yes
 				}
@@ -4924,6 +4942,7 @@ aoh_war_P7_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = DEN
+									has_country_flag = aoh_war_P7_pre_guar_DEN
 								}
 							}
 						}
@@ -5136,6 +5155,7 @@ aoh_war_P7_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = DEN
+										has_country_flag = aoh_war_P7_pre_guar_DEN
 									}
 								}
 							}
@@ -5368,6 +5388,7 @@ aoh_war_P7_ai_step = {
 						}
 						is_in_faction_with = DEN
 						has_guaranteed = DEN
+						has_country_flag = aoh_war_P7_pre_guar_DEN
 					}
 					aoh_war_P7_can_intervene_B = yes
 				}
@@ -6202,6 +6223,7 @@ aoh_war_W11d_FRA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = FRA
+									has_country_flag = aoh_war_W11d_FRA_pre_guar_FRA
 								}
 							}
 						}
@@ -6369,6 +6391,7 @@ aoh_war_W11d_FRA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = FRA
+										has_country_flag = aoh_war_W11d_FRA_pre_guar_FRA
 									}
 								}
 							}
@@ -6556,6 +6579,7 @@ aoh_war_W11d_FRA_ai_step = {
 						}
 						is_in_faction_with = FRA
 						has_guaranteed = FRA
+						has_country_flag = aoh_war_W11d_FRA_pre_guar_FRA
 					}
 					aoh_war_W11d_FRA_can_intervene_B = yes
 				}
@@ -6751,6 +6775,7 @@ aoh_war_W11d_ITA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = ITA
+									has_country_flag = aoh_war_W11d_ITA_pre_guar_ITA
 								}
 							}
 						}
@@ -6918,6 +6943,7 @@ aoh_war_W11d_ITA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = ITA
+										has_country_flag = aoh_war_W11d_ITA_pre_guar_ITA
 									}
 								}
 							}
@@ -7105,6 +7131,7 @@ aoh_war_W11d_ITA_ai_step = {
 						}
 						is_in_faction_with = ITA
 						has_guaranteed = ITA
+						has_country_flag = aoh_war_W11d_ITA_pre_guar_ITA
 					}
 					aoh_war_W11d_ITA_can_intervene_B = yes
 				}
@@ -7300,6 +7327,7 @@ aoh_war_W11d_ENG_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = ENG
+									has_country_flag = aoh_war_W11d_ENG_pre_guar_ENG
 								}
 							}
 						}
@@ -7467,6 +7495,7 @@ aoh_war_W11d_ENG_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = ENG
+										has_country_flag = aoh_war_W11d_ENG_pre_guar_ENG
 									}
 								}
 							}
@@ -7654,6 +7683,7 @@ aoh_war_W11d_ENG_ai_step = {
 						}
 						is_in_faction_with = ENG
 						has_guaranteed = ENG
+						has_country_flag = aoh_war_W11d_ENG_pre_guar_ENG
 					}
 					aoh_war_W11d_ENG_can_intervene_B = yes
 				}
@@ -7849,6 +7879,7 @@ aoh_war_P3_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = YUG
+									has_country_flag = aoh_war_P3_pre_guar_YUG
 								}
 							}
 						}
@@ -8061,6 +8092,7 @@ aoh_war_P3_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = YUG
+										has_country_flag = aoh_war_P3_pre_guar_YUG
 									}
 								}
 							}
@@ -8293,6 +8325,7 @@ aoh_war_P3_ai_step = {
 						}
 						is_in_faction_with = YUG
 						has_guaranteed = YUG
+						has_country_flag = aoh_war_P3_pre_guar_YUG
 					}
 					aoh_war_P3_can_intervene_B = yes
 				}
@@ -8488,6 +8521,7 @@ aoh_war_P5a_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = ROM
+									has_country_flag = aoh_war_P5a_pre_guar_ROM
 								}
 							}
 						}
@@ -8700,6 +8734,7 @@ aoh_war_P5a_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = ROM
+										has_country_flag = aoh_war_P5a_pre_guar_ROM
 									}
 								}
 							}
@@ -8932,6 +8967,7 @@ aoh_war_P5a_ai_step = {
 						}
 						is_in_faction_with = ROM
 						has_guaranteed = ROM
+						has_country_flag = aoh_war_P5a_pre_guar_ROM
 					}
 					aoh_war_P5a_can_intervene_B = yes
 				}
@@ -10405,6 +10441,7 @@ aoh_war_W11b_FRA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = FRA
+									has_country_flag = aoh_war_W11b_FRA_pre_guar_FRA
 								}
 							}
 						}
@@ -10572,6 +10609,7 @@ aoh_war_W11b_FRA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = FRA
+										has_country_flag = aoh_war_W11b_FRA_pre_guar_FRA
 									}
 								}
 							}
@@ -10759,6 +10797,7 @@ aoh_war_W11b_FRA_ai_step = {
 						}
 						is_in_faction_with = FRA
 						has_guaranteed = FRA
+						has_country_flag = aoh_war_W11b_FRA_pre_guar_FRA
 					}
 					aoh_war_W11b_FRA_can_intervene_B = yes
 				}
@@ -10954,6 +10993,7 @@ aoh_war_W11b_EQ_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = GER
+									has_country_flag = aoh_war_W11b_EQ_pre_guar_GER
 								}
 							}
 						}
@@ -11121,6 +11161,7 @@ aoh_war_W11b_EQ_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = GER
+										has_country_flag = aoh_war_W11b_EQ_pre_guar_GER
 									}
 								}
 							}
@@ -11308,6 +11349,7 @@ aoh_war_W11b_EQ_ai_step = {
 						}
 						is_in_faction_with = GER
 						has_guaranteed = GER
+						has_country_flag = aoh_war_W11b_EQ_pre_guar_GER
 					}
 					aoh_war_W11b_EQ_can_intervene_B = yes
 				}
@@ -11503,6 +11545,7 @@ aoh_war_W11b_UKR_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = UKR
+									has_country_flag = aoh_war_W11b_UKR_pre_guar_UKR
 								}
 							}
 						}
@@ -11670,6 +11713,7 @@ aoh_war_W11b_UKR_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = UKR
+										has_country_flag = aoh_war_W11b_UKR_pre_guar_UKR
 									}
 								}
 							}
@@ -11857,6 +11901,7 @@ aoh_war_W11b_UKR_ai_step = {
 						}
 						is_in_faction_with = UKR
 						has_guaranteed = UKR
+						has_country_flag = aoh_war_W11b_UKR_pre_guar_UKR
 					}
 					aoh_war_W11b_UKR_can_intervene_B = yes
 				}
@@ -12052,6 +12097,7 @@ aoh_war_W11b_USA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
+									has_country_flag = aoh_war_W11b_USA_pre_guar_USA
 								}
 							}
 						}
@@ -12219,6 +12265,7 @@ aoh_war_W11b_USA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
+										has_country_flag = aoh_war_W11b_USA_pre_guar_USA
 									}
 								}
 							}
@@ -12406,6 +12453,7 @@ aoh_war_W11b_USA_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
+						has_country_flag = aoh_war_W11b_USA_pre_guar_USA
 					}
 					aoh_war_W11b_USA_can_intervene_B = yes
 				}
@@ -12601,6 +12649,7 @@ aoh_war_W11c_FRA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = FRA
+									has_country_flag = aoh_war_W11c_FRA_pre_guar_FRA
 								}
 							}
 						}
@@ -12768,6 +12817,7 @@ aoh_war_W11c_FRA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = FRA
+										has_country_flag = aoh_war_W11c_FRA_pre_guar_FRA
 									}
 								}
 							}
@@ -12955,6 +13005,7 @@ aoh_war_W11c_FRA_ai_step = {
 						}
 						is_in_faction_with = FRA
 						has_guaranteed = FRA
+						has_country_flag = aoh_war_W11c_FRA_pre_guar_FRA
 					}
 					aoh_war_W11c_FRA_can_intervene_B = yes
 				}
@@ -13150,6 +13201,7 @@ aoh_war_W11c_EQ_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = GER
+									has_country_flag = aoh_war_W11c_EQ_pre_guar_GER
 								}
 							}
 						}
@@ -13317,6 +13369,7 @@ aoh_war_W11c_EQ_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = GER
+										has_country_flag = aoh_war_W11c_EQ_pre_guar_GER
 									}
 								}
 							}
@@ -13504,6 +13557,7 @@ aoh_war_W11c_EQ_ai_step = {
 						}
 						is_in_faction_with = GER
 						has_guaranteed = GER
+						has_country_flag = aoh_war_W11c_EQ_pre_guar_GER
 					}
 					aoh_war_W11c_EQ_can_intervene_B = yes
 				}
@@ -13699,6 +13753,7 @@ aoh_war_W11c_UKR_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = UKR
+									has_country_flag = aoh_war_W11c_UKR_pre_guar_UKR
 								}
 							}
 						}
@@ -13866,6 +13921,7 @@ aoh_war_W11c_UKR_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = UKR
+										has_country_flag = aoh_war_W11c_UKR_pre_guar_UKR
 									}
 								}
 							}
@@ -14053,6 +14109,7 @@ aoh_war_W11c_UKR_ai_step = {
 						}
 						is_in_faction_with = UKR
 						has_guaranteed = UKR
+						has_country_flag = aoh_war_W11c_UKR_pre_guar_UKR
 					}
 					aoh_war_W11c_UKR_can_intervene_B = yes
 				}
@@ -14248,6 +14305,7 @@ aoh_war_W11c_USA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
+									has_country_flag = aoh_war_W11c_USA_pre_guar_USA
 								}
 							}
 						}
@@ -14415,6 +14473,7 @@ aoh_war_W11c_USA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
+										has_country_flag = aoh_war_W11c_USA_pre_guar_USA
 									}
 								}
 							}
@@ -14602,6 +14661,7 @@ aoh_war_W11c_USA_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
+						has_country_flag = aoh_war_W11c_USA_pre_guar_USA
 					}
 					aoh_war_W11c_USA_can_intervene_B = yes
 				}
@@ -14797,6 +14857,7 @@ aoh_war_W11b_GER_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = GER
+									has_country_flag = aoh_war_W11b_GER_pre_guar_GER
 								}
 							}
 						}
@@ -15009,6 +15070,7 @@ aoh_war_W11b_GER_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = GER
+										has_country_flag = aoh_war_W11b_GER_pre_guar_GER
 									}
 								}
 							}
@@ -15241,6 +15303,7 @@ aoh_war_W11b_GER_ai_step = {
 						}
 						is_in_faction_with = GER
 						has_guaranteed = GER
+						has_country_flag = aoh_war_W11b_GER_pre_guar_GER
 					}
 					aoh_war_W11b_GER_can_intervene_B = yes
 				}
@@ -15436,6 +15499,7 @@ aoh_war_W11c_GER_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = GER
+									has_country_flag = aoh_war_W11c_GER_pre_guar_GER
 								}
 							}
 						}
@@ -15648,6 +15712,7 @@ aoh_war_W11c_GER_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = GER
+										has_country_flag = aoh_war_W11c_GER_pre_guar_GER
 									}
 								}
 							}
@@ -15880,6 +15945,7 @@ aoh_war_W11c_GER_ai_step = {
 						}
 						is_in_faction_with = GER
 						has_guaranteed = GER
+						has_country_flag = aoh_war_W11c_GER_pre_guar_GER
 					}
 					aoh_war_W11c_GER_can_intervene_B = yes
 				}
@@ -16075,6 +16141,7 @@ aoh_war_W4_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = ENG
+									has_country_flag = aoh_war_W4_pre_guar_ENG
 								}
 							}
 						}
@@ -16242,6 +16309,7 @@ aoh_war_W4_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = ENG
+										has_country_flag = aoh_war_W4_pre_guar_ENG
 									}
 								}
 							}
@@ -16429,6 +16497,7 @@ aoh_war_W4_ai_step = {
 						}
 						is_in_faction_with = ENG
 						has_guaranteed = ENG
+						has_country_flag = aoh_war_W4_pre_guar_ENG
 					}
 					aoh_war_W4_can_intervene_B = yes
 				}
@@ -19819,6 +19888,7 @@ aoh_war_P8_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = FIN
+									has_country_flag = aoh_war_P8_pre_guar_FIN
 								}
 							}
 						}
@@ -20031,6 +20101,7 @@ aoh_war_P8_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = FIN
+										has_country_flag = aoh_war_P8_pre_guar_FIN
 									}
 								}
 							}
@@ -20263,6 +20334,7 @@ aoh_war_P8_ai_step = {
 						}
 						is_in_faction_with = FIN
 						has_guaranteed = FIN
+						has_country_flag = aoh_war_P8_pre_guar_FIN
 					}
 					aoh_war_P8_can_intervene_B = yes
 				}
@@ -26848,6 +26920,7 @@ aoh_war_P4_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = ROM
+									has_country_flag = aoh_war_P4_pre_guar_ROM
 								}
 							}
 						}
@@ -27060,6 +27133,7 @@ aoh_war_P4_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = ROM
+										has_country_flag = aoh_war_P4_pre_guar_ROM
 									}
 								}
 							}
@@ -27292,6 +27366,7 @@ aoh_war_P4_ai_step = {
 						}
 						is_in_faction_with = ROM
 						has_guaranteed = ROM
+						has_country_flag = aoh_war_P4_pre_guar_ROM
 					}
 					aoh_war_P4_can_intervene_B = yes
 				}
@@ -27487,6 +27562,7 @@ aoh_war_P4C_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = BUL
+									has_country_flag = aoh_war_P4C_pre_guar_BUL
 								}
 							}
 						}
@@ -27699,6 +27775,7 @@ aoh_war_P4C_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = BUL
+										has_country_flag = aoh_war_P4C_pre_guar_BUL
 									}
 								}
 							}
@@ -27931,6 +28008,7 @@ aoh_war_P4C_ai_step = {
 						}
 						is_in_faction_with = BUL
 						has_guaranteed = BUL
+						has_country_flag = aoh_war_P4C_pre_guar_BUL
 					}
 					aoh_war_P4C_can_intervene_B = yes
 				}
@@ -28126,6 +28204,7 @@ aoh_war_P5_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = HUN
+									has_country_flag = aoh_war_P5_pre_guar_HUN
 								}
 							}
 						}
@@ -28338,6 +28417,7 @@ aoh_war_P5_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = HUN
+										has_country_flag = aoh_war_P5_pre_guar_HUN
 									}
 								}
 							}
@@ -28570,6 +28650,7 @@ aoh_war_P5_ai_step = {
 						}
 						is_in_faction_with = HUN
 						has_guaranteed = HUN
+						has_country_flag = aoh_war_P5_pre_guar_HUN
 					}
 					aoh_war_P5_can_intervene_B = yes
 				}
@@ -28765,6 +28846,7 @@ aoh_war_P5U_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = HUN
+									has_country_flag = aoh_war_P5U_pre_guar_HUN
 								}
 							}
 						}
@@ -28977,6 +29059,7 @@ aoh_war_P5U_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = HUN
+										has_country_flag = aoh_war_P5U_pre_guar_HUN
 									}
 								}
 							}
@@ -29209,6 +29292,7 @@ aoh_war_P5U_ai_step = {
 						}
 						is_in_faction_with = HUN
 						has_guaranteed = HUN
+						has_country_flag = aoh_war_P5U_pre_guar_HUN
 					}
 					aoh_war_P5U_can_intervene_B = yes
 				}
@@ -29404,6 +29488,7 @@ aoh_war_P6a_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = POL
+									has_country_flag = aoh_war_P6a_pre_guar_POL
 								}
 							}
 						}
@@ -29616,6 +29701,7 @@ aoh_war_P6a_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = POL
+										has_country_flag = aoh_war_P6a_pre_guar_POL
 									}
 								}
 							}
@@ -29848,6 +29934,7 @@ aoh_war_P6a_ai_step = {
 						}
 						is_in_faction_with = POL
 						has_guaranteed = POL
+						has_country_flag = aoh_war_P6a_pre_guar_POL
 					}
 					aoh_war_P6a_can_intervene_B = yes
 				}
@@ -30043,6 +30130,7 @@ aoh_war_P6aU_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = POL
+									has_country_flag = aoh_war_P6aU_pre_guar_POL
 								}
 							}
 						}
@@ -30255,6 +30343,7 @@ aoh_war_P6aU_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = POL
+										has_country_flag = aoh_war_P6aU_pre_guar_POL
 									}
 								}
 							}
@@ -30487,6 +30576,7 @@ aoh_war_P6aU_ai_step = {
 						}
 						is_in_faction_with = POL
 						has_guaranteed = POL
+						has_country_flag = aoh_war_P6aU_pre_guar_POL
 					}
 					aoh_war_P6aU_can_intervene_B = yes
 				}
@@ -30682,6 +30772,7 @@ aoh_war_BALK_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = ITA
+									has_country_flag = aoh_war_BALK_pre_guar_ITA
 								}
 							}
 						}
@@ -30894,6 +30985,7 @@ aoh_war_BALK_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = ITA
+										has_country_flag = aoh_war_BALK_pre_guar_ITA
 									}
 								}
 							}
@@ -31126,6 +31218,7 @@ aoh_war_BALK_ai_step = {
 						}
 						is_in_faction_with = ITA
 						has_guaranteed = ITA
+						has_country_flag = aoh_war_BALK_pre_guar_ITA
 					}
 					aoh_war_BALK_can_intervene_B = yes
 				}
@@ -33877,6 +33970,7 @@ aoh_war_W9B_FRA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
+									has_country_flag = aoh_war_W9B_FRA_pre_guar_USA
 								}
 							}
 						}
@@ -34089,6 +34183,7 @@ aoh_war_W9B_FRA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
+										has_country_flag = aoh_war_W9B_FRA_pre_guar_USA
 									}
 								}
 							}
@@ -34321,6 +34416,7 @@ aoh_war_W9B_FRA_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
+						has_country_flag = aoh_war_W9B_FRA_pre_guar_USA
 					}
 					aoh_war_W9B_FRA_can_intervene_B = yes
 				}
@@ -34516,6 +34612,7 @@ aoh_war_W9B_GER_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
+									has_country_flag = aoh_war_W9B_GER_pre_guar_USA
 								}
 							}
 						}
@@ -34728,6 +34825,7 @@ aoh_war_W9B_GER_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
+										has_country_flag = aoh_war_W9B_GER_pre_guar_USA
 									}
 								}
 							}
@@ -34960,6 +35058,7 @@ aoh_war_W9B_GER_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
+						has_country_flag = aoh_war_W9B_GER_pre_guar_USA
 					}
 					aoh_war_W9B_GER_can_intervene_B = yes
 				}
@@ -35155,6 +35254,7 @@ aoh_war_W9B_ITA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
+									has_country_flag = aoh_war_W9B_ITA_pre_guar_USA
 								}
 							}
 						}
@@ -35367,6 +35467,7 @@ aoh_war_W9B_ITA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
+										has_country_flag = aoh_war_W9B_ITA_pre_guar_USA
 									}
 								}
 							}
@@ -35599,6 +35700,7 @@ aoh_war_W9B_ITA_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
+						has_country_flag = aoh_war_W9B_ITA_pre_guar_USA
 					}
 					aoh_war_W9B_ITA_can_intervene_B = yes
 				}
@@ -35794,6 +35896,7 @@ aoh_war_W9B_ENG_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
+									has_country_flag = aoh_war_W9B_ENG_pre_guar_USA
 								}
 							}
 						}
@@ -36006,6 +36109,7 @@ aoh_war_W9B_ENG_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
+										has_country_flag = aoh_war_W9B_ENG_pre_guar_USA
 									}
 								}
 							}
@@ -36238,6 +36342,7 @@ aoh_war_W9B_ENG_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
+						has_country_flag = aoh_war_W9B_ENG_pre_guar_USA
 					}
 					aoh_war_W9B_ENG_can_intervene_B = yes
 				}
@@ -40906,6 +41011,7 @@ aoh_war_T5_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = IRQ
+									has_country_flag = aoh_war_T5_pre_guar_IRQ
 								}
 							}
 						}
@@ -41118,6 +41224,7 @@ aoh_war_T5_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = IRQ
+										has_country_flag = aoh_war_T5_pre_guar_IRQ
 									}
 								}
 							}
@@ -41350,6 +41457,7 @@ aoh_war_T5_ai_step = {
 						}
 						is_in_faction_with = IRQ
 						has_guaranteed = IRQ
+						has_country_flag = aoh_war_T5_pre_guar_IRQ
 					}
 					aoh_war_T5_can_intervene_B = yes
 				}
@@ -41545,6 +41653,7 @@ aoh_war_T6_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = CHL
+									has_country_flag = aoh_war_T6_pre_guar_CHL
 								}
 							}
 						}
@@ -41757,6 +41866,7 @@ aoh_war_T6_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = CHL
+										has_country_flag = aoh_war_T6_pre_guar_CHL
 									}
 								}
 							}
@@ -41989,6 +42099,7 @@ aoh_war_T6_ai_step = {
 						}
 						is_in_faction_with = CHL
 						has_guaranteed = CHL
+						has_country_flag = aoh_war_T6_pre_guar_CHL
 					}
 					aoh_war_T6_can_intervene_B = yes
 				}

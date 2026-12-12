@@ -87,6 +87,20 @@ recruit_character = UKR_nikita_krushchyov
 recruit_character = UKR_kost_levytsky
 recruit_character = IA_olga_taratuta
 recruit_character = UKR_pavlo_shandruk
+1936.1.1 = {
+	oob = "UKR_aoh_bal"
+	set_research_slots = 4
+	add_equipment_to_stockpile = {
+		type = infantry_equipment_1
+		amount = 11520
+		producer = UKR
+	}
+	add_equipment_to_stockpile = {
+		type = support_equipment_1
+		amount = 400
+		producer = UKR
+	}
+}
 set_politics = {
 	elections_allowed = yes
 	ruling_party = democratic

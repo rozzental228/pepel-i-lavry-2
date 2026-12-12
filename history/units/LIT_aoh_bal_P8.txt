@@ -1,0 +1,77 @@
+﻿division_template = {
+	name = "Pėstininkų divizija (mobilizacija)"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+		infantry = {
+			x = 1
+			y = 2
+		}
+		artillery_brigade = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		location = 6296
+		division_template = "Pėstininkų divizija (mobilizacija)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 9483
+		division_template = "Pėstininkų divizija (mobilizacija)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11312
+		division_template = "Pėstininkų divizija (mobilizacija)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 9357
+		division_template = "Pėstininkų divizija (mobilizacija)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6314
+		division_template = "Pėstininkų divizija (mobilizacija)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11312
+		division_template = "Pėstininkų divizija (mobilizacija)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}

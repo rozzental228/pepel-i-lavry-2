@@ -34,6 +34,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.300.c
+		set_country_flag = UKR_civ_seize
+		add_ideas = UKR_civ_owners_feud
+		add_political_power = 15
+		country_event = aoh_ukr.319
+		add_war_support = -0.03
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.301
@@ -74,6 +83,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.301.c
+		set_country_flag = UKR_civ_oppo_legal
+		add_stability = -0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.302
@@ -102,7 +118,7 @@ country_event = {
 		add_political_power = 20
 		add_stability = -0.02
 		ai_chance = {
-			factor = 1
+			factor = 1.5
 			modifier = {
 				factor = 3
 				OR = {
@@ -111,6 +127,14 @@ country_event = {
 				}
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.302.c
+		set_country_flag = UKR_civ_federal
+		add_stability = 0.04
+		add_political_power = -10
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -131,6 +155,12 @@ country_event = {
 		set_country_flag = UKR_civ_plebs_recount
 		country_event = aoh_ukr.320
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.303.c
+		set_country_flag = UKR_civ_plebs_clean
+		add_stability = -0.03
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -159,6 +189,13 @@ country_event = {
 		set_country_flag = UKR_civ_prince_barred
 		add_stability = 0.02
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.304.c
+		set_country_flag = UKR_civ_prince_barred
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -193,6 +230,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.305.c
+		set_country_flag = UKR_civ_minor_autonomy
+		add_ideas = UKR_civ_i_communes
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.306
@@ -225,6 +269,13 @@ country_event = {
 				has_country_flag = UKR_civ_urban
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.306.c
+		set_country_flag = UKR_civ_minor_autonomy
+		add_ideas = UKR_civ_i_communes
+		add_political_power = -8
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -261,6 +312,20 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.307.c
+		trigger = {
+			OR = {
+				has_country_flag = UKR_dossier_public
+				has_country_flag = UKR_dossier_shared
+			}
+		}
+		set_country_flag = UKR_civ_belarus_open
+		add_war_support = 0.03
+		country_event = aoh_ukr.317
+		add_stability = -0.02
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.310
@@ -281,6 +346,13 @@ country_event = {
 		set_country_flag = UKR_civ_south_treaty
 		add_ideas = UKR_civ_i_south_treaty
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.310.c
+		set_country_flag = UKR_civ_south_lands
+		add_ideas = UKR_civ_i_south_lands
+		add_political_power = -6
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -315,6 +387,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.311.c
+		set_country_flag = UKR_civ_union_land
+		add_ideas = UKR_civ_i_union_land
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.312
@@ -348,6 +427,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.312.c
+		set_country_flag = UKR_civ_union_land
+		add_ideas = UKR_civ_i_union_land
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.313
@@ -368,6 +454,13 @@ country_event = {
 		set_country_flag = UKR_civ_emergency
 		add_ideas = UKR_civ_i_nonstop
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.313.c
+		set_country_flag = UKR_civ_cabinet_fell
+		add_ideas = UKR_civ_i_new_cabinet
+		add_political_power = -10
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -396,6 +489,13 @@ country_event = {
 		add_political_power = 10
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ukr.314.c
+		set_country_flag = UKR_civ_opposition
+		add_political_power = 10
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.315
@@ -422,6 +522,13 @@ country_event = {
 		set_country_flag = UKR_civ_partisans
 		add_ideas = UKR_civ_i_quiet_lists
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.315.c
+		set_country_flag = UKR_civ_partisans
+		add_ideas = UKR_civ_i_quiet_lists
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -450,6 +557,13 @@ country_event = {
 		set_country_flag = UKR_civ_prince_refused
 		add_stability = 0.02
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.316.c
+		set_country_flag = UKR_civ_prince_refused
+		add_stability = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -516,6 +630,14 @@ country_event = {
 		add_to_variable = { UKR_unity = -2 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.317.c
+		set_country_flag = UKR_civ_minsk_rada
+		add_war_support = 0.02
+		add_to_variable = { UKR_unity = 4 }
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.318
@@ -538,6 +660,14 @@ country_event = {
 		add_political_power = 5
 		add_to_variable = { UKR_unity = -3 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.318.c
+		set_country_flag = UKR_civ_quorum
+		add_stability = 0.02
+		add_to_variable = { UKR_mace = 4 }
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -563,6 +693,15 @@ country_event = {
 		add_war_support = 0.02
 		add_to_variable = { UKR_unity = -3 }
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.319.c
+		set_country_flag = UKR_civ_land_commune
+		add_stability = -0.02
+		add_war_support = 0.02
+		add_to_variable = { UKR_unity = -3 }
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -619,6 +758,15 @@ country_event = {
 		add_to_variable = { UKR_mace = -3 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.321.c
+		set_country_flag = UKR_civ_mace_held
+		add_stability = 0.01
+		add_to_variable = { UKR_mace = 5 }
+		add_to_variable = { UKR_cap = -4 }
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.322
@@ -642,6 +790,14 @@ country_event = {
 		add_political_power = -5
 		add_to_variable = { UKR_unity = 3 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.322.c
+		set_country_flag = UKR_civ_underground
+		add_war_support = 0.02
+		add_to_variable = { UKR_unity = -4 }
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -731,6 +887,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.351.c
+		set_country_flag = UKR_cos_atamans_bound
+		add_stability = 0.03
+		add_political_power = -10
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.352
@@ -765,6 +929,14 @@ country_event = {
 				NOT = { has_country_flag = UKR_cos_rada_first }
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.352.c
+		set_country_flag = UKR_cos_oath_single
+		add_stability = 0.03
+		add_political_power = -10
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -801,6 +973,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.353.c
+		set_country_flag = UKR_cos_levy_unified
+		add_stability = 0.02
+		army_experience = 15
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.354
@@ -835,6 +1015,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.354.c
+		set_country_flag = UKR_cos_prince_sotnya
+		add_political_power = -20
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.355
@@ -868,6 +1055,14 @@ country_event = {
 				has_country_flag = UKR_cos_levy_unified
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.355.c
+		set_country_flag = UKR_cos_tavria_host
+		add_war_support = 0.03
+		add_stability = -0.03
+		add_political_power = -15
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -1102,6 +1297,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.361.c
+		set_country_flag = UKR_cos_prince_voice_refused
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.362
@@ -1124,6 +1326,14 @@ country_event = {
 		add_stability = 0.02
 		add_to_variable = { UKR_unity = -3 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.362.c
+		set_country_flag = UKR_cos_stanitsas_host
+		add_war_support = 0.03
+		add_to_variable = { UKR_mace = 4 }
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1150,6 +1360,15 @@ country_event = {
 		add_to_variable = { UKR_mace = 3 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.363.c
+		set_country_flag = UKR_cos_steppe_support
+		add_war_support = 0.04
+		add_stability = -0.02
+		add_to_variable = { UKR_unity = -4 }
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.364
@@ -1174,6 +1393,14 @@ country_event = {
 		add_to_variable = { UKR_mace = 5 }
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ukr.364.c
+		set_country_flag = UKR_cos_mace_circle
+		add_stability = 0.02
+		add_to_variable = { UKR_mace = 5 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.365
@@ -1196,6 +1423,14 @@ country_event = {
 		add_stability = 0.02
 		add_to_variable = { UKR_mace = 3 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.365.c
+		set_country_flag = UKR_cos_yar_read
+		add_war_support = 0.03
+		add_to_variable = { UKR_unity = -3 }
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1221,6 +1456,15 @@ country_event = {
 		add_to_variable = { UKR_mace = 4 }
 		add_to_variable = { UKR_cap = -4 }
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.366.c
+		set_country_flag = UKR_cos_circle_alone
+		add_stability = 0.02
+		add_to_variable = { UKR_mace = 4 }
+		add_to_variable = { UKR_cap = -4 }
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1273,6 +1517,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.400.c
+		set_country_flag = UKR_het_coup_veiled
+		add_ideas = UKR_het_veiled
+		add_political_power = 10
+		add_political_power = -8
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.401
@@ -1312,6 +1564,15 @@ country_event = {
 				has_country_flag = UKR_berlin_paid
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.401.c
+		set_country_flag = UKR_het_land_force
+		set_country_flag = UKR_het_peasant_revolt
+		add_ideas = UKR_het_village_dispute
+		add_political_power = 15
+		add_stability = -0.02
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -1356,6 +1617,19 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.402.c
+		set_country_flag = UKR_het_bureau_german
+		add_ideas = UKR_het_order
+		if = {
+			limit = { has_country_flag = UKR_berlin_cold }
+			add_political_power = 7
+		}
+		else = { add_political_power = 15 }
+		country_event = aoh_ukr.416
+		add_political_power = -8
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.403
@@ -1390,6 +1664,15 @@ country_event = {
 		add_stability = 0.03
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ukr.403.c
+		set_country_flag = UKR_het_bessar_zemstvo
+		add_state_claim = 78
+		add_state_claim = 766
+		add_stability = 0.03
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.404
@@ -1405,7 +1688,6 @@ country_event = {
 	option = {
 		name = aoh_ukr.404.a
 		set_country_flag = UKR_het_polissia_gub
-		add_state_claim = 94
 		add_state_claim = 92
 		add_ideas = UKR_het_pristavy
 		ai_chance = {
@@ -1419,11 +1701,19 @@ country_event = {
 	option = {
 		name = aoh_ukr.404.b
 		set_country_flag = UKR_het_polissia_starosty
-		add_state_claim = 94
 		add_state_claim = 92
 		add_stability = 0.03
 		country_event = aoh_ukr.419
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.404.c
+		set_country_flag = UKR_het_polissia_starosty
+		add_state_claim = 92
+		add_stability = 0.03
+		country_event = aoh_ukr.419
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1467,6 +1757,14 @@ country_event = {
 				has_country_flag = UKR_mono_form_banner
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.405.c
+		set_country_flag = UKR_het_prince_apart
+		add_stability = 0.02
+		country_event = aoh_ukr.418
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1544,6 +1842,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.411.c
+		set_country_flag = UKR_het_new_cabinet
+		add_ideas = UKR_het_cabinet
+		add_war_support = -0.03
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.412
@@ -1584,6 +1889,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.412.c
+		set_country_flag = UKR_het_stayed
+		add_ideas = UKR_het_regency
+		add_stability = 0.02
+		add_political_power = -8
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.413
@@ -1623,6 +1936,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.413.c
+		set_country_flag = UKR_het_stayed
+		add_ideas = UKR_het_quiet_office
+		add_stability = -0.02
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.414
@@ -1645,6 +1965,14 @@ country_event = {
 		add_stability = 0.02
 		add_to_variable = { UKR_unity = -2 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.414.c
+		set_country_flag = UKR_het_bryansk_office
+		add_political_power = 10
+		add_to_variable = { UKR_mace = 5 }
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1670,6 +1998,15 @@ country_event = {
 		add_to_variable = { UKR_unity = -2 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.415.c
+		set_country_flag = UKR_het_grain_signed
+		add_stability = 0.02
+		add_political_power = -5
+		add_to_variable = { UKR_mace = 3 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.416
@@ -1693,6 +2030,14 @@ country_event = {
 		add_to_variable = { UKR_mace = 4 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.416.c
+		set_country_flag = UKR_het_school_german
+		add_political_power = -5
+		add_to_variable = { UKR_unity = -3 }
+		add_political_power = -12
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.417
@@ -1715,6 +2060,14 @@ country_event = {
 		add_stability = 0.02
 		add_to_variable = { UKR_mace = 4 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.417.c
+		set_country_flag = UKR_het_berlin_invite
+		add_political_power = 10
+		add_to_variable = { UKR_cap = -3 }
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1741,6 +2094,15 @@ country_event = {
 		add_to_variable = { UKR_mace = -3 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.418.c
+		set_country_flag = UKR_het_seal_hetman
+		add_stability = 0.01
+		add_to_variable = { UKR_mace = 4 }
+		add_to_variable = { UKR_cap = -4 }
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.419
@@ -1763,6 +2125,14 @@ country_event = {
 		add_stability = 0.02
 		add_to_variable = { UKR_mace = 3 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.419.c
+		set_country_flag = UKR_het_pristav_reads
+		add_stability = -0.02
+		add_to_variable = { UKR_unity = 3 }
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1874,6 +2244,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.901.c
+		add_political_power = -25
+		add_to_variable = { UKR_unity = 9 }
+		UKR_mech_refresh = yes
+		add_political_power = -15
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.902
@@ -1894,6 +2272,13 @@ country_event = {
 		add_to_variable = { UKR_cap = 4 }
 		UKR_mech_refresh = yes
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.902.c
+		add_stability = 0.04
+		add_political_power = 20
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1981,6 +2366,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.904.c
+		add_to_variable = { UKR_mace = 8 }
+		add_to_variable = { UKR_cap = -9 }
+		add_war_support = -0.02
+		UKR_mech_refresh = yes
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.905
@@ -2012,6 +2406,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.905.c
+		add_to_variable = { UKR_unity = 3 }
+		set_country_flag = UKR_mech_lavra_left_quiet
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.906
@@ -2034,6 +2435,14 @@ country_event = {
 		add_to_variable = { UKR_cap = -3 }
 		UKR_mech_refresh = yes
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.906.c
+		set_country_flag = UKR_mech_read_both
+		add_stability = 0.02
+		add_to_variable = { UKR_unity = 4 }
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -2108,7 +2517,7 @@ country_event = {
 		add_to_variable = { UKR_cap = 6 }
 		add_to_variable = { UKR_mace = -6 }
 		ai_chance = {
-			factor = 0
+			factor = 0.1
 			modifier = {
 				factor = 500
 				has_country_flag = UKR_civ_plot
@@ -2166,6 +2575,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.501.c
+		set_country_flag = UKR_mono_veche
+		add_ideas = UKR_mono_i_veche
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.507
@@ -2202,6 +2618,14 @@ country_event = {
 				has_country_flag = UKR_mono_false_memory
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.507.c
+		aoh_p_monomakh_drift_m5 = yes
+		add_political_power = -10
+		country_event = aoh_ukr.567
+		add_stability = -0.03
+		ai_chance = { factor = 1.25 }
 	}
 }
 country_event = {
@@ -2258,6 +2682,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.508.c
+		aoh_p_monomakh_legend_accept = yes
+		set_country_flag = UKR_mono_order_accepted
+		add_ideas = UKR_mono_i_order
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.509
@@ -2291,6 +2723,14 @@ country_event = {
 				has_country_flag = UKR_lavra_academy
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.509.c
+		set_country_flag = UKR_mono_niche_open
+		add_political_power = 10
+		add_to_variable = { UKR_cap = 3 }
+		add_political_power = -6
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2372,6 +2812,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.511.c
+		set_country_flag = UKR_mono_academy_letter
+		add_political_power = -10
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.512
@@ -2416,6 +2863,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.512.c
+		set_country_flag = UKR_mono_crowd_open
+		add_ideas = UKR_mono_i_shrine
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.513
@@ -2455,6 +2909,13 @@ country_event = {
 		set_country_flag = UKR_mono_charter_court
 		add_ideas = UKR_mono_i_dual_court
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.513.c
+		set_country_flag = UKR_mono_charter_court
+		add_ideas = UKR_mono_i_dual_court
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -2504,6 +2965,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.514.c
+		set_country_flag = UKR_mono_rada_dissolved
+		add_stability = -0.05
+		add_political_power = 20
+		add_to_variable = { UKR_mace = -6 }
+		add_political_power = -8
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.515
@@ -2548,6 +3018,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.515.c
+		set_country_flag = UKR_mono_oath_full
+		add_war_support = 0.05
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.516
@@ -2584,6 +3061,14 @@ country_event = {
 				has_country_flag = UKR_lavra_academy
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.516.c
+		set_country_flag = UKR_mono_univ_open
+		add_stability = -0.02
+		add_political_power = 10
+		add_political_power = -10
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2622,6 +3107,14 @@ country_event = {
 				has_country_flag = UKR_mono_rada_dissolved
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.517.c
+		set_country_flag = UKR_mono_nd_seats
+		add_political_power = -10
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2672,6 +3165,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.518.c
+		set_country_flag = UKR_mono_lubech_own
+		add_stability = 0.03
+		add_political_power = -10
+		add_to_variable = { UKR_unity = 4 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.519
@@ -2710,6 +3212,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.519.c
+		set_country_flag = UKR_mono_circle_yes
+		add_stability = 0.02
+		add_political_power = -10
+		add_political_power = -6
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.550
@@ -2746,6 +3256,14 @@ country_event = {
 				has_country_flag = UKR_mono_veche
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.550.c
+		set_country_flag = UKR_mono_smolensk_asked
+		add_war_support = 0.03
+		add_political_power = -10
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2792,6 +3310,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.551.c
+		set_country_flag = UKR_mono_bell_answered
+		add_stability = 0.02
+		add_political_power = -10
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.552
@@ -2828,6 +3354,14 @@ country_event = {
 				has_country_flag = UKR_mono_caps_both
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.552.c
+		set_country_flag = UKR_mono_armory_seen
+		add_political_power = -10
+		add_war_support = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2872,6 +3406,12 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.553.c
+		set_country_flag = UKR_mono_david_equal
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.554
@@ -2909,6 +3449,14 @@ country_event = {
 				has_country_flag = UKR_mono_court
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.554.c
+		set_country_flag = UKR_mono_paid_grain
+		add_stability = -0.02
+		add_political_power = 15
+		add_political_power = -8
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2961,6 +3509,14 @@ country_event = {
 				has_country_flag = UKR_mono_court
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.555.c
+		set_country_flag = UKR_mono_held
+		add_ideas = UKR_mono_i_rus
+		aoh_p_monomakh_design_p15 = yes
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -3031,6 +3587,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.556.c
+		set_country_flag = UKR_mono_cell_ready
+		set_country_flag = UKR_mono_cell_loud
+		add_war_support = 0.05
+		add_political_power = -15
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.557
@@ -3054,6 +3618,13 @@ country_event = {
 		set_country_flag = UKR_mono_alone
 		add_political_power = 15
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.557.c
+		set_country_flag = UKR_mono_escorted
+		add_stability = 0.05
+		add_stability = -0.02
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -3149,6 +3720,13 @@ country_event = {
 		add_political_power = 5
 		add_war_support = -0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.561.c
+		add_stability = 0.02
+		add_to_variable = { UKR_unity = 3 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3359,6 +3937,14 @@ country_event = {
 		aoh_a_cap_annihilate = yes
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.502.b
+		set_country_flag = UKR_mono_buried
+		add_ideas = UKR_monow_shadow_republic
+		aoh_a_cap_annihilate = yes
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.503
@@ -3450,6 +4036,41 @@ country_event = {
 				}
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.503.c
+		set_country_flag = UKR_mono_removed
+		set_country_flag = UKR_w11f_gate
+		aoh_p_monomakh_capture = yes
+		aoh_p_monomakh_abdicate = yes
+		if = {
+			limit = {
+				SOV = { exists = yes }
+			}
+			SOV = { country_event = aoh_sov.1307 }
+		}
+		if = {
+			limit = { has_country_flag = UKR_lc_tier2 }
+			set_country_flag = UKR_cap_trophy
+			if = {
+				limit = { has_country_flag = UKR_lc_src_w9a }
+				every_country = {
+					limit = { has_country_flag = aoh_role_eu_initiator }
+					country_event = { id = aoh_ukr.520 }
+				}
+			}
+			else = {
+				SOV = { country_event = aoh_ukr.520 }
+			}
+		}
+		else = { set_country_flag = UKR_cap_at_gates }
+		if = {
+			limit = { has_country_flag = UKR_regime_monomakh }
+			set_country_flag = UKR_mono_deposed
+		}
+		country_event = aoh_ukr.533
+		add_political_power = -6
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -3622,6 +4243,27 @@ country_event = {
 		add_stability = 0.02
 		country_event = aoh_ukr.570
 		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ukr.506.c
+		aoh_p_monomakh_return_again = yes
+		set_country_flag = UKR_mono_w11f_on
+		set_country_flag = UKR_mono_returned_cave
+		set_global_flag = UKR_mono_returned_cave
+		if = {
+			limit = { has_country_flag = UKR_regime_monomakh }
+			set_country_flag = UKR_mono_w11f_ruler
+		}
+		else = {
+			add_ideas = UKR_monow_prince_host
+			aoh_p_monomakh_to_witness = yes
+			UKR_monow_restore_ruler = yes
+		}
+		add_war_support = 0.02
+		add_stability = 0.02
+		country_event = aoh_ukr.570
+		add_stability = -0.03
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -3930,6 +4572,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.102.c
+		set_country_flag = UKR_census_kyiv
+		add_stability = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.103
@@ -4002,7 +4651,6 @@ country_event = {
 		name = aoh_ukr.104.b
 		set_country_flag = UKR_dispute_pol_open
 		add_state_claim = 92
-		add_state_claim = 94
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -4014,6 +4662,13 @@ country_event = {
 				has_country_flag = UKR_census_local
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.104.c
+		set_country_flag = UKR_dispute_pol_closed
+		add_stability = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -4055,6 +4710,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.105.c
+		set_country_flag = UKR_dispute_rom_closed
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.106
@@ -4092,6 +4754,13 @@ country_event = {
 				has_country_flag = UKR_memory_deal
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.106.c
+		set_country_flag = UKR_dispute_crim_closed
+		add_stability = 0.03
+		add_political_power = -12
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -4529,6 +5198,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.201.c
+		set_country_flag = UKR_grain_pay
+		add_political_power = 20
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.202
@@ -4569,6 +5245,14 @@ country_event = {
 				has_country_flag = UKR_path_civic
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.202.c
+		set_country_flag = UKR_steel_army
+		army_experience = 20
+		country_event = aoh_ukr.214
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -4735,6 +5419,13 @@ country_event = {
 		add_war_support = 0.04
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.206.c
+		set_country_flag = UKR_p4_account_booked
+		add_stability = -0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.207
@@ -4869,6 +5560,14 @@ country_event = {
 		country_event = aoh_ukr.216
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.208.b
+		aoh_war_BALK_skip = yes
+		set_country_flag = UKR_balkan_closed
+		country_event = aoh_ukr.216
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.209
@@ -4958,6 +5657,15 @@ country_event = {
 		name = aoh_ukr.210.b
 		set_country_flag = UKR_carpathia_silent
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.210.c
+		set_country_flag = UKR_carpathia_asked
+		set_global_flag = UKR_carpathia_asked
+		add_state_claim = 73
+		country_event = aoh_ukr.217
+		add_political_power = -12
+		ai_chance = { factor = 1.25 }
 	}
 }
 country_event = {
@@ -5136,6 +5844,13 @@ country_event = {
 		add_to_variable = { UKR_unity = -3 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.217.c
+		add_war_support = 0.02
+		add_to_variable = { UKR_unity = 3 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.218
@@ -5169,6 +5884,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.218.c
+		add_stability = -0.01
+		add_to_variable = { UKR_mace = 4 }
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.219
@@ -5196,6 +5918,13 @@ country_event = {
 		add_to_variable = { UKR_cap = -4 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.219.c
+		add_war_support = 0.03
+		add_to_variable = { UKR_cap = 5 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.220
@@ -5217,6 +5946,13 @@ country_event = {
 		add_to_variable = { UKR_unity = 2 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.220.c
+		add_stability = 0.01
+		add_to_variable = { UKR_unity = 5 }
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.221
@@ -5237,6 +5973,12 @@ country_event = {
 		add_political_power = 5
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.221.c
+		add_stability = 0.02
+		add_political_power = -8
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.222
@@ -5255,6 +5997,12 @@ country_event = {
 		name = aoh_ukr.222.b
 		add_political_power = 10
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.222.c
+		add_stability = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -5545,6 +6293,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.611.c
+		set_country_flag = UKR_letter_rejected
+		add_war_support = 0.03
+		add_stability = -0.01
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.612
@@ -5585,6 +6341,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.612.c
+		set_country_flag = UKR_intel_watch
+		add_stability = 0.01
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.613
@@ -5621,6 +6384,15 @@ country_event = {
 				has_country_flag = UKR_eco_grain
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.613.c
+		set_country_flag = UKR_ring_seym
+		add_ideas = UKR_t1_ring_seym
+		add_political_power = -5
+		country_event = aoh_ukr.626
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -5735,6 +6507,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.615.c
+		set_country_flag = UKR_commission_public
+		add_stability = 0.02
+		add_political_power = -5
+		country_event = aoh_ukr.627
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.616
@@ -5773,6 +6554,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.616.c
+		set_country_flag = UKR_gates_caves
+		add_stability = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.617
@@ -5787,6 +6575,13 @@ country_event = {
 		add_stability = 0.01
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.617.b
+		add_stability = 0.01
+		add_war_support = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -5928,6 +6723,19 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.619.c
+		set_country_flag = UKR_rebuild_open
+		add_political_power = 10
+		if = {
+			limit = { has_global_flag = UKR_w7_t3 }
+			add_stability = -0.03
+			set_country_flag = UKR_uprising_low
+		}
+		else = { add_stability = 0.02 }
+		add_political_power = -8
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.620
@@ -6002,6 +6810,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.620.c
+		set_country_flag = UKR_net_cities
+		add_political_power = -10
+		add_war_support = 0.03
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.621
@@ -6015,6 +6831,12 @@ country_event = {
 		name = aoh_ukr.621.a
 		add_stability = 0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.621.b
+		add_stability = 0.01
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 news_event = {
@@ -6080,6 +6902,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.623.c
+		set_country_flag = UKR_empire_ledger
+		add_political_power = 5
+		add_to_variable = { UKR_mace = -3 }
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.624
@@ -6107,6 +6937,14 @@ country_event = {
 		set_country_flag = UKR_balance_dual
 		add_war_support = -0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.624.c
+		set_country_flag = UKR_balance_guarantee
+		add_stability = 0.01
+		add_political_power = 3
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -6143,6 +6981,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.625.c
+		set_country_flag = UKR_seym_letter_quiet
+		add_political_power = -5
+		add_to_variable = { UKR_cap = 4 }
+		add_political_power = -15
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.626
@@ -6177,6 +7023,14 @@ country_event = {
 				has_country_flag = UKR_eco_steel
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.626.c
+		set_country_flag = UKR_ring_volunteers
+		add_stability = 0.01
+		add_war_support = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -6213,6 +7067,15 @@ country_event = {
 				has_country_flag = UKR_lavra_sealed
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.627.c
+		set_country_flag = UKR_lavra_monks_keep
+		add_stability = 0.01
+		add_to_variable = { UKR_unity = -3 }
+		add_to_variable = { UKR_cap = 3 }
+		add_political_power = -15
+		ai_chance = { factor = 0.5 }
 	}
 }
 news_event = {
@@ -6287,6 +7150,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.629.c
+		set_country_flag = UKR_evac_army
+		add_war_support = 0.02
+		add_stability = -0.01
+		add_to_variable = { UKR_mace = 4 }
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.630
@@ -6322,6 +7194,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.630.c
+		add_stability = 0.03
+		add_war_support = 0.02
+		add_to_variable = { UKR_mace = 3 }
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.631
@@ -6356,6 +7236,14 @@ country_event = {
 				has_country_flag = UKR_regime_monomakh
 			}
 		}
+	}
+	option = {
+		name = aoh_ukr.631.c
+		add_stability = -0.01
+		add_war_support = 0.02
+		add_to_variable = { UKR_cap = 4 }
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -6753,6 +7641,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.711.c
+		set_country_flag = UKR_roads_wait
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.712
@@ -6770,6 +7665,13 @@ country_event = {
 		set_country_flag = UKR_dir_seen
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.712.b
+		set_country_flag = UKR_dir_seen
+		add_war_support = 0.03
+		add_political_power = -6
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -6813,6 +7715,13 @@ country_event = {
 		set_country_flag = UKR_dir_seen
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.714.b
+		set_country_flag = UKR_dir_seen
+		add_stability = 0.02
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -6928,6 +7837,15 @@ country_event = {
 		add_political_power = -10
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ukr.721.c
+		set_country_flag = UKR_w8u_active
+		set_country_flag = UKR_moscow_deal
+		add_stability = 0.03
+		add_political_power = -10
+		add_political_power = -15
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.730
@@ -7016,6 +7934,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.731.c
+		set_country_flag = UKR_w9a_active
+		set_country_flag = UKR_w9a_hold
+		add_ideas = UKR_t2_west_defense
+		add_war_support = 0.03
+		add_political_power = -15
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_ukr.732
@@ -7049,6 +7976,15 @@ country_event = {
 		add_ideas = UKR_t2_west_defense
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.732.c
+		set_country_flag = UKR_w9a_active
+		set_country_flag = UKR_w9a_lord_plan
+		add_stability = -0.02
+		add_political_power = 10
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.733
@@ -7074,6 +8010,13 @@ country_event = {
 		add_political_power = 10
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ukr.733.c
+		set_country_flag = UKR_betrayal_silent
+		add_political_power = 10
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.740
@@ -7088,6 +8031,13 @@ country_event = {
 		set_country_flag = UKR_map_seen
 		add_stability = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.740.b
+		set_country_flag = UKR_map_seen
+		add_stability = 0.03
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7104,6 +8054,13 @@ country_event = {
 		add_war_support = -0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.741.b
+		set_country_flag = UKR_map_seen
+		add_war_support = -0.03
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.742
@@ -7118,6 +8075,13 @@ country_event = {
 		set_country_flag = UKR_map_seen
 		add_stability = -0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.742.b
+		set_country_flag = UKR_map_seen
+		add_stability = -0.03
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7136,6 +8100,12 @@ country_event = {
 		set_country_flag = UKR_w11f_seen
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.743.b
+		set_country_flag = UKR_w11f_seen
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.744
@@ -7149,6 +8119,12 @@ country_event = {
 		name = aoh_ukr.744.a
 		set_country_flag = UKR_map_closed
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.744.b
+		set_country_flag = UKR_map_closed
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7222,6 +8198,13 @@ country_event = {
 		add_stability = 0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.751.b
+		set_country_flag = UKR_bloc_void
+		add_stability = 0.01
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.760
@@ -7238,6 +8221,14 @@ country_event = {
 		add_war_support = -0.05
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.760.b
+		set_country_flag = UKR_fate_world_ash
+		add_stability = -0.08
+		add_war_support = -0.05
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.761
@@ -7252,6 +8243,13 @@ country_event = {
 		set_country_flag = UKR_fate_world_end
 		add_stability = -0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.761.b
+		set_country_flag = UKR_fate_world_end
+		add_stability = -0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7543,6 +8541,13 @@ country_event = {
 		add_stability = 0.05
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.771.b
+		set_country_flag = UKR_epilogue_name_ukraine
+		add_stability = 0.05
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.772
@@ -7557,6 +8562,13 @@ country_event = {
 		set_country_flag = UKR_epilogue_name_rus
 		add_stability = 0.05
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.772.b
+		set_country_flag = UKR_epilogue_name_rus
+		add_stability = 0.05
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7573,6 +8585,13 @@ country_event = {
 		add_stability = 0.05
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.773.b
+		set_country_flag = UKR_epilogue_name_union
+		add_stability = 0.05
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.774
@@ -7587,6 +8606,13 @@ country_event = {
 		set_country_flag = UKR_epilogue_name_hetmanshchyna
 		add_stability = 0.05
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.774.b
+		set_country_flag = UKR_epilogue_name_hetmanshchyna
+		add_stability = 0.05
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7603,6 +8629,13 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.775.b
+		set_country_flag = UKR_epilogue_name_divided
+		add_stability = 0.02
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.776
@@ -7618,6 +8651,13 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.776.b
+		set_country_flag = UKR_epilogue_name_archive
+		add_stability = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.777
@@ -7631,6 +8671,12 @@ country_event = {
 		name = aoh_ukr.777.a
 		set_country_flag = UKR_epilogue_world_seen
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.777.b
+		set_country_flag = UKR_epilogue_world_seen
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7646,6 +8692,12 @@ country_event = {
 		set_country_flag = UKR_epilogue_world_seen
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.778.b
+		set_country_flag = UKR_epilogue_world_seen
+		add_political_power = -6
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.779
@@ -7659,6 +8711,12 @@ country_event = {
 		name = aoh_ukr.779.a
 		set_country_flag = UKR_epilogue_world_seen
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.779.b
+		set_country_flag = UKR_epilogue_world_seen
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7674,6 +8732,12 @@ country_event = {
 		set_country_flag = UKR_epilogue_person_seen
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.780.b
+		set_country_flag = UKR_epilogue_person_seen
+		add_political_power = -6
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.781
@@ -7687,6 +8751,12 @@ country_event = {
 		name = aoh_ukr.781.a
 		set_country_flag = UKR_epilogue_person_seen
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.781.b
+		set_country_flag = UKR_epilogue_person_seen
+		add_political_power = -10
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7702,6 +8772,12 @@ country_event = {
 		set_country_flag = UKR_epilogue_person_seen
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.782.b
+		set_country_flag = UKR_epilogue_person_seen
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.783
@@ -7715,6 +8791,12 @@ country_event = {
 		name = aoh_ukr.783.a
 		set_country_flag = UKR_epilogue_person_seen
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.783.b
+		set_country_flag = UKR_epilogue_person_seen
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -7867,6 +8949,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ukr.754.c
+		set_country_flag = UKR_tiers_disputed
+		add_war_support = 0.03
+		add_political_power = -5
+		add_to_variable = { UKR_unity = 4 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 news_event = {
 	id = aoh_ukr.755
@@ -7965,6 +9056,14 @@ country_event = {
 		add_to_variable = { UKR_mace = 5 }
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ukr.790.b
+		set_country_flag = UKR_regalia_mace
+		add_stability = 0.02
+		add_to_variable = { UKR_mace = 5 }
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.791
@@ -7984,6 +9083,14 @@ country_event = {
 		add_stability = 0.01
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ukr.791.b
+		set_country_flag = UKR_regalia_mace
+		add_war_support = 0.02
+		add_stability = 0.01
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_ukr.792
@@ -8002,6 +9109,14 @@ country_event = {
 		add_stability = 0.01
 		add_war_support = 0.01
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.792.b
+		set_country_flag = UKR_regalia_rada
+		add_stability = 0.01
+		add_war_support = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -8026,6 +9141,14 @@ country_event = {
 		add_stability = -0.01
 		add_to_variable = { UKR_cap = 5 }
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.793.b
+		set_country_flag = UKR_regalia_cap
+		add_stability = -0.01
+		add_to_variable = { UKR_cap = 5 }
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -8052,6 +9175,13 @@ country_event = {
 		add_stability = 0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ukr.794.b
+		set_country_flag = UKR_regalia_cap_closed
+		add_stability = 0.01
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_ukr.795
@@ -8074,5 +9204,13 @@ country_event = {
 		add_war_support = -0.02
 		add_to_variable = { UKR_cap = -4 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.795.b
+		set_country_flag = UKR_regalia_cap_seen
+		add_war_support = -0.02
+		add_to_variable = { UKR_cap = -4 }
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }

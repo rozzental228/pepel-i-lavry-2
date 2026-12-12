@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		id = USA_s5_russian_center
 		icon = GFX_goal_generic_intelligence_exchange
-		x = 0
+		x = 5
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -37,8 +37,39 @@ focus_tree = {
 				has_country_flag = aoh_tskip_5
 			}
 		}
-		completion_reward = { country_event = aoh_usa.220 }
-		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = aoh_usa.220
+			if = {
+				limit = { has_idea = USA_c4_fleet_doctrine }
+				remove_ideas = USA_c4_fleet_doctrine
+			}
+			if = {
+				limit = { has_idea = USA_c4_coast_doctrine }
+				remove_ideas = USA_c4_coast_doctrine
+			}
+			if = {
+				limit = { has_idea = USA_c4_watch_shield }
+				remove_ideas = USA_c4_watch_shield
+			}
+			if = {
+				limit = { has_country_flag = USA_ports_command }
+				add_ideas = USA_c5_ports_command
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = USA_ports_councils }
+					add_ideas = USA_c5_ports_councils
+				}
+				else = { add_ideas = USA_c5_waiting_dawn }
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s5_lisbon_cables
@@ -48,7 +79,17 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = USA_s5_russian_center }
 		completion_reward = { country_event = aoh_usa.221 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_lisbon_staff
+			}
+		}
 	}
 	focus = {
 		id = USA_s5_warm_marble
@@ -64,7 +105,13 @@ focus_tree = {
 			}
 			else = { country_event = aoh_usa.223 }
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s5_before_dawn
@@ -77,6 +124,624 @@ focus_tree = {
 			country_event = aoh_usa.225
 			aoh_chapter_6_close = yes
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_war_production_board
+		icon = GFX_focus_USA_dvV_war_production_board
+		x = 2
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s5_russian_center }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = USA_dv_wpb
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_shipyard_lines
+		icon = GFX_focus_USA_dvV_shipyard_lines
+		x = 2
+		y = 2
+		cost = 7
+		prerequisite = { focus = USA_dvV_war_production_board }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_aluminium_push
+		icon = GFX_focus_USA_dvV_aluminium_push
+		x = 2
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_dvV_shipyard_lines }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_draft_act
+		icon = GFX_focus_USA_dvV_draft_act
+		x = 4
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s5_russian_center }
+		completion_reward = {
+			add_manpower = 20000
+			add_stability = -0.01
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_lisbon_staff
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_armored_force
+		icon = GFX_focus_USA_dvV_armored_force
+		x = 4
+		y = 2
+		cost = 7
+		prerequisite = { focus = USA_dvV_draft_act }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = armor
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_lisbon_staff
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_ranger_battalions
+		icon = GFX_focus_USA_dvV_ranger_battalions
+		x = 4
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_dvV_armored_force }
+		completion_reward = {
+			army_experience = 15
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 1500
+				producer = USA
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_lisbon_staff
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_two_ocean_navy
+		icon = GFX_focus_USA_dvV_two_ocean_navy
+		x = 6
+		y = 1
+		cost = 8
+		prerequisite = { focus = USA_s5_russian_center }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 25
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_lend_lease_convoys
+		icon = GFX_focus_USA_dvV_lend_lease_convoys
+		x = 6
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvV_two_ocean_navy }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy_1
+				amount = 80
+				producer = USA
+			}
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_aircraft_expansion
+		icon = GFX_focus_USA_dvV_aircraft_expansion
+		x = 4
+		y = 4
+		cost = 7
+		prerequisite = { focus = USA_dvV_ranger_battalions }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			air_experience = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_strategic_bombers
+		icon = GFX_focus_USA_dvV_strategic_bombers
+		x = 4
+		y = 5
+		cost = 8
+		prerequisite = { focus = USA_dvV_aircraft_expansion }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = tactical_bomber
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = naval_bomber
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_nrc_grants
+		icon = GFX_focus_USA_dvV_nrc_grants
+		x = 6
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_dvV_lend_lease_convoys }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = electronics
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_evac_archives
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_radar_mission
+		icon = GFX_focus_USA_dvV_radar_mission
+		x = 6
+		y = 4
+		cost = 7
+		prerequisite = { focus = USA_dvV_nrc_grants }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_doctrine
+			}
+			add_political_power = 15
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_evac_archives
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_national_unity
+		icon = GFX_focus_USA_dvV_national_unity
+		x = 8
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s5_russian_center }
+		mutually_exclusive = { focus = USA_dvV_party_truce }
+		completion_reward = {
+			add_stability = 0.03
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_cabinet_coalition
+			}
+		}
+	}
+	focus = {
+		id = USA_dvV_party_truce
+		icon = GFX_focus_USA_dvV_party_truce
+		x = 10
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s5_russian_center }
+		mutually_exclusive = { focus = USA_dvV_national_unity }
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_cabinet_coalition
+			}
+		}
 	}
 }

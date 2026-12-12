@@ -28,7 +28,7 @@ aoh_war_W11iR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -37,7 +37,7 @@ aoh_war_W11iR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -46,7 +46,7 @@ aoh_war_W11iR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -80,7 +80,7 @@ aoh_war_W11e_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -89,7 +89,7 @@ aoh_war_W11e_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -98,7 +98,7 @@ aoh_war_W11e_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -133,7 +133,7 @@ aoh_war_P1_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -142,7 +142,7 @@ aoh_war_P1_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -151,7 +151,7 @@ aoh_war_P1_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -188,7 +188,7 @@ aoh_war_P2_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -197,7 +197,7 @@ aoh_war_P2_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -206,7 +206,7 @@ aoh_war_P2_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -245,7 +245,7 @@ aoh_war_W6_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -254,7 +254,7 @@ aoh_war_W6_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -263,7 +263,7 @@ aoh_war_W6_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -297,7 +297,7 @@ aoh_war_W11a_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -306,7 +306,7 @@ aoh_war_W11a_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -315,7 +315,7 @@ aoh_war_W11a_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -349,7 +349,7 @@ aoh_war_W11a_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -358,7 +358,7 @@ aoh_war_W11a_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -367,7 +367,7 @@ aoh_war_W11a_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -403,7 +403,7 @@ aoh_war_P6_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -412,7 +412,7 @@ aoh_war_P6_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -421,7 +421,7 @@ aoh_war_P6_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -463,7 +463,7 @@ aoh_war_P7_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -472,7 +472,7 @@ aoh_war_P7_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -481,7 +481,7 @@ aoh_war_P7_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -517,7 +517,7 @@ aoh_war_W6G_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -526,7 +526,7 @@ aoh_war_W6G_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -535,7 +535,7 @@ aoh_war_W6G_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -569,7 +569,7 @@ aoh_war_W11d_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -578,7 +578,7 @@ aoh_war_W11d_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -587,7 +587,7 @@ aoh_war_W11d_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -621,7 +621,7 @@ aoh_war_W11d_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -630,7 +630,7 @@ aoh_war_W11d_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -639,7 +639,7 @@ aoh_war_W11d_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -673,7 +673,7 @@ aoh_war_W11d_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -682,7 +682,7 @@ aoh_war_W11d_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -691,7 +691,7 @@ aoh_war_W11d_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -727,7 +727,7 @@ aoh_war_P3_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -736,7 +736,7 @@ aoh_war_P3_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -745,7 +745,7 @@ aoh_war_P3_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -779,7 +779,7 @@ aoh_war_P5a_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -788,7 +788,7 @@ aoh_war_P5a_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -797,7 +797,7 @@ aoh_war_P5a_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -831,7 +831,7 @@ aoh_war_W5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -840,7 +840,7 @@ aoh_war_W5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -849,7 +849,7 @@ aoh_war_W5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -888,7 +888,7 @@ aoh_war_W6_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -897,7 +897,7 @@ aoh_war_W6_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -906,7 +906,7 @@ aoh_war_W6_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -940,7 +940,7 @@ aoh_war_W11b_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -949,7 +949,7 @@ aoh_war_W11b_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -958,7 +958,7 @@ aoh_war_W11b_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -993,7 +993,7 @@ aoh_war_W11b_EQ_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1002,7 +1002,7 @@ aoh_war_W11b_EQ_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1011,7 +1011,7 @@ aoh_war_W11b_EQ_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1045,7 +1045,7 @@ aoh_war_W11b_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1054,7 +1054,7 @@ aoh_war_W11b_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1063,7 +1063,7 @@ aoh_war_W11b_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1097,7 +1097,7 @@ aoh_war_W11b_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1106,7 +1106,7 @@ aoh_war_W11b_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1115,7 +1115,7 @@ aoh_war_W11b_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1149,7 +1149,7 @@ aoh_war_W11c_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1158,7 +1158,7 @@ aoh_war_W11c_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1167,7 +1167,7 @@ aoh_war_W11c_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1202,7 +1202,7 @@ aoh_war_W11c_EQ_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1211,7 +1211,7 @@ aoh_war_W11c_EQ_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1220,7 +1220,7 @@ aoh_war_W11c_EQ_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1254,7 +1254,7 @@ aoh_war_W11c_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1263,7 +1263,7 @@ aoh_war_W11c_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1272,7 +1272,7 @@ aoh_war_W11c_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1306,7 +1306,7 @@ aoh_war_W11c_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1315,7 +1315,7 @@ aoh_war_W11c_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1324,7 +1324,7 @@ aoh_war_W11c_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1358,7 +1358,7 @@ aoh_war_W11b_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1367,7 +1367,7 @@ aoh_war_W11b_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1376,7 +1376,7 @@ aoh_war_W11b_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1410,7 +1410,7 @@ aoh_war_W11c_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1419,7 +1419,7 @@ aoh_war_W11c_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1428,7 +1428,7 @@ aoh_war_W11c_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1462,7 +1462,7 @@ aoh_war_W4_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1471,7 +1471,7 @@ aoh_war_W4_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1480,7 +1480,7 @@ aoh_war_W4_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1514,7 +1514,7 @@ aoh_war_W11k_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1523,7 +1523,7 @@ aoh_war_W11k_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1532,7 +1532,7 @@ aoh_war_W11k_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1566,7 +1566,7 @@ aoh_war_W11k_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1575,7 +1575,7 @@ aoh_war_W11k_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1584,7 +1584,7 @@ aoh_war_W11k_USA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1618,7 +1618,7 @@ aoh_war_W11k_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1627,7 +1627,7 @@ aoh_war_W11k_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1636,7 +1636,7 @@ aoh_war_W11k_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1670,7 +1670,7 @@ aoh_war_W11k_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1679,7 +1679,7 @@ aoh_war_W11k_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1688,7 +1688,7 @@ aoh_war_W11k_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1722,7 +1722,7 @@ aoh_war_W11k_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1731,7 +1731,7 @@ aoh_war_W11k_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1740,7 +1740,7 @@ aoh_war_W11k_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1777,7 +1777,7 @@ aoh_war_P8_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1786,7 +1786,7 @@ aoh_war_P8_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1795,7 +1795,7 @@ aoh_war_P8_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1829,7 +1829,7 @@ aoh_war_W8U_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1838,7 +1838,7 @@ aoh_war_W8U_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1847,7 +1847,7 @@ aoh_war_W8U_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1881,7 +1881,7 @@ aoh_war_W8C_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1890,7 +1890,7 @@ aoh_war_W8C_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1899,7 +1899,7 @@ aoh_war_W8C_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1933,7 +1933,7 @@ aoh_war_W11g_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1942,7 +1942,7 @@ aoh_war_W11g_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -1951,7 +1951,7 @@ aoh_war_W11g_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -1985,7 +1985,7 @@ aoh_war_W11g_CHI_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -1994,7 +1994,7 @@ aoh_war_W11g_CHI_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2003,7 +2003,7 @@ aoh_war_W11g_CHI_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2037,7 +2037,7 @@ aoh_war_W11h_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2046,7 +2046,7 @@ aoh_war_W11h_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2055,7 +2055,7 @@ aoh_war_W11h_UKR_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2089,7 +2089,7 @@ aoh_war_W11h_CHI_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2098,7 +2098,7 @@ aoh_war_W11h_CHI_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2107,7 +2107,7 @@ aoh_war_W11h_CHI_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2141,7 +2141,7 @@ aoh_war_W11f_SOV_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2150,7 +2150,7 @@ aoh_war_W11f_SOV_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2159,7 +2159,7 @@ aoh_war_W11f_SOV_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2193,7 +2193,7 @@ aoh_war_W11f_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2202,7 +2202,7 @@ aoh_war_W11f_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2211,7 +2211,7 @@ aoh_war_W11f_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2245,7 +2245,7 @@ aoh_war_W11f_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2254,7 +2254,7 @@ aoh_war_W11f_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2263,7 +2263,7 @@ aoh_war_W11f_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2297,7 +2297,7 @@ aoh_war_W11f_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2306,7 +2306,7 @@ aoh_war_W11f_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2315,7 +2315,7 @@ aoh_war_W11f_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2350,7 +2350,7 @@ aoh_war_P4_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2359,7 +2359,7 @@ aoh_war_P4_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2368,7 +2368,7 @@ aoh_war_P4_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2402,7 +2402,7 @@ aoh_war_P4C_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2411,7 +2411,7 @@ aoh_war_P4C_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2420,7 +2420,7 @@ aoh_war_P4C_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2458,7 +2458,7 @@ aoh_war_P5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2467,7 +2467,7 @@ aoh_war_P5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2476,7 +2476,7 @@ aoh_war_P5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2510,7 +2510,7 @@ aoh_war_P5U_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2519,7 +2519,7 @@ aoh_war_P5U_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2528,7 +2528,7 @@ aoh_war_P5U_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2566,7 +2566,7 @@ aoh_war_P6a_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2575,7 +2575,7 @@ aoh_war_P6a_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2584,7 +2584,7 @@ aoh_war_P6a_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2618,7 +2618,7 @@ aoh_war_P6aU_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2627,7 +2627,7 @@ aoh_war_P6aU_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2636,7 +2636,7 @@ aoh_war_P6aU_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2670,7 +2670,7 @@ aoh_war_BALK_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2679,7 +2679,7 @@ aoh_war_BALK_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2688,7 +2688,7 @@ aoh_war_BALK_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2722,7 +2722,7 @@ aoh_war_W7_SOV_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2731,7 +2731,7 @@ aoh_war_W7_SOV_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2740,7 +2740,7 @@ aoh_war_W7_SOV_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2778,7 +2778,7 @@ aoh_war_W9A_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2787,7 +2787,7 @@ aoh_war_W9A_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2796,7 +2796,7 @@ aoh_war_W9A_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2834,7 +2834,7 @@ aoh_war_W9A_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2843,7 +2843,7 @@ aoh_war_W9A_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2852,7 +2852,7 @@ aoh_war_W9A_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2890,7 +2890,7 @@ aoh_war_W9A_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2899,7 +2899,7 @@ aoh_war_W9A_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2908,7 +2908,7 @@ aoh_war_W9A_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -2954,7 +2954,7 @@ aoh_war_W9B_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -2963,7 +2963,7 @@ aoh_war_W9B_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -2972,7 +2972,7 @@ aoh_war_W9B_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3018,7 +3018,7 @@ aoh_war_W9B_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3027,7 +3027,7 @@ aoh_war_W9B_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3036,7 +3036,7 @@ aoh_war_W9B_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3082,7 +3082,7 @@ aoh_war_W9B_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3091,7 +3091,7 @@ aoh_war_W9B_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3100,7 +3100,7 @@ aoh_war_W9B_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3146,7 +3146,7 @@ aoh_war_W9B_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3155,7 +3155,7 @@ aoh_war_W9B_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3164,7 +3164,7 @@ aoh_war_W9B_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3198,7 +3198,7 @@ aoh_war_W11j_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3207,7 +3207,7 @@ aoh_war_W11j_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3216,7 +3216,7 @@ aoh_war_W11j_FRA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3250,7 +3250,7 @@ aoh_war_W11j_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3259,7 +3259,7 @@ aoh_war_W11j_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3268,7 +3268,7 @@ aoh_war_W11j_GER_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3302,7 +3302,7 @@ aoh_war_W11j_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3311,7 +3311,7 @@ aoh_war_W11j_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3320,7 +3320,7 @@ aoh_war_W11j_ITA_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3354,7 +3354,7 @@ aoh_war_W11j_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3363,7 +3363,7 @@ aoh_war_W11j_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3372,7 +3372,7 @@ aoh_war_W11j_ENG_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3406,7 +3406,7 @@ aoh_war_T1_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3415,7 +3415,7 @@ aoh_war_T1_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3424,7 +3424,7 @@ aoh_war_T1_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3458,7 +3458,7 @@ aoh_war_T2_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3467,7 +3467,7 @@ aoh_war_T2_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3476,7 +3476,7 @@ aoh_war_T2_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3512,7 +3512,7 @@ aoh_war_T3_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3521,7 +3521,7 @@ aoh_war_T3_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3530,7 +3530,7 @@ aoh_war_T3_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3564,7 +3564,7 @@ aoh_war_T5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3573,7 +3573,7 @@ aoh_war_T5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3582,7 +3582,7 @@ aoh_war_T5_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }
@@ -3616,7 +3616,7 @@ aoh_war_T6_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 24.99
-			has_war_support > 0.15
+			has_war_support > 0.1499
 		}
 		AND = {
 			check_variable = {
@@ -3625,7 +3625,7 @@ aoh_war_T6_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 49.99
-			has_war_support > 0.3
+			has_war_support > 0.2999
 		}
 		AND = {
 			check_variable = {
@@ -3634,7 +3634,7 @@ aoh_war_T6_can_rung_up = {
 				compare = equals
 			}
 			has_political_power > 99.99
-			has_war_support > 0.5
+			has_war_support > 0.4999
 		}
 	}
 }

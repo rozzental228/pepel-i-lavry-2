@@ -939,6 +939,14 @@ aoh_war_W11a_ITA_disputed_A = {
 					}
 					OR = { state = 158 }
 				}
+				AND = {
+					check_variable = {
+						var = global.aoh_war_W11a_ITA_rung
+						value = 2
+						compare = greater_than_or_equals
+					}
+					OR = { state = 2 }
+				}
 			}
 		}
 	}
@@ -4949,7 +4957,6 @@ aoh_war_W8U_disputed_A = {
 						state = 259
 						state = 834
 						state = 92
-						state = 94
 					}
 				}
 			}
@@ -7080,10 +7087,7 @@ aoh_war_P6a_disputed_A = {
 						value = 1
 						compare = greater_than_or_equals
 					}
-					OR = {
-						state = 94
-						state = 97
-					}
+					OR = { state = 97 }
 				}
 				AND = {
 					check_variable = {
@@ -7091,11 +7095,7 @@ aoh_war_P6a_disputed_A = {
 						value = 2
 						compare = greater_than_or_equals
 					}
-					OR = {
-						state = 92
-						state = 95
-						state = 96
-					}
+					OR = { state = 92 }
 				}
 			}
 		}
@@ -7220,14 +7220,6 @@ aoh_war_P6aU_disputed_A = {
 					check_variable = {
 						var = global.aoh_war_P6aU_rung
 						value = 1
-						compare = greater_than_or_equals
-					}
-					OR = { state = 94 }
-				}
-				AND = {
-					check_variable = {
-						var = global.aoh_war_P6aU_rung
-						value = 2
 						compare = greater_than_or_equals
 					}
 					OR = { state = 92 }
@@ -7691,7 +7683,6 @@ aoh_war_W9A_GER_disputed_A = {
 					}
 					OR = {
 						state = 92
-						state = 94
 						state = 93
 						state = 91
 					}
@@ -7881,7 +7872,6 @@ aoh_war_W9A_FRA_disputed_A = {
 					}
 					OR = {
 						state = 92
-						state = 94
 						state = 93
 						state = 91
 					}
@@ -8058,7 +8048,6 @@ aoh_war_W9A_ITA_disputed_A = {
 					}
 					OR = {
 						state = 92
-						state = 94
 						state = 93
 						state = 91
 						state = 89

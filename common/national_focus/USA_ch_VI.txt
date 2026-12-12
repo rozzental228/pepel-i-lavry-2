@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		id = USA_s6_dormant_anchor
 		icon = GFX_focus_USA_s6_dormant_anchor
-		x = 9
+		x = 19
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -42,13 +42,34 @@ focus_tree = {
 				has_country_flag = aoh_tskip_6
 			}
 		}
-		completion_reward = { country_event = aoh_usa.300 }
-		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = aoh_usa.300
+			if = {
+				limit = { has_idea = USA_c5_ports_command }
+				remove_ideas = USA_c5_ports_command
+			}
+			if = {
+				limit = { has_idea = USA_c5_ports_councils }
+				remove_ideas = USA_c5_ports_councils
+			}
+			if = {
+				limit = { has_idea = USA_c5_waiting_dawn }
+				remove_ideas = USA_c5_waiting_dawn
+			}
+			add_ideas = USA_c6_awakening
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_constitutional_hearings
 		icon = GFX_focus_USA_s6_constitutional_hearings
-		x = 4
+		x = 8
 		y = 1
 		cost = 6
 		prerequisite = { focus = USA_s6_dormant_anchor }
@@ -74,12 +95,22 @@ focus_tree = {
 			}
 			else = { country_event = aoh_usa.302 }
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_empty_chair
 		icon = GFX_focus_USA_s6_empty_chair
-		x = 11
+		x = 21
 		y = 0
 		cost = 6
 		allow_branch = {
@@ -136,8 +167,23 @@ focus_tree = {
 		completion_reward = {
 			country_event = aoh_usa.307
 			set_country_flag = USA_chair_empty
+			if = {
+				limit = { has_idea = USA_c6_awakening }
+				remove_ideas = USA_c6_awakening
+			}
+			add_ideas = USA_c6_empty_chair
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_second_inauguration
@@ -161,12 +207,22 @@ focus_tree = {
 			has_country_flag = USA_ruler_confirmed
 		}
 		completion_reward = { country_event = aoh_usa.306 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_witness_steps
 		icon = GFX_goal_generic_propaganda
-		x = 6
+		x = 14
 		y = 2
 		cost = 6
 		prerequisite = {
@@ -186,13 +242,30 @@ focus_tree = {
 			}
 			has_country_flag = USA_witness_final
 		}
-		completion_reward = { country_event = aoh_usa.303 }
-		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = aoh_usa.303
+			if = {
+				limit = { has_idea = USA_c6_awakening }
+				remove_ideas = USA_c6_awakening
+			}
+			add_ideas = USA_c6_witness
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_witness_train
 		icon = GFX_goal_generic_construct_infrastructure
-		x = 6
+		x = 14
 		y = 3
 		cost = 6
 		prerequisite = { focus = USA_s6_witness_steps }
@@ -209,12 +282,22 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_usa.304 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_witness_conscience
 		icon = GFX_focus_USA_s6_witness_conscience
-		x = 6
+		x = 14
 		y = 4
 		cost = 6
 		prerequisite = { focus = USA_s6_witness_train }
@@ -231,7 +314,17 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_usa.305 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_union_emergency
@@ -266,8 +359,27 @@ focus_tree = {
 			aoh_p_lincoln_design_p20 = yes
 			aoh_p_lincoln_drift_p10 = yes
 			country_event = aoh_usa.400
+			if = {
+				limit = { has_idea = USA_c6_awakening }
+				remove_ideas = USA_c6_awakening
+			}
+			if = {
+				limit = { has_idea = USA_c6_witness }
+				remove_ideas = USA_c6_witness
+			}
+			add_ideas = USA_c6_union
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_union
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_freedom_rights
@@ -294,8 +406,29 @@ focus_tree = {
 			has_country_flag = aoh_hosts_lincoln
 			has_country_flag = USA_course_freedom
 		}
-		completion_reward = { country_event = aoh_usa.404 }
-		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = aoh_usa.404
+			if = {
+				limit = { has_idea = USA_c6_awakening }
+				remove_ideas = USA_c6_awakening
+			}
+			if = {
+				limit = { has_idea = USA_c6_witness }
+				remove_ideas = USA_c6_witness
+			}
+			add_ideas = USA_c6_freedom
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_freedom
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_peace_hemisphere
@@ -322,8 +455,29 @@ focus_tree = {
 			has_country_flag = aoh_hosts_lincoln
 			has_country_flag = USA_course_peace
 		}
-		completion_reward = { country_event = aoh_usa.408 }
-		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = aoh_usa.408
+			if = {
+				limit = { has_idea = USA_c6_awakening }
+				remove_ideas = USA_c6_awakening
+			}
+			if = {
+				limit = { has_idea = USA_c6_witness }
+				remove_ideas = USA_c6_witness
+			}
+			add_ideas = USA_c6_peace
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_peace
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_union_guard
@@ -351,7 +505,13 @@ focus_tree = {
 			add_ideas = USA_union_guard
 			country_event = aoh_usa.401
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_freedom_south
@@ -375,7 +535,13 @@ focus_tree = {
 			has_country_flag = USA_course_freedom
 		}
 		completion_reward = { country_event = aoh_usa.405 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_peace_mediation
@@ -402,7 +568,13 @@ focus_tree = {
 			aoh_res_suppress = yes
 			country_event = aoh_usa.409
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_union_mobilize
@@ -431,7 +603,13 @@ focus_tree = {
 			aoh_p_lincoln_drift_p10 = yes
 			country_event = aoh_usa.402
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_freedom_new_deal
@@ -458,7 +636,13 @@ focus_tree = {
 			add_ideas = USA_wartime_new_deal
 			country_event = aoh_usa.406
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_peace_minutemen
@@ -485,7 +669,13 @@ focus_tree = {
 			add_ideas = USA_state_militias
 			country_event = aoh_usa.410
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_union_indivisible
@@ -517,7 +707,13 @@ focus_tree = {
 			set_country_flag = USA_union_done
 			country_event = aoh_usa.403
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_freedom_crusade
@@ -549,7 +745,13 @@ focus_tree = {
 			set_country_flag = USA_freedom_done
 			country_event = aoh_usa.407
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_peace_threshold
@@ -583,12 +785,18 @@ focus_tree = {
 			}
 			country_event = aoh_usa.411
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w9b_end_isolation
 		icon = GFX_focus_USA_s6_w9b_end_isolation
-		x = 8
+		x = 17
 		y = 1
 		cost = 5
 		prerequisite = {
@@ -604,12 +812,22 @@ focus_tree = {
 			set_country_flag = USA_isolation_ended
 			country_event = aoh_usa.521
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_peace
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w9a_shadow_kyiv
 		icon = GFX_goal_generic_military_deal
-		x = 10
+		x = 19
 		y = 2
 		cost = 5
 		prerequisite = {
@@ -631,12 +849,22 @@ focus_tree = {
 			}
 			else = { country_event = aoh_usa.528 }
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_ukr_humanitarian
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w9b_port_crisis
 		icon = GFX_focus_USA_s6_w9b_port_crisis
-		x = 8
+		x = 17
 		y = 2
 		cost = 6
 		prerequisite = { focus = USA_s6_w9b_end_isolation }
@@ -652,12 +880,18 @@ focus_tree = {
 			}
 			else = { country_event = aoh_usa.522 }
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w9a_vault_contour
 		icon = GFX_goal_generic_scientific_exchange
-		x = 10
+		x = 19
 		y = 3
 		cost = 6
 		prerequisite = { focus = USA_s6_w9a_shadow_kyiv }
@@ -665,12 +899,18 @@ focus_tree = {
 			aoh_res_suppress = yes
 			country_event = aoh_usa.532
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w9b_victory_shore
 		icon = GFX_goal_generic_alliance
-		x = 8
+		x = 17
 		y = 3
 		cost = 6
 		prerequisite = { focus = USA_s6_w9b_port_crisis }
@@ -699,12 +939,18 @@ focus_tree = {
 			}
 			country_event = aoh_usa.524
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w9b_appalachian_net
 		icon = GFX_goal_generic_special_forces
-		x = 13
+		x = 22
 		y = 1
 		cost = 6
 		prerequisite = {
@@ -853,12 +1099,22 @@ focus_tree = {
 				country_event = aoh_usa.547
 			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_union
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w9b_springfield_abdication
 		icon = GFX_goal_generic_improve_relations
-		x = 12
+		x = 21
 		y = 2
 		cost = 6
 		prerequisite = { focus = USA_s6_w9b_appalachian_net }
@@ -871,12 +1127,18 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_usa.526 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w11j_return
 		icon = GFX_focus_USA_s6_w11j_return
-		x = 15
+		x = 24
 		y = 2
 		cost = 10
 		prerequisite = { focus = USA_s6_w9b_appalachian_net }
@@ -920,14 +1182,20 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_usa.527 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w11j_return_FRA
 		icon = GFX_focus_USA_s6_w11j_return_FRA
-		x = 12
+		x = 21
 		y = 3
-		cost = 26
+		cost = 6
 		prerequisite = { focus = USA_s6_w11j_return }
 		mutually_exclusive = {
 			focus = USA_s6_w11j_return_GER
@@ -943,21 +1211,23 @@ focus_tree = {
 			NOT = { has_country_flag = aoh_slot_busy }
 		}
 		completion_reward = {
-			aoh_se_USA_se_second_return = yes
-			aoh_p_lincoln_return_again = yes
-			aoh_war_W11j_FRA_start = yes
-			aoh_war_W11j_GER_skip = yes
-			aoh_war_W11j_ITA_skip = yes
-			aoh_war_W11j_ENG_skip = yes
+			set_country_flag = USA_ret_FRA_pending
+			activate_mission = USA_mis_ret_FRA
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w11j_return_GER
 		icon = GFX_focus_USA_s6_w11j_return_GER
-		x = 16
+		x = 23
 		y = 3
-		cost = 26
+		cost = 6
 		prerequisite = { focus = USA_s6_w11j_return }
 		mutually_exclusive = {
 			focus = USA_s6_w11j_return_FRA
@@ -973,21 +1243,23 @@ focus_tree = {
 			NOT = { has_country_flag = aoh_slot_busy }
 		}
 		completion_reward = {
-			aoh_se_USA_se_second_return = yes
-			aoh_p_lincoln_return_again = yes
-			aoh_war_W11j_GER_start = yes
-			aoh_war_W11j_FRA_skip = yes
-			aoh_war_W11j_ITA_skip = yes
-			aoh_war_W11j_ENG_skip = yes
+			set_country_flag = USA_ret_GER_pending
+			activate_mission = USA_mis_ret_GER
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w11j_return_ITA
 		icon = GFX_focus_USA_s6_w11j_return_ITA
-		x = 14
+		x = 25
 		y = 3
-		cost = 26
+		cost = 6
 		prerequisite = { focus = USA_s6_w11j_return }
 		mutually_exclusive = {
 			focus = USA_s6_w11j_return_FRA
@@ -1003,21 +1275,23 @@ focus_tree = {
 			NOT = { has_country_flag = aoh_slot_busy }
 		}
 		completion_reward = {
-			aoh_se_USA_se_second_return = yes
-			aoh_p_lincoln_return_again = yes
-			aoh_war_W11j_ITA_start = yes
-			aoh_war_W11j_FRA_skip = yes
-			aoh_war_W11j_GER_skip = yes
-			aoh_war_W11j_ENG_skip = yes
+			set_country_flag = USA_ret_ITA_pending
+			activate_mission = USA_mis_ret_ITA
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s6_w11j_return_ENG
 		icon = GFX_focus_USA_s6_w11j_return_ENG
-		x = 18
+		x = 27
 		y = 3
-		cost = 26
+		cost = 6
 		prerequisite = { focus = USA_s6_w11j_return }
 		mutually_exclusive = {
 			focus = USA_s6_w11j_return_FRA
@@ -1033,19 +1307,15 @@ focus_tree = {
 			NOT = { has_country_flag = aoh_slot_busy }
 		}
 		completion_reward = {
-			aoh_se_USA_se_second_return = yes
-			aoh_p_lincoln_return_again = yes
-			aoh_war_W11j_ENG_start = yes
-			aoh_war_W11j_FRA_skip = yes
-			aoh_war_W11j_GER_skip = yes
-			aoh_war_W11j_ITA_skip = yes
+			set_country_flag = USA_ret_ENG_pending
+			activate_mission = USA_mis_ret_ENG
 		}
 		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = USA_s6_price_of_union
 		icon = GFX_focus_USA_s6_price_of_union
-		x = 10
+		x = 19
 		y = 4
 		cost = 10
 		prerequisite = {
@@ -1086,6 +1356,1101 @@ focus_tree = {
 			country_event = aoh_usa.533
 			aoh_chapter_7_close = yes
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_emergency_mobilization
+		icon = GFX_focus_USA_dvVI_emergency_mobilization
+		x = 29
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s6_dormant_anchor }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_liberty_ships
+		icon = GFX_focus_USA_dvVI_liberty_ships
+		x = 29
+		y = 2
+		cost = 7
+		prerequisite = { focus = USA_dvVI_emergency_mobilization }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_synthetic_rubber
+		icon = GFX_focus_USA_dvVI_synthetic_rubber
+		x = 29
+		y = 3
+		cost = 7
+		prerequisite = { focus = USA_dvVI_liberty_ships }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_oak_ridge_works
+		icon = GFX_focus_USA_dvVI_oak_ridge_works
+		x = 29
+		y = 4
+		cost = 8
+		prerequisite = { focus = USA_dvVI_synthetic_rubber }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = USA_dv_oak_works
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_rail_priority
+		icon = GFX_focus_USA_dvVI_rail_priority
+		x = 29
+		y = 5
+		cost = 6
+		prerequisite = { focus = USA_dvVI_oak_ridge_works }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_reconstruction_fund
+		icon = GFX_focus_USA_dvVI_reconstruction_fund
+		x = 29
+		y = 6
+		cost = 7
+		prerequisite = { focus = USA_dvVI_rail_priority }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 30
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_selective_service_total
+		icon = GFX_focus_USA_dvVI_selective_service_total
+		x = 31
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s6_dormant_anchor }
+		completion_reward = {
+			add_manpower = 30000
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_armor_divisions
+		icon = GFX_focus_USA_dvVI_armor_divisions
+		x = 31
+		y = 2
+		cost = 8
+		prerequisite = { focus = USA_dvVI_selective_service_total }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = armor
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_artillery_park
+		icon = GFX_focus_USA_dvVI_artillery_park
+		x = 31
+		y = 3
+		cost = 7
+		prerequisite = { focus = USA_dvVI_armor_divisions }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 1500
+				producer = USA
+			}
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = artillery
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_airborne_cadres
+		icon = GFX_focus_USA_dvVI_airborne_cadres
+		x = 31
+		y = 4
+		cost = 7
+		prerequisite = { focus = USA_dvVI_artillery_park }
+		completion_reward = {
+			army_experience = 30
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 2500
+				producer = USA
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_state_militias
+		icon = GFX_focus_USA_dvVI_state_militias
+		x = 31
+		y = 5
+		cost = 7
+		prerequisite = { focus = USA_dvVI_airborne_cadres }
+		completion_reward = {
+			add_manpower = 25000
+			add_stability = -0.01
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_veterans_corps
+		icon = GFX_focus_USA_dvVI_veterans_corps
+		x = 31
+		y = 6
+		cost = 8
+		prerequisite = { focus = USA_dvVI_state_militias }
+		completion_reward = {
+			army_experience = 35
+			add_ideas = USA_dv_veterans
+			navy_experience = 20
+			air_experience = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_country_flag = USA_course_union
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_w9b_defeat
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_ciphers_bureau
+		icon = GFX_focus_USA_dvVI_ciphers_bureau
+		x = 34
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s6_dormant_anchor }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.45
+				uses = 1
+				category = electronics
+			}
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_computing_lab
+		icon = GFX_focus_USA_dvVI_computing_lab
+		x = 34
+		y = 2
+		cost = 8
+		prerequisite = { focus = USA_dvVI_ciphers_bureau }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = industry
+			}
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = electronics
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_anchor_physics
+		icon = GFX_focus_USA_dvVI_anchor_physics
+		x = 34
+		y = 3
+		cost = 9
+		prerequisite = { focus = USA_dvVI_computing_lab }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = rocketry
+			}
+			add_ideas = USA_dv_anchor_physics
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_radar_surplus
+		icon = GFX_focus_USA_dvVI_radar_surplus
+		x = 34
+		y = 4
+		cost = 7
+		prerequisite = { focus = USA_dvVI_anchor_physics }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = dd_tech
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_cascade_institute
+		icon = GFX_focus_USA_dvVI_cascade_institute
+		x = 34
+		y = 5
+		cost = 9
+		prerequisite = { focus = USA_dvVI_radar_surplus }
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = electronics
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = naval_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_war_powers
+		icon = GFX_focus_USA_dvVI_war_powers
+		x = 34
+		y = 6
+		cost = 6
+		prerequisite = { focus = USA_dvVI_cascade_institute }
+		completion_reward = {
+			add_political_power = 40
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_course_peace
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_loyalty_boards
+		icon = GFX_focus_USA_dvVI_loyalty_boards
+		x = 35
+		y = 7
+		cost = 6
+		prerequisite = { focus = USA_dvVI_war_powers }
+		mutually_exclusive = { focus = USA_dvVI_bill_of_rights_watch }
+		completion_reward = {
+			add_stability = 0.02
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_course_peace
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_bill_of_rights_watch
+		icon = GFX_focus_USA_dvVI_bill_of_rights_watch
+		x = 33
+		y = 7
+		cost = 6
+		prerequisite = { focus = USA_dvVI_war_powers }
+		mutually_exclusive = { focus = USA_dvVI_loyalty_boards }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_course_peace
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_southern_bloc_deal
+		icon = GFX_focus_USA_dvVI_southern_bloc_deal
+		x = 34
+		y = 8
+		cost = 7
+		prerequisite = { focus = USA_dvVI_loyalty_boards }
+		prerequisite = { focus = USA_dvVI_bill_of_rights_watch }
+		completion_reward = {
+			add_political_power = 35
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_course_peace
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_war_bonds_drive
+		icon = GFX_focus_USA_dvVI_war_bonds_drive
+		x = 34
+		y = 9
+		cost = 6
+		prerequisite = { focus = USA_dvVI_southern_bloc_deal }
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.01
+			add_ideas = USA_dv_bonds
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_course_peace
+			}
+		}
+	}
+	focus = {
+		id = USA_dvVI_congress_session
+		icon = GFX_focus_USA_dvVI_congress_session
+		x = 34
+		y = 10
+		cost = 8
+		prerequisite = { focus = USA_dvVI_war_bonds_drive }
+		completion_reward = {
+			add_stability = 0.03
+			add_ideas = USA_dv_congress_order
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_course_freedom
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_course_peace
+			}
+		}
 	}
 }

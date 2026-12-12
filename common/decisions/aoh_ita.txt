@@ -1,0 +1,62 @@
+ITA_cat_return = {
+	ITA_ret_hasten_caesar_pp = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = yes
+		visible = { has_active_mission = ITA_mis_ret_caesar }
+		available = { has_active_mission = ITA_mis_ret_caesar }
+		complete_effect = {
+			remove_mission = ITA_mis_ret_caesar
+			set_country_flag = ITA_s6_w11b_pending
+			country_event = aoh_ita.215
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ITA_ret_hasten_caesar_st = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_active_mission = ITA_mis_ret_caesar }
+		available = {
+			has_active_mission = ITA_mis_ret_caesar
+			NOT = { has_stability < 0.45 }
+		}
+		complete_effect = {
+			remove_mission = ITA_mis_ret_caesar
+			add_stability = -0.08
+			set_country_flag = ITA_s6_w11b_pending
+			country_event = aoh_ita.215
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ITA_ret_hasten_augustus_pp = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = yes
+		visible = { has_active_mission = ITA_mis_ret_augustus }
+		available = { has_active_mission = ITA_mis_ret_augustus }
+		complete_effect = {
+			remove_mission = ITA_mis_ret_augustus
+			set_country_flag = ITA_s6_w11c_pending
+			country_event = aoh_ita.215
+		}
+		ai_will_do = { factor = 0 }
+	}
+	ITA_ret_hasten_augustus_st = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_active_mission = ITA_mis_ret_augustus }
+		available = {
+			has_active_mission = ITA_mis_ret_augustus
+			NOT = { has_stability < 0.45 }
+		}
+		complete_effect = {
+			remove_mission = ITA_mis_ret_augustus
+			add_stability = -0.08
+			set_country_flag = ITA_s6_w11c_pending
+			country_event = aoh_ita.215
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

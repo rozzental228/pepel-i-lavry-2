@@ -84,5 +84,5 @@ USA_cong_apply = {
 	multiply_variable = { USA_cong_ppg = 0.004 }
 	set_variable = { USA_cong_ws = USA_cong_north }
 	add_to_variable = { USA_cong_ws = -50 }
-	multiply_variable = { USA_cong_ws = 0.001 }
+	multiply_variable = { USA_cong_ws = 0.0008 }
 }

@@ -1,0 +1,203 @@
+ideas = {
+	country = {
+		FRA_ch1_charter = {
+			picture = FRA_liberte_egalite_solidarite
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				war_support_factor = -0.03
+			}
+		}
+		FRA_ch2_charter = {
+			picture = FRA_generic_1
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.08
+				research_speed_factor = 0.03
+				conscription_factor = -0.05
+			}
+		}
+		FRA_ch3_charter = {
+			picture = FRA_generic_3
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		FRA_ch4_charter = {
+			picture = FRA_liberte_egalite_solidarite
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.06
+				war_support_factor = -0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		FRA_ch5_charter = {
+			picture = FRA_generic_2
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				political_power_gain = 0.05
+				stability_factor = 0.03
+			}
+		}
+		FRA_ch6_charter = {
+			picture = FRA_generic_3
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				industrial_capacity_factory = 0.03
+				war_support_factor = -0.02
+			}
+		}
+		FRA_ch7_charter = {
+			picture = FRA_generic_1
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = 0.03
+				army_morale_factor = -0.03
+			}
+		}
+		FRA_ch8_charter = {
+			picture = FRA_liberte_egalite_solidarite
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.07
+				research_speed_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		FRA_ch1_revanche = {
+			picture = FRA_national_mobilization_focus
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.06
+				conscription_factor = 0.05
+				stability_factor = -0.04
+			}
+		}
+		FRA_ch2_revanche = {
+			picture = FRA_generic_2
+			removal_cost = -1
+			modifier = {
+				mobilization_speed = 0.15
+				army_morale_factor = 0.03
+				political_power_gain = -0.05
+			}
+		}
+		FRA_ch3_revanche = {
+			picture = FRA_undividable
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.04
+				war_support_factor = 0.04
+				consumer_goods_factor = 0.03
+			}
+		}
+		FRA_ch4_revanche = {
+			picture = FRA_national_mobilization_focus
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				war_support_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+		FRA_ch5_revanche = {
+			picture = FRA_generic_2
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.05
+				supply_consumption_factor = -0.03
+				political_power_gain = -0.03
+			}
+		}
+		FRA_ch6_revanche = {
+			picture = FRA_undividable
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				army_morale_factor = 0.04
+				industrial_capacity_factory = -0.03
+			}
+		}
+		FRA_ch7_revanche = {
+			picture = FRA_national_mobilization_focus
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				army_attack_factor = 0.04
+				stability_factor = -0.04
+			}
+		}
+		FRA_ch8_revanche = {
+			picture = FRA_generic_2
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.06
+				conscription_factor = 0.05
+				stability_factor = -0.05
+				political_power_gain = -0.05
+			}
+		}
+		FRA_dv_ind_2 = {
+			picture = generic_improved_industries
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				consumer_goods_factor = 0.02
+			}
+		}
+		FRA_dv_ind_3 = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.08
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		FRA_dv_ind_4 = {
+			picture = war_economy
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		FRA_dv_ind_5 = {
+			picture = generic_economic_recovery
+			removal_cost = -1
+			modifier = { production_factory_efficiency_gain_factor = 0.1 }
+		}
+		FRA_dv_ind_6 = {
+			picture = generic_central_management
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		FRA_dv_ind_7 = {
+			picture = war_economy
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.04
+				stability_factor = 0.02
+				consumer_goods_factor = -0.03
+			}
+		}
+		FRA_dv_ind_8 = {
+			picture = generic_economic_recovery
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.03
+			}
+		}
+	}
+}

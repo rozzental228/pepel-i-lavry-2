@@ -919,6 +919,51 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.910.c
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_caesar
+			}
+			aoh_p_caesar_design_p10 = yes
+		}
+		else = { aoh_p_augustus_design_p10 = yes }
+		add_stability = 0.04
+		add_war_support = 0.06
+		set_country_flag = ITA_mech_ovation_taken
+		add_to_variable = { ITA_concord = -10 }
+		country_event = aoh_ita.901
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ita.911
@@ -1105,6 +1150,33 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.913.c
+		add_war_support = 0.1
+		add_manpower = 40000
+		add_to_variable = { ITA_auspices = -25 }
+		country_event = aoh_ita.901
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ita.914
@@ -1161,6 +1233,17 @@ country_event = {
 		country_event = aoh_ita.901
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_ita.914.c
+		trigger = {
+			NOT = { has_political_power < 50 }
+		}
+		add_to_variable = { ITA_concord = 30 }
+		country_event = aoh_ita.901
+		add_stability = 0.01
+		add_political_power = -60
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ita.915
@@ -1188,6 +1271,17 @@ country_event = {
 		set_variable = { ITA_seat_cur = 2 }
 		country_event = aoh_ita.901
 		ai_chance = { factor = 4 }
+	}
+	option = {
+		name = aoh_ita.915.c
+		add_stability = 0.05
+		set_country_flag = ITA_mech_joint_edict
+		add_to_variable = { ITA_auth_caes = -5 }
+		add_to_variable = { ITA_auth_aug = -5 }
+		country_event = aoh_ita.901
+		add_stability = 0.01
+		add_political_power = 30
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -1272,6 +1366,39 @@ country_event = {
 		country_event = aoh_ita.924
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.922.b
+		add_to_variable = { ITA_concord = -5 }
+		country_event = aoh_ita.924
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_ita.922.c
+		add_stability = -0.03
+		add_to_variable = { ITA_concord = -5 }
+		country_event = aoh_ita.924
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.923
@@ -1286,6 +1413,39 @@ country_event = {
 		country_event = aoh_ita.924
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.923.b
+		add_to_variable = { ITA_concord = -5 }
+		country_event = aoh_ita.924
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_ita.923.c
+		add_war_support = -0.03
+		add_to_variable = { ITA_concord = -5 }
+		country_event = aoh_ita.924
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_ita.924
@@ -1296,6 +1456,12 @@ news_event = {
 	option = {
 		name = aoh_ita.924.a
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.924.b
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1342,6 +1508,17 @@ country_event = {
 		add_stability = -0.01
 		add_political_power = -15
 		ai_chance = { factor = 10 }
+	}
+	option = {
+		name = aoh_ita.100.c
+		set_country_flag = ITA_s1_relics_capitol
+		add_war_support = 0.05
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.03
+		}
+		add_political_power = -10
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -1571,6 +1748,13 @@ country_event = {
 		add_political_power = 10
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.125.b
+		set_country_flag = ITA_s1_rome_spoke
+		add_political_power = 13
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.130
@@ -1608,6 +1792,36 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.130.c
+		set_country_flag = ITA_shadow_ides
+		set_country_flag = ITA_s1_amnesty
+		add_stability = 0.04
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.04
+		}
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ita.131
@@ -1635,6 +1849,31 @@ country_event = {
 				has_country_flag = ITA_vatican_cold
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.131.c
+		set_country_flag = ITA_fiscus_hide
+		add_stability = 0.03
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 18
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -1664,6 +1903,31 @@ country_event = {
 				has_country_flag = ITA_mussolini_opposition
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.132.c
+		set_country_flag = ITA_duum_veto
+		add_stability = 0.02
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = -2
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -1703,6 +1967,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.140.c
+		set_country_flag = ITA_eth_closed
+		add_stability = 0.01
+		country_event = aoh_ita.141
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
 }
 news_event = {
 	id = aoh_ita.141
@@ -1716,6 +1988,14 @@ news_event = {
 		set_country_flag = ITA_s1x_proofs
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.141.b
+		set_country_flag = ITA_s1x_proofs
+		add_stability = -0.01
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1820,6 +2100,32 @@ country_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 15 }
 	}
+	option = {
+		name = aoh_ita.144.c
+		set_country_flag = ITA_s1x_augur_sign
+		add_stability = 0.01
+		aoh_p_augustus_design_p3 = yes
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ita.145
@@ -1854,6 +2160,32 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.145.c
+		set_country_flag = ITA_s1x_bells_vatican
+		add_stability = 0.02
+		add_war_support = -0.01
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 news_event = {
 	id = aoh_ita.146
@@ -1867,6 +2199,14 @@ news_event = {
 		set_country_flag = ITA_s1x_three_headlines
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.146.b
+		set_country_flag = ITA_s1x_three_headlines
+		add_war_support = 0.03
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1993,6 +2333,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.252.c
+		set_country_flag = ITA_latin_equal
+		add_stability = 0.03
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.253
@@ -2046,6 +2394,13 @@ country_event = {
 				has_country_flag = aoh_hosts_augustus
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.253.c
+		set_country_flag = ITA_gallic_open
+		add_war_support = 0.08
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2278,6 +2633,47 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.255.c
+		set_country_flag = ITA_annona_hoard
+		add_manpower = 40000
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.256
@@ -2331,6 +2727,46 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.256.c
+		set_country_flag = ITA_fleet_adriatic
+		navy_experience = 25
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.257
@@ -2344,6 +2780,13 @@ country_event = {
 		name = aoh_ita.257.a
 		set_country_flag = ITA_two_roads_seen
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.257.b
+		set_country_flag = ITA_two_roads_seen
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2400,6 +2843,32 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.260.c
+		set_country_flag = ITA_p3_provinces
+		add_manpower = 60000
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.261
@@ -2416,6 +2885,14 @@ country_event = {
 		add_war_support = -0.05
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.261.b
+		set_country_flag = ITA_p3_closed
+		add_stability = -0.05
+		add_war_support = -0.05
+		add_political_power = 3
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.262
@@ -2430,6 +2907,13 @@ country_event = {
 		set_country_flag = ITA_p3_absorbed
 		add_political_power = 15
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.262.b
+		set_country_flag = ITA_p3_absorbed
+		add_political_power = 18
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2539,6 +3023,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.271.c
+		set_country_flag = ITA_treaty_lists
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.272
@@ -2577,6 +3069,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.272.c
+		set_country_flag = ITA_dispute_troops
+		add_war_support = 0.1
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.273
@@ -2591,6 +3090,14 @@ country_event = {
 		set_country_flag = ITA_cede_signed
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.273.b
+		set_country_flag = ITA_cede_signed
+		add_stability = -0.02
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2649,6 +3156,33 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.274.c
+		set_country_flag = ITA_dacia_settled
+		set_country_flag = ITA_danube_direct
+		add_manpower = 50000
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.275
@@ -2666,6 +3200,15 @@ country_event = {
 		add_war_support = -0.04
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.275.b
+		set_country_flag = ITA_dacia_settled
+		set_country_flag = ITA_dacia_lost
+		add_stability = -0.04
+		add_war_support = -0.04
+		add_political_power = 3
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.276
@@ -2680,6 +3223,13 @@ country_event = {
 		set_country_flag = ITA_dacia_noted
 		add_political_power = 15
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.276.b
+		set_country_flag = ITA_dacia_noted
+		add_political_power = 18
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2835,6 +3385,13 @@ country_event = {
 		set_country_flag = ITA_spheres_map_seen
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.290.b
+		set_country_flag = ITA_spheres_map_seen
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.258
@@ -2958,6 +3515,13 @@ news_event = {
 		add_war_support = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.259.b
+		set_country_flag = ITA_s2x_news_defeat
+		add_war_support = -0.01
+		add_political_power = -5
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_ita.263
@@ -2972,6 +3536,14 @@ news_event = {
 		set_country_flag = ITA_s2x_dispute_press
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.263.b
+		set_country_flag = ITA_s2x_dispute_press
+		add_war_support = 0.02
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3007,6 +3579,13 @@ country_event = {
 				has_country_flag = ITA_fleet_adriatic
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.265.c
+		set_country_flag = ITA_s2x_fleet_at_sea
+		navy_experience = 15
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3077,6 +3656,30 @@ country_event = {
 				has_country_flag = aoh_hosts_augustus
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.267.c
+		set_country_flag = ITA_s2x_kiev_command
+		add_war_support = 0.04
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_caesar
+			}
+			aoh_p_caesar_drift_p5 = yes
+		}
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3229,6 +3832,32 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.281.c
+		set_country_flag = ITA_s2y_tariff_open
+		add_stability = 0.02
+		add_war_support = -0.02
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 28
+		ai_chance = { factor = 1 }
+	}
 }
 news_event = {
 	id = aoh_ita.282
@@ -3240,6 +3869,12 @@ news_event = {
 	option = {
 		name = aoh_ita.282.a
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.282.b
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3279,6 +3914,46 @@ country_event = {
 		add_stability = -0.02
 		add_war_support = 0.02
 		ai_chance = { factor = 4 }
+	}
+	option = {
+		name = aoh_ita.283.c
+		set_country_flag = ITA_s2y_yard_new
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_stability = -0.01
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = -12
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -3479,6 +4154,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.300.c
+		set_country_flag = ITA_s3_w5_alpine
+		army_experience = 20
+		add_war_support = 0.04
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.301
@@ -3613,6 +4297,45 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.302.c
+		set_country_flag = ITA_s3_triumph_held
+		add_war_support = 0.06
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_caesar
+			}
+			aoh_p_caesar_design_p5 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_augustus_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_augustus
+			}
+			aoh_p_augustus_design_p5 = yes
+		}
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.303
@@ -3636,6 +4359,24 @@ country_event = {
 		}
 		else = { add_war_support = 0.02 }
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.303.b
+		set_country_flag = ITA_s3_w5_won_seen
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W5_tier
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			add_war_support = 0.05
+		}
+		else = { add_war_support = 0.02 }
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3661,6 +4402,24 @@ country_event = {
 		else = { add_war_support = -0.03 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.304.b
+		set_country_flag = ITA_s3_w5_lost_seen
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W5_tier
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			add_war_support = -0.08
+		}
+		else = { add_war_support = -0.03 }
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.305
@@ -3676,6 +4435,14 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.305.b
+		set_country_flag = ITA_s3_w6_won_seen
+		add_war_support = 0.05
+		add_stability = 0.01
+		add_political_power = 3
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.306
@@ -3689,6 +4456,14 @@ country_event = {
 		set_country_flag = ITA_s3_w6_lost_seen
 		add_war_support = -0.05
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.306.b
+		set_country_flag = ITA_s3_w6_lost_seen
+		add_war_support = -0.05
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3705,6 +4480,14 @@ country_event = {
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.307.b
+		set_country_flag = ITA_s3_w6g_lost_seen
+		add_war_support = -0.06
+		add_stability = -0.03
+		add_political_power = 3
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.308
@@ -3719,6 +4502,14 @@ country_event = {
 		add_war_support = 0.05
 		add_stability = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.308.b
+		set_country_flag = ITA_s3_w6g_won_seen
+		add_war_support = 0.06
+		add_stability = 0.03
+		add_political_power = -5
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3791,6 +4582,72 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.310.c
+		set_country_flag = ITA_duum_resolved
+		set_country_flag = ITA_s3_alone
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 1
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_caesar_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+			aoh_p_augustus_to_ruler = yes
+			aoh_p_augustus_drift_p5 = yes
+			set_country_flag = ITA_path_augustus
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				NOT = {
+					check_variable = {
+						var = global.aoh_p_augustus_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+			aoh_p_caesar_to_ruler = yes
+			aoh_p_caesar_drift_p5 = yes
+			set_country_flag = ITA_path_caesar
+		}
+		clr_country_flag = ITA_path_duum
+		clr_country_flag = ITA_split
+		add_stability = -0.06
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.320
@@ -3819,6 +4676,15 @@ country_event = {
 				has_country_flag = ITA_s3_w5_alpine
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.320.c
+		set_country_flag = ITA_s3_w6_med_strike
+		navy_experience = 25
+		add_war_support = 0.05
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3849,6 +4715,15 @@ country_event = {
 		navy_experience = 15
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.321.c
+		set_country_flag = ITA_s3_w6_junior
+		add_war_support = 0.03
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.322
@@ -3872,6 +4747,15 @@ country_event = {
 		add_manpower = 30000
 		add_political_power = -15
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.322.c
+		set_country_flag = ITA_s3_w6_coalition_open
+		add_war_support = 0.06
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3926,6 +4810,15 @@ country_event = {
 		add_war_support = 0.03
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ita.323.c
+		set_country_flag = ITA_s3_contour_withheld
+		navy_experience = 20
+		add_war_support = 0.03
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.330
@@ -3956,6 +4849,31 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.330.c
+		set_country_flag = ITA_s3_tribute_petition
+		add_stability = 0.04
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = -12
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.331
@@ -3980,6 +4898,32 @@ country_event = {
 		add_stability = 0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.331.c
+		set_country_flag = ITA_s3_keys_direct
+		add_manpower = 60000
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.332
@@ -4003,6 +4947,31 @@ country_event = {
 		army_experience = 10
 		set_country_flag = ITA_relic_hidden
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.332.c
+		set_country_flag = ITA_s3_def_signed
+		add_stability = -0.04
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 23
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4096,6 +5065,56 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.340.c
+		set_country_flag = ITA_empire
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_ita_empire }
+			}
+			set_global_flag = aoh_rk_ita_empire
+			aoh_res_p4 = yes
+		}
+		aoh_ms_w6_empire_atlantic_set = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_caesar
+			}
+			aoh_p_caesar_design_p15 = yes
+			aoh_p_caesar_drift_p5 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_augustus_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_augustus
+			}
+			aoh_p_augustus_design_p15 = yes
+			aoh_p_augustus_drift_p5 = yes
+		}
+		add_war_support = 0.08
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.350
@@ -4109,6 +5128,13 @@ country_event = {
 		name = aoh_ita.350.a
 		set_country_flag = ITA_s3_done
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.350.b
+		set_country_flag = ITA_s3_done
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4161,6 +5187,14 @@ news_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.313.b
+		set_country_flag = ITA_s3x_news_truce_read
+		add_war_support = 0.02
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.316
@@ -4185,6 +5219,13 @@ country_event = {
 		add_political_power = -10
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.316.c
+		set_country_flag = ITA_s3x_suez_closed
+		add_war_support = 0.04
+		add_political_power = 10
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_ita.317
@@ -4199,6 +5240,14 @@ news_event = {
 		set_country_flag = ITA_s3x_news_capri_silent
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.317.b
+		set_country_flag = ITA_s3x_news_capri_silent
+		add_stability = 0.02
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4224,6 +5273,32 @@ country_event = {
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.324.c
+		set_country_flag = ITA_s3x_senate_elections
+		add_stability = 0.03
+		add_war_support = 0.04
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.325
@@ -4247,6 +5322,32 @@ country_event = {
 		add_political_power = 25
 		add_stability = -0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.325.c
+		set_country_flag = ITA_s3x_savoy_crown
+		add_stability = 0.05
+		add_war_support = -0.02
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = -2
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4273,6 +5374,33 @@ country_event = {
 		army_experience = 15
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.326.c
+		set_country_flag = ITA_s3x_blackshirts_barracks
+		add_stability = 0.02
+		add_war_support = -0.02
+		add_manpower = 20000
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.327
@@ -4297,6 +5425,32 @@ country_event = {
 		add_manpower = 15000
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.327.c
+		set_country_flag = ITA_s3x_rome_lost_surrender
+		add_stability = -0.08
+		add_war_support = -0.06
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = -12
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.328
@@ -4320,6 +5474,13 @@ country_event = {
 		add_war_support = -0.03
 		add_political_power = -10
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.328.c
+		set_country_flag = ITA_s3x_radio_central
+		add_war_support = 0.05
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4418,6 +5579,34 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.203.c
+		aoh_p_caesar_legend_accept = yes
+		set_country_flag = ITA_legend_obeyed
+		set_country_flag = ITA_s5_river_goal
+		add_war_support = 0.05
+		army_experience = 20
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.204
@@ -4463,6 +5652,16 @@ country_event = {
 				}
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.204.c
+		aoh_p_augustus_legend_accept = yes
+		set_country_flag = ITA_legend_obeyed
+		set_country_flag = ITA_s5_decree_active
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = 20
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5158,6 +6357,46 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.407.c
+		set_country_flag = ITA_archive_exploit
+		army_experience = 20
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_caesar_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_caesar_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_caesar
+			}
+			aoh_p_caesar_drift_p5 = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_augustus_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_augustus_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_augustus
+			}
+			aoh_p_augustus_drift_p5 = yes
+		}
+		add_stability = 0.01
+		add_political_power = 30
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.408
@@ -5180,6 +6419,31 @@ country_event = {
 		add_political_power = 15
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.408.c
+		set_country_flag = ITA_s5_net_dossier
+		army_experience = 20
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = -2
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5342,6 +6606,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.411.c
+		set_country_flag = ITA_s5_reserve_mobilized
+		add_manpower = 50000
+		add_war_support = 0.04
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_ita.420
@@ -5363,6 +6635,21 @@ news_event = {
 			add_stability = -0.01
 		}
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.420.b
+		if = {
+			limit = { has_country_flag = ITA_s3_w6_free_victor }
+			set_country_flag = ITA_s45x_news_east_free
+			add_war_support = 0.02
+		}
+		else = {
+			set_country_flag = ITA_s45x_news_east_sub
+			add_stability = -0.01
+		}
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 news_event = {
@@ -5386,6 +6673,22 @@ news_event = {
 			add_stability = -0.01
 		}
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.421.b
+		if = {
+			limit = { has_country_flag = ITA_s4_suez_held }
+			set_country_flag = ITA_s45x_news_egypt_held
+			add_war_support = 0.03
+			add_political_power = 10
+		}
+		else = {
+			set_country_flag = ITA_s45x_news_egypt_lent
+			add_stability = -0.01
+		}
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5605,6 +6908,14 @@ country_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_ita.427.c
+		set_country_flag = ITA_s45y_guards_doubled
+		add_stability = 0.01
+		add_stability = 0.01
+		add_political_power = -30
+		ai_chance = { factor = 1 }
+	}
 }
 news_event = {
 	id = aoh_ita.428
@@ -5616,6 +6927,12 @@ news_event = {
 	option = {
 		name = aoh_ita.428.a
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.428.b
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5906,6 +7223,25 @@ country_event = {
 		else = { army_experience = 10 }
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.601.b
+		set_country_flag = ITA_s6_w9a_seen
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_W9A_ITA_tier_UKR
+					value = 3
+					compare = greater_than_or_equals
+				}
+			}
+			set_country_flag = ITA_s6_kyiv_remnant
+			army_experience = 25
+		}
+		else = { army_experience = 10 }
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.602
@@ -5920,6 +7256,15 @@ country_event = {
 		set_country_flag = ITA_s6_eastern_bases_lost
 		add_manpower = 20000
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.602.b
+		set_country_flag = ITA_s6_w9a_seen
+		set_country_flag = ITA_s6_eastern_bases_lost
+		add_manpower = 20000
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5936,6 +7281,15 @@ country_event = {
 		navy_experience = 25
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.603.b
+		set_country_flag = ITA_s6_w9b_seen
+		set_country_flag = ITA_s6_atlantic_bases
+		navy_experience = 25
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.604
@@ -5949,6 +7303,14 @@ country_event = {
 		set_country_flag = ITA_s6_w9b_seen
 		country_event = aoh_ita.606
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.604.b
+		set_country_flag = ITA_s6_w9b_seen
+		country_event = aoh_ita.606
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5992,6 +7354,30 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.605.c
+		set_country_flag = ITA_s6_w9_support
+		army_experience = 15
+		navy_experience = 10
+		add_war_support = 0.03
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.605.e
+		trigger = { has_country_flag = ITA_b2_d1 }
+		set_country_flag = ITA_s6_w9_support
+		army_experience = 15
+		navy_experience = 10
+		remove_ideas = ITA_b2_debt_1
+		remove_ideas = ITA_b2_debt_2
+		clr_country_flag = ITA_b2_d1
+		clr_country_flag = ITA_b2_d2
+		add_war_support = 0.03
+		add_political_power = -20
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.606
@@ -6024,6 +7410,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.606.c
+		set_country_flag = ITA_europe_shattered_seen
+		set_country_flag = ITA_s6_senate_council
+		add_stability = 0.04
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.607
@@ -6047,6 +7441,26 @@ country_event = {
 		add_manpower = 20000
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.607.c
+		set_country_flag = ITA_s6_convoys
+		navy_experience = 20
+		add_stability = 0.01
+		add_political_power = -30
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_ita.607.e
+		trigger = { has_country_flag = ITA_b2_d1 }
+		set_country_flag = ITA_s6_convoys
+		navy_experience = 20
+		remove_ideas = ITA_b2_debt_1
+		remove_ideas = ITA_b2_debt_2
+		clr_country_flag = ITA_b2_d1
+		clr_country_flag = ITA_b2_d2
+		add_political_power = -40
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.620
@@ -6065,6 +7479,13 @@ country_event = {
 		add_war_support = -0.05
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.620.b
+		add_stability = -0.05
+		add_war_support = -0.05
+		add_political_power = 3
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.621
@@ -6082,6 +7503,13 @@ country_event = {
 		add_stability = -0.03
 		add_war_support = -0.06
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.621.b
+		add_stability = -0.04
+		add_war_support = -0.06
+		add_political_power = 3
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -6117,6 +7545,13 @@ country_event = {
 		add_stability = 0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.622.b
+		add_war_support = 0.06
+		add_stability = 0.02
+		add_political_power = 3
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.623
@@ -6150,6 +7585,13 @@ country_event = {
 		add_war_support = 0.04
 		add_stability = 0.05
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.623.b
+		add_war_support = 0.04
+		add_stability = 0.04
+		add_political_power = 3
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -6248,6 +7690,13 @@ news_event = {
 		add_war_support = 0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.632.b
+		add_stability = -0.01
+		add_war_support = 0.02
+		add_political_power = -5
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.633
@@ -6327,6 +7776,13 @@ news_event = {
 		add_stability = -0.01
 		add_war_support = 0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.635.b
+		add_stability = -0.02
+		add_war_support = 0.01
+		add_political_power = 3
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -6475,6 +7931,41 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.710.c
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_caesar_life
+				value = 1
+				compare = equals
+			}
+		}
+		aoh_p_caesar_die = yes
+		set_country_flag = ITA_s7_caesar_ides
+		add_stability = -0.05
+		add_war_support = -0.03
+		country_event = aoh_ita.712
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ita.711
@@ -6546,6 +8037,39 @@ country_event = {
 				has_country_flag = aoh_hosts_caesar
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.711.c
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_augustus_life
+				value = 1
+				compare = equals
+			}
+		}
+		aoh_p_augustus_depart = yes
+		set_country_flag = ITA_s7_augustus_capri
+		add_stability = 0.02
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 28
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -6675,6 +8199,20 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_ita.225.c
+		set_country_flag = ITA_s7_forum_cordon
+		add_stability = 0.03
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_s7_suppressed }
+			}
+			set_country_flag = ITA_s7_suppressed
+			aoh_res_suppress = yes
+		}
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.720
@@ -6706,6 +8244,14 @@ country_event = {
 				NOT = { has_political_power < 100 }
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.720.c
+		set_country_flag = ITA_s7_silence_logged
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -6836,6 +8382,13 @@ country_event = {
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.722.c
+		set_country_flag = ITA_s7_epilogue_modern
+		add_stability = 0.04
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.230
@@ -6869,6 +8422,26 @@ country_event = {
 		add_war_support = -0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.230.c
+		set_country_flag = ITA_s7_empire_law
+		add_war_support = 0.05
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_ita.230.e
+		trigger = { has_country_flag = ITA_b2_d1 }
+		set_country_flag = ITA_s7_empire_law
+		remove_ideas = ITA_b2_debt_1
+		remove_ideas = ITA_b2_debt_2
+		clr_country_flag = ITA_b2_d1
+		clr_country_flag = ITA_b2_d2
+		add_war_support = 0.05
+		add_stability = -0.02
+		add_political_power = -20
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.231
@@ -6890,6 +8463,14 @@ country_event = {
 		add_political_power = 30
 		add_war_support = -0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.231.c
+		set_country_flag = ITA_s7_republic_record
+		add_stability = 0.04
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -6919,6 +8500,14 @@ country_event = {
 				has_country_flag = ITA_relic_hidden
 			}
 		}
+	}
+	option = {
+		name = aoh_ita.232.c
+		set_country_flag = ITA_s7_constitution_signed
+		add_stability = 0.03
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -6989,6 +8578,31 @@ country_event = {
 		add_stability = -0.05
 		add_manpower = 40000
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.234.c
+		set_country_flag = ITA_s7_shatter_accept
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 33
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -7066,6 +8680,32 @@ country_event = {
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.731.c
+		set_country_flag = ITA_s7_vaults_sealed
+		add_stability = 0.03
+		add_war_support = -0.02
+		if = {
+			limit = {
+				has_country_flag = ITA_b2_d1
+				NOT = { has_country_flag = ITA_b2_d2 }
+			}
+			set_country_flag = ITA_b2_d2
+			swap_ideas = {
+				remove_idea = ITA_b2_debt_1
+				add_idea = ITA_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = ITA_b2_d1 }
+			}
+			set_country_flag = ITA_b2_d1
+			add_ideas = ITA_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.740
@@ -7088,6 +8728,12 @@ country_event = {
 		add_war_support = 0.08
 		add_stability = -0.08
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.740.c
+		set_country_flag = ITA_s7_ash_catacombs
+		add_political_power = 10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -7112,6 +8758,13 @@ country_event = {
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.741.c
+		set_country_flag = ITA_s7_age_quiet
+		add_stability = 0.05
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_ita.742
@@ -7134,6 +8787,12 @@ country_event = {
 		add_war_support = 0.03
 		add_stability = -0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.742.c
+		set_country_flag = ITA_s7_doors_wait
+		add_political_power = 5
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -7443,6 +9102,13 @@ news_event = {
 		set_country_flag = ITA_s7x_news_caesar
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ita.756.b
+		set_country_flag = ITA_s7x_news_caesar
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_ita.757
@@ -7457,5 +9123,12 @@ news_event = {
 		name = aoh_ita.757.a
 		set_country_flag = ITA_s7x_news_augustus
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ita.757.b
+		set_country_flag = ITA_s7x_news_augustus
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }

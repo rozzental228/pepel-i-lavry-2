@@ -21,6 +21,13 @@ country_event = {
 		add_war_support = 0.01
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ger.1000.c
+		set_country_flag = GER_ev_s1_same
+		add_political_power = 20
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.1001
@@ -192,6 +199,14 @@ country_event = {
 		add_stability = -0.01
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ger.1021.c
+		set_country_flag = GER_ev_s2_pay_treasury
+		add_political_power = -25
+		add_stability = 0.02
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.1022
@@ -214,6 +229,13 @@ country_event = {
 		add_political_power = 10
 		add_stability = -0.01
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.1022.c
+		set_country_flag = GER_ev_s2_calc_open
+		add_stability = 0.03
+		add_political_power = -20
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -265,6 +287,13 @@ country_event = {
 		name = aoh_ger.1024.ob
 		set_country_flag = GER_ev_s2_rule_strike
 		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1024.c
+		set_country_flag = GER_ev_s2_rule_note
+		add_political_power = 15
+		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
 }
@@ -370,6 +399,13 @@ country_event = {
 		add_stability = 0.01
 		add_political_power = -5
 		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1044.c
+		set_country_flag = GER_ev_s2b_ledger_talk
+		add_political_power = 15
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -538,6 +574,13 @@ country_event = {
 		add_political_power = -10
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_ger.1074.c
+		set_country_flag = GER_ev_s3_loss_cabinet
+		add_political_power = 10
+		add_stability = -0.03
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.1075
@@ -562,6 +605,13 @@ country_event = {
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ger.1075.c
+		set_country_flag = GER_ev_s3_oversight_cond
+		add_stability = 0.03
+		add_political_power = -20
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.1100
@@ -582,6 +632,13 @@ country_event = {
 		name = aoh_ger.1100.ob
 		set_country_flag = GER_ev_s4_telegram
 		add_political_power = 5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1100.c
+		set_country_flag = GER_ev_s4_extract
+		add_political_power = -20
+		add_stability = 0.03
 		ai_chance = { factor = 1 }
 	}
 }
@@ -605,6 +662,13 @@ country_event = {
 		set_country_flag = GER_ev_s4_names_sealed
 		add_political_power = 5
 		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1101.c
+		set_country_flag = GER_ev_s4_names_witness
+		add_stability = 0.03
+		add_political_power = -20
 		ai_chance = { factor = 1 }
 	}
 }
@@ -664,6 +728,13 @@ country_event = {
 		add_stability = 0.01
 		add_political_power = -5
 		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.1120.c
+		set_country_flag = GER_ev_s5_dash
+		add_political_power = 15
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -844,6 +915,13 @@ country_event = {
 		add_political_power = 5
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_ger.1144.c
+		set_country_flag = GER_ev_s6_unfinished_no
+		add_political_power = 20
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.1145
@@ -864,6 +942,14 @@ country_event = {
 		set_country_flag = GER_ev_s6_returned_closed
 		add_political_power = 5
 		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1145.c
+		set_country_flag = GER_ev_s6_returned_log
+		add_political_power = 15
+		add_stability = 0.01
+		add_war_support = -0.02
 		ai_chance = { factor = 1 }
 	}
 }
@@ -940,6 +1026,14 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_ger.1182.c
+		set_country_flag = GER_ev_s7_review
+		add_political_power = -15
+		add_war_support = 0.02
+		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
 }
 news_event = {
 	id = aoh_ger.1183
@@ -973,6 +1067,13 @@ country_event = {
 		set_country_flag = GER_ev_s7_chair_out
 		add_political_power = 5
 		add_stability = -0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.1184.c
+		set_country_flag = GER_ev_s7_chair_stays
+		add_political_power = 20
+		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
 }
@@ -1137,6 +1238,13 @@ country_event = {
 		GER_pw_recalc = yes
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ger.305.c
+		GER_pw_unseat_bis = yes
+		add_political_power = 20
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.306
@@ -1221,6 +1329,12 @@ country_event = {
 	option = {
 		name = aoh_ger.307.ob
 		set_country_flag = GER_forged_seal
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.307.c
+		add_political_power = 25
+		add_stability = -0.05
 		ai_chance = { factor = 1 }
 	}
 }
@@ -1753,6 +1867,13 @@ country_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ger.108.c
+		set_country_flag = GER_e08_witness
+		add_political_power = 20
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.109
@@ -1771,6 +1892,14 @@ country_event = {
 		name = aoh_ger.109.ob
 		set_country_flag = GER_e09_closed
 		set_global_flag = GER_pol_map_closed
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.109.c
+		set_country_flag = GER_e09_public
+		set_global_flag = GER_pol_map_public
+		add_stability = 0.02
+		add_war_support = -0.03
 		ai_chance = { factor = 1 }
 	}
 }
@@ -1856,6 +1985,16 @@ country_event = {
 		name = aoh_ger.112.ob
 		set_country_flag = GER_e12_force
 		add_war_support = 0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.112.c
+		trigger = {
+			NOT = { has_country_flag = GER_path_one_order }
+		}
+		set_country_flag = GER_e12_checks
+		add_stability = 0.04
+		add_political_power = -20
 		ai_chance = { factor = 1 }
 	}
 }
@@ -1981,6 +2120,14 @@ country_event = {
 		set_country_flag = GER_e15_closed
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_ger.115.c
+		set_country_flag = GER_e15_open
+		aoh_p_bismarck_drift_m5 = yes
+		add_stability = 0.02
+		add_political_power = -15
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.123
@@ -2022,6 +2169,14 @@ country_event = {
 		name = aoh_ger.124.ob
 		set_country_flag = GER_e24_closed
 		set_global_flag = GER_note_balance_closed
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.124.c
+		set_country_flag = GER_e24_open
+		set_global_flag = GER_note_balance_open
+		add_war_support = 0.02
+		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
 }
@@ -2097,12 +2252,19 @@ country_event = {
 		name = aoh_ger.117.oa
 		set_country_flag = GER_e17_open
 		add_stability = 0.01
-		ai_chance = { factor = 1 }
+		ai_chance = { factor = 2 }
 	}
 	option = {
 		name = aoh_ger.117.ob
 		set_country_flag = GER_e17_closed
 		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ger.117.c
+		set_country_flag = GER_e17_open
+		add_political_power = 20
+		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
 }
@@ -2255,6 +2417,49 @@ country_event = {
 		name = aoh_ger.121.ob
 		set_country_flag = GER_e21_military
 		GER_pw_on_f074_military = yes
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.121.c
+		set_country_flag = GER_e21_civil
+		GER_pw_on_f074_civil = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_bismarck_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_bismarck_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_bismarck
+				has_country_flag = GER_tbl_balanced
+			}
+			aoh_p_bismarck_design_p20 = yes
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_p_bismarck_life
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = global.aoh_p_bismarck_role
+						value = 1
+						compare = equals
+					}
+					has_country_flag = aoh_hosts_bismarck
+				}
+				set_country_flag = GER_tbl_owed_074
+			}
+		}
+		add_political_power = 20
+		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
 }
@@ -2412,6 +2617,13 @@ country_event = {
 		set_country_flag = GER_e69_military
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ger.132.c
+		set_country_flag = GER_e69_civil
+		add_political_power = 15
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.133
@@ -2432,6 +2644,14 @@ country_event = {
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_ger.133.c
+		set_country_flag = GER_e71_open
+		add_political_power = 25
+		add_stability = 0.01
+		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_ger.134
@@ -2443,6 +2663,13 @@ country_event = {
 	option = {
 		name = aoh_ger.134.oa
 		set_country_flag = GER_epilogue
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.134.b
+		set_country_flag = GER_epilogue
+		add_political_power = 20
+		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
 }
@@ -2687,6 +2914,14 @@ country_event = {
 		set_country_flag = GER_w7_refugee_desk
 		add_political_power = -10
 		add_stability = 0.01
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ger.840.c
+		set_country_flag = GER_w7_ukr_lost_read
+		add_political_power = 15
+		add_stability = -0.01
+		add_war_support = -0.02
 		ai_chance = { factor = 1 }
 	}
 }

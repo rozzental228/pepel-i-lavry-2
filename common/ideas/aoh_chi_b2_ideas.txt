@@ -1,0 +1,24 @@
+ideas = {
+	country = {
+		CHI_b2_debt_1 = {
+			picture = CHI_inefficient_economy
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.02
+				political_power_factor = -0.03
+			}
+		}
+		CHI_b2_debt_2 = {
+			picture = CHI_inefficient_economy
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.04
+				political_power_factor = -0.06
+			}
+		}
+	}
+}

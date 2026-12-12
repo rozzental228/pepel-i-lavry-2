@@ -1,0 +1,22 @@
+ITA_cat_return_m = {
+	ITA_mis_ret_caesar = {
+		icon = GFX_decision_generic_political_rally
+		days_mission_timeout = 140
+		activation = { always = no }
+		available = { always = no }
+		timeout_effect = {
+			set_country_flag = ITA_s6_w11b_pending
+			country_event = { id = aoh_ita.215 }
+		}
+	}
+	ITA_mis_ret_augustus = {
+		icon = GFX_decision_generic_political_rally
+		days_mission_timeout = 140
+		activation = { always = no }
+		available = { always = no }
+		timeout_effect = {
+			set_country_flag = ITA_s6_w11c_pending
+			country_event = { id = aoh_ita.215 }
+		}
+	}
+}

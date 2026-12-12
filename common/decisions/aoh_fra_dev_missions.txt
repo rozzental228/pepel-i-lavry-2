@@ -1,0 +1,37 @@
+FRA_cat_republic = {
+	FRA_mis_ret_napoleon = {
+		icon = GFX_decision_generic_political_discourse
+		days_mission_timeout = 147
+		is_good = yes
+		selectable_mission = no
+		timeout_effect = { FRA_w11_prep_outcome = yes }
+	}
+	FRA_ret_hasten_napoleon_pp = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 100
+		fire_only_once = yes
+		visible = { has_active_mission = FRA_mis_ret_napoleon }
+		available = { has_active_mission = FRA_mis_ret_napoleon }
+		complete_effect = {
+			remove_mission = FRA_mis_ret_napoleon
+			FRA_w11_prep_outcome = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	FRA_ret_hasten_napoleon_stab = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_active_mission = FRA_mis_ret_napoleon }
+		available = {
+			has_active_mission = FRA_mis_ret_napoleon
+			has_stability > 0.55
+		}
+		complete_effect = {
+			add_stability = -0.08
+			remove_mission = FRA_mis_ret_napoleon
+			FRA_w11_prep_outcome = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

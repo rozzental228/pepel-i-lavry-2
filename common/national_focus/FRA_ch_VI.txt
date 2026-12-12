@@ -14,6 +14,519 @@ focus_tree = {
 	}
 	default = no
 	focus = {
+		id = FRA_dvVI_expedition_depots
+		icon = GFX_focus_FRA_dvVI_expedition_depots
+		x = 17
+		y = 0
+		cost = 7
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_expeditionary_corps
+		icon = GFX_focus_FRA_dvVI_expeditionary_corps
+		x = 22
+		y = 0
+		cost = 6
+		completion_reward = {
+			army_experience = 25
+			add_manpower = 10000
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_joint_council
+		icon = GFX_focus_FRA_dvVI_joint_council
+		x = 28
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 20
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_evac_hospitals
+		icon = GFX_focus_FRA_dvVI_evac_hospitals
+		x = 17
+		y = 1
+		cost = 8
+		prerequisite = { focus = FRA_dvVI_expedition_depots }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_witness_reserve
+		icon = GFX_focus_FRA_dvVI_witness_reserve
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = FRA_dvVI_expeditionary_corps }
+		mutually_exclusive = { focus = FRA_dvVI_assault_battalions }
+		allow_branch = { has_country_flag = FRA_charter }
+		available = { has_country_flag = FRA_charter }
+		completion_reward = {
+			add_stability = 0.02
+			add_manpower = 12000
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_charter
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_assault_battalions
+		icon = GFX_focus_FRA_dvVI_assault_battalions
+		x = 23
+		y = 1
+		cost = 7
+		prerequisite = { focus = FRA_dvVI_expeditionary_corps }
+		mutually_exclusive = { focus = FRA_dvVI_witness_reserve }
+		allow_branch = { has_country_flag = FRA_revanche }
+		available = { has_country_flag = FRA_revanche }
+		completion_reward = {
+			army_experience = 40
+			add_war_support = 0.02
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 300
+				producer = FRA
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_public_minutes
+		icon = GFX_focus_FRA_dvVI_public_minutes
+		x = 27
+		y = 1
+		cost = 6
+		prerequisite = { focus = FRA_dvVI_joint_council }
+		mutually_exclusive = { focus = FRA_dvVI_closed_order }
+		allow_branch = { has_country_flag = FRA_charter }
+		available = { has_country_flag = FRA_charter }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_charter
+			}
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_closed_order
+		icon = GFX_focus_FRA_dvVI_closed_order
+		x = 29
+		y = 1
+		cost = 6
+		prerequisite = { focus = FRA_dvVI_joint_council }
+		mutually_exclusive = { focus = FRA_dvVI_public_minutes }
+		allow_branch = { has_country_flag = FRA_revanche }
+		available = { has_country_flag = FRA_revanche }
+		completion_reward = {
+			add_war_support = 0.03
+			add_political_power = 15
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_revanche
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_war_conversion
+		icon = GFX_focus_FRA_dvVI_war_conversion
+		x = 17
+		y = 2
+		cost = 9
+		prerequisite = { focus = FRA_dvVI_evac_hospitals }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = -0.01
+			add_ideas = FRA_dv_ind_7
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_campaign_lessons
+		icon = GFX_focus_FRA_dvVI_campaign_lessons
+		x = 22
+		y = 2
+		cost = 8
+		prerequisite = {
+			focus = FRA_dvVI_witness_reserve
+			focus = FRA_dvVI_assault_battalions
+		}
+		completion_reward = {
+			army_experience = 30
+			add_tech_bonus = {
+				bonus = 0.6
+				uses = 1
+				category = land_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_landing_barges
+		icon = GFX_focus_FRA_dvVI_landing_barges
+		x = 22
+		y = 3
+		cost = 8
+		prerequisite = { focus = FRA_dvVI_campaign_lessons }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 20
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_field_labs
+		icon = GFX_focus_FRA_dvVI_field_labs
+		x = 17
+		y = 3
+		cost = 10
+		prerequisite = { focus = FRA_dvVI_war_conversion }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = armor
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_port_under_fire
+		icon = GFX_focus_FRA_dvVI_port_under_fire
+		x = 22
+		y = 4
+		cost = 8
+		prerequisite = { focus = FRA_dvVI_landing_barges }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = naval_bomber
+			}
+			navy_experience = 15
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_cipher_service
+		icon = GFX_focus_FRA_dvVI_cipher_service
+		x = 17
+		y = 4
+		cost = 10
+		prerequisite = { focus = FRA_dvVI_field_labs }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.7
+				uses = 1
+				category = electronics
+			}
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
+		id = FRA_dvVI_third_lab
+		icon = GFX_focus_FRA_dvVI_third_lab
+		x = 17
+		y = 5
+		cost = 10
+		prerequisite = { focus = FRA_dvVI_cipher_service }
+		completion_reward = { add_research_slot = 1 }
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = FRA_charter
+			}
+		}
+	}
+	focus = {
 		id = FRA_60
 		icon = GFX_focus_FRA_f_w9a
 		x = 7
@@ -55,7 +568,21 @@ focus_tree = {
 			FRA_mar_p5 = yes
 			set_country_flag = FRA_mechflag_FRA_60
 		}
-		ai_will_do = { factor = 50 }
+		ai_will_do = {
+			factor = 50
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = FRA_60_P
@@ -92,7 +619,21 @@ focus_tree = {
 			set_country_flag = FRA_w9a_participant
 			country_event = aoh_fra.20
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = FRA_62
@@ -136,7 +677,21 @@ focus_tree = {
 			FRA_mar_p5 = yes
 			set_country_flag = FRA_mechflag_FRA_62
 		}
-		ai_will_do = { factor = 50 }
+		ai_will_do = {
+			factor = 50
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = FRA_62_P
@@ -173,14 +728,28 @@ focus_tree = {
 			set_country_flag = FRA_w9b_participant
 			country_event = aoh_fra.20
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = FRA_64
 		icon = GFX_goal_generic_secret_weapon
 		x = 1
 		y = 0
-		cost = 26
+		cost = 5
 		allow_branch = {
 			has_country_flag = FRA_w11_prep_ok
 			OR = {
@@ -241,10 +810,20 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_political_power = -150
-			set_country_flag = FRA_w11_prepared
-			country_event = aoh_fra.640
+			set_country_flag = FRA_w11_prep_started
+			activate_mission = FRA_mis_ret_napoleon
 		}
-		ai_will_do = { factor = 5 }
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.5
+				has_country_flag = FRA_charter
+			}
+		}
 	}
 	focus = {
 		id = FRA_63_H
@@ -293,8 +872,27 @@ focus_tree = {
 			set_country_flag = FRA_mechflag_FRA_63_H
 			country_event = aoh_fra.643
 			country_event = aoh_fra.644
+			if = {
+				limit = { has_idea = FRA_ch6_charter }
+				remove_ideas = FRA_ch6_charter
+			}
+			add_ideas = FRA_ch7_charter
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.5
+				has_country_flag = FRA_charter
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 0.7
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = FRA_63_R
@@ -343,8 +941,27 @@ focus_tree = {
 			set_country_flag = FRA_mechflag_FRA_63_R
 			country_event = aoh_fra.643
 			country_event = aoh_fra.644
+			if = {
+				limit = { has_idea = FRA_ch6_revanche }
+				remove_ideas = FRA_ch6_revanche
+			}
+			add_ideas = FRA_ch7_revanche
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.6 }
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = FRA_67
@@ -382,8 +999,22 @@ focus_tree = {
 			FRA_asm_p5 = yes
 			set_country_flag = FRA_mechflag_FRA_67
 			country_event = aoh_fra.646
+			if = {
+				limit = { has_active_mission = FRA_mis_ret_napoleon }
+				remove_mission = FRA_mis_ret_napoleon
+			}
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.5
+				has_country_flag = FRA_charter
+			}
+			modifier = {
+				factor = 0.8
+				has_country_flag = FRA_revanche
+			}
+		}
 	}
 	focus = {
 		id = FRA_65
@@ -433,7 +1064,17 @@ focus_tree = {
 			country_event = aoh_fra.642
 			aoh_se_FRA_se_hundred = yes
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.5
+				has_country_flag = FRA_charter
+			}
+		}
 	}
 	focus = {
 		id = FRA_65_I
@@ -475,7 +1116,17 @@ focus_tree = {
 			country_event = aoh_fra.642
 			aoh_se_FRA_se_hundred = yes
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.5
+				has_country_flag = FRA_charter
+			}
+		}
 	}
 	focus = {
 		id = FRA_68
@@ -506,7 +1157,21 @@ focus_tree = {
 				aoh_se_FRA_se_shatter = yes
 			}
 		}
-		ai_will_do = { factor = 40 }
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+			modifier = {
+				factor = 1.1
+				has_war = no
+			}
+		}
 	}
 	focus = {
 		id = FRA_66
@@ -536,7 +1201,17 @@ focus_tree = {
 			}
 			else = { country_event = aoh_fra.624 }
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 2
+				has_country_flag = FRA_revanche
+			}
+			modifier = {
+				factor = 0.5
+				has_country_flag = FRA_charter
+			}
+		}
 	}
 	focus = {
 		id = FRA_69
@@ -549,7 +1224,21 @@ focus_tree = {
 			country_event = aoh_fra.627
 			country_event = aoh_fra.647
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+			modifier = {
+				factor = 1.1
+				has_war = no
+			}
+		}
 	}
 	focus = {
 		id = FRA_70
@@ -565,6 +1254,20 @@ focus_tree = {
 			add_political_power = 20
 			country_event = aoh_fra.648
 		}
-		ai_will_do = { factor = 40 }
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+			modifier = {
+				factor = 1.1
+				has_war = no
+			}
+		}
 	}
 }

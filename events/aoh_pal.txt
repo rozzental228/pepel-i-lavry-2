@@ -297,7 +297,7 @@ country_event = {
 		set_temp_variable = { PAL_unity_d = -10 }
 		PAL_unity_add = yes
 		aoh_p_david_design_p5 = yes
-		ai_chance = { factor = 0 }
+		ai_chance = { factor = 0.3 }
 	}
 }
 country_event = {
@@ -886,6 +886,12 @@ country_event = {
 		set_country_flag = PAL_s2_horn_heard
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_pal.205.b
+		set_country_flag = PAL_s2_horn_heard
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_pal.206
@@ -938,6 +944,12 @@ country_event = {
 		name = aoh_pal.207.a
 		set_country_flag = PAL_s2_son_named
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.207.b
+		set_country_flag = PAL_s2_son_named
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -1110,6 +1122,13 @@ country_event = {
 		set_country_flag = PAL_s2_tier_A1
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_pal.215.b
+		add_stability = 0.03
+		set_country_flag = PAL_s2_tier_A1
+		add_political_power = -10
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_pal.216
@@ -1124,6 +1143,13 @@ country_event = {
 		add_stability = 0.03
 		set_country_flag = PAL_s2_tier_A2
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.216.b
+		add_stability = 0.03
+		set_country_flag = PAL_s2_tier_A2
+		add_political_power = -6
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -1140,6 +1166,13 @@ country_event = {
 		set_country_flag = PAL_s2_tier_A3
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_pal.217.b
+		add_stability = 0.05
+		set_country_flag = PAL_s2_tier_A3
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_pal.218
@@ -1154,6 +1187,13 @@ country_event = {
 		add_stability = -0.03
 		set_country_flag = PAL_s2_tier_B0
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.218.b
+		add_stability = -0.03
+		set_country_flag = PAL_s2_tier_B0
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -1170,6 +1210,13 @@ country_event = {
 		set_country_flag = PAL_s2_tier_B1
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_pal.219.b
+		add_stability = -0.05
+		set_country_flag = PAL_s2_tier_B1
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_pal.220
@@ -1185,6 +1232,13 @@ country_event = {
 		set_country_flag = PAL_s2_tier_B2
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_pal.220.b
+		add_stability = -0.05
+		set_country_flag = PAL_s2_tier_B2
+		add_stability = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_pal.221
@@ -1199,6 +1253,13 @@ country_event = {
 		add_stability = -0.08
 		set_country_flag = PAL_s2_tier_B3
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_pal.221.b
+		add_stability = -0.08
+		set_country_flag = PAL_s2_tier_B3
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -4355,6 +4416,136 @@ news_event = {
 	option = {
 		name = aoh_pal.683.a
 		set_country_flag = PAL_x_end_news
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.990
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_ret_pend
+	}
+	option = {
+		clr_country_flag = PAL_ret_pend
+		if = {
+			limit = { has_active_mission = PAL_mis_ret_eng }
+			remove_mission = PAL_mis_ret_eng
+		}
+		aoh_se_PAL_se_return = yes
+		aoh_p_david_return_again = yes
+		aoh_war_W11k_start = yes
+		aoh_war_W11k_USA_skip = yes
+		aoh_war_W11k_FRA_skip = yes
+		aoh_war_W11k_GER_skip = yes
+		aoh_war_W11k_ITA_skip = yes
+		country_event = aoh_pal.621
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.991
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_ret_pend_usa
+	}
+	option = {
+		clr_country_flag = PAL_ret_pend_usa
+		if = {
+			limit = { has_active_mission = PAL_mis_ret_usa }
+			remove_mission = PAL_mis_ret_usa
+		}
+		aoh_se_PAL_se_return = yes
+		aoh_p_david_return_again = yes
+		aoh_war_W11k_USA_start = yes
+		aoh_war_W11k_skip = yes
+		aoh_war_W11k_FRA_skip = yes
+		aoh_war_W11k_GER_skip = yes
+		aoh_war_W11k_ITA_skip = yes
+		country_event = aoh_pal.621
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.992
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_ret_pend_fra
+	}
+	option = {
+		clr_country_flag = PAL_ret_pend_fra
+		if = {
+			limit = { has_active_mission = PAL_mis_ret_fra }
+			remove_mission = PAL_mis_ret_fra
+		}
+		aoh_se_PAL_se_return = yes
+		aoh_p_david_return_again = yes
+		aoh_war_W11k_FRA_start = yes
+		aoh_war_W11k_skip = yes
+		aoh_war_W11k_USA_skip = yes
+		aoh_war_W11k_GER_skip = yes
+		aoh_war_W11k_ITA_skip = yes
+		country_event = aoh_pal.621
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.993
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_ret_pend_ger
+	}
+	option = {
+		clr_country_flag = PAL_ret_pend_ger
+		if = {
+			limit = { has_active_mission = PAL_mis_ret_ger }
+			remove_mission = PAL_mis_ret_ger
+		}
+		aoh_se_PAL_se_return = yes
+		aoh_p_david_return_again = yes
+		aoh_war_W11k_GER_start = yes
+		aoh_war_W11k_skip = yes
+		aoh_war_W11k_USA_skip = yes
+		aoh_war_W11k_FRA_skip = yes
+		aoh_war_W11k_ITA_skip = yes
+		country_event = aoh_pal.621
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_pal.994
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = PAL
+		has_country_flag = PAL_ret_pend_ita
+	}
+	option = {
+		clr_country_flag = PAL_ret_pend_ita
+		if = {
+			limit = { has_active_mission = PAL_mis_ret_ita }
+			remove_mission = PAL_mis_ret_ita
+		}
+		aoh_se_PAL_se_return = yes
+		aoh_p_david_return_again = yes
+		aoh_war_W11k_ITA_start = yes
+		aoh_war_W11k_skip = yes
+		aoh_war_W11k_USA_skip = yes
+		aoh_war_W11k_FRA_skip = yes
+		aoh_war_W11k_GER_skip = yes
+		country_event = aoh_pal.621
 		ai_chance = { factor = 1 }
 	}
 }

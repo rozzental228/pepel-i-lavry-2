@@ -1,0 +1,118 @@
+SOV_dv_clear_ideas = {
+	if = {
+		limit = { has_idea = SOV_dvid_I_stalin }
+		remove_ideas = SOV_dvid_I_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_II_stalin }
+		remove_ideas = SOV_dvid_II_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IIb_stalin }
+		remove_ideas = SOV_dvid_IIb_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_III_stalin }
+		remove_ideas = SOV_dvid_III_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IV_stalin }
+		remove_ideas = SOV_dvid_IV_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_V_stalin }
+		remove_ideas = SOV_dvid_V_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VI_stalin }
+		remove_ideas = SOV_dvid_VI_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VII_stalin }
+		remove_ideas = SOV_dvid_VII_stalin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_II_lenin }
+		remove_ideas = SOV_dvid_II_lenin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IIb_lenin }
+		remove_ideas = SOV_dvid_IIb_lenin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_III_lenin }
+		remove_ideas = SOV_dvid_III_lenin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IV_lenin }
+		remove_ideas = SOV_dvid_IV_lenin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_V_lenin }
+		remove_ideas = SOV_dvid_V_lenin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VI_lenin }
+		remove_ideas = SOV_dvid_VI_lenin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VII_lenin }
+		remove_ideas = SOV_dvid_VII_lenin
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_II_marx }
+		remove_ideas = SOV_dvid_II_marx
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IIb_marx }
+		remove_ideas = SOV_dvid_IIb_marx
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_III_marx }
+		remove_ideas = SOV_dvid_III_marx
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IV_marx }
+		remove_ideas = SOV_dvid_IV_marx
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_V_marx }
+		remove_ideas = SOV_dvid_V_marx
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VI_marx }
+		remove_ideas = SOV_dvid_VI_marx
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VII_marx }
+		remove_ideas = SOV_dvid_VII_marx
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_II_other }
+		remove_ideas = SOV_dvid_II_other
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IIb_other }
+		remove_ideas = SOV_dvid_IIb_other
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_III_other }
+		remove_ideas = SOV_dvid_III_other
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_IV_other }
+		remove_ideas = SOV_dvid_IV_other
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_V_other }
+		remove_ideas = SOV_dvid_V_other
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VI_other }
+		remove_ideas = SOV_dvid_VI_other
+	}
+	if = {
+		limit = { has_idea = SOV_dvid_VII_other }
+		remove_ideas = SOV_dvid_VII_other
+	}
+}

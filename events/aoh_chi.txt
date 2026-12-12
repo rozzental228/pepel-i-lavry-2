@@ -608,6 +608,16 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.924.c
+		add_to_variable = { CHI_m_mandate = 15 }
+		add_stability = 0.02
+		set_country_flag = CHI_m_amnesty
+		country_event = aoh_chi.911
+		add_stability = 0.01
+		add_political_power = -60
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.925
@@ -631,6 +641,14 @@ country_event = {
 		set_country_flag = CHI_m_harvest_hidden
 		country_event = aoh_chi.911
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.925.c
+		add_stability = 0.04
+		set_country_flag = CHI_m_harvest_credited
+		add_stability = 0.01
+		add_political_power = 15
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -659,6 +677,14 @@ country_event = {
 		country_event = aoh_chi.911
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.926.c
+		add_to_variable = { CHI_m_shadow = -15 }
+		set_country_flag = CHI_m_watch_doubled
+		country_event = aoh_chi.911
+		add_political_power = -40
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.927
@@ -685,6 +711,16 @@ country_event = {
 		country_event = aoh_chi.911
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.927.c
+		add_to_variable = { CHI_m_measure = 8 }
+		add_stability = 0.02
+		set_country_flag = CHI_m_generals_seated
+		country_event = aoh_chi.911
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.928
@@ -708,6 +744,32 @@ country_event = {
 		add_to_variable = { CHI_m_mandate = 3 }
 		country_event = aoh_chi.911
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.928.c
+		set_country_flag = CHI_m_camps_read
+		add_to_variable = { CHI_m_measure = 3 }
+		country_event = aoh_chi.911
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -798,6 +860,13 @@ country_event = {
 		add_political_power = -10
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_chi.2.c
+		set_country_flag = CHI_s1_xian_martial
+		add_war_support = 0.05
+		add_political_power = -20
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.3
@@ -811,6 +880,37 @@ country_event = {
 		name = aoh_chi.3.a
 		set_country_flag = CHI_s1_ledger_read
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.3.b
+		set_country_flag = CHI_s1_ledger_read
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.3.c
+		set_country_flag = CHI_s1_ledger_read
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -833,6 +933,31 @@ country_event = {
 		set_country_flag = CHI_s1_silence_kept
 		add_stability = 0.02
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.4.c
+		set_country_flag = CHI_s1_silence_kept
+		add_stability = 0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -893,6 +1018,32 @@ country_event = {
 		add_political_power = -5
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.6.c
+		set_country_flag = CHI_s1x_scrolls_burned
+		add_stability = -0.04
+		add_war_support = -0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.7
@@ -920,6 +1071,33 @@ country_event = {
 		add_war_support = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.7.c
+		set_country_flag = CHI_s1x_lists_approved
+		add_stability = -0.02
+		add_manpower = 5000
+		add_war_support = 0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.8
@@ -946,6 +1124,14 @@ country_event = {
 		add_war_support = 0.04
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.8.c
+		set_country_flag = CHI_s1x_silver_paid
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -25
+		ai_chance = { factor = 1 }
+	}
 }
 news_event = {
 	id = aoh_chi.9
@@ -958,6 +1144,13 @@ news_event = {
 		name = aoh_chi.9.a
 		set_country_flag = CHI_s1x_world_watching
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.9.b
+		set_country_flag = CHI_s1x_world_watching
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -983,6 +1176,12 @@ country_event = {
 		set_country_flag = CHI_s1x_census_burned
 		add_stability = 0.02
 		add_political_power = -5
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.10.c
+		set_country_flag = CHI_s1x_census_of_unborn
+		add_political_power = 5
 		ai_chance = { factor = 1 }
 	}
 }
@@ -1025,6 +1224,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.50.c
+		set_country_flag = CHI_s2a_coalition_seen
+		set_country_flag = CHI_s2a_w2_iron
+		add_war_support = 0.06
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.51
@@ -1048,6 +1255,15 @@ country_event = {
 		add_stability = 0.04
 		add_war_support = -0.04
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.51.c
+		set_country_flag = CHI_s2a_enclave_held
+		add_manpower = 20000
+		add_war_support = 0.03
+		add_stability = 0.01
+		add_political_power = -20
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1097,6 +1313,27 @@ country_event = {
 				has_country_flag = CHI_w2_lost
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.52.c
+		set_country_flag = CHI_s2a_concessions_policed
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1191,6 +1428,33 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.53.c
+		trigger = {
+			OR = {
+				has_country_flag = CHI_path_qin
+				has_country_flag = CHI_path_kmt
+			}
+		}
+		set_country_flag = CHI_camp_qin
+		if = {
+			limit = { has_country_flag = CHI_path_kmt }
+			CHI_clear_rulers = yes
+			aoh_p_qin_to_ruler = yes
+			set_country_flag = CHI_nanjing_compromise
+			set_country_flag = CHI_s2a_compromise_qin
+			remove_ideas = CHI_s1_balance
+			add_ideas = CHI_s2a_nanjing_compromise
+			add_stability = -0.02
+		}
+		else = {
+			set_country_flag = CHI_s2a_qin_confirmed
+			add_war_support = 0.05
+		}
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.54
@@ -1230,6 +1494,33 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.54.c
+		set_country_flag = CHI_s2a_toll_roads_burned
+		add_war_support = 0.04
+		add_stability = -0.03
+		army_experience = 10
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.55
@@ -1262,6 +1553,32 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.55.c
+		set_country_flag = CHI_s2ax_shanxi_ledger
+		add_stability = -0.02
+		add_war_support = 0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.56
@@ -1293,6 +1610,32 @@ country_event = {
 		add_political_power = -5
 		add_stability = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.56.c
+		set_country_flag = CHI_s2ax_guangxi_agitated
+		add_manpower = 15000
+		add_stability = -0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1327,6 +1670,31 @@ country_event = {
 		add_war_support = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.57.c
+		set_country_flag = CHI_s2ax_ma_silver
+		add_stability = 0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -4
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.58
@@ -1360,6 +1728,12 @@ country_event = {
 		add_war_support = -0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.58.c
+		set_country_flag = CHI_s2ax_xinjiang_passes
+		add_political_power = -4
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.59
@@ -1392,6 +1766,15 @@ country_event = {
 		add_war_support = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.59.c
+		set_country_flag = CHI_s2ax_integration_ranks
+		add_stability = 0.02
+		add_manpower = 10000
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_chi.60
@@ -1404,6 +1787,13 @@ news_event = {
 		name = aoh_chi.60.a
 		set_country_flag = CHI_s2ax_world_watching
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.60.b
+		set_country_flag = CHI_s2ax_world_watching
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1434,6 +1824,32 @@ country_event = {
 				has_stability < 0.4
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.100.c
+		set_country_flag = CHI_s2b_purge_full
+		add_stability = -0.06
+		add_war_support = 0.05
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 28
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1497,6 +1913,32 @@ country_event = {
 		add_war_support = -0.02
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_chi.102.c
+		set_country_flag = CHI_s2b_amnesty
+		add_stability = 0.02
+		add_war_support = -0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.103
@@ -1518,6 +1960,31 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_chi.103.c
+		set_country_flag = CHI_s2b_choice_adviser
+		add_stability = 0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.104
@@ -1533,37 +2000,49 @@ country_event = {
 	id = aoh_chi.105
 	hidden = yes
 	is_triggered_only = yes
-	option = {
-		aoh_war_W3_join = yes
-		ai_chance = { factor = 1 }
-	}
+	immediate = { aoh_war_W3_join = yes }
 }
 country_event = {
 	id = aoh_chi.106
 	hidden = yes
 	is_triggered_only = yes
-	option = {
-		aoh_war_W3_join = yes
-		ai_chance = { factor = 1 }
-	}
+	immediate = { aoh_war_W3_join = yes }
 }
 country_event = {
 	id = aoh_chi.107
 	hidden = yes
 	is_triggered_only = yes
-	option = {
-		aoh_war_W3M_join = yes
-		ai_chance = { factor = 1 }
-	}
+	immediate = { aoh_war_W3M_join = yes }
 }
 country_event = {
 	id = aoh_chi.108
 	hidden = yes
 	is_triggered_only = yes
-	option = {
-		aoh_war_W3M_join = yes
-		ai_chance = { factor = 1 }
-	}
+	immediate = { aoh_war_W3M_join = yes }
+}
+country_event = {
+	id = aoh_chi.980
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { aoh_war_W3_join = yes }
+}
+country_event = {
+	id = aoh_chi.981
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { aoh_war_W3_join = yes }
+}
+country_event = {
+	id = aoh_chi.982
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { aoh_war_W3M_join = yes }
+}
+country_event = {
+	id = aoh_chi.983
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { aoh_war_W3M_join = yes }
 }
 country_event = {
 	id = aoh_chi.109
@@ -1590,6 +2069,31 @@ country_event = {
 		add_war_support = -0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.109.c
+		set_country_flag = CHI_s2bx_registry_full
+		add_stability = -0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 13
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.110
@@ -1615,6 +2119,13 @@ country_event = {
 		add_stability = 0.01
 		add_political_power = 5
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.110.c
+		set_country_flag = CHI_s2bx_commissars_all
+		add_war_support = 0.04
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1654,6 +2165,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.111.c
+		set_country_flag = CHI_s2bx_loess_punished
+		add_manpower = 10000
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.112
@@ -1685,6 +2203,14 @@ country_event = {
 				has_country_flag = CHI_s2bx_commissars_all
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.112.c
+		set_country_flag = CHI_s2bx_mao_village_home
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -15
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1740,6 +2266,12 @@ news_event = {
 	option = {
 		name = aoh_chi.114.a
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.114.b
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -1839,6 +2371,28 @@ country_event = {
 		add_stability = 0.01
 		ai_chance = { factor = 4 }
 	}
+	option = {
+		name = aoh_chi.150.e
+		trigger = {
+			has_country_flag = CHI_regency_active
+			has_country_flag = CHI_b2_d1
+		}
+		set_country_flag = CHI_s3_roads_civil
+		random_owned_controlled_state = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		remove_ideas = CHI_b2_debt_1
+		remove_ideas = CHI_b2_debt_2
+		clr_country_flag = CHI_b2_d1
+		clr_country_flag = CHI_b2_d2
+		add_political_power = -30
+		add_stability = 0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.151
@@ -1896,6 +2450,62 @@ country_event = {
 		add_political_power = -10
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_chi.151.c
+		set_country_flag = CHI_s3_wall_chain
+		add_ideas = CHI_s3_new_wall
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		add_war_support = 0.03
+		add_manpower = 20000
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.151.e
+		trigger = { has_country_flag = CHI_b2_d1 }
+		set_country_flag = CHI_s3_wall_chain
+		add_ideas = CHI_s3_new_wall
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		add_manpower = 20000
+		remove_ideas = CHI_b2_debt_1
+		remove_ideas = CHI_b2_debt_2
+		clr_country_flag = CHI_b2_d1
+		clr_country_flag = CHI_b2_d2
+		add_stability = -0.02
+		add_war_support = 0.03
+		add_political_power = -20
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.152
@@ -1941,6 +2551,46 @@ country_event = {
 				}
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.152.c
+		set_country_flag = CHI_s3_clerks_purged
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = CHI_nanjing_compromise
+					has_country_flag = CHI_regency_active
+				}
+			}
+			add_stability = -0.01
+		}
+		else = { add_stability = -0.04 }
+		add_war_support = 0.02
+		add_stability = 0.01
+		add_political_power = 5
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.152.e
+		trigger = { has_country_flag = CHI_b2_d1 }
+		set_country_flag = CHI_s3_clerks_purged
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = CHI_nanjing_compromise
+					has_country_flag = CHI_regency_active
+				}
+			}
+			add_stability = -0.01
+		}
+		else = { add_stability = -0.04 }
+		remove_ideas = CHI_b2_debt_1
+		remove_ideas = CHI_b2_debt_2
+		clr_country_flag = CHI_b2_d1
+		clr_country_flag = CHI_b2_d2
+		add_political_power = -5
+		add_war_support = 0.02
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2007,6 +2657,28 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.153.c
+		set_country_flag = CHI_s3_census_corrected
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_drift_m5 = yes
+		}
+		add_political_power = -35
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.154
@@ -2066,6 +2738,46 @@ country_event = {
 				has_country_flag = CHI_regency_active
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.154.c
+		set_country_flag = CHI_s3_revision_closed
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_drift_m5 = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -7
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2178,6 +2890,32 @@ country_event = {
 		add_political_power = 5
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.156.c
+		set_country_flag = CHI_s3_census_assemblies
+		add_ideas = CHI_s3_village_census
+		add_manpower = 25000
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -7
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.157
@@ -2208,6 +2946,33 @@ country_event = {
 				has_country_flag = CHI_nanjing_compromise
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.157.c
+		set_country_flag = CHI_s3_armed_villages
+		add_ideas = CHI_s3_armed_villages
+		add_stability = -0.03
+		add_manpower = 20000
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2249,6 +3014,13 @@ country_event = {
 				has_country_flag = CHI_nanjing_compromise
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.158.c
+		set_country_flag = CHI_s3_rectified_hard
+		add_war_support = 0.02
+		add_political_power = 5
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2317,6 +3089,31 @@ country_event = {
 				has_country_flag = CHI_seal_shards
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.160.c
+		set_country_flag = CHI_s3_lishan_guard
+		army_experience = 10
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -2
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2441,6 +3238,67 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.162.c
+		set_country_flag = CHI_s3_industry_requisitioned
+		add_ideas = CHI_s3_evacuated_industry
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		if = {
+			limit = { has_country_flag = CHI_nanjing_compromise }
+			clr_country_flag = CHI_nanjing_compromise
+			add_stability = -0.04
+		}
+		else = { add_stability = -0.03 }
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.163
@@ -2476,6 +3334,32 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.163.c
+		set_country_flag = CHI_s3_treaties_torn
+		add_stability = 0.02
+		add_war_support = 0.04
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -7
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.164
@@ -2504,6 +3388,14 @@ country_event = {
 				has_stability < 0.4
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.164.c
+		set_country_flag = CHI_s3_border_regular
+		CHI_s3_start_border_war = yes
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -2568,6 +3460,47 @@ country_event = {
 		add_stability = 0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.165.c
+		set_country_flag = CHI_s3_border_held
+		if = {
+			limit = {
+				609 = {
+					owner = {
+						OR = {
+							tag = JAP
+							is_subject_of = JAP
+						}
+					}
+					NOT = { is_owned_by = ROOT }
+				}
+			}
+			transfer_state = 609
+			log = "AOH|diplo|take|by=[THIS.GetTag] state=609"
+		}
+		add_ideas = CHI_s3_eastern_line
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		add_stability = 0.02
+		add_war_support = 0.03
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.166
@@ -2622,6 +3555,29 @@ country_event = {
 				has_country_flag = CHI_ruler_mao
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.166.c
+		set_country_flag = CHI_s3_buffer_signed
+		add_ideas = CHI_s3_border_buffer
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_drift_p5 = yes
+		}
+		add_political_power = -25
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2734,6 +3690,39 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.169.c
+		set_country_flag = CHI_s3x_tally_published
+		if = {
+			limit = { has_country_flag = CHI_jap_border_won }
+			add_war_support = 0.02
+			add_political_power = 5
+		}
+		else = {
+			add_war_support = -0.02
+			add_stability = -0.01
+		}
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_chi.170
@@ -2745,6 +3734,12 @@ news_event = {
 	option = {
 		name = aoh_chi.170.a
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.170.b
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -2923,6 +3918,32 @@ country_event = {
 		set_country_flag = CHI_s4_legend_refused
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.202.c
+		aoh_p_qin_legend_accept = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		set_country_flag = CHI_s4_legend_obeyed
+		add_war_support = 0.06
+		add_manpower = 30000
+		country_event = aoh_chi.217
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.203
@@ -2977,6 +3998,13 @@ country_event = {
 		add_political_power = -30
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.203.c
+		set_country_flag = CHI_s4_vault_bunker
+		add_war_support = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.204
@@ -3010,6 +4038,33 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.204.c
+		set_country_flag = CHI_s4_north_corps
+		add_war_support = 0.05
+		add_stability = -0.02
+		add_manpower = 40000
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.205
@@ -3041,6 +4096,32 @@ country_event = {
 				has_country_flag = CHI_s4_moscow_channel
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.205.c
+		set_country_flag = CHI_s4_north_corps
+		add_war_support = 0.04
+		add_manpower = 40000
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -2
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3074,6 +4155,33 @@ country_event = {
 				has_country_flag = CHI_ruler_regency
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.206.c
+		set_country_flag = CHI_s4_generals_court
+		add_war_support = 0.04
+		add_manpower = 30000
+		add_stability = -0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3166,6 +4274,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.208.c
+		set_country_flag = CHI_s4_empty_throne_kept
+		add_war_support = 0.04
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.209
@@ -3205,6 +4320,14 @@ country_event = {
 				has_country_flag = CHI_barkenko_burned
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.209.c
+		set_country_flag = CHI_s4_shards_guarded
+		add_stability = 0.01
+		add_stability = 0.01
+		add_political_power = -20
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3305,6 +4428,49 @@ country_event = {
 				has_country_flag = CHI_ruler_mao
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.211.c
+		set_country_flag = CHI_s4_road_forced
+		add_ideas = CHI_s4_northern_supply
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_qin_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_qin_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_qin
+			}
+			aoh_p_qin_design_p5 = yes
+		}
+		else = { add_stability = -0.04 }
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -2
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3449,6 +4615,12 @@ news_event = {
 		name = aoh_chi.215.a
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.215.b
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.216
@@ -3474,6 +4646,14 @@ country_event = {
 		add_stability = -0.02
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.216.c
+		set_country_flag = CHI_s4x_seal_warned
+		add_stability = 0.01
+		add_stability = 0.01
+		add_political_power = -15
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3582,6 +4762,32 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.250.c
+		set_country_flag = CHI_s5_pass_by_infantry
+		add_stability = -0.03
+		add_war_support = -0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -12
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.251
@@ -3649,6 +4855,32 @@ country_event = {
 				}
 			}
 		}
+	}
+	option = {
+		name = aoh_chi.252.c
+		set_country_flag = CHI_s5_border_closed
+		add_ideas = CHI_s5_closed_frontier
+		add_stability = 0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3772,6 +5004,14 @@ country_event = {
 		add_stability = 0.03
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_chi.255.c
+		set_country_flag = CHI_s5_census_delegated
+		add_stability = 0.03
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.256
@@ -3793,6 +5033,14 @@ country_event = {
 		set_country_flag = CHI_s5_regency_prolonged
 		add_political_power = 15
 		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.256.c
+		set_country_flag = CHI_s5_civil_statute
+		add_stability = 0.05
+		add_stability = 0.01
+		add_political_power = -25
 		ai_chance = { factor = 1 }
 	}
 }
@@ -3818,6 +5066,15 @@ country_event = {
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.257.c
+		set_country_flag = CHI_s5_republic_consolidated
+		add_stability = 0.04
+		add_war_support = 0.02
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.258
@@ -3840,6 +5097,31 @@ country_event = {
 		add_stability = 0.04
 		add_manpower = 20000
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.258.c
+		set_country_flag = CHI_s5_buffer_held
+		add_war_support = 0.05
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -2
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3878,6 +5160,45 @@ country_event = {
 		add_war_support = -0.03
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_chi.259.c
+		set_country_flag = CHI_s5_second_line
+		random_owned_controlled_state = {
+			limit = {
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = -12
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.260
@@ -3899,6 +5220,14 @@ country_event = {
 		add_war_support = 0.03
 		add_political_power = -10
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.260.c
+		set_country_flag = CHI_s5_archive_to_civil
+		add_stability = 0.03
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -3922,6 +5251,13 @@ country_event = {
 		add_stability = 0.04
 		add_war_support = -0.04
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.261.c
+		set_country_flag = CHI_s5_lists_kept
+		add_war_support = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4045,6 +5381,32 @@ country_event = {
 		add_war_support = -0.02
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_chi.265.c
+		set_country_flag = CHI_s5x_refugees_camped
+		add_manpower = 10000
+		add_stability = -0.02
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.266
@@ -4107,6 +5469,44 @@ country_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_chi.266.c
+		trigger = {
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+			has_country_flag = aoh_hosts_qin
+		}
+		set_country_flag = CHI_s5x_seal_locked
+		add_stability = -0.01
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 3
+		ai_chance = { factor = 0 }
+	}
 }
 news_event = {
 	id = aoh_chi.267
@@ -4120,6 +5520,12 @@ news_event = {
 		set_country_flag = CHI_s5x_world_read_north
 		add_stability = 0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.267.b
+		set_country_flag = CHI_s5x_world_read_north
+		add_political_power = 3
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4143,6 +5549,31 @@ country_event = {
 		set_country_flag = CHI_s6_declined
 		add_stability = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.300.c
+		set_country_flag = CHI_s6_declined
+		add_stability = 0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4218,6 +5649,32 @@ country_event = {
 		add_stability = 0.05
 		add_political_power = 30
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.303.c
+		set_country_flag = CHI_s6_garrisons
+		add_war_support = 0.05
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4332,6 +5789,13 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.307.c
+		set_country_flag = CHI_s6x_checked
+		add_war_support = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.308
@@ -4378,6 +5842,13 @@ news_event = {
 		set_country_flag = CHI_s6x_world_told
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.309.b
+		set_country_flag = CHI_s6x_world_told
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.350
@@ -4413,6 +5884,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_chi.350.c
+		set_country_flag = CHI_s7_scanned
+		set_country_flag = CHI_s7_cities_logged
+		add_war_support = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.351
@@ -4435,6 +5914,15 @@ country_event = {
 		set_country_flag = CHI_s7_quiet_survey
 		add_political_power = 20
 		add_war_support = -0.02
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.351.c
+		set_country_flag = CHI_s7_scanned
+		set_country_flag = CHI_s7_quiet_survey
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -10
 		ai_chance = { factor = 1 }
 	}
 }
@@ -4606,6 +6094,14 @@ country_event = {
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.353.c
+		set_country_flag = CHI_s7_stone_hidden
+		add_stability = 0.02
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.354
@@ -4627,6 +6123,32 @@ country_event = {
 		set_country_flag = CHI_s7_will_written
 		add_stability = 0.02
 		add_war_support = -0.03
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.354.c
+		set_country_flag = CHI_s7_watch_kept
+		add_ideas = CHI_s7_living_measure
+		add_stability = -0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
 		ai_chance = { factor = 1 }
 	}
 }
@@ -4797,6 +6319,12 @@ country_event = {
 		add_stability = -0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.358.c
+		set_country_flag = CHI_s7_adviser_buried
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.359
@@ -4819,6 +6347,13 @@ country_event = {
 		add_stability = 0.02
 		add_political_power = -15
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_chi.359.c
+		set_country_flag = CHI_s7_tombs_opened
+		add_war_support = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -4843,6 +6378,32 @@ country_event = {
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.360.c
+		set_country_flag = CHI_s7_logs_sealed
+		add_ideas = CHI_s7_contained_measure
+		add_stability = 0.03
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_chi.361
@@ -4861,6 +6422,39 @@ country_event = {
 		set_country_flag = CHI_s7_ash_here
 		add_stability = -0.04
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.361.b
+		set_country_flag = CHI_s7_doors_over_containment
+		set_country_flag = CHI_s7_ash_here
+		add_political_power = -10
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_chi.361.c
+		set_country_flag = CHI_s7_doors_over_containment
+		set_country_flag = CHI_s7_ash_here
+		add_stability = -0.04
+		if = {
+			limit = {
+				has_country_flag = CHI_b2_d1
+				NOT = { has_country_flag = CHI_b2_d2 }
+			}
+			set_country_flag = CHI_b2_d2
+			swap_ideas = {
+				remove_idea = CHI_b2_debt_1
+				add_idea = CHI_b2_debt_2
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_b2_d1 }
+			}
+			set_country_flag = CHI_b2_d1
+			add_ideas = CHI_b2_debt_1
+		}
+		add_political_power = 8
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5010,6 +6604,13 @@ country_event = {
 		set_country_flag = CHI_s7_chronicle_365
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.365.b
+		set_country_flag = CHI_s7_chronicle_365
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.366
@@ -5023,6 +6624,13 @@ country_event = {
 		name = aoh_chi.366.a
 		set_country_flag = CHI_s7_chronicle_366
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.366.b
+		set_country_flag = CHI_s7_chronicle_366
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5038,6 +6646,13 @@ country_event = {
 		set_country_flag = CHI_s7_chronicle_367
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.367.b
+		set_country_flag = CHI_s7_chronicle_367
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.368
@@ -5051,6 +6666,13 @@ country_event = {
 		name = aoh_chi.368.a
 		set_country_flag = CHI_s7_chronicle_368
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.368.b
+		set_country_flag = CHI_s7_chronicle_368
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5066,6 +6688,13 @@ country_event = {
 		set_country_flag = CHI_s7_chronicle_369
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_chi.369.b
+		set_country_flag = CHI_s7_chronicle_369
+		add_political_power = 3
+		add_stability = -0.01
+		ai_chance = { factor = 0 }
+	}
 }
 country_event = {
 	id = aoh_chi.370
@@ -5079,6 +6708,13 @@ country_event = {
 		name = aoh_chi.370.a
 		set_country_flag = CHI_s7_chronicle_370
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.370.b
+		set_country_flag = CHI_s7_chronicle_370
+		add_political_power = -5
+		add_war_support = 0.01
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {
@@ -5294,6 +6930,13 @@ news_event = {
 		set_country_flag = CHI_s7x_river_news
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_chi.382.b
+		set_country_flag = CHI_s7x_river_news
+		add_stability = -0.02
+		add_political_power = 3
+		ai_chance = { factor = 0 }
 	}
 }
 country_event = {

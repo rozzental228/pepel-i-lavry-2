@@ -1,0 +1,623 @@
+aoh_world_pulse = {
+	if = {
+		limit = {
+			has_idea = aoh_wd_camps
+			NOT = {
+				check_variable = {
+					var = aoh_wd_camps_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_camps
+		log = "AOH|world|idea_end|idea=camps tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_commission
+			NOT = {
+				check_variable = {
+					var = aoh_wd_commission_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_commission
+		log = "AOH|world|idea_end|idea=commission tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_field_court
+			NOT = {
+				check_variable = {
+					var = aoh_wd_field_court_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_field_court
+		log = "AOH|world|idea_end|idea=field_court tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_foreign_papers
+			NOT = {
+				check_variable = {
+					var = aoh_wd_foreign_papers_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_foreign_papers
+		log = "AOH|world|idea_end|idea=foreign_papers tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_grain_reserve
+			NOT = {
+				check_variable = {
+					var = aoh_wd_grain_reserve_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_grain_reserve
+		log = "AOH|world|idea_end|idea=grain_reserve tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_pilgrim_order
+			NOT = {
+				check_variable = {
+					var = aoh_wd_pilgrim_order_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_pilgrim_order
+		log = "AOH|world|idea_end|idea=pilgrim_order tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_press_pact
+			NOT = {
+				check_variable = {
+					var = aoh_wd_press_pact_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_press_pact
+		log = "AOH|world|idea_end|idea=press_pact tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_quarantine
+			NOT = {
+				check_variable = {
+					var = aoh_wd_quarantine_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_quarantine
+		log = "AOH|world|idea_end|idea=quarantine tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_relic_hall
+			NOT = {
+				check_variable = {
+					var = aoh_wd_relic_hall_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_relic_hall
+		log = "AOH|world|idea_end|idea=relic_hall tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_idea = aoh_wd_strike_truce
+			NOT = {
+				check_variable = {
+					var = aoh_wd_strike_truce_until
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		remove_ideas = aoh_wd_strike_truce
+		log = "AOH|world|idea_end|idea=strike_truce tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			NOT = {
+				check_variable = {
+					var = aoh_wd_gap
+					value = global.num_days
+					compare = greater_than
+				}
+			}
+		}
+		random_list = {
+			150 = { }
+			18 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							has_global_flag = aoh_cascade_started
+							NOT = {
+								check_variable = {
+									var = aoh_wd_rumors_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_rumors_cd = global.num_days }
+				add_to_variable = { aoh_wd_rumors_cd = 150 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=1 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.1 }
+			}
+			14 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 2
+								compare = greater_than_or_equals
+							}
+							has_global_flag = aoh_cascade_started
+							NOT = {
+								check_variable = {
+									var = aoh_wd_pilgrims_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_pilgrims_cd = global.num_days }
+				add_to_variable = { aoh_wd_pilgrims_cd = 210 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=2 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.2 }
+			}
+			16 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 1
+								compare = greater_than_or_equals
+							}
+							NOT = {
+								check_variable = {
+									var = aoh_wd_press_war_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_press_war_cd = global.num_days }
+				add_to_variable = { aoh_wd_press_war_cd = 180 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=3 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.3 }
+			}
+			14 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 1
+								compare = greater_than_or_equals
+							}
+							has_stability < 0.75
+							NOT = {
+								check_variable = {
+									var = aoh_wd_strike_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_strike_cd = global.num_days }
+				add_to_variable = { aoh_wd_strike_cd = 200 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=4 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.4 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 2
+								compare = greater_than_or_equals
+							}
+							NOT = {
+								check_variable = {
+									var = global.aoh_step
+									value = 7
+									compare = greater_than_or_equals
+								}
+							}
+							NOT = {
+								check_variable = {
+									var = aoh_wd_epidemic_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_epidemic_cd = global.num_days }
+				add_to_variable = { aoh_wd_epidemic_cd = 270 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=5 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.5 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 2
+								compare = greater_than_or_equals
+							}
+							has_global_flag = aoh_cascade_started
+							NOT = {
+								check_variable = {
+									var = aoh_wd_smuggling_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_smuggling_cd = global.num_days }
+				add_to_variable = { aoh_wd_smuggling_cd = 240 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=6 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.6 }
+			}
+			16 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							always = yes
+							has_war = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 2
+								compare = greater_than_or_equals
+							}
+							NOT = {
+								check_variable = {
+									var = aoh_wd_refugees_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_refugees_cd = global.num_days }
+				add_to_variable = { aoh_wd_refugees_cd = 180 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=7 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.7 }
+			}
+			9 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 2
+								compare = greater_than_or_equals
+							}
+							has_global_flag = aoh_cascade_started
+							NOT = {
+								check_variable = {
+									var = aoh_wd_auction_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_auction_cd = global.num_days }
+				add_to_variable = { aoh_wd_auction_cd = 300 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=8 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.8 }
+			}
+			12 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							has_global_flag = aoh_cascade_started
+							check_variable = {
+								var = global.AOH_resonance
+								value = 8
+								compare = greater_than_or_equals
+							}
+							NOT = {
+								check_variable = {
+									var = aoh_wd_scholars_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_scholars_cd = global.num_days }
+				add_to_variable = { aoh_wd_scholars_cd = 240 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=9 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.9 }
+			}
+			14 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							has_war = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 4
+								compare = greater_than_or_equals
+							}
+							NOT = {
+								check_variable = {
+									var = aoh_wd_soldier_courts_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_soldier_courts_cd = global.num_days }
+				add_to_variable = { aoh_wd_soldier_courts_cd = 210 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=10 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.10 }
+			}
+			8 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 4
+								compare = greater_than_or_equals
+							}
+							has_global_flag = aoh_cascade_started
+							NOT = {
+								check_variable = {
+									var = aoh_wd_empty_dates_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_empty_dates_cd = global.num_days }
+				add_to_variable = { aoh_wd_empty_dates_cd = 330 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=11 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.11 }
+			}
+			12 = {
+				modifier = {
+					factor = 0
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.num_days
+								value = 152
+								compare = greater_than
+							}
+							check_variable = {
+								var = global.num_days
+								value = 1247
+								compare = less_than
+							}
+							aoh_is_story = yes
+							check_variable = {
+								var = global.aoh_step
+								value = 1
+								compare = greater_than_or_equals
+							}
+							NOT = {
+								check_variable = {
+									var = aoh_wd_harvest_cd
+									value = global.num_days
+									compare = greater_than
+								}
+							}
+						}
+					}
+				}
+				set_variable = { aoh_wd_harvest_cd = global.num_days }
+				add_to_variable = { aoh_wd_harvest_cd = 360 }
+				set_variable = { aoh_wd_gap = global.num_days }
+				add_to_variable = { aoh_wd_gap = 50 }
+				log = "AOH|world|fire|id=12 tag=[ROOT.GetTag]"
+				country_event = { id = aoh_world.12 }
+			}
+		}
+	}
+}

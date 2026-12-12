@@ -227,6 +227,20 @@ aoh_war_W3_B_controls = {
 				is_subject_of = PRC
 			}
 		}
+		is_controlled_by = GXC
+		controller = {
+			OR = {
+				is_in_faction_with = GXC
+				is_subject_of = GXC
+			}
+		}
+		is_controlled_by = YUN
+		controller = {
+			OR = {
+				is_in_faction_with = YUN
+				is_subject_of = YUN
+			}
+		}
 	}
 }
 aoh_war_W3_is_joined = {
@@ -242,6 +256,14 @@ aoh_war_W3_is_joined = {
 		AND = {
 			tag = SIK
 			has_global_flag = aoh_war_W3_joined_SIK
+		}
+		AND = {
+			tag = GXC
+			has_global_flag = aoh_war_W3_joined_GXC
+		}
+		AND = {
+			tag = YUN
+			has_global_flag = aoh_war_W3_joined_YUN
 		}
 	}
 }
@@ -300,6 +322,20 @@ aoh_war_W3M_B_controls = {
 				is_subject_of = XSM
 			}
 		}
+		is_controlled_by = SHX
+		controller = {
+			OR = {
+				is_in_faction_with = SHX
+				is_subject_of = SHX
+			}
+		}
+		is_controlled_by = SIK
+		controller = {
+			OR = {
+				is_in_faction_with = SIK
+				is_subject_of = SIK
+			}
+		}
 	}
 }
 aoh_war_W3M_is_joined = {
@@ -315,6 +351,14 @@ aoh_war_W3M_is_joined = {
 		AND = {
 			tag = YUN
 			has_global_flag = aoh_war_W3M_joined_YUN
+		}
+		AND = {
+			tag = SHX
+			has_global_flag = aoh_war_W3M_joined_SHX
+		}
+		AND = {
+			tag = SIK
+			has_global_flag = aoh_war_W3M_joined_SIK
 		}
 	}
 }
@@ -3365,6 +3409,10 @@ aoh_war_P5_is_joined = {
 		AND = {
 			tag = UKR
 			aoh_war_P5_is_running = yes
+			OR = {
+				NOT = { has_global_flag = aoh_war_P5_starter_set }
+				has_global_flag = aoh_war_P5_joined_UKR
+			}
 		}
 		AND = {
 			tag = ITA
@@ -3478,6 +3526,10 @@ aoh_war_P6a_is_joined = {
 		AND = {
 			tag = UKR
 			aoh_war_P6a_is_running = yes
+			OR = {
+				NOT = { has_global_flag = aoh_war_P6a_starter_set }
+				has_global_flag = aoh_war_P6a_joined_UKR
+			}
 		}
 		AND = {
 			tag = SOV

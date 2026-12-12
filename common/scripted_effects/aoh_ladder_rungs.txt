@@ -48,7 +48,7 @@ aoh_war_W11iR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11iR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -62,7 +62,7 @@ aoh_war_W11iR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11iR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -76,7 +76,7 @@ aoh_war_W11iR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11iR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -620,7 +620,7 @@ aoh_war_W11e_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11e act=rung_up by=[THIS.GetTag] reason=cost"
@@ -634,7 +634,7 @@ aoh_war_W11e_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11e act=rung_up by=[THIS.GetTag] reason=cost"
@@ -648,7 +648,7 @@ aoh_war_W11e_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11e act=rung_up by=[THIS.GetTag] reason=cost"
@@ -1193,7 +1193,7 @@ aoh_war_P1_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P1 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -1207,7 +1207,7 @@ aoh_war_P1_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P1 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -1221,7 +1221,7 @@ aoh_war_P1_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P1 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -1793,7 +1793,7 @@ aoh_war_P2_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P2 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -1807,7 +1807,7 @@ aoh_war_P2_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P2 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -1821,7 +1821,7 @@ aoh_war_P2_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P2 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -2433,7 +2433,7 @@ aoh_war_W6_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -2447,7 +2447,7 @@ aoh_war_W6_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -2461,7 +2461,7 @@ aoh_war_W6_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -3073,7 +3073,7 @@ aoh_war_W11a_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11a_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -3087,7 +3087,7 @@ aoh_war_W11a_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11a_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -3101,7 +3101,7 @@ aoh_war_W11a_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11a_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -3645,7 +3645,7 @@ aoh_war_W11a_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11a_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -3659,7 +3659,7 @@ aoh_war_W11a_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11a_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -3673,7 +3673,7 @@ aoh_war_W11a_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11a_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -4219,7 +4219,7 @@ aoh_war_P6_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -4233,7 +4233,7 @@ aoh_war_P6_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -4247,7 +4247,7 @@ aoh_war_P6_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -4843,7 +4843,7 @@ aoh_war_P7_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P7 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -4857,7 +4857,7 @@ aoh_war_P7_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P7 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -4871,7 +4871,7 @@ aoh_war_P7_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P7 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -5542,7 +5542,7 @@ aoh_war_W6G_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6G act=rung_up by=[THIS.GetTag] reason=cost"
@@ -5556,7 +5556,7 @@ aoh_war_W6G_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6G act=rung_up by=[THIS.GetTag] reason=cost"
@@ -5570,7 +5570,7 @@ aoh_war_W6G_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6G act=rung_up by=[THIS.GetTag] reason=cost"
@@ -6158,7 +6158,7 @@ aoh_war_W11d_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -6172,7 +6172,7 @@ aoh_war_W11d_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -6186,7 +6186,7 @@ aoh_war_W11d_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -6730,7 +6730,7 @@ aoh_war_W11d_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -6744,7 +6744,7 @@ aoh_war_W11d_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -6758,7 +6758,7 @@ aoh_war_W11d_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -7302,7 +7302,7 @@ aoh_war_W11d_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -7316,7 +7316,7 @@ aoh_war_W11d_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -7330,7 +7330,7 @@ aoh_war_W11d_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11d_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -7876,7 +7876,7 @@ aoh_war_P3_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P3 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -7890,7 +7890,7 @@ aoh_war_P3_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P3 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -7904,7 +7904,7 @@ aoh_war_P3_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P3 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -8492,7 +8492,7 @@ aoh_war_P5a_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5a act=rung_up by=[THIS.GetTag] reason=cost"
@@ -8506,7 +8506,7 @@ aoh_war_P5a_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5a act=rung_up by=[THIS.GetTag] reason=cost"
@@ -8520,7 +8520,7 @@ aoh_war_P5a_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5a act=rung_up by=[THIS.GetTag] reason=cost"
@@ -9064,7 +9064,7 @@ aoh_war_W5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -9078,7 +9078,7 @@ aoh_war_W5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -9092,7 +9092,7 @@ aoh_war_W5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -9641,7 +9641,7 @@ aoh_war_W6_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -9655,7 +9655,7 @@ aoh_war_W6_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -9669,7 +9669,7 @@ aoh_war_W6_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W6_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -10281,7 +10281,7 @@ aoh_war_W11b_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -10295,7 +10295,7 @@ aoh_war_W11b_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -10309,7 +10309,7 @@ aoh_war_W11b_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -10854,7 +10854,7 @@ aoh_war_W11b_EQ_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_EQ act=rung_up by=[THIS.GetTag] reason=cost"
@@ -10868,7 +10868,7 @@ aoh_war_W11b_EQ_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_EQ act=rung_up by=[THIS.GetTag] reason=cost"
@@ -10882,7 +10882,7 @@ aoh_war_W11b_EQ_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_EQ act=rung_up by=[THIS.GetTag] reason=cost"
@@ -11451,7 +11451,7 @@ aoh_war_W11b_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -11465,7 +11465,7 @@ aoh_war_W11b_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -11479,7 +11479,7 @@ aoh_war_W11b_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -12023,7 +12023,7 @@ aoh_war_W11b_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -12037,7 +12037,7 @@ aoh_war_W11b_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -12051,7 +12051,7 @@ aoh_war_W11b_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -12595,7 +12595,7 @@ aoh_war_W11c_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -12609,7 +12609,7 @@ aoh_war_W11c_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -12623,7 +12623,7 @@ aoh_war_W11c_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -13168,7 +13168,7 @@ aoh_war_W11c_EQ_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_EQ act=rung_up by=[THIS.GetTag] reason=cost"
@@ -13182,7 +13182,7 @@ aoh_war_W11c_EQ_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_EQ act=rung_up by=[THIS.GetTag] reason=cost"
@@ -13196,7 +13196,7 @@ aoh_war_W11c_EQ_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_EQ act=rung_up by=[THIS.GetTag] reason=cost"
@@ -13765,7 +13765,7 @@ aoh_war_W11c_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -13779,7 +13779,7 @@ aoh_war_W11c_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -13793,7 +13793,7 @@ aoh_war_W11c_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -14337,7 +14337,7 @@ aoh_war_W11c_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -14351,7 +14351,7 @@ aoh_war_W11c_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -14365,7 +14365,7 @@ aoh_war_W11c_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -14909,7 +14909,7 @@ aoh_war_W11b_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -14923,7 +14923,7 @@ aoh_war_W11b_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -14937,7 +14937,7 @@ aoh_war_W11b_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11b_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -15481,7 +15481,7 @@ aoh_war_W11c_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -15495,7 +15495,7 @@ aoh_war_W11c_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -15509,7 +15509,7 @@ aoh_war_W11c_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11c_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -16053,7 +16053,7 @@ aoh_war_W4_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W4 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -16067,7 +16067,7 @@ aoh_war_W4_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W4 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -16081,7 +16081,7 @@ aoh_war_W4_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W4 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -16625,7 +16625,7 @@ aoh_war_W11k_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k act=rung_up by=[THIS.GetTag] reason=cost"
@@ -16639,7 +16639,7 @@ aoh_war_W11k_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k act=rung_up by=[THIS.GetTag] reason=cost"
@@ -16653,7 +16653,7 @@ aoh_war_W11k_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k act=rung_up by=[THIS.GetTag] reason=cost"
@@ -17197,7 +17197,7 @@ aoh_war_W11k_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -17211,7 +17211,7 @@ aoh_war_W11k_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -17225,7 +17225,7 @@ aoh_war_W11k_USA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_USA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -17769,7 +17769,7 @@ aoh_war_W11k_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -17783,7 +17783,7 @@ aoh_war_W11k_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -17797,7 +17797,7 @@ aoh_war_W11k_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -18341,7 +18341,7 @@ aoh_war_W11k_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -18355,7 +18355,7 @@ aoh_war_W11k_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -18369,7 +18369,7 @@ aoh_war_W11k_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -18913,7 +18913,7 @@ aoh_war_W11k_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -18927,7 +18927,7 @@ aoh_war_W11k_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -18941,7 +18941,7 @@ aoh_war_W11k_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11k_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -19488,7 +19488,7 @@ aoh_war_P8_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P8 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -19502,7 +19502,7 @@ aoh_war_P8_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P8 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -19516,7 +19516,7 @@ aoh_war_P8_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P8 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -20123,7 +20123,7 @@ aoh_war_W8U_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W8U act=rung_up by=[THIS.GetTag] reason=cost"
@@ -20137,7 +20137,7 @@ aoh_war_W8U_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W8U act=rung_up by=[THIS.GetTag] reason=cost"
@@ -20151,7 +20151,7 @@ aoh_war_W8U_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W8U act=rung_up by=[THIS.GetTag] reason=cost"
@@ -20695,7 +20695,7 @@ aoh_war_W8C_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W8C act=rung_up by=[THIS.GetTag] reason=cost"
@@ -20709,7 +20709,7 @@ aoh_war_W8C_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W8C act=rung_up by=[THIS.GetTag] reason=cost"
@@ -20723,7 +20723,7 @@ aoh_war_W8C_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W8C act=rung_up by=[THIS.GetTag] reason=cost"
@@ -21267,7 +21267,7 @@ aoh_war_W11g_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11g_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -21281,7 +21281,7 @@ aoh_war_W11g_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11g_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -21295,7 +21295,7 @@ aoh_war_W11g_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11g_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -21839,7 +21839,7 @@ aoh_war_W11g_CHI_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11g_CHI act=rung_up by=[THIS.GetTag] reason=cost"
@@ -21853,7 +21853,7 @@ aoh_war_W11g_CHI_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11g_CHI act=rung_up by=[THIS.GetTag] reason=cost"
@@ -21867,7 +21867,7 @@ aoh_war_W11g_CHI_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11g_CHI act=rung_up by=[THIS.GetTag] reason=cost"
@@ -22411,7 +22411,7 @@ aoh_war_W11h_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11h_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -22425,7 +22425,7 @@ aoh_war_W11h_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11h_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -22439,7 +22439,7 @@ aoh_war_W11h_UKR_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11h_UKR act=rung_up by=[THIS.GetTag] reason=cost"
@@ -22983,7 +22983,7 @@ aoh_war_W11h_CHI_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11h_CHI act=rung_up by=[THIS.GetTag] reason=cost"
@@ -22997,7 +22997,7 @@ aoh_war_W11h_CHI_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11h_CHI act=rung_up by=[THIS.GetTag] reason=cost"
@@ -23011,7 +23011,7 @@ aoh_war_W11h_CHI_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11h_CHI act=rung_up by=[THIS.GetTag] reason=cost"
@@ -23555,7 +23555,7 @@ aoh_war_W11f_SOV_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_SOV act=rung_up by=[THIS.GetTag] reason=cost"
@@ -23569,7 +23569,7 @@ aoh_war_W11f_SOV_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_SOV act=rung_up by=[THIS.GetTag] reason=cost"
@@ -23583,7 +23583,7 @@ aoh_war_W11f_SOV_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_SOV act=rung_up by=[THIS.GetTag] reason=cost"
@@ -24127,7 +24127,7 @@ aoh_war_W11f_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -24141,7 +24141,7 @@ aoh_war_W11f_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -24155,7 +24155,7 @@ aoh_war_W11f_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -24699,7 +24699,7 @@ aoh_war_W11f_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -24713,7 +24713,7 @@ aoh_war_W11f_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -24727,7 +24727,7 @@ aoh_war_W11f_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -25271,7 +25271,7 @@ aoh_war_W11f_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -25285,7 +25285,7 @@ aoh_war_W11f_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -25299,7 +25299,7 @@ aoh_war_W11f_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11f_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -25844,7 +25844,7 @@ aoh_war_P4_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P4 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -25858,7 +25858,7 @@ aoh_war_P4_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P4 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -25872,7 +25872,7 @@ aoh_war_P4_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P4 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -26441,7 +26441,7 @@ aoh_war_P4C_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P4C act=rung_up by=[THIS.GetTag] reason=cost"
@@ -26455,7 +26455,7 @@ aoh_war_P4C_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P4C act=rung_up by=[THIS.GetTag] reason=cost"
@@ -26469,7 +26469,7 @@ aoh_war_P4C_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P4C act=rung_up by=[THIS.GetTag] reason=cost"
@@ -27017,7 +27017,7 @@ aoh_war_P5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -27031,7 +27031,7 @@ aoh_war_P5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -27045,7 +27045,7 @@ aoh_war_P5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -27632,7 +27632,7 @@ aoh_war_P5U_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5U act=rung_up by=[THIS.GetTag] reason=cost"
@@ -27646,7 +27646,7 @@ aoh_war_P5U_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5U act=rung_up by=[THIS.GetTag] reason=cost"
@@ -27660,7 +27660,7 @@ aoh_war_P5U_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P5U act=rung_up by=[THIS.GetTag] reason=cost"
@@ -28208,7 +28208,7 @@ aoh_war_P6a_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6a act=rung_up by=[THIS.GetTag] reason=cost"
@@ -28222,7 +28222,7 @@ aoh_war_P6a_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6a act=rung_up by=[THIS.GetTag] reason=cost"
@@ -28236,7 +28236,7 @@ aoh_war_P6a_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6a act=rung_up by=[THIS.GetTag] reason=cost"
@@ -28823,7 +28823,7 @@ aoh_war_P6aU_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6aU act=rung_up by=[THIS.GetTag] reason=cost"
@@ -28837,7 +28837,7 @@ aoh_war_P6aU_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6aU act=rung_up by=[THIS.GetTag] reason=cost"
@@ -28851,7 +28851,7 @@ aoh_war_P6aU_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=P6aU act=rung_up by=[THIS.GetTag] reason=cost"
@@ -29395,7 +29395,7 @@ aoh_war_BALK_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=BALK act=rung_up by=[THIS.GetTag] reason=cost"
@@ -29409,7 +29409,7 @@ aoh_war_BALK_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=BALK act=rung_up by=[THIS.GetTag] reason=cost"
@@ -29423,7 +29423,7 @@ aoh_war_BALK_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=BALK act=rung_up by=[THIS.GetTag] reason=cost"
@@ -29967,7 +29967,7 @@ aoh_war_W7_SOV_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W7_SOV act=rung_up by=[THIS.GetTag] reason=cost"
@@ -29981,7 +29981,7 @@ aoh_war_W7_SOV_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W7_SOV act=rung_up by=[THIS.GetTag] reason=cost"
@@ -29995,7 +29995,7 @@ aoh_war_W7_SOV_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W7_SOV act=rung_up by=[THIS.GetTag] reason=cost"
@@ -30543,7 +30543,7 @@ aoh_war_W9A_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -30557,7 +30557,7 @@ aoh_war_W9A_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -30571,7 +30571,7 @@ aoh_war_W9A_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -31162,7 +31162,7 @@ aoh_war_W9A_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -31176,7 +31176,7 @@ aoh_war_W9A_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -31190,7 +31190,7 @@ aoh_war_W9A_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -31781,7 +31781,7 @@ aoh_war_W9A_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -31795,7 +31795,7 @@ aoh_war_W9A_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -31809,7 +31809,7 @@ aoh_war_W9A_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9A_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -32408,7 +32408,7 @@ aoh_war_W9B_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -32422,7 +32422,7 @@ aoh_war_W9B_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -32436,7 +32436,7 @@ aoh_war_W9B_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -33105,7 +33105,7 @@ aoh_war_W9B_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -33119,7 +33119,7 @@ aoh_war_W9B_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -33133,7 +33133,7 @@ aoh_war_W9B_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -33802,7 +33802,7 @@ aoh_war_W9B_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -33816,7 +33816,7 @@ aoh_war_W9B_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -33830,7 +33830,7 @@ aoh_war_W9B_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -34499,7 +34499,7 @@ aoh_war_W9B_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -34513,7 +34513,7 @@ aoh_war_W9B_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -34527,7 +34527,7 @@ aoh_war_W9B_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W9B_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -35184,7 +35184,7 @@ aoh_war_W11j_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -35198,7 +35198,7 @@ aoh_war_W11j_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -35212,7 +35212,7 @@ aoh_war_W11j_FRA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_FRA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -35756,7 +35756,7 @@ aoh_war_W11j_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -35770,7 +35770,7 @@ aoh_war_W11j_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -35784,7 +35784,7 @@ aoh_war_W11j_GER_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_GER act=rung_up by=[THIS.GetTag] reason=cost"
@@ -36328,7 +36328,7 @@ aoh_war_W11j_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -36342,7 +36342,7 @@ aoh_war_W11j_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -36356,7 +36356,7 @@ aoh_war_W11j_ITA_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_ITA act=rung_up by=[THIS.GetTag] reason=cost"
@@ -36900,7 +36900,7 @@ aoh_war_W11j_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -36914,7 +36914,7 @@ aoh_war_W11j_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -36928,7 +36928,7 @@ aoh_war_W11j_ENG_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=W11j_ENG act=rung_up by=[THIS.GetTag] reason=cost"
@@ -37472,7 +37472,7 @@ aoh_war_T1_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T1 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -37486,7 +37486,7 @@ aoh_war_T1_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T1 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -37500,7 +37500,7 @@ aoh_war_T1_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T1 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -38044,7 +38044,7 @@ aoh_war_T2_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T2 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -38058,7 +38058,7 @@ aoh_war_T2_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T2 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -38072,7 +38072,7 @@ aoh_war_T2_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T2 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -38618,7 +38618,7 @@ aoh_war_T3_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T3 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -38632,7 +38632,7 @@ aoh_war_T3_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T3 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -38646,7 +38646,7 @@ aoh_war_T3_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T3 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -39243,7 +39243,7 @@ aoh_war_T5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -39257,7 +39257,7 @@ aoh_war_T5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -39271,7 +39271,7 @@ aoh_war_T5_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T5 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -39815,7 +39815,7 @@ aoh_war_T6_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 24.99 }
-				NOT = { has_war_support > 0.15 }
+				NOT = { has_war_support > 0.1499 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T6 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -39829,7 +39829,7 @@ aoh_war_T6_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 49.99 }
-				NOT = { has_war_support > 0.3 }
+				NOT = { has_war_support > 0.2999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T6 act=rung_up by=[THIS.GetTag] reason=cost"
@@ -39843,7 +39843,7 @@ aoh_war_T6_rung_up = {
 			}
 			OR = {
 				NOT = { has_political_power > 99.99 }
-				NOT = { has_war_support > 0.5 }
+				NOT = { has_war_support > 0.4999 }
 			}
 		}
 		log = "AOH|ladder|deny|id=T6 act=rung_up by=[THIS.GetTag] reason=cost"

@@ -36,6 +36,13 @@ country_event = {
 		add_political_power = -10
 		ai_chance = { factor = 4 }
 	}
+	option = {
+		name = aoh_fra.960.c
+		add_stability = 0.02
+		add_political_power = -10
+		add_stability = -0.02
+		ai_chance = { factor = 1 }
+	}
 }
 country_event = {
 	id = aoh_fra.961
@@ -73,6 +80,13 @@ country_event = {
 		add_stability = 0.02
 		add_political_power = -10
 		ai_chance = { factor = 4 }
+	}
+	option = {
+		name = aoh_fra.961.c
+		add_stability = 0.02
+		add_political_power = -10
+		add_political_power = -10
+		ai_chance = { factor = 1 }
 	}
 }
 country_event = {
@@ -200,6 +214,16 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.803.c
+		FRA_asm_p10 = yes
+		FRA_mar_m10 = yes
+		set_variable = { FRA_seat_chamber = 1 }
+		set_country_flag = FRA_chamber_concession
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.804
@@ -317,6 +341,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.806.c
+		FRA_asm_p5 = yes
+		FRA_mar_m10 = yes
+		set_country_flag = FRA_title_refused
+		add_stability = 0.02
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.6
@@ -368,6 +401,16 @@ country_event = {
 		FRA_mech_init = yes
 		FRA_mar_p5 = yes
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.26.c
+		set_country_flag = FRA_lo_inquiry
+		add_stability = 0.03
+		add_war_support = -0.03
+		FRA_mech_init = yes
+		FRA_asm_p5 = yes
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -479,6 +522,15 @@ country_event = {
 		FRA_mar_p5 = yes
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.4.c
+		set_country_flag = FRA_unions_open
+		add_stability = 0.03
+		FRA_mech_init = yes
+		FRA_asm_p5 = yes
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.5
@@ -558,6 +610,13 @@ country_event = {
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.12.c
+		set_country_flag = FRA_latin_yes
+		add_stability = 0.03
+		add_stability = -0.03
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_fra.111
@@ -597,6 +656,13 @@ country_event = {
 		set_country_flag = FRA_stored_sealed
 		add_political_power = 10
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.112.c
+		set_country_flag = FRA_stored_museum
+		add_stability = 0.02
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -640,6 +706,14 @@ country_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.114.c
+		set_country_flag = FRA_archive_open
+		add_ideas = FRA_s1_open_archive
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_fra.115
@@ -659,6 +733,13 @@ country_event = {
 		set_country_flag = FRA_oath_sacred
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.115.c
+		set_country_flag = FRA_oath_civil
+		add_stability = 0.03
+		add_political_power = -15
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -797,6 +878,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.131.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_tag_checked
+		add_stability = 0.01
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.132
@@ -818,6 +907,14 @@ country_event = {
 		set_country_flag = FRA_guard_all
 		add_stability = 0.02
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_fra.132.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_guard_all
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -848,6 +945,14 @@ country_event = {
 				has_country_flag = FRA_charter
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.133.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_cleric_refused
+		add_stability = -0.01
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -961,6 +1066,14 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_fra.137.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_receipt_strict
+		add_stability = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.150
@@ -997,6 +1110,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.150.c
+		FRA_asm_p10 = yes
+		FRA_mar_m5 = yes
+		set_country_flag = FRA_unions_answered
+		add_stability = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.151
@@ -1019,6 +1141,14 @@ country_event = {
 		set_country_flag = FRA_royalists_shut
 		add_stability = 0.01
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_fra.151.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_royalists_shut
+		add_stability = 0.01
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1147,6 +1277,14 @@ country_event = {
 		add_war_support = 0.03
 		ai_chance = { factor = 2 }
 	}
+	option = {
+		name = aoh_fra.156.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_calllists_closed
+		add_war_support = 0.03
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.8
@@ -1175,6 +1313,18 @@ country_event = {
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.8.c
+		trigger = {
+			NOT = {
+				SPR = { has_civil_war = yes }
+			}
+		}
+		set_country_flag = FRA_spain_addr_final
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_fra.9
@@ -1194,6 +1344,13 @@ country_event = {
 		set_country_flag = FRA_p1_headline
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.9.c
+		set_country_flag = FRA_p1_published
+		add_stability = 0.03
+		add_stability = -0.02
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -1215,6 +1372,13 @@ country_event = {
 		add_political_power = 15
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.10.c
+		set_country_flag = FRA_colonies_open
+		add_stability = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_fra.11
@@ -1234,6 +1398,13 @@ country_event = {
 		set_country_flag = FRA_clients_denied
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.11.c
+		set_country_flag = FRA_clients_obligation
+		add_stability = 0.03
+		add_political_power = -15
+		ai_chance = { factor = 0.75 }
 	}
 }
 country_event = {
@@ -1398,6 +1569,25 @@ country_event = {
 		FRA_mar_p5 = yes
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.15.c
+		set_country_flag = FRA_law_extended
+		add_stability = 0.03
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_napoleon_life
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_p_napoleon_design_p10 = yes
+		}
+		FRA_mech_init = yes
+		FRA_asm_p5 = yes
+		add_political_power = -15
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_fra.301
@@ -1458,6 +1648,12 @@ country_event = {
 		name = aoh_fra.303.opt_a
 		set_country_flag = FRA_laurel_no_access
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.303.b
+		set_country_flag = FRA_laurel_no_access
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -1599,6 +1795,13 @@ country_event = {
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.311.c
+		set_country_flag = FRA_hq_open
+		add_stability = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.312
@@ -1639,6 +1842,13 @@ country_event = {
 		set_country_flag = FRA_w5_register_closed
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.313.c
+		set_country_flag = FRA_w5_register_open
+		add_stability = 0.03
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1727,6 +1937,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.220.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_map_open
+		add_stability = 0.01
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.221
@@ -1748,6 +1966,14 @@ country_event = {
 		set_country_flag = FRA_spain_note_wait
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.221.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_spain_note_holder
+		add_war_support = 0.02
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1783,6 +2009,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.222.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_lisbon_refusal
+		add_war_support = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.223
@@ -1804,6 +2038,14 @@ country_event = {
 		set_country_flag = FRA_pyrenees_losses
 		add_war_support = 0.02
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_fra.223.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_pyrenees_losses
+		add_war_support = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1839,6 +2081,15 @@ country_event = {
 				has_country_flag = FRA_revanche
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.224.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_bridge_closed
+		add_war_support = 0.01
+		add_stability = 0.01
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -1973,6 +2224,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.331.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_terms_closed
+		add_stability = 0.01
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.332
@@ -2061,6 +2320,14 @@ country_event = {
 		add_political_power = 10
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.334.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_aims_official
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.335
@@ -2096,6 +2363,14 @@ country_event = {
 				has_country_flag = FRA_revanche
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.335.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_aims_single
+		add_war_support = 0.03
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -2166,6 +2441,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.337.c
+		FRA_asm_p10 = yes
+		set_country_flag = FRA_lists_both
+		add_stability = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.338
@@ -2199,6 +2482,14 @@ country_event = {
 				has_country_flag = FRA_revanche
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.338.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_left_bank_two
+		add_political_power = 10
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -2404,6 +2695,12 @@ country_event = {
 		set_country_flag = FRA_in_kiev_folder
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.401.b
+		set_country_flag = FRA_in_kiev_folder
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_fra.402
@@ -2466,6 +2763,12 @@ country_event = {
 		name = aoh_fra.405.opt_a
 		set_country_flag = FRA_phrase_not_order
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.405.b
+		set_country_flag = FRA_phrase_not_order
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2539,6 +2842,13 @@ country_event = {
 		add_stability = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.410.b
+		set_country_flag = FRA_barkenko_copy
+		add_stability = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_fra.411
@@ -2552,6 +2862,13 @@ country_event = {
 		set_country_flag = FRA_barkenko_copy_public
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.411.b
+		set_country_flag = FRA_barkenko_copy_public
+		add_war_support = 0.02
+		add_political_power = -12
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2567,6 +2884,13 @@ country_event = {
 		add_political_power = 5
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.412.b
+		set_country_flag = FRA_barkenko_copy_hearsay
+		add_political_power = 5
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_fra.413
@@ -2580,6 +2904,13 @@ country_event = {
 		set_country_flag = FRA_barkenko_copy_none
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.413.b
+		set_country_flag = FRA_barkenko_copy_none
+		add_stability = -0.01
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2595,6 +2926,13 @@ country_event = {
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.414.b
+		set_country_flag = FRA_drift_1
+		add_stability = -0.01
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_fra.415
@@ -2609,6 +2947,13 @@ country_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.415.b
+		set_country_flag = FRA_drift_2
+		add_war_support = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 0.25 }
+	}
 }
 country_event = {
 	id = aoh_fra.416
@@ -2622,6 +2967,13 @@ country_event = {
 		set_country_flag = FRA_drift_3
 		add_stability = -0.02
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.416.b
+		set_country_flag = FRA_drift_3
+		add_stability = -0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 0.25 }
 	}
 }
 country_event = {
@@ -2722,6 +3074,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.422.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_notebook_closed
+		add_war_support = 0.02
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.423
@@ -2799,6 +3159,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.424.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_moscow_letter_cabinet
+		add_political_power = 10
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.425
@@ -2833,6 +3201,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.425.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_neutrals_open
+		add_stability = 0.01
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.450
@@ -2854,6 +3230,14 @@ country_event = {
 		set_country_flag = FRA_russia_reserved
 		add_political_power = 10
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_fra.450.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_russia_reserved
+		add_political_power = 10
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -2884,6 +3268,14 @@ country_event = {
 		add_political_power = 10
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.451.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_witness_names_open
+		add_stability = 0.01
+		add_political_power = -15
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.452
@@ -2913,6 +3305,14 @@ country_event = {
 		add_stability = 0.01
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.452.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_copy_staff
+		add_war_support = 0.02
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.453
@@ -2934,6 +3334,14 @@ country_event = {
 		set_country_flag = FRA_eagle_unknown
 		add_stability = 0.01
 		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_fra.453.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_eagle_unknown
+		add_stability = 0.01
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -2969,6 +3377,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.454.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_island_note_filed
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.455
@@ -3003,6 +3419,14 @@ country_event = {
 				has_country_flag = FRA_revanche
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.455.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_families_archived
+		add_political_power = 10
+		add_political_power = -12
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3079,6 +3503,12 @@ country_event = {
 		set_country_flag = FRA_w11_protocol_certified
 		ai_chance = { factor = 3 }
 	}
+	option = {
+		name = aoh_fra.22.b
+		set_country_flag = FRA_w11_protocol_certified
+		add_stability = -0.02
+		ai_chance = { factor = 0.75 }
+	}
 }
 country_event = {
 	id = aoh_fra.623
@@ -3103,6 +3533,16 @@ country_event = {
 		FRA_mech_init = yes
 		FRA_mar_p5 = yes
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.623.c
+		set_country_flag = FRA_w11_price_published
+		add_stability = 0.03
+		FRA_mech_init = yes
+		FRA_asm_p5 = yes
+		FRA_legit_p5 = yes
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3130,6 +3570,16 @@ country_event = {
 		FRA_mar_p5 = yes
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.624.c
+		set_country_flag = FRA_w11_succession_open
+		add_stability = 0.03
+		FRA_mech_init = yes
+		set_variable = { FRA_seat_head = 4 }
+		FRA_asm_p5 = yes
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.626
@@ -3154,6 +3604,15 @@ country_event = {
 		FRA_mar_p5 = yes
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.626.c
+		set_country_flag = FRA_w9_act_public
+		add_stability = 0.03
+		FRA_mech_init = yes
+		FRA_asm_p5 = yes
+		add_political_power = -8
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.627
@@ -3173,6 +3632,13 @@ country_event = {
 		set_country_flag = FRA_w9_guard_admin
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.627.c
+		set_country_flag = FRA_w9_restore_civil
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3217,6 +3683,14 @@ country_event = {
 		set_country_flag = FRA_w11_day_aide
 		add_stability = -0.01
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.641.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_w11_day_journal
+		add_war_support = 0.02
+		add_political_power = -12
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3292,6 +3766,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.643.c
+		FRA_mar_p5 = yes
+		set_country_flag = FRA_w9_form_signed
+		add_war_support = 0.03
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.644
@@ -3331,6 +3813,14 @@ country_event = {
 				has_country_flag = FRA_charter
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.644.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_w9_sign_reserved
+		add_stability = 0.01
+		add_political_power = -15
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3402,6 +3892,15 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.647.c
+		FRA_asm_p5 = yes
+		add_political_power = -10
+		set_country_flag = FRA_port_barracks
+		add_stability = 0.02
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.648
@@ -3436,6 +3935,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.648.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_margin_legible
+		add_stability = 0.01
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.730
@@ -3469,6 +3976,14 @@ country_event = {
 				has_country_flag = FRA_revanche
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.730.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_vii_order_defined
+		add_stability = 0.02
+		add_political_power = -8
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3537,6 +4052,14 @@ country_event = {
 				has_country_flag = FRA_revanche
 			}
 		}
+	}
+	option = {
+		name = aoh_fra.732.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_witness_sheet
+		add_stability = 0.01
+		add_political_power = -10
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3676,6 +4199,14 @@ country_event = {
 			}
 		}
 	}
+	option = {
+		name = aoh_fra.736.c
+		FRA_asm_p5 = yes
+		set_country_flag = FRA_reader_teacher
+		add_stability = 0.02
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.23
@@ -3738,6 +4269,14 @@ country_event = {
 		add_war_support = 0.02
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.24.c
+		aoh_p_napoleon_depart = yes
+		set_country_flag = FRA_departure_formal
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.25
@@ -3763,6 +4302,16 @@ country_event = {
 		FRA_mech_init = yes
 		FRA_mar_p5 = yes
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.25.c
+		set_country_flag = FRA_e25_seen
+		set_country_flag = FRA_register_corrected
+		add_stability = 0.03
+		FRA_mech_init = yes
+		FRA_asm_p5 = yes
+		add_stability = -0.02
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3803,6 +4352,13 @@ country_event = {
 		set_country_flag = FRA_vii_guard_inventory
 		add_war_support = 0.03
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.702.c
+		set_country_flag = FRA_vii_cabinet_takes
+		add_stability = 0.03
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3870,6 +4426,13 @@ country_event = {
 		add_political_power = 15
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.705.c
+		set_country_flag = FRA_restraint_kept
+		add_stability = 0.03
+		add_war_support = -0.02
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.706
@@ -3909,6 +4472,13 @@ country_event = {
 		set_country_flag = FRA_ep_free_listed
 		add_political_power = 10
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.710.c
+		set_country_flag = FRA_ep_free_plain
+		add_stability = 0.02
+		add_political_power = -8
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {
@@ -3950,6 +4520,13 @@ country_event = {
 		add_political_power = 10
 		ai_chance = { factor = 1 }
 	}
+	option = {
+		name = aoh_fra.712.c
+		set_country_flag = FRA_ash_names_restored
+		add_stability = 0.02
+		add_stability = -0.03
+		ai_chance = { factor = 0.5 }
+	}
 }
 country_event = {
 	id = aoh_fra.713
@@ -3989,6 +4566,13 @@ country_event = {
 		set_country_flag = FRA_law_experience
 		add_political_power = 10
 		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_fra.714.c
+		set_country_flag = FRA_law_inherited
+		add_stability = 0.02
+		add_war_support = -0.03
+		ai_chance = { factor = 0.5 }
 	}
 }
 country_event = {

@@ -1,0 +1,130 @@
+GER_dv_clear_ideas = {
+	if = {
+		limit = { has_idea = GER_idea_dv_I_reg }
+		remove_ideas = GER_idea_dv_I_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_I_doc }
+		remove_ideas = GER_idea_dv_I_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_I_uni }
+		remove_ideas = GER_idea_dv_I_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_I_ord }
+		remove_ideas = GER_idea_dv_I_ord
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_II_reg }
+		remove_ideas = GER_idea_dv_II_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_II_doc }
+		remove_ideas = GER_idea_dv_II_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_II_uni }
+		remove_ideas = GER_idea_dv_II_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_II_ord }
+		remove_ideas = GER_idea_dv_II_ord
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IIb_reg }
+		remove_ideas = GER_idea_dv_IIb_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IIb_doc }
+		remove_ideas = GER_idea_dv_IIb_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IIb_uni }
+		remove_ideas = GER_idea_dv_IIb_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IIb_ord }
+		remove_ideas = GER_idea_dv_IIb_ord
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_III_reg }
+		remove_ideas = GER_idea_dv_III_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_III_doc }
+		remove_ideas = GER_idea_dv_III_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_III_uni }
+		remove_ideas = GER_idea_dv_III_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_III_ord }
+		remove_ideas = GER_idea_dv_III_ord
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IV_reg }
+		remove_ideas = GER_idea_dv_IV_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IV_doc }
+		remove_ideas = GER_idea_dv_IV_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IV_uni }
+		remove_ideas = GER_idea_dv_IV_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_IV_ord }
+		remove_ideas = GER_idea_dv_IV_ord
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_V_reg }
+		remove_ideas = GER_idea_dv_V_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_V_doc }
+		remove_ideas = GER_idea_dv_V_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_V_uni }
+		remove_ideas = GER_idea_dv_V_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_V_ord }
+		remove_ideas = GER_idea_dv_V_ord
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VI_reg }
+		remove_ideas = GER_idea_dv_VI_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VI_doc }
+		remove_ideas = GER_idea_dv_VI_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VI_uni }
+		remove_ideas = GER_idea_dv_VI_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VI_ord }
+		remove_ideas = GER_idea_dv_VI_ord
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VII_reg }
+		remove_ideas = GER_idea_dv_VII_reg
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VII_doc }
+		remove_ideas = GER_idea_dv_VII_doc
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VII_uni }
+		remove_ideas = GER_idea_dv_VII_uni
+	}
+	if = {
+		limit = { has_idea = GER_idea_dv_VII_ord }
+		remove_ideas = GER_idea_dv_VII_ord
+	}
+}

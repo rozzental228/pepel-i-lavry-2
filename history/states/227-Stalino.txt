@@ -6,10 +6,14 @@ state = {
 	state_category = city
 	history = {
 		owner = UKR
-		buildings = { infrastructure = 3 }
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+		}
 		victory_points = { 6474 10 }
 		add_core_of = SOV
 		add_core_of = UKR
+		add_extra_state_shared_building_slots = 2
 	}
 	provinces = { 502 3421 3449 3466 3479 3491 6420 6474 6493 6776 }
 	local_supplies = 10

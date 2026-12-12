@@ -30,3 +30,17 @@ SOV_s3a_cat = {
 		has_country_flag = SOV_sarc_open
 	}
 }
+SOV_ret_cat = {
+	icon = GFX_decision_category_generic
+	allowed = {
+		OR = { original_tag = SOV }
+	}
+	visible = {
+		tag = SOV
+		check_variable = {
+			var = global.aoh_step
+			value = 7
+			compare = greater_than_or_equals
+		}
+	}
+}

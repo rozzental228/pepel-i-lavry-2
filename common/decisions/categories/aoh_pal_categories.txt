@@ -62,3 +62,10 @@ PAL_s6x_cat = {
 	}
 	visible = { tag = PAL }
 }
+PAL_cat_return = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = PAL }
+	}
+	visible = { tag = PAL }
+}

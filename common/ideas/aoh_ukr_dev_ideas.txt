@@ -1,0 +1,251 @@
+ideas = {
+	country = {
+		UKR_dvi_I_ind = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+		UKR_dvi_I_army = {
+			picture = generic_reserve_divisions
+			allowed_civil_war = { always = no }
+			modifier = {
+				experience_gain_army_factor = 0.1
+				training_time_factor = -0.1
+			}
+		}
+		UKR_dvi_I_pol = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.04
+			}
+		}
+		UKR_dvi_II_ind = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.06
+				research_speed_factor = 0.03
+			}
+		}
+		UKR_dvi_IIb_ind = {
+			picture = generic_economic_recovery
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_infrastructure_factor = 0.15
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		UKR_dvi_III_ind = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.08
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		UKR_dvi_IV_ind = {
+			picture = generic_economic_recovery
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.06
+				consumer_goods_factor = -0.03
+				stability_factor = 0.02
+			}
+		}
+		UKR_dvi_VI_ind = {
+			picture = generic_economic_recovery
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.07
+				production_speed_infrastructure_factor = 0.15
+			}
+		}
+		UKR_dvc_II_civ = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = 0.05
+				war_support_factor = -0.02
+			}
+		}
+		UKR_dvc_II_cos = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.05
+				conscription_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+		UKR_dvc_II_het = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				industrial_capacity_factory = 0.04
+				political_power_gain = -0.04
+			}
+		}
+		UKR_dvc_II_mono = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.03
+				research_speed_factor = 0.02
+			}
+		}
+		UKR_dvc_IIb_civ = {
+			picture = generic_conference
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.06
+				stability_factor = 0.03
+				research_speed_factor = 0.03
+			}
+		}
+		UKR_dvc_IIb_cos = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.05
+				conscription_factor = 0.06
+				stability_factor = -0.02
+			}
+		}
+		UKR_dvc_IIb_het = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				industrial_capacity_factory = 0.05
+				political_power_gain = -0.03
+			}
+		}
+		UKR_dvc_IIb_mono = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				war_support_factor = 0.04
+				political_power_gain = 0.03
+			}
+		}
+		UKR_dvc_III_civ = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.02
+				research_speed_factor = 0.04
+			}
+		}
+		UKR_dvc_III_cos = {
+			picture = generic_wall_line
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				war_support_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+		UKR_dvc_III_het = {
+			picture = generic_wall_line
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.06
+				stability_factor = 0.04
+				war_support_factor = 0.02
+			}
+		}
+		UKR_dvc_III_mono = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.04
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		UKR_dvc_IV_civ = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.05
+				political_power_gain = 0.04
+				stability_factor = 0.02
+			}
+		}
+		UKR_dvc_IV_cos = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.08
+				army_morale_factor = 0.05
+				stability_factor = -0.03
+			}
+		}
+		UKR_dvc_IV_het = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				industrial_capacity_factory = 0.07
+				political_power_gain = -0.05
+				war_support_factor = 0.04
+			}
+		}
+		UKR_dvc_IV_mono = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.07
+				stability_factor = 0.03
+				army_morale_factor = 0.04
+			}
+		}
+		UKR_dvc_VI_civ = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				research_speed_factor = 0.04
+			}
+		}
+		UKR_dvc_VI_cos = {
+			picture = generic_local_self_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = 0.04
+				conscription_factor = 0.04
+				political_power_gain = -0.02
+			}
+		}
+		UKR_dvc_VI_het = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.06
+				industrial_capacity_factory = 0.06
+				political_power_gain = -0.04
+			}
+		}
+		UKR_dvc_VI_mono = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.06
+				war_support_factor = 0.03
+				research_speed_factor = 0.03
+			}
+		}
+	}
+}

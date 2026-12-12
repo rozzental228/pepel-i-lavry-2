@@ -1,0 +1,16 @@
+CHI_s6_return_outcome = {
+	add_political_power = -150
+	set_country_flag = CHI_s6_prepared
+	country_event = aoh_chi.305
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_jade_st
+				value = 2
+				compare = equals
+			}
+		}
+		country_event = aoh_chi.301
+	}
+	else = { country_event = aoh_chi.300 }
+}

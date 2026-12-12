@@ -1,0 +1,403 @@
+add_namespace = aoh_world
+country_event = {
+	id = aoh_world.1
+	title = aoh_world.1.t
+	desc = aoh_world.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.1.a
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=1 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -25
+		add_stability = 0.04
+	}
+	option = {
+		name = aoh_world.1.b
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=1 opt=b tag=[ROOT.GetTag]"
+		add_war_support = 0.05
+		add_stability = -0.04
+	}
+	option = {
+		name = aoh_world.1.c
+		trigger = {
+			NOT = { has_political_power < 50 }
+		}
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=1 opt=c tag=[ROOT.GetTag]"
+		add_political_power = -45
+		add_ideas = aoh_wd_commission
+		set_variable = { aoh_wd_commission_until = global.num_days }
+		add_to_variable = { aoh_wd_commission_until = 120 }
+	}
+}
+country_event = {
+	id = aoh_world.2
+	title = aoh_world.2.t
+	desc = aoh_world.2.d
+	picture = GFX_report_event_museum
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.2.a
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=2 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -30
+		add_ideas = aoh_wd_pilgrim_order
+		set_variable = { aoh_wd_pilgrim_order_until = global.num_days }
+		add_to_variable = { aoh_wd_pilgrim_order_until = 150 }
+	}
+	option = {
+		name = aoh_world.2.b
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=2 opt=b tag=[ROOT.GetTag]"
+		add_political_power = 20
+		add_stability = -0.05
+	}
+	option = {
+		name = aoh_world.2.c
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=2 opt=c tag=[ROOT.GetTag]"
+		add_political_power = 30
+		add_war_support = -0.04
+	}
+}
+country_event = {
+	id = aoh_world.3
+	title = aoh_world.3.t
+	desc = aoh_world.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.3.a
+		trigger = {
+			NOT = { has_political_power < 40 }
+		}
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=3 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -40
+		add_ideas = aoh_wd_press_pact
+		set_variable = { aoh_wd_press_pact_until = global.num_days }
+		add_to_variable = { aoh_wd_press_pact_until = 120 }
+	}
+	option = {
+		name = aoh_world.3.b
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=3 opt=b tag=[ROOT.GetTag]"
+		add_political_power = 25
+		add_stability = -0.04
+		add_war_support = -0.03
+	}
+	option = {
+		name = aoh_world.3.c
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=3 opt=c tag=[ROOT.GetTag]"
+		add_war_support = 0.05
+		add_stability = -0.03
+	}
+}
+country_event = {
+	id = aoh_world.4
+	title = aoh_world.4.t
+	desc = aoh_world.4.d
+	picture = GFX_report_event_generic_strike
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.4.a
+		trigger = {
+			NOT = { has_political_power < 35 }
+		}
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=4 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -35
+		add_stability = 0.03
+		add_ideas = aoh_wd_strike_truce
+		set_variable = { aoh_wd_strike_truce_until = global.num_days }
+		add_to_variable = { aoh_wd_strike_truce_until = 100 }
+	}
+	option = {
+		name = aoh_world.4.b
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=4 opt=b tag=[ROOT.GetTag]"
+		add_stability = -0.06
+		add_war_support = -0.03
+	}
+	option = {
+		name = aoh_world.4.c
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=4 opt=c tag=[ROOT.GetTag]"
+		add_political_power = 15
+		add_stability = -0.08
+	}
+}
+country_event = {
+	id = aoh_world.5
+	title = aoh_world.5.t
+	desc = aoh_world.5.d
+	picture = GFX_report_event_generic_defensive_preparations
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.5.a
+		trigger = {
+			NOT = { has_political_power < 30 }
+		}
+		ai_chance = { factor = 45 }
+		log = "AOH|world|pick|id=5 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -30
+		add_ideas = aoh_wd_quarantine
+		set_variable = { aoh_wd_quarantine_until = global.num_days }
+		add_to_variable = { aoh_wd_quarantine_until = 90 }
+	}
+	option = {
+		name = aoh_world.5.b
+		ai_chance = { factor = 25 }
+		log = "AOH|world|pick|id=5 opt=b tag=[ROOT.GetTag]"
+		add_stability = -0.07
+		add_manpower = -8000
+	}
+	option = {
+		name = aoh_world.5.c
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=5 opt=c tag=[ROOT.GetTag]"
+		add_war_support = -0.04
+		add_stability = -0.02
+		add_manpower = -3000
+	}
+}
+country_event = {
+	id = aoh_world.6
+	title = aoh_world.6.t
+	desc = aoh_world.6.d
+	picture = GFX_report_event_generic_research_lab
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.6.a
+		trigger = {
+			NOT = { has_political_power < 60 }
+		}
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=6 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -60
+		add_tech_bonus = {
+			bonus = 0.5
+			uses = 1
+			category = electronics
+		}
+		add_ideas = aoh_wd_foreign_papers
+		set_variable = { aoh_wd_foreign_papers_until = global.num_days }
+		add_to_variable = { aoh_wd_foreign_papers_until = 120 }
+	}
+	option = {
+		name = aoh_world.6.b
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=6 opt=b tag=[ROOT.GetTag]"
+		add_political_power = 20
+		add_stability = 0.02
+	}
+	option = {
+		name = aoh_world.6.c
+		ai_chance = { factor = 25 }
+		log = "AOH|world|pick|id=6 opt=c tag=[ROOT.GetTag]"
+		add_political_power = 40
+		add_stability = -0.04
+	}
+}
+country_event = {
+	id = aoh_world.7
+	title = aoh_world.7.t
+	desc = aoh_world.7.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.7.a
+		trigger = {
+			NOT = { has_political_power < 25 }
+		}
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=7 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -25
+		add_manpower = 12000
+		add_stability = -0.03
+		add_ideas = aoh_wd_camps
+		set_variable = { aoh_wd_camps_until = global.num_days }
+		add_to_variable = { aoh_wd_camps_until = 150 }
+	}
+	option = {
+		name = aoh_world.7.b
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=7 opt=b tag=[ROOT.GetTag]"
+		add_war_support = -0.05
+		add_stability = 0.02
+	}
+	option = {
+		name = aoh_world.7.c
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=7 opt=c tag=[ROOT.GetTag]"
+		add_manpower = 6000
+		add_stability = -0.06
+		add_political_power = 15
+	}
+}
+country_event = {
+	id = aoh_world.8
+	title = aoh_world.8.t
+	desc = aoh_world.8.d
+	picture = GFX_report_event_museum
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.8.a
+		trigger = {
+			NOT = { has_political_power < 80 }
+		}
+		ai_chance = { factor = 25 }
+		log = "AOH|world|pick|id=8 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -80
+		add_ideas = aoh_wd_relic_hall
+		set_variable = { aoh_wd_relic_hall_until = global.num_days }
+		add_to_variable = { aoh_wd_relic_hall_until = 240 }
+	}
+	option = {
+		name = aoh_world.8.b
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=8 opt=b tag=[ROOT.GetTag]"
+		add_political_power = 45
+		add_war_support = -0.04
+	}
+	option = {
+		name = aoh_world.8.c
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=8 opt=c tag=[ROOT.GetTag]"
+		add_stability = -0.05
+		add_war_support = 0.04
+	}
+}
+country_event = {
+	id = aoh_world.9
+	title = aoh_world.9.t
+	desc = aoh_world.9.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.9.a
+		trigger = {
+			NOT = { has_political_power < 50 }
+		}
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=9 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -50
+		add_tech_bonus = {
+			bonus = 0.3
+			uses = 1
+			category = industry
+		}
+	}
+	option = {
+		name = aoh_world.9.b
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=9 opt=b tag=[ROOT.GetTag]"
+		add_political_power = 20
+		add_stability = -0.03
+	}
+	option = {
+		name = aoh_world.9.c
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=9 opt=c tag=[ROOT.GetTag]"
+		add_war_support = 0.03
+		add_political_power = -15
+	}
+}
+country_event = {
+	id = aoh_world.10
+	title = aoh_world.10.t
+	desc = aoh_world.10.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.10.a
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=10 opt=a tag=[ROOT.GetTag]"
+		add_war_support = 0.06
+		add_stability = -0.06
+		add_ideas = aoh_wd_field_court
+		set_variable = { aoh_wd_field_court_until = global.num_days }
+		add_to_variable = { aoh_wd_field_court_until = 90 }
+	}
+	option = {
+		name = aoh_world.10.b
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=10 opt=b tag=[ROOT.GetTag]"
+		add_stability = 0.04
+		add_war_support = -0.05
+	}
+	option = {
+		name = aoh_world.10.c
+		trigger = {
+			NOT = { has_political_power < 40 }
+		}
+		ai_chance = { factor = 35 }
+		log = "AOH|world|pick|id=10 opt=c tag=[ROOT.GetTag]"
+		add_political_power = -40
+		army_experience = 10
+	}
+}
+country_event = {
+	id = aoh_world.11
+	title = aoh_world.11.t
+	desc = aoh_world.11.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.11.a
+		trigger = {
+			NOT = { has_political_power < 30 }
+		}
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=11 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -30
+		add_stability = 0.04
+	}
+	option = {
+		name = aoh_world.11.b
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=11 opt=b tag=[ROOT.GetTag]"
+		add_stability = -0.05
+		add_war_support = 0.03
+	}
+	option = {
+		name = aoh_world.11.c
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=11 opt=c tag=[ROOT.GetTag]"
+		add_political_power = 25
+		add_war_support = -0.05
+	}
+}
+country_event = {
+	id = aoh_world.12
+	title = aoh_world.12.t
+	desc = aoh_world.12.d
+	picture = GFX_report_event_generic_calm_farmers
+	is_triggered_only = yes
+	option = {
+		name = aoh_world.12.a
+		ai_chance = { factor = 40 }
+		log = "AOH|world|pick|id=12 opt=a tag=[ROOT.GetTag]"
+		add_political_power = -20
+		add_ideas = aoh_wd_grain_reserve
+		set_variable = { aoh_wd_grain_reserve_until = global.num_days }
+		add_to_variable = { aoh_wd_grain_reserve_until = 180 }
+	}
+	option = {
+		name = aoh_world.12.b
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=12 opt=b tag=[ROOT.GetTag]"
+		add_political_power = 35
+		add_stability = -0.03
+	}
+	option = {
+		name = aoh_world.12.c
+		ai_chance = { factor = 30 }
+		log = "AOH|world|pick|id=12 opt=c tag=[ROOT.GetTag]"
+		add_stability = 0.05
+		add_war_support = -0.03
+	}
+}

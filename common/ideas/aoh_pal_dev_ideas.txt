@@ -1,0 +1,112 @@
+ideas = {
+	country = {
+		PAL_dvI_idea_council = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = 0.05
+				consumer_goods_factor = -0.02
+			}
+		}
+		PAL_dvI_idea_covenant = {
+			picture = citizen_militia_1
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.08
+				army_morale_factor = 0.04
+				political_power_gain = -0.05
+			}
+		}
+		PAL_dvII_idea_council = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.05
+				army_attack_factor = -0.04
+			}
+		}
+		PAL_dvII_idea_covenant = {
+			picture = citizen_militia_1
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.05
+				war_support_factor = 0.06
+				political_power_gain = -0.04
+			}
+		}
+		PAL_dvIII_idea_council = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.04
+				research_speed_factor = -0.03
+			}
+		}
+		PAL_dvIII_idea_covenant = {
+			picture = generic_morale_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_morale_factor = 0.05
+				conscription_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		PAL_dvIV_idea_council = {
+			picture = generic_agrarian_society
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				army_attack_factor = -0.03
+			}
+		}
+		PAL_dvIV_idea_covenant = {
+			picture = citizen_militia_2
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.06
+				army_morale_factor = 0.04
+				political_power_gain = -0.04
+			}
+		}
+		PAL_dvV_idea_council = {
+			picture = generic_local_self_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.05
+				consumer_goods_factor = -0.02
+			}
+		}
+		PAL_dvV_idea_covenant = {
+			picture = generic_reserve_divisions
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.06
+				army_morale_factor = 0.03
+				political_power_gain = -0.04
+			}
+		}
+		PAL_dvVI_idea_council = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.04
+				stability_factor = 0.03
+				naval_speed_factor = -0.05
+			}
+		}
+		PAL_dvVI_idea_covenant = {
+			picture = citizen_militia_1
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_attack_factor = 0.04
+				experience_gain_navy_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+	}
+}

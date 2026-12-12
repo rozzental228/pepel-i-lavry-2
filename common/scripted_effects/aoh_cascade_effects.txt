@@ -974,7 +974,7 @@ aoh_cascade_step = {
 					AND = {
 						check_variable = {
 							var = global.AOH_resonance
-							value = 60
+							value = 50
 							compare = greater_than_or_equals
 						}
 					}

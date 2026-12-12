@@ -1,0 +1,10 @@
+SOV_ret_g_outcome = {
+	clr_country_flag = SOV_ret_g_running
+	set_country_flag = SOV_w11g_prepared
+	country_event = { id = aoh_sov.1202 }
+}
+SOV_ret_h_outcome = {
+	clr_country_flag = SOV_ret_h_running
+	set_country_flag = SOV_w11h_prepared
+	country_event = { id = aoh_sov.1203 }
+}

@@ -266,7 +266,24 @@ CHI_s3_cat_measure = {
 			CHI_s3_cancel_border_war = yes
 			set_country_flag = CHI_s3_border_recalled
 		}
-		ai_will_do = { factor = 0 }
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0
+				NOT = {
+					AND = {
+						OR = {
+							has_completed_focus = CHI_3_5a_qin_price_of_terror
+							has_country_flag = aoh_fd_CHI_3_5a_qin_price_of_terror
+						}
+						OR = {
+							has_completed_focus = CHI_3_5b_mao_red_industry
+							has_country_flag = aoh_fd_CHI_3_5b_mao_red_industry
+						}
+					}
+				}
+			}
+		}
 	}
 }
 CHI_s4_cat_north = {
@@ -396,6 +413,37 @@ CHI_s5_cat_north = {
 			add_stability = -0.01
 		}
 		ai_will_do = { factor = 2 }
+	}
+}
+CHI_s6_cat_return = {
+	CHI_ret_hasten_second_emperor_pp = {
+		icon = GFX_decision_generic_fundraising
+		cost = 80
+		fire_only_once = yes
+		visible = { has_active_mission = CHI_mis_ret_second_emperor }
+		available = { has_active_mission = CHI_mis_ret_second_emperor }
+		complete_effect = {
+			remove_mission = CHI_mis_ret_second_emperor
+			CHI_s6_return_outcome = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	CHI_ret_hasten_second_emperor_stab = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 0
+		fire_only_once = yes
+		visible = { has_active_mission = CHI_mis_ret_second_emperor }
+		available = {
+			has_active_mission = CHI_mis_ret_second_emperor
+			NOT = { has_stability < 0.4 }
+		}
+		complete_effect = {
+			add_stability = -0.08
+			add_war_support = -0.03
+			remove_mission = CHI_mis_ret_second_emperor
+			CHI_s6_return_outcome = yes
+		}
+		ai_will_do = { factor = 0 }
 	}
 }
 CHI_s7_cat_measure = {

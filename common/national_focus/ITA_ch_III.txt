@@ -14,6 +14,693 @@ focus_tree = {
 	}
 	default = no
 	focus = {
+		id = ITA_dvIII_alpine_passes
+		icon = GFX_focus_ITA_dvIII_alpine_passes
+		x = 8
+		y = 0
+		cost = 5
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 24
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_war = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_savoy_mobilization
+		icon = GFX_focus_ITA_dvIII_savoy_mobilization
+		x = 12
+		y = 0
+		cost = 5
+		completion_reward = {
+			army_experience = 20
+			add_manpower = 12000
+		}
+		ai_will_do = {
+			factor = 24
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_caesar
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_duum
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_tunis_patrol
+		icon = GFX_focus_ITA_dvIII_tunis_patrol
+		x = 16
+		y = 0
+		cost = 5
+		completion_reward = {
+			navy_experience = 20
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 24
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_duum
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_forum_archive
+		icon = GFX_focus_ITA_dvIII_forum_archive
+		x = 20
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = industry
+			}
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = electronics
+			}
+		}
+		ai_will_do = {
+			factor = 24
+			modifier = {
+				factor = 2.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_charter
+		icon = GFX_focus_ITA_dvIII_charter
+		x = 24
+		y = 0
+		cost = 6
+		available = {
+			OR = {
+				has_country_flag = ITA_path_caesar
+				has_country_flag = ITA_path_augustus
+				has_country_flag = ITA_path_duum
+				has_country_flag = ITA_path_modern
+			}
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.02
+			if = {
+				limit = { has_country_flag = ITA_path_caesar }
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_c }
+					remove_ideas = ITA_idea_dvIIb_path_c
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_a }
+					remove_ideas = ITA_idea_dvIIb_path_a
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_d }
+					remove_ideas = ITA_idea_dvIIb_path_d
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_m }
+					remove_ideas = ITA_idea_dvIIb_path_m
+				}
+				add_ideas = ITA_idea_dvIII_path_c
+			}
+			if = {
+				limit = { has_country_flag = ITA_path_augustus }
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_c }
+					remove_ideas = ITA_idea_dvIIb_path_c
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_a }
+					remove_ideas = ITA_idea_dvIIb_path_a
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_d }
+					remove_ideas = ITA_idea_dvIIb_path_d
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_m }
+					remove_ideas = ITA_idea_dvIIb_path_m
+				}
+				add_ideas = ITA_idea_dvIII_path_a
+			}
+			if = {
+				limit = { has_country_flag = ITA_path_duum }
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_c }
+					remove_ideas = ITA_idea_dvIIb_path_c
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_a }
+					remove_ideas = ITA_idea_dvIIb_path_a
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_d }
+					remove_ideas = ITA_idea_dvIIb_path_d
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_m }
+					remove_ideas = ITA_idea_dvIIb_path_m
+				}
+				add_ideas = ITA_idea_dvIII_path_d
+			}
+			if = {
+				limit = { has_country_flag = ITA_path_modern }
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_c }
+					remove_ideas = ITA_idea_dvIIb_path_c
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_a }
+					remove_ideas = ITA_idea_dvIIb_path_a
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_d }
+					remove_ideas = ITA_idea_dvIIb_path_d
+				}
+				if = {
+					limit = { has_idea = ITA_idea_dvIIb_path_m }
+					remove_ideas = ITA_idea_dvIIb_path_m
+				}
+				add_ideas = ITA_idea_dvIII_path_m
+			}
+		}
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 3
+				OR = {
+					has_country_flag = ITA_path_caesar
+					has_country_flag = ITA_path_augustus
+					has_country_flag = ITA_path_duum
+					has_country_flag = ITA_path_modern
+				}
+			}
+			modifier = {
+				factor = 1.5
+				has_stability < 0.5
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_savoy_forges
+		icon = GFX_focus_ITA_dvIII_savoy_forges
+		x = 8
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_dvIII_alpine_passes }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = industry
+			}
+			add_stability = -0.01
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_war = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_alpine_troops
+		icon = GFX_focus_ITA_dvIII_alpine_troops
+		x = 12
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_dvIII_savoy_mobilization }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = infantry_weapons
+			}
+			army_experience = 15
+			add_ideas = ITA_idea_dvIII_alpine_wall
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_caesar
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_duum
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_bizerte_docks
+		icon = GFX_focus_ITA_dvIII_bizerte_docks
+		x = 16
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_dvIII_tunis_patrol }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = naval_doctrine
+			}
+			add_stability = -0.01
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_duum
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_alpine_radio
+		icon = GFX_focus_ITA_dvIII_alpine_radio
+		x = 20
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_dvIII_forum_archive }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = electronics
+			}
+			add_political_power = 20
+			add_stability = -0.01
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_senate_of_war
+		icon = GFX_focus_ITA_dvIII_senate_of_war
+		x = 24
+		y = 1
+		cost = 6
+		prerequisite = { focus = ITA_dvIII_charter }
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_corsican_mines
+		icon = GFX_focus_ITA_dvIII_corsican_mines
+		x = 8
+		y = 2
+		cost = 8
+		prerequisite = { focus = ITA_dvIII_savoy_forges }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 25
+			add_stability = -0.01
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_war = yes }
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_great_war_levy
+		icon = GFX_focus_ITA_dvIII_great_war_levy
+		x = 12
+		y = 2
+		cost = 9
+		prerequisite = { focus = ITA_dvIII_alpine_troops }
+		completion_reward = {
+			add_manpower = 30000
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = artillery
+			}
+			add_stability = -0.01
+			add_ideas = ITA_idea_dvIII_home_overload
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_caesar
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_duum
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_mare_nostrum
+		icon = GFX_focus_ITA_dvIII_mare_nostrum
+		x = 16
+		y = 2
+		cost = 9
+		prerequisite = { focus = ITA_dvIII_bizerte_docks }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 40
+			add_war_support = -0.02
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_duum
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_engineering_school
+		icon = GFX_focus_ITA_dvIII_engineering_school
+		x = 20
+		y = 2
+		cost = 9
+		prerequisite = { focus = ITA_dvIII_alpine_radio }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = motorized_equipment
+			}
+			add_research_slot = 1
+			add_war_support = -0.01
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_home_overload
+		icon = GFX_focus_ITA_dvIII_home_overload
+		x = 24
+		y = 2
+		cost = 9
+		prerequisite = { focus = ITA_dvIII_senate_of_war }
+		completion_reward = {
+			add_stability = -0.02
+			add_war_support = 0.02
+			add_political_power = 30
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+		}
+	}
+	focus = {
+		id = ITA_dvIII_north_belt
+		icon = GFX_focus_ITA_dvIII_north_belt
+		x = 8
+		y = 3
+		cost = 9
+		prerequisite = { focus = ITA_dvIII_corsican_mines }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 35
+			add_war_support = -0.02
+			159 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 18
+			modifier = {
+				factor = 2
+				has_country_flag = ITA_path_augustus
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_modern
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_war = yes }
+			}
+		}
+	}
+	focus = {
 		id = ITA_s3_ultimatum_w5
 		icon = GFX_focus_ITA_s3_ultimatum_w5
 		x = 1
@@ -45,7 +732,25 @@ focus_tree = {
 			aoh_war_W5_start = yes
 			country_event = aoh_ita.300
 		}
-		ai_will_do = { factor = 200 }
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_caesar
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = ITA_path_modern
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_latin_joint_command
@@ -81,7 +786,21 @@ focus_tree = {
 			navy_experience = 10
 			add_war_support = 0.05
 		}
-		ai_will_do = { factor = 200 }
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_w5_triumph
@@ -169,7 +888,21 @@ focus_tree = {
 			country_event = aoh_ita.302
 			country_event = aoh_ita.311
 		}
-		ai_will_do = { factor = 150 }
+		ai_will_do = {
+			factor = 150
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_w5_ides_or_capri
@@ -212,12 +945,26 @@ focus_tree = {
 			country_event = aoh_ita.313
 			country_event = aoh_ita.317
 		}
-		ai_will_do = { factor = 150 }
+		ai_will_do = {
+			factor = 150
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_duum_crisis
 		icon = GFX_goal_generic_political_pressure
-		x = 5
+		x = 28
 		y = 0
 		cost = 4
 		bypass = { has_country_flag = ITA_duum_resolved }
@@ -258,12 +1005,26 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_ita.122 }
-		ai_will_do = { factor = 120 }
+		ai_will_do = {
+			factor = 120
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_alien_laurels
 		icon = GFX_focus_ITA_s3_alien_laurels
-		x = 7
+		x = 30
 		y = 0
 		cost = 3
 		available = {
@@ -339,7 +1100,21 @@ focus_tree = {
 			set_country_flag = ITA_s3_laurels_seen
 			country_event = aoh_ita.310
 		}
-		ai_will_do = { factor = 120 }
+		ai_will_do = {
+			factor = 120
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_fall_of_rome
@@ -385,7 +1160,21 @@ focus_tree = {
 			country_event = aoh_ita.328
 			country_event = aoh_ita.329
 		}
-		ai_will_do = { factor = 150 }
+		ai_will_do = {
+			factor = 150
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_ultimatum_w6
@@ -419,7 +1208,25 @@ focus_tree = {
 			set_country_flag = ITA_s3_w6_initiator
 			country_event = aoh_ita.320
 		}
-		ai_will_do = { factor = 200 }
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = ITA_path_caesar
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = ITA_path_modern
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_x_w6_join_fra
@@ -453,7 +1260,21 @@ focus_tree = {
 			set_country_flag = ITA_s3_w6_joined
 			country_event = aoh_ita.321
 		}
-		ai_will_do = { factor = 200 }
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_x_w6_join_coalition
@@ -485,7 +1306,21 @@ focus_tree = {
 			set_country_flag = ITA_s3_w6_coalition
 			country_event = aoh_ita.322
 		}
-		ai_will_do = { factor = 200 }
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_w6_imperial_victory
@@ -565,7 +1400,21 @@ focus_tree = {
 			country_event = aoh_ita.331
 			country_event = aoh_ita.316
 		}
-		ai_will_do = { factor = 150 }
+		ai_will_do = {
+			factor = 150
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_w6_vassal_tribute
@@ -599,7 +1448,21 @@ focus_tree = {
 			set_country_flag = ITA_s3_w6_vassal_share
 			country_event = aoh_ita.330
 		}
-		ai_will_do = { factor = 150 }
+		ai_will_do = {
+			factor = 150
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_w6_mediterranean_front
@@ -625,7 +1488,21 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_ita.323 }
-		ai_will_do = { factor = 60 }
+		ai_will_do = {
+			factor = 60
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_w6_constitutional_defeat
@@ -735,7 +1612,21 @@ focus_tree = {
 			}
 			country_event = aoh_ita.332
 		}
-		ai_will_do = { factor = 150 }
+		ai_will_do = {
+			factor = 150
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_w6_empire_or_republic
@@ -754,7 +1645,21 @@ focus_tree = {
 			NOT = { has_country_flag = ITA_republic }
 		}
 		completion_reward = { country_event = aoh_ita.340 }
-		ai_will_do = { factor = 150 }
+		ai_will_do = {
+			factor = 150
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = ITA_s3_finale_europe_decided
@@ -789,6 +1694,20 @@ focus_tree = {
 			set_country_flag = ITA_s3_chapter_closed
 			country_event = aoh_ita.350
 		}
-		ai_will_do = { factor = 200 }
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_war = yes
+			}
+		}
 	}
 }

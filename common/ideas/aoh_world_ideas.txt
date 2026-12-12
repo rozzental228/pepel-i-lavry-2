@@ -1,0 +1,104 @@
+ideas = {
+	country = {
+		aoh_wd_camps = {
+			picture = generic_agrarian_reform
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_expected_value = 0.03
+				stability_factor = 0.03
+			}
+		}
+		aoh_wd_commission = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.08
+				political_power_gain = -0.1
+			}
+		}
+		aoh_wd_field_court = {
+			picture = generic_army_problems
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.08
+				stability_factor = -0.05
+			}
+		}
+		aoh_wd_foreign_papers = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.1
+				political_power_factor = -0.05
+			}
+		}
+		aoh_wd_grain_reserve = {
+			picture = generic_agrarian_reform
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				consumer_goods_expected_value = -0.02
+			}
+		}
+		aoh_wd_pilgrim_order = {
+			picture = generic_conference
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+		aoh_wd_press_pact = {
+			picture = generic_central_management
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.04
+				war_support_factor = -0.04
+			}
+		}
+		aoh_wd_quarantine = {
+			picture = generic_army_problems
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				industrial_capacity_factory = -0.05
+			}
+		}
+		aoh_wd_relic_hall = {
+			picture = generic_deal_with_the_devil
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.4
+				stability_factor = -0.03
+			}
+		}
+		aoh_wd_strike_truce = {
+			picture = generic_agrarian_reform
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				political_power_factor = -0.05
+			}
+		}
+	}
+}

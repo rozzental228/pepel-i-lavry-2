@@ -14,9 +14,366 @@ focus_tree = {
 	}
 	default = no
 	focus = {
+		id = PAL_dvVI_root
+		icon = GFX_focus_PAL_dvVI_root
+		x = 5
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = PAL_h_ships
+			focus = PAL_h_sea
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			PAL_dvVI_ideas = yes
+			add_political_power = 15
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 12
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_haifa_berths
+		icon = GFX_focus_PAL_dvVI_haifa_berths
+		x = 0
+		y = 2
+		cost = 7
+		prerequisite = { focus = PAL_dvVI_root }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.6 }
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_passage_charts
+		icon = GFX_focus_PAL_dvVI_passage_charts
+		x = 2
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvVI_root }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = naval_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 0.1
+				uses = 1
+				category = electronics
+			}
+		}
+		ai_will_do = {
+			factor = 9
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_quota_board
+		icon = GFX_focus_PAL_dvVI_quota_board
+		x = 9
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvVI_root }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 11
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_reserve_muster
+		icon = GFX_focus_PAL_dvVI_reserve_muster
+		x = 11
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvVI_root }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 15
+			add_manpower = 1200
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 3
+				has_country_flag = PAL_path_covenant
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_haifa_patrol
+		icon = GFX_focus_PAL_dvVI_haifa_patrol
+		x = 13
+		y = 2
+		cost = 6
+		prerequisite = { focus = PAL_dvVI_root }
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		completion_reward = {
+			navy_experience = 15
+			add_tech_bonus = {
+				bonus = 0.1
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_jaffa_sheds
+		icon = GFX_focus_PAL_dvVI_jaffa_sheds
+		x = 0
+		y = 3
+		cost = 6
+		prerequisite = { focus = PAL_dvVI_haifa_berths }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 9
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_port_registers
+		icon = GFX_focus_PAL_dvVI_port_registers
+		x = 2
+		y = 3
+		cost = 7
+		prerequisite = { focus = PAL_dvVI_passage_charts }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = industry
+			}
+			add_political_power = 8
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.6 }
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_quota_lots
+		icon = GFX_focus_PAL_dvVI_quota_lots
+		x = 9
+		y = 3
+		cost = 5
+		prerequisite = { focus = PAL_dvVI_quota_board }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 25
+		}
+		ai_will_do = {
+			factor = 9
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_kit_depot
+		icon = GFX_focus_PAL_dvVI_kit_depot
+		x = 11
+		y = 3
+		cost = 7
+		prerequisite = { focus = PAL_dvVI_reserve_muster }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 150
+				producer = PAL
+			}
+			add_political_power = 8
+		}
+		ai_will_do = {
+			factor = 9
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_coastal_convoys
+		icon = GFX_focus_PAL_dvVI_coastal_convoys
+		x = 13
+		y = 3
+		cost = 8
+		prerequisite = { focus = PAL_dvVI_haifa_patrol }
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 50
+				producer = PAL
+			}
+			navy_experience = 10
+		}
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_council
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = PAL_dvVI_rail_spur
+		icon = GFX_focus_PAL_dvVI_rail_spur
+		x = 0
+		y = 4
+		cost = 6
+		prerequisite = { focus = PAL_dvVI_jaffa_sheds }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 12
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_country_flag = PAL_path_covenant
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
 		id = PAL_h_ships
 		icon = GFX_focus_PAL_h_ships
-		x = 0
+		x = 5
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -36,13 +393,26 @@ focus_tree = {
 				has_country_flag = aoh_tskip_5
 			}
 		}
-		completion_reward = { country_event = aoh_pal.624 }
-		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = aoh_pal.624
+			PAL_dvVI_ideas = yes
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.6 }
+			}
+		}
 	}
 	focus = {
 		id = PAL_h_sea
 		icon = GFX_goal_generic_neutrality_focus
-		x = 2
+		x = 7
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -62,15 +432,28 @@ focus_tree = {
 				has_country_flag = aoh_tskip_5
 			}
 		}
-		completion_reward = { country_event = aoh_pal.630 }
-		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = aoh_pal.630
+			PAL_dvVI_ideas = yes
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.6 }
+			}
+		}
 	}
 	focus = {
 		id = PAL_r_return
 		icon = GFX_focus_PAL_r_return
-		x = 6
+		x = 11
 		y = 0
-		cost = 26
+		cost = 6
 		allow_branch = {
 			has_global_flag = aoh_war_W4_won_B
 			OR = {
@@ -162,24 +545,31 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			aoh_se_PAL_se_return = yes
-			aoh_p_david_return_again = yes
-			aoh_war_W11k_start = yes
-			aoh_war_W11k_USA_skip = yes
-			aoh_war_W11k_FRA_skip = yes
-			aoh_war_W11k_GER_skip = yes
-			aoh_war_W11k_ITA_skip = yes
 			add_political_power = -150
-			country_event = aoh_pal.621
+			set_country_flag = PAL_ret_pend
+			activate_mission = PAL_mis_ret_eng
+			custom_effect_tooltip = PAL_mis_ret_eng_desc
+			custom_effect_tooltip = PAL_cat_return_m_desc
+			if = {
+				limit = { has_country_flag = PAL_ret_hastened }
+				aoh_se_PAL_se_return = yes
+				aoh_p_david_return_again = yes
+				aoh_war_W11k_start = yes
+				aoh_war_W11k_USA_skip = yes
+				aoh_war_W11k_FRA_skip = yes
+				aoh_war_W11k_GER_skip = yes
+				aoh_war_W11k_ITA_skip = yes
+				country_event = aoh_pal.621
+			}
 		}
 		ai_will_do = { factor = 1000 }
 	}
 	focus = {
 		id = PAL_r_return_usa
 		icon = GFX_focus_PAL_r_return_usa
-		x = 8
+		x = 13
 		y = 0
-		cost = 26
+		cost = 6
 		allow_branch = {
 			has_global_flag = aoh_war_W4_won_B
 			OR = {
@@ -260,24 +650,30 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			aoh_se_PAL_se_return = yes
-			aoh_p_david_return_again = yes
-			aoh_war_W11k_USA_start = yes
-			aoh_war_W11k_skip = yes
-			aoh_war_W11k_FRA_skip = yes
-			aoh_war_W11k_GER_skip = yes
-			aoh_war_W11k_ITA_skip = yes
 			add_political_power = -150
-			country_event = aoh_pal.621
+			set_country_flag = PAL_ret_pend_usa
+			activate_mission = PAL_mis_ret_usa
+			custom_effect_tooltip = PAL_mis_ret_usa_desc
+			if = {
+				limit = { has_country_flag = PAL_ret_hastened }
+				aoh_se_PAL_se_return = yes
+				aoh_p_david_return_again = yes
+				aoh_war_W11k_USA_start = yes
+				aoh_war_W11k_skip = yes
+				aoh_war_W11k_FRA_skip = yes
+				aoh_war_W11k_GER_skip = yes
+				aoh_war_W11k_ITA_skip = yes
+				country_event = aoh_pal.621
+			}
 		}
 		ai_will_do = { factor = 1000 }
 	}
 	focus = {
 		id = PAL_r_return_fra
 		icon = GFX_focus_PAL_r_return_fra
-		x = 10
+		x = 15
 		y = 0
-		cost = 26
+		cost = 6
 		allow_branch = {
 			has_global_flag = aoh_war_W4_won_B
 			OR = {
@@ -358,24 +754,30 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			aoh_se_PAL_se_return = yes
-			aoh_p_david_return_again = yes
-			aoh_war_W11k_FRA_start = yes
-			aoh_war_W11k_skip = yes
-			aoh_war_W11k_USA_skip = yes
-			aoh_war_W11k_GER_skip = yes
-			aoh_war_W11k_ITA_skip = yes
 			add_political_power = -150
-			country_event = aoh_pal.621
+			set_country_flag = PAL_ret_pend_fra
+			activate_mission = PAL_mis_ret_fra
+			custom_effect_tooltip = PAL_mis_ret_fra_desc
+			if = {
+				limit = { has_country_flag = PAL_ret_hastened }
+				aoh_se_PAL_se_return = yes
+				aoh_p_david_return_again = yes
+				aoh_war_W11k_FRA_start = yes
+				aoh_war_W11k_skip = yes
+				aoh_war_W11k_USA_skip = yes
+				aoh_war_W11k_GER_skip = yes
+				aoh_war_W11k_ITA_skip = yes
+				country_event = aoh_pal.621
+			}
 		}
 		ai_will_do = { factor = 1000 }
 	}
 	focus = {
 		id = PAL_r_return_ger
 		icon = GFX_focus_PAL_r_return_ger
-		x = 12
+		x = 17
 		y = 0
-		cost = 26
+		cost = 6
 		allow_branch = {
 			has_global_flag = aoh_war_W4_won_B
 			OR = {
@@ -456,24 +858,30 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			aoh_se_PAL_se_return = yes
-			aoh_p_david_return_again = yes
-			aoh_war_W11k_GER_start = yes
-			aoh_war_W11k_skip = yes
-			aoh_war_W11k_USA_skip = yes
-			aoh_war_W11k_FRA_skip = yes
-			aoh_war_W11k_ITA_skip = yes
 			add_political_power = -150
-			country_event = aoh_pal.621
+			set_country_flag = PAL_ret_pend_ger
+			activate_mission = PAL_mis_ret_ger
+			custom_effect_tooltip = PAL_mis_ret_ger_desc
+			if = {
+				limit = { has_country_flag = PAL_ret_hastened }
+				aoh_se_PAL_se_return = yes
+				aoh_p_david_return_again = yes
+				aoh_war_W11k_GER_start = yes
+				aoh_war_W11k_skip = yes
+				aoh_war_W11k_USA_skip = yes
+				aoh_war_W11k_FRA_skip = yes
+				aoh_war_W11k_ITA_skip = yes
+				country_event = aoh_pal.621
+			}
 		}
 		ai_will_do = { factor = 1000 }
 	}
 	focus = {
 		id = PAL_r_return_ita
 		icon = GFX_focus_PAL_r_return_ita
-		x = 14
+		x = 19
 		y = 0
-		cost = 26
+		cost = 6
 		allow_branch = {
 			has_global_flag = aoh_war_W4_won_B
 			OR = {
@@ -554,22 +962,28 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			aoh_se_PAL_se_return = yes
-			aoh_p_david_return_again = yes
-			aoh_war_W11k_ITA_start = yes
-			aoh_war_W11k_skip = yes
-			aoh_war_W11k_USA_skip = yes
-			aoh_war_W11k_FRA_skip = yes
-			aoh_war_W11k_GER_skip = yes
 			add_political_power = -150
-			country_event = aoh_pal.621
+			set_country_flag = PAL_ret_pend_ita
+			activate_mission = PAL_mis_ret_ita
+			custom_effect_tooltip = PAL_mis_ret_ita_desc
+			if = {
+				limit = { has_country_flag = PAL_ret_hastened }
+				aoh_se_PAL_se_return = yes
+				aoh_p_david_return_again = yes
+				aoh_war_W11k_ITA_start = yes
+				aoh_war_W11k_skip = yes
+				aoh_war_W11k_USA_skip = yes
+				aoh_war_W11k_FRA_skip = yes
+				aoh_war_W11k_GER_skip = yes
+				country_event = aoh_pal.621
+			}
 		}
 		ai_will_do = { factor = 1000 }
 	}
 	focus = {
 		id = PAL_VI_end
 		icon = GFX_focus_PAL_VI_end
-		x = 1
+		x = 7
 		y = 1
 		cost = 5
 		prerequisite = { focus = PAL_h_ships }
@@ -582,12 +996,22 @@ focus_tree = {
 			}
 		}
 		completion_reward = { aoh_chapter_7_close = yes }
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.6 }
+			}
+		}
 	}
 	focus = {
 		id = PAL_z_absalom
 		icon = GFX_focus_PAL_z_absalom
-		x = 0
+		x = 7
 		y = 2
 		cost = 8
 		prerequisite = { focus = PAL_VI_end }
@@ -605,12 +1029,22 @@ focus_tree = {
 			aoh_se_PAL_se_absalom = yes
 			country_event = aoh_pal.620
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.6 }
+			}
+		}
 	}
 	focus = {
 		id = PAL_z_doors
 		icon = GFX_focus_PAL_z_doors
-		x = 2
+		x = 5
 		y = 2
 		cost = 6
 		prerequisite = { focus = PAL_VI_end }
@@ -626,12 +1060,22 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_pal.640 }
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.6 }
+			}
+		}
 	}
 	focus = {
 		id = PAL_z_end
 		icon = GFX_focus_PAL_z_end
-		x = 2
+		x = 5
 		y = 3
 		cost = 5
 		prerequisite = { focus = PAL_z_doors }
@@ -646,6 +1090,16 @@ focus_tree = {
 			aoh_chapter_8_close = yes
 			country_event = aoh_pal.650
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.6 }
+			}
+		}
 	}
 }

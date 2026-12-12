@@ -637,3 +637,150 @@ PAL_s6x_cat = {
 		ai_will_do = { factor = 2 }
 	}
 }
+PAL_cat_return = {
+	PAL_ret_hasten_pp = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend }
+		available = { has_country_flag = PAL_ret_pend }
+		complete_effect = {
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.990
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_st = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend }
+		available = {
+			has_country_flag = PAL_ret_pend
+			NOT = { has_stability < 0.45 }
+			NOT = { has_political_power < 0 }
+		}
+		complete_effect = {
+			add_stability = -0.08
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.990
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_pp_usa = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_usa }
+		available = { has_country_flag = PAL_ret_pend_usa }
+		complete_effect = {
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.991
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_st_usa = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_usa }
+		available = {
+			has_country_flag = PAL_ret_pend_usa
+			NOT = { has_stability < 0.45 }
+			NOT = { has_political_power < 0 }
+		}
+		complete_effect = {
+			add_stability = -0.08
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.991
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_pp_fra = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_fra }
+		available = { has_country_flag = PAL_ret_pend_fra }
+		complete_effect = {
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.992
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_st_fra = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_fra }
+		available = {
+			has_country_flag = PAL_ret_pend_fra
+			NOT = { has_stability < 0.45 }
+			NOT = { has_political_power < 0 }
+		}
+		complete_effect = {
+			add_stability = -0.08
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.992
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_pp_ger = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_ger }
+		available = { has_country_flag = PAL_ret_pend_ger }
+		complete_effect = {
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.993
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_st_ger = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_ger }
+		available = {
+			has_country_flag = PAL_ret_pend_ger
+			NOT = { has_stability < 0.45 }
+			NOT = { has_political_power < 0 }
+		}
+		complete_effect = {
+			add_stability = -0.08
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.993
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_pp_ita = {
+		icon = GFX_decision_generic_political_rally
+		cost = 60
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_ita }
+		available = { has_country_flag = PAL_ret_pend_ita }
+		complete_effect = {
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.994
+		}
+		ai_will_do = { factor = 0 }
+	}
+	PAL_ret_hasten_st_ita = {
+		icon = GFX_decision_generic_civil_support
+		cost = 0
+		fire_only_once = yes
+		visible = { has_country_flag = PAL_ret_pend_ita }
+		available = {
+			has_country_flag = PAL_ret_pend_ita
+			NOT = { has_stability < 0.45 }
+			NOT = { has_political_power < 0 }
+		}
+		complete_effect = {
+			add_stability = -0.08
+			set_country_flag = PAL_ret_hastened
+			country_event = aoh_pal.994
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

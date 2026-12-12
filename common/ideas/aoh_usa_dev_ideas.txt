@@ -1,0 +1,315 @@
+ideas = {
+	country = {
+		USA_dv_tva_grid = {
+			picture = generic_improved_industries
+			modifier = {
+				industrial_capacity_factory = 0.04
+				production_speed_buildings_factor = 0.08
+			}
+		}
+		USA_dv_navy_yards = {
+			picture = generic_navy_bonus
+			modifier = {
+				industrial_capacity_dockyard = 0.08
+				experience_gain_navy_factor = 0.05
+			}
+		}
+		USA_dv_safety_net = {
+			picture = generic_economic_recovery
+			modifier = {
+				stability_factor = 0.04
+				consumer_goods_factor = 0.02
+			}
+		}
+		USA_dv_federal_mills = {
+			picture = generic_central_management
+			modifier = {
+				production_factory_max_efficiency_factor = 0.06
+				political_power_gain = -0.05
+			}
+		}
+		USA_dv_press_pact = {
+			picture = generic_political_support
+			modifier = {
+				political_power_gain = 0.08
+				war_support_factor = -0.02
+			}
+		}
+		USA_dv_refugee_scholars = {
+			picture = generic_research_bonus
+			modifier = { research_speed_factor = 0.07 }
+		}
+		USA_dv_arsenal = {
+			picture = generic_production_bonus
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				industrial_capacity_factory = 0.04
+			}
+		}
+		USA_dv_shield_foundries = {
+			picture = generic_fortify_the_borders
+			modifier = {
+				production_speed_arms_factory_factor = 0.1
+				coastal_bunker_effectiveness_factor = 0.1
+			}
+		}
+		USA_dv_vault_labs = {
+			picture = generic_intel_bonus
+			modifier = {
+				research_speed_factor = 0.06
+				decryption_factor = 0.05
+			}
+		}
+		USA_dv_wpb = {
+			picture = war_economy
+			modifier = {
+				production_factory_max_efficiency_factor = 0.08
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		USA_dv_oak_works = {
+			picture = tot_economic_mobilisation
+			modifier = {
+				industrial_capacity_factory = 0.08
+				production_speed_arms_factory_factor = 0.1
+				stability_factor = -0.02
+			}
+		}
+		USA_dv_veterans = {
+			picture = generic_infantry_bonus
+			modifier = {
+				army_morale_factor = 0.08
+				experience_gain_army_factor = 0.08
+			}
+		}
+		USA_dv_anchor_physics = {
+			picture = generic_spy_intel
+			modifier = {
+				research_speed_factor = 0.1
+				stability_factor = -0.02
+			}
+		}
+		USA_dv_bonds = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				political_power_gain = 0.1
+				consumer_goods_factor = 0.03
+			}
+		}
+		USA_dv_congress_order = {
+			picture = generic_constitutional_guarantees
+			modifier = {
+				stability_factor = 0.06
+				political_power_factor = 0.05
+			}
+		}
+		USA_c1_island_republic = {
+			picture = neutrality_idea
+			modifier = {
+				stability_factor = 0.04
+				war_support_factor = -0.05
+				political_power_gain = 0.05
+			}
+		}
+		USA_c2_federal_plan = {
+			picture = new_deal
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				consumer_goods_factor = 0.03
+				political_power_gain = -0.05
+			}
+		}
+		USA_c2_private_boom = {
+			picture = generic_industrial_concern_1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				stability_factor = -0.03
+			}
+		}
+		USA_c2_drift = {
+			picture = generic_economic_crisis
+			modifier = {
+				stability_factor = -0.02
+				research_speed_factor = 0.04
+			}
+		}
+		USA_c2b_compromise = {
+			picture = generic_political_support
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = 0.05
+			}
+		}
+		USA_c2b_rights_front = {
+			picture = generic_democratic_opposition
+			modifier = {
+				stability_factor = -0.02
+				war_support_factor = 0.04
+				research_speed_factor = 0.03
+			}
+		}
+		USA_c2b_quiet_ledger = {
+			picture = generic_commission
+			modifier = {
+				political_power_gain = 0.06
+				stability_factor = 0.02
+			}
+		}
+		USA_c3_open_harbors = {
+			picture = generic_flexible_foreign_policy
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = -0.02
+				industrial_capacity_factory = 0.03
+			}
+		}
+		USA_c3_closed_harbors = {
+			picture = closed_economy
+			modifier = {
+				stability_factor = 0.04
+				war_support_factor = 0.03
+				research_speed_factor = -0.03
+			}
+		}
+		USA_c3_two_shores = {
+			picture = generic_conference
+			modifier = {
+				political_power_gain = 0.05
+				war_support_factor = 0.02
+			}
+		}
+		USA_c4_fleet_doctrine = {
+			picture = generic_navy_bonus
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+				navy_org_factor = 0.05
+				experience_gain_navy_factor = 0.05
+			}
+		}
+		USA_c4_coast_doctrine = {
+			picture = generic_wall_line
+			modifier = {
+				coastal_bunker_effectiveness_factor = 0.15
+				army_defence_factor = 0.05
+				supply_consumption_factor = -0.03
+			}
+		}
+		USA_c4_watch_shield = {
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_defence_factor = 0.04
+				stability_factor = 0.03
+			}
+		}
+		USA_c5_ports_command = {
+			picture = generic_central_management
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				convoy_escort_efficiency = 0.1
+				political_power_gain = -0.05
+			}
+		}
+		USA_c5_ports_councils = {
+			picture = generic_local_self_management
+			modifier = {
+				stability_factor = 0.05
+				production_speed_buildings_factor = 0.06
+			}
+		}
+		USA_c5_waiting_dawn = {
+			picture = generic_war_preparation
+			modifier = {
+				war_support_factor = 0.04
+				conscription_factor = 0.05
+			}
+		}
+		USA_c6_awakening = {
+			picture = generic_political_support
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.02
+				war_support_factor = 0.02
+			}
+		}
+		USA_c6_union = {
+			picture = generic_central_management
+			modifier = {
+				army_attack_factor = 0.05
+				conscription_factor = 0.08
+				stability_factor = -0.03
+			}
+		}
+		USA_c6_freedom = {
+			picture = generic_democratic_opposition
+			modifier = {
+				war_support_factor = 0.08
+				research_speed_factor = 0.05
+				political_power_gain = -0.05
+			}
+		}
+		USA_c6_peace = {
+			picture = generic_wall_line
+			modifier = {
+				stability_factor = 0.06
+				army_defence_factor = 0.06
+				war_support_factor = -0.04
+			}
+		}
+		USA_c6_empty_chair = {
+			picture = generic_disjointed_gov
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = -0.02
+				industrial_capacity_factory = 0.04
+			}
+		}
+		USA_c6_witness = {
+			picture = generic_spy_intel
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = 0.02
+				war_support_factor = -0.02
+			}
+		}
+		USA_c7_fords = {
+			picture = generic_oppression
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.05
+				war_support_factor = -0.04
+			}
+		}
+		USA_c7_contour = {
+			picture = generic_secret_police
+			modifier = {
+				stability_factor = 0.04
+				research_speed_factor = 0.05
+				political_power_gain = -0.04
+			}
+		}
+		USA_c7_potomac = {
+			picture = generic_economic_recovery
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				stability_factor = 0.03
+			}
+		}
+		USA_c7_memorial = {
+			picture = generic_commission
+			modifier = {
+				stability_factor = 0.06
+				war_support_factor = -0.03
+				political_power_gain = 0.04
+			}
+		}
+		USA_c7_containment = {
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_defence_factor = 0.08
+				stability_factor = 0.03
+				research_speed_factor = -0.03
+			}
+		}
+	}
+}

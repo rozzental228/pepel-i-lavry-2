@@ -1,0 +1,297 @@
+ideas = {
+	country = {
+		CHI_dv_survey = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		CHI_dv_hanyang = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+		CHI_dv_oil_yumen = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_max_efficiency_factor = 0.04
+				political_power_gain = 0.05
+			}
+		}
+		CHI_dv_iron_ranks = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_morale_factor = 0.08
+				stability_factor = -0.03
+			}
+		}
+		CHI_dv_peoples_guard = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.08
+				experience_gain_army_factor = 0.1
+			}
+		}
+		CHI_dv_scroll_press = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.06
+				research_speed_factor = -0.04
+			}
+		}
+		CHI_dv_loess_depots = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.05
+				army_defence_factor = 0.05
+			}
+		}
+		CHI_dv_county_posts = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.08
+				stability_factor = 0.02
+			}
+		}
+		CHI_dv_war_chemistry = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.06
+				stability_factor = -0.02
+			}
+		}
+		CHI_dv_northern_line = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.06
+				supply_consumption_factor = -0.04
+			}
+		}
+		CHI_dv_remnant_economy = {
+			picture = generic_economic_recovery
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				consumer_goods_factor = 0.04
+			}
+		}
+		CHI_dv_border_ledgers = {
+			picture = generic_wall_line
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.07
+				war_support_factor = 0.04
+			}
+		}
+		CHI_dv_last_measure_works = {
+			picture = generic_pp_unity_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_max_efficiency_factor = 0.06
+				stability_factor = -0.02
+			}
+		}
+		CHI_dv_q_I = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = -0.018
+				army_morale_factor = 0.024
+			}
+		}
+		CHI_dv_m_I = {
+			picture = generic_agrarian_reform
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.036
+				experience_gain_army_factor = 0.036
+				stability_factor = -0.018
+			}
+		}
+		CHI_dv_k_I = {
+			picture = generic_conference
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.042
+				research_speed_factor = 0.024
+				war_support_factor = -0.018
+			}
+		}
+		CHI_dv_q_II = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.035
+				political_power_gain = -0.021
+				army_morale_factor = 0.028
+			}
+		}
+		CHI_dv_m_II = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.042
+				experience_gain_army_factor = 0.042
+				stability_factor = -0.021
+			}
+		}
+		CHI_dv_k_II = {
+			picture = generic_democratic_opposition
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.049
+				research_speed_factor = 0.028
+				war_support_factor = -0.021
+			}
+		}
+		CHI_dv_q_IIb = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = -0.024
+				army_morale_factor = 0.032
+			}
+		}
+		CHI_dv_m_IIb = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.048
+				experience_gain_army_factor = 0.048
+				stability_factor = -0.024
+			}
+		}
+		CHI_dv_k_IIb = {
+			picture = generic_constitutional_guarantees
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.056
+				research_speed_factor = 0.032
+				war_support_factor = -0.024
+			}
+		}
+		CHI_dv_q_III = {
+			picture = generic_wall_line
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.045
+				political_power_gain = -0.027
+				army_morale_factor = 0.036
+			}
+		}
+		CHI_dv_m_III = {
+			picture = generic_agrarian_society
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.054
+				experience_gain_army_factor = 0.054
+				stability_factor = -0.027
+			}
+		}
+		CHI_dv_k_III = {
+			picture = generic_economic_recovery
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.063
+				research_speed_factor = 0.036
+				war_support_factor = -0.027
+			}
+		}
+		CHI_dv_q_IV = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.03
+				army_morale_factor = 0.04
+			}
+		}
+		CHI_dv_m_IV = {
+			picture = generic_guerilla_warfare
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.06
+				experience_gain_army_factor = 0.06
+				stability_factor = -0.03
+			}
+		}
+		CHI_dv_k_IV = {
+			picture = generic_intel_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.07
+				research_speed_factor = 0.04
+				war_support_factor = -0.03
+			}
+		}
+		CHI_dv_q_VI = {
+			picture = generic_disjointed_gov
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.055
+				political_power_gain = -0.033
+				army_morale_factor = 0.044
+			}
+		}
+		CHI_dv_m_VI = {
+			picture = generic_local_self_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.066
+				experience_gain_army_factor = 0.066
+				stability_factor = -0.033
+			}
+		}
+		CHI_dv_k_VI = {
+			picture = generic_conference
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.077
+				research_speed_factor = 0.044
+				war_support_factor = -0.033
+			}
+		}
+		CHI_dv_q_VII = {
+			picture = generic_oppression
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.06
+				political_power_gain = -0.036
+				army_morale_factor = 0.048
+			}
+		}
+		CHI_dv_m_VII = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = 0.072
+				experience_gain_army_factor = 0.072
+				stability_factor = -0.036
+			}
+		}
+		CHI_dv_k_VII = {
+			picture = generic_commission
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.084
+				research_speed_factor = 0.048
+				war_support_factor = -0.036
+			}
+		}
+	}
+}

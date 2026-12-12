@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		id = USA_s2_recession_ledger
 		icon = GFX_goal_generic_consumer_goods
-		x = 0
+		x = 2
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -36,8 +36,31 @@ focus_tree = {
 				has_country_flag = aoh_tskip_1
 			}
 		}
-		completion_reward = { country_event = aoh_usa.108 }
-		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = aoh_usa.108
+			if = {
+				limit = { has_idea = USA_c1_island_republic }
+				remove_ideas = USA_c1_island_republic
+			}
+			if = {
+				limit = { has_country_flag = USA_industry_federal }
+				add_ideas = USA_c2_federal_plan
+			}
+			else = {
+				if = {
+					limit = { has_country_flag = USA_industry_private }
+					add_ideas = USA_c2_private_boom
+				}
+				else = { add_ideas = USA_c2_drift }
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s2_courier_from_neva
@@ -54,7 +77,17 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_usa.109 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s2_american_copy
@@ -67,7 +100,17 @@ focus_tree = {
 			country_event = aoh_usa.110
 			set_country_flag = USA_copy_exists
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s2_quiet_hours
@@ -84,6 +127,593 @@ focus_tree = {
 			else = { country_event = aoh_usa.113 }
 			aoh_chapter_2_close = yes
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_public_works_second
+		icon = GFX_focus_USA_dvII_public_works_second
+		x = 4
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s2_recession_ledger }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_industry_federal
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_industry_private
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_federal_mills
+		icon = GFX_focus_USA_dvII_federal_mills
+		x = 4
+		y = 2
+		cost = 7
+		prerequisite = { focus = USA_dvII_public_works_second }
+		mutually_exclusive = { focus = USA_dvII_private_boom }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.01
+			add_ideas = USA_dv_federal_mills
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_industry_federal
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_industry_private
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_private_boom
+		icon = GFX_focus_USA_dvII_private_boom
+		x = 6
+		y = 2
+		cost = 7
+		prerequisite = { focus = USA_dvII_public_works_second }
+		mutually_exclusive = { focus = USA_dvII_federal_mills }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = USA_industry_federal
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_industry_private
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_conscription_study
+		icon = GFX_focus_USA_dvII_conscription_study
+		x = 8
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s2_recession_ledger }
+		completion_reward = {
+			add_manpower = 8000
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_armored_trials
+		icon = GFX_focus_USA_dvII_armored_trials
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvII_conscription_study }
+		completion_reward = {
+			army_experience = 20
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = armor
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_harbor_forts
+		icon = GFX_focus_USA_dvII_harbor_forts
+		x = 8
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_dvII_armored_trials }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 500
+				producer = USA
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_vinson_second
+		icon = GFX_focus_USA_dvII_vinson_second
+		x = 16
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s2_recession_ledger }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 15
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_boeing_orders
+		icon = GFX_focus_USA_dvII_boeing_orders
+		x = 10
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvII_vinson_second }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_1
+				amount = 200
+				producer = USA
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_pilot_schools
+		icon = GFX_focus_USA_dvII_pilot_schools
+		x = 10
+		y = 3
+		cost = 5
+		prerequisite = { focus = USA_dvII_boeing_orders }
+		completion_reward = {
+			air_experience = 15
+			add_manpower = 3000
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_princeton_seminar
+		icon = GFX_focus_USA_dvII_princeton_seminar
+		x = 12
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s2_recession_ledger }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = electronics
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_copy_exists
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_radiation_lab
+		icon = GFX_focus_USA_dvII_radiation_lab
+		x = 12
+		y = 2
+		cost = 7
+		prerequisite = { focus = USA_dvII_princeton_seminar }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = industry
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_copy_exists
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_relief_cuts
+		icon = GFX_focus_USA_dvII_relief_cuts
+		x = 14
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s2_recession_ledger }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = -10
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_austerity
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_labor_truce
+		icon = GFX_focus_USA_dvII_labor_truce
+		x = 14
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvII_relief_cuts }
+		completion_reward = {
+			add_war_support = 0.02
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_austerity
+			}
+		}
+	}
+	focus = {
+		id = USA_dvII_press_pact
+		icon = GFX_focus_USA_dvII_press_pact
+		x = 14
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_dvII_labor_truce }
+		completion_reward = {
+			add_political_power = 25
+			add_ideas = USA_dv_press_pact
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = USA_austerity
+			}
+		}
 	}
 }

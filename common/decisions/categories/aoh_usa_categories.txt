@@ -28,3 +28,10 @@ USA_cat_union = {
 	}
 	visible = { tag = USA }
 }
+USA_cat_return = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = USA }
+	}
+	visible = { tag = USA }
+}

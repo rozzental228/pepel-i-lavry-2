@@ -1,0 +1,265 @@
+ideas = {
+	country = {
+		SOV_dvid_I_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				stability_factor = 0.03
+				research_speed_factor = -0.05
+			}
+		}
+		SOV_dvid_II_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.1
+				army_defence_factor = 0.05
+				political_power_factor = -0.05
+			}
+		}
+		SOV_dvid_IIb_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_attack_factor = 0.05
+				war_support_factor = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		SOV_dvid_III_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.1
+				stability_factor = 0.03
+				research_speed_factor = -0.05
+			}
+		}
+		SOV_dvid_IV_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.1
+				conscription_factor = 0.1
+				supply_consumption_factor = -0.05
+			}
+		}
+		SOV_dvid_V_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				stability_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+		SOV_dvid_VI_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_attack_factor = 0.08
+				industrial_capacity_factory = 0.08
+				political_power_factor = -0.08
+			}
+		}
+		SOV_dvid_VII_stalin = {
+			picture = generic_secret_police
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				army_defence_factor = 0.08
+				research_speed_factor = -0.05
+			}
+		}
+		SOV_dvid_II_lenin = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.03
+				war_support_factor = -0.03
+			}
+		}
+		SOV_dvid_IIb_lenin = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.08
+				army_morale_factor = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		SOV_dvid_III_lenin = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				research_speed_factor = 0.05
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		SOV_dvid_IV_lenin = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_morale_factor = 0.1
+				war_support_factor = 0.05
+				army_defence_factor = -0.03
+			}
+		}
+		SOV_dvid_V_lenin = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+		SOV_dvid_VI_lenin = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_morale_factor = 0.08
+				political_power_factor = 0.08
+				industrial_capacity_factory = -0.05
+			}
+		}
+		SOV_dvid_VII_lenin = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.1
+				army_attack_factor = -0.05
+			}
+		}
+		SOV_dvid_II_marx = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.08
+				stability_factor = 0.02
+				army_attack_factor = -0.05
+			}
+		}
+		SOV_dvid_IIb_marx = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.06
+				political_power_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		SOV_dvid_III_marx = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				army_defence_factor = -0.05
+			}
+		}
+		SOV_dvid_IV_marx = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+				research_speed_factor = 0.05
+				army_attack_factor = -0.05
+			}
+		}
+		SOV_dvid_V_marx = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.1
+				stability_factor = 0.05
+				conscription_factor = -0.05
+			}
+		}
+		SOV_dvid_VI_marx = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				research_speed_factor = 0.08
+				army_attack_factor = -0.05
+			}
+		}
+		SOV_dvid_VII_marx = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				research_speed_factor = 0.12
+				stability_factor = 0.04
+				army_defence_factor = -0.05
+			}
+		}
+		SOV_dvid_II_other = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.08
+				political_power_factor = -0.05
+				conscription_factor = 0.05
+			}
+		}
+		SOV_dvid_IIb_other = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_attack_factor = 0.05
+				war_support_factor = 0.03
+				stability_factor = -0.02
+			}
+		}
+		SOV_dvid_III_other = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				industrial_capacity_factory = 0.05
+				political_power_factor = -0.05
+			}
+		}
+		SOV_dvid_IV_other = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.08
+				army_morale_factor = 0.05
+				consumer_goods_factor = 0.03
+			}
+		}
+		SOV_dvid_V_other = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				army_attack_factor = 0.03
+				research_speed_factor = -0.03
+			}
+		}
+		SOV_dvid_VI_other = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.08
+				supply_consumption_factor = -0.05
+				political_power_factor = -0.05
+			}
+		}
+		SOV_dvid_VII_other = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.06
+				army_defence_factor = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+	}
+}

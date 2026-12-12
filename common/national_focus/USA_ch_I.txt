@@ -18,7 +18,7 @@ focus_tree = {
 	focus = {
 		id = USA_s1_neutrality_wall
 		icon = GFX_goal_generic_neutrality_focus
-		x = 3
+		x = 4
 		y = 0
 		cost = 5
 		completion_reward = {
@@ -26,28 +26,55 @@ focus_tree = {
 			remove_ideas = USA_neutrality_act_aat
 			add_ideas = USA_s1_neutrality_act
 			country_event = aoh_usa.100
+			add_ideas = USA_c1_island_republic
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = USA_s1_rumors_across_sea
 		icon = GFX_goal_generic_intelligence_exchange
-		x = 1
+		x = 0
 		y = 1
 		cost = 5
 		prerequisite = { focus = USA_s1_neutrality_wall }
 		completion_reward = { country_event = aoh_usa.101 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s1_court_crisis
 		icon = GFX_goal_generic_political_pressure
-		x = 5
+		x = 6
 		y = 1
 		cost = 5
 		prerequisite = { focus = USA_s1_neutrality_wall }
 		completion_reward = { country_event = aoh_usa.103 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s1_smithsonian_frost
@@ -57,7 +84,17 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = USA_s1_rumors_across_sea }
 		completion_reward = { country_event = aoh_usa.102 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s1_hearst_headlines
@@ -67,32 +104,62 @@ focus_tree = {
 		cost = 5
 		prerequisite = { focus = USA_s1_rumors_across_sea }
 		completion_reward = { country_event = aoh_usa.104 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s1_southern_caucus
 		icon = GFX_goal_generic_national_unity
-		x = 4
-		y = 2
-		cost = 5
-		prerequisite = { focus = USA_s1_court_crisis }
-		completion_reward = { country_event = aoh_usa.105 }
-		ai_will_do = { factor = 10 }
-	}
-	focus = {
-		id = USA_s1_industrial_census
-		icon = GFX_goal_generic_production
 		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = USA_s1_court_crisis }
+		completion_reward = { country_event = aoh_usa.105 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
+	}
+	focus = {
+		id = USA_s1_industrial_census
+		icon = GFX_goal_generic_production
+		x = 8
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_s1_court_crisis }
 		completion_reward = { country_event = aoh_usa.106 }
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_stability < 0.6
+			}
+			modifier = {
+				factor = 1.3
+				has_political_power < 50
+			}
+		}
 	}
 	focus = {
 		id = USA_s1_border_on_water
 		icon = GFX_focus_USA_s1_border_on_water
-		x = 3
+		x = 4
 		y = 3
 		cost = 8
 		prerequisite = { focus = USA_s1_smithsonian_frost }
@@ -103,6 +170,393 @@ focus_tree = {
 			country_event = aoh_usa.107
 			aoh_chapter_1_close = yes
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_tva_grid
+		icon = GFX_focus_USA_dvI_tva_grid
+		x = 10
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s1_neutrality_wall }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = USA_dv_tva_grid
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_wpa_roads
+		icon = GFX_focus_USA_dvI_wpa_roads
+		x = 10
+		y = 2
+		cost = 5
+		prerequisite = { focus = USA_dvI_tva_grid }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 15
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_detroit_retool
+		icon = GFX_focus_USA_dvI_detroit_retool
+		x = 10
+		y = 3
+		cost = 7
+		prerequisite = { focus = USA_dvI_wpa_roads }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_guard_drills
+		icon = GFX_focus_USA_dvI_guard_drills
+		x = 16
+		y = 1
+		cost = 5
+		prerequisite = { focus = USA_s1_neutrality_wall }
+		completion_reward = {
+			army_experience = 15
+			add_manpower = 4000
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_springfield_arsenal
+		icon = GFX_focus_USA_dvI_springfield_arsenal
+		x = 16
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvI_guard_drills }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 800
+				producer = USA
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_norfolk_yards
+		icon = GFX_focus_USA_dvI_norfolk_yards
+		x = 12
+		y = 1
+		cost = 7
+		prerequisite = { focus = USA_s1_neutrality_wall }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 10
+			add_ideas = USA_dv_navy_yards
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_army_air_corps
+		icon = GFX_focus_USA_dvI_army_air_corps
+		x = 18
+		y = 3
+		cost = 6
+		prerequisite = { focus = USA_dvI_springfield_arsenal }
+		completion_reward = {
+			air_experience = 10
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = light_fighter
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_bell_labs
+		icon = GFX_focus_USA_dvI_bell_labs
+		x = 20
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvI_norfolk_yards }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = electronics
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_social_security
+		icon = GFX_focus_USA_dvI_social_security
+		x = 14
+		y = 1
+		cost = 6
+		prerequisite = { focus = USA_s1_neutrality_wall }
+		completion_reward = {
+			add_stability = 0.03
+			add_ideas = USA_dv_safety_net
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+		}
+	}
+	focus = {
+		id = USA_dvI_wagner_rulings
+		icon = GFX_focus_USA_dvI_wagner_rulings
+		x = 14
+		y = 2
+		cost = 6
+		prerequisite = { focus = USA_dvI_social_security }
+		completion_reward = {
+			add_war_support = 0.02
+			add_political_power = 25
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 3
+				has_stability < 0.55
+			}
+		}
 	}
 }

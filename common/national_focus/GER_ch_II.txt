@@ -14,9 +14,527 @@ focus_tree = {
 	}
 	default = no
 	focus = {
+		id = GER_dvII_artillery_park
+		icon = GFX_focus_GER_dvII_artillery_park
+		x = 0
+		y = 3
+		cost = 7
+		prerequisite = { focus = GER_dvII_border_garrisons }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 60
+				producer = GER
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = artillery
+			}
+		}
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 2.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = GER_doc_v
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_doctrine
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = GER_doc_d
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_border_garrisons
+		icon = GFX_focus_GER_dvII_border_garrisons
+		x = 0
+		y = 2
+		cost = 6
+		prerequisite = { focus = GER_dvII_joint_staff_drill }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+				producer = GER
+			}
+			add_manpower = 30000
+		}
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 2.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = GER_doc_v
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_doctrine
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = GER_doc_d
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_bursary_scheme
+		icon = GFX_focus_GER_dvII_bursary_scheme
+		x = 2
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_dvII_civil_commission_lab }
+		completion_reward = { add_research_slot = 1 }
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = GER_cab_union
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_regent
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_civil_commission_lab
+		icon = GFX_focus_GER_dvII_civil_commission_lab
+		x = 2
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_011 }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = GER_cab_union
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_regent
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_classified_ledger
+		icon = GFX_focus_GER_dvII_classified_ledger
+		x = 4
+		y = 2
+		cost = 6
+		prerequisite = { focus = GER_dvII_league_register }
+		mutually_exclusive = { focus = GER_dvII_open_books }
+		completion_reward = {
+			add_war_support = 0.03
+			add_political_power = 35
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_country_flag = GER_doc_v
+			}
+			modifier = {
+				factor = 1.8
+				has_country_flag = GER_cab_order
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_doctrine
+			}
+			modifier = {
+				factor = 1.5
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_coastal_charts
+		icon = GFX_focus_GER_dvII_coastal_charts
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = GER_dvII_kiel_yards }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 1.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_doc_v
+			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_debt_schedule
+		icon = GFX_focus_GER_dvII_debt_schedule
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_011 }
+		completion_reward = {
+			add_political_power = 25
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 1.6
+				has_war = no
+			}
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = GER_path_one_order
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_union
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_joint_staff_drill
+		icon = GFX_focus_GER_dvII_joint_staff_drill
+		x = 0
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_011 }
+		completion_reward = { army_experience = 30 }
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 2.2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = GER_doc_v
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_doctrine
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = GER_doc_d
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_kiel_yards
+		icon = GFX_focus_GER_dvII_kiel_yards
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_011 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 15
+		}
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 1.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_doc_v
+			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_league_register
+		icon = GFX_focus_GER_dvII_league_register
+		x = 5
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_011 }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = GER_cab_regent
+			}
+			modifier = {
+				factor = 1.4
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_doc_d
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_open_books
+		icon = GFX_focus_GER_dvII_open_books
+		x = 6
+		y = 2
+		cost = 6
+		prerequisite = { focus = GER_dvII_league_register }
+		mutually_exclusive = { focus = GER_dvII_classified_ledger }
+		completion_reward = { add_stability = 0.04 }
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 2
+				has_country_flag = GER_doc_d
+			}
+			modifier = {
+				factor = 1.6
+				has_country_flag = GER_cab_regent
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_union
+			}
+			modifier = {
+				factor = 1.5
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_rhine_barges
+		icon = GFX_focus_GER_dvII_rhine_barges
+		x = 10
+		y = 2
+		cost = 6
+		prerequisite = { focus = GER_dvII_debt_schedule }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 1.6
+				has_war = no
+			}
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = GER_path_one_order
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_union
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
+		id = GER_dvII_steel_syndicate
+		icon = GFX_focus_GER_dvII_steel_syndicate
+		x = 10
+		y = 3
+		cost = 7
+		prerequisite = { focus = GER_dvII_rhine_barges }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 7
+			modifier = {
+				factor = 1.6
+				has_war = no
+			}
+			modifier = {
+				factor = 0.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = GER_path_one_order
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = GER_cab_union
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
+	}
+	focus = {
 		id = GER_011
 		icon = GFX_goal_generic_defence
-		x = 2
+		x = 8
 		y = 0
 		cost = 6
 		allow_branch = {
@@ -44,13 +562,45 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = GER_f011
 			country_event = aoh_ger.1020
+			add_political_power = 15
+			GER_dv_clear_ideas = yes
+			if = {
+				limit = { has_country_flag = GER_cab_regent }
+				add_ideas = GER_idea_dv_II_reg
+			}
+			if = {
+				limit = { has_country_flag = GER_cab_doctrine }
+				add_ideas = GER_idea_dv_II_doc
+			}
+			if = {
+				limit = { has_country_flag = GER_cab_union }
+				add_ideas = GER_idea_dv_II_uni
+			}
+			if = {
+				limit = { has_country_flag = GER_cab_order }
+				add_ideas = GER_idea_dv_II_ord
+			}
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+		}
 	}
 	focus = {
 		id = GER_013
 		icon = GFX_goal_generic_scientific_exchange
-		x = 0
+		x = 11
 		y = 1
 		cost = 6
 		prerequisite = { focus = GER_011 }
@@ -73,13 +623,36 @@ focus_tree = {
 			set_country_flag = GER_f013
 			set_country_flag = GER_acc_open
 			GER_pw_on_f013 = yes
+			add_political_power = 20
 		}
-		ai_will_do = { factor = 15 }
+		ai_will_do = {
+			factor = 15
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.45 }
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = GER_cab_regent
+			}
+			modifier = {
+				factor = 1.6
+				has_country_flag = GER_cab_union
+			}
+		}
 	}
 	focus = {
 		id = GER_012
 		icon = GFX_goal_generic_trade
-		x = 4
+		x = 15
 		y = 1
 		cost = 6
 		prerequisite = { focus = GER_011 }
@@ -101,13 +674,32 @@ focus_tree = {
 			set_country_flag = GER_f012
 			country_event = aoh_ger.106
 			country_event = aoh_ger.1021
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = industry
+			}
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.45 }
+			}
+		}
 	}
 	focus = {
 		id = GER_014
 		icon = GFX_goal_generic_dangerous_deal
-		x = 2
+		x = 13
 		y = 1
 		cost = 6
 		prerequisite = { focus = GER_011 }
@@ -131,13 +723,37 @@ focus_tree = {
 			set_country_flag = GER_acc_closed
 			GER_pw_on_f014 = yes
 			country_event = aoh_ger.1022
+			add_stability = 0.01
+			add_war_support = 0.01
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.45 }
+			}
+			modifier = {
+				factor = 2.5
+				has_country_flag = GER_cab_order
+			}
+			modifier = {
+				factor = 1.6
+				has_country_flag = GER_doc_v
+			}
+		}
 	}
 	focus = {
 		id = GER_080
 		icon = GFX_focus_GER_f_doorn
-		x = 6
+		x = 12
 		y = 0
 		cost = 6
 		allow_branch = {
@@ -171,13 +787,25 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = GER_f080
 			country_event = aoh_ger.315
+			add_stability = 0.02
+			add_political_power = 20
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
 	}
 	focus = {
 		id = GER_015
 		icon = GFX_goal_generic_scientific_exchange
-		x = 2
+		x = 13
 		y = 2
 		cost = 6
 		prerequisite = { focus = GER_012 }
@@ -203,13 +831,34 @@ focus_tree = {
 			set_country_flag = GER_f015
 			country_event = aoh_ger.103
 			country_event = aoh_ger.1023
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
-		ai_will_do = { factor = 30 }
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+		}
 	}
 	focus = {
 		id = GER_016
 		icon = GFX_focus_GER_f_exit2
-		x = 2
+		x = 13
 		y = 3
 		cost = 6
 		prerequisite = { focus = GER_015 }
@@ -267,13 +916,29 @@ focus_tree = {
 			}
 			else = { set_country_flag = GER_own_protocol }
 			aoh_chapter_2_close = yes
+			add_political_power = 30
+			add_stability = 0.01
 		}
-		ai_will_do = { factor = 40 }
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+		}
 	}
 	focus = {
 		id = GER_079
 		icon = GFX_focus_GER_f_second
-		x = 8
+		x = 14
 		y = 0
 		cost = 6
 		allow_branch = {
@@ -309,7 +974,18 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = GER_f079
 			set_country_flag = GER_f079
+			add_political_power = 10
 		}
-		ai_will_do = { factor = 1 }
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 0.4
+				has_country_flag = GER_civil_war
+			}
+		}
 	}
 }

@@ -1,0 +1,300 @@
+PAL_dvI_ideas = {
+	if = {
+		limit = { has_country_flag = PAL_path_council }
+		add_ideas = PAL_dvI_idea_council
+	}
+	else_if = {
+		limit = { has_country_flag = PAL_path_covenant }
+		add_ideas = PAL_dvI_idea_covenant
+	}
+}
+PAL_dvII_ideas = {
+	if = {
+		limit = { has_country_flag = PAL_path_council }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		add_ideas = PAL_dvII_idea_council
+	}
+	else_if = {
+		limit = { has_country_flag = PAL_path_covenant }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		add_ideas = PAL_dvII_idea_covenant
+	}
+}
+PAL_dvIII_ideas = {
+	if = {
+		limit = { has_country_flag = PAL_path_council }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		add_ideas = PAL_dvIII_idea_council
+	}
+	else_if = {
+		limit = { has_country_flag = PAL_path_covenant }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		add_ideas = PAL_dvIII_idea_covenant
+	}
+}
+PAL_dvIV_ideas = {
+	if = {
+		limit = { has_country_flag = PAL_path_council }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_council }
+			remove_ideas = PAL_dvIII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_covenant }
+			remove_ideas = PAL_dvIII_idea_covenant
+		}
+		add_ideas = PAL_dvIV_idea_council
+	}
+	else_if = {
+		limit = { has_country_flag = PAL_path_covenant }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_council }
+			remove_ideas = PAL_dvIII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_covenant }
+			remove_ideas = PAL_dvIII_idea_covenant
+		}
+		add_ideas = PAL_dvIV_idea_covenant
+	}
+}
+PAL_dvV_ideas = {
+	if = {
+		limit = { has_country_flag = PAL_path_council }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_council }
+			remove_ideas = PAL_dvIII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_covenant }
+			remove_ideas = PAL_dvIII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_council }
+			remove_ideas = PAL_dvIV_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_covenant }
+			remove_ideas = PAL_dvIV_idea_covenant
+		}
+		add_ideas = PAL_dvV_idea_council
+	}
+	else_if = {
+		limit = { has_country_flag = PAL_path_covenant }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_council }
+			remove_ideas = PAL_dvIII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_covenant }
+			remove_ideas = PAL_dvIII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_council }
+			remove_ideas = PAL_dvIV_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_covenant }
+			remove_ideas = PAL_dvIV_idea_covenant
+		}
+		add_ideas = PAL_dvV_idea_covenant
+	}
+}
+PAL_dvVI_ideas = {
+	if = {
+		limit = { has_country_flag = PAL_path_council }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_council }
+			remove_ideas = PAL_dvIII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_covenant }
+			remove_ideas = PAL_dvIII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_council }
+			remove_ideas = PAL_dvIV_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_covenant }
+			remove_ideas = PAL_dvIV_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvV_idea_council }
+			remove_ideas = PAL_dvV_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvV_idea_covenant }
+			remove_ideas = PAL_dvV_idea_covenant
+		}
+		add_ideas = PAL_dvVI_idea_council
+	}
+	else_if = {
+		limit = { has_country_flag = PAL_path_covenant }
+		if = {
+			limit = { has_idea = PAL_dvI_idea_council }
+			remove_ideas = PAL_dvI_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvI_idea_covenant }
+			remove_ideas = PAL_dvI_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_council }
+			remove_ideas = PAL_dvII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvII_idea_covenant }
+			remove_ideas = PAL_dvII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_council }
+			remove_ideas = PAL_dvIII_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIII_idea_covenant }
+			remove_ideas = PAL_dvIII_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_council }
+			remove_ideas = PAL_dvIV_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvIV_idea_covenant }
+			remove_ideas = PAL_dvIV_idea_covenant
+		}
+		if = {
+			limit = { has_idea = PAL_dvV_idea_council }
+			remove_ideas = PAL_dvV_idea_council
+		}
+		if = {
+			limit = { has_idea = PAL_dvV_idea_covenant }
+			remove_ideas = PAL_dvV_idea_covenant
+		}
+		add_ideas = PAL_dvVI_idea_covenant
+	}
+}

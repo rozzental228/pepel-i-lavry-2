@@ -1,0 +1,9717 @@
+aoh_dip_init = {
+	log = "AOH|dip|init|wars=37"
+	set_variable = { global.aoh_dip_next = 7 }
+	every_country = {
+		limit = {
+			has_guaranteed = FRA
+			NOT = {
+				OR = {
+					tag = ENG
+					tag = FRA
+					is_subject_of = ENG
+					is_subject_of = FRA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11e
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11e_pre_guar_FRA
+		log = "AOH|dip|init|war=W11e|from=[THIS.GetTag]|to=FRA"
+		diplomatic_relation = {
+			country = FRA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = FRA
+			NOT = {
+				OR = {
+					tag = ENG
+					tag = FRA
+					is_subject_of = ENG
+					is_subject_of = FRA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=FRA war=W11e"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11e_strat }
+		}
+		set_global_flag = aoh_dip_W11e_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ENG
+						tag = FRA
+						is_subject_of = ENG
+						is_subject_of = FRA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = FRA
+					has_guaranteed = FRA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = FRA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11e|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = SPR
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = SPR
+					tag = POR
+					is_subject_of = FRA
+					is_subject_of = SPR
+					is_subject_of = POR
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P1
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P1_pre_guar_SPR
+		log = "AOH|dip|init|war=P1|from=[THIS.GetTag]|to=SPR"
+		diplomatic_relation = {
+			country = SPR
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = SPR
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = SPR
+					tag = POR
+					is_subject_of = FRA
+					is_subject_of = SPR
+					is_subject_of = POR
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=SPR war=P1"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = POR
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = SPR
+					tag = POR
+					is_subject_of = FRA
+					is_subject_of = SPR
+					is_subject_of = POR
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P1
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P1_pre_guar_POR
+		log = "AOH|dip|init|war=P1|from=[THIS.GetTag]|to=POR"
+		diplomatic_relation = {
+			country = POR
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = POR
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = SPR
+					tag = POR
+					is_subject_of = FRA
+					is_subject_of = SPR
+					is_subject_of = POR
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=POR war=P1"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P1_strat }
+		}
+		set_global_flag = aoh_dip_P1_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = SPR
+						tag = POR
+						is_subject_of = FRA
+						is_subject_of = SPR
+						is_subject_of = POR
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = SPR
+					has_guaranteed = SPR
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = SPR
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = SPR
+						tag = POR
+						is_subject_of = FRA
+						is_subject_of = SPR
+						is_subject_of = POR
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = POR
+					has_guaranteed = POR
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = POR
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P1|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = BEL
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P2
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P2_pre_guar_BEL
+		log = "AOH|dip|init|war=P2|from=[THIS.GetTag]|to=BEL"
+		diplomatic_relation = {
+			country = BEL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = BEL
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=BEL war=P2"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = HOL
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P2
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P2_pre_guar_HOL
+		log = "AOH|dip|init|war=P2|from=[THIS.GetTag]|to=HOL"
+		diplomatic_relation = {
+			country = HOL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = HOL
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=HOL war=P2"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = LUX
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P2
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P2_pre_guar_LUX
+		log = "AOH|dip|init|war=P2|from=[THIS.GetTag]|to=LUX"
+		diplomatic_relation = {
+			country = LUX
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = LUX
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=LUX war=P2"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = SWI
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P2
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P2_pre_guar_SWI
+		log = "AOH|dip|init|war=P2|from=[THIS.GetTag]|to=SWI"
+		diplomatic_relation = {
+			country = SWI
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = SWI
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = BEL
+					tag = HOL
+					tag = LUX
+					tag = SWI
+					is_subject_of = FRA
+					is_subject_of = BEL
+					is_subject_of = HOL
+					is_subject_of = LUX
+					is_subject_of = SWI
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=SWI war=P2"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P2_strat }
+		}
+		set_global_flag = aoh_dip_P2_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = BEL
+					has_guaranteed = BEL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = BEL
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = HOL
+					has_guaranteed = HOL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = HOL
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = LUX
+					has_guaranteed = LUX
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = LUX
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = SWI
+					has_guaranteed = SWI
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = SWI
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P2|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = GER
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = GER
+					is_subject_of = FRA
+					is_subject_of = GER
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11a_GER
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11a_GER_pre_guar_GER
+		log = "AOH|dip|init|war=W11a_GER|from=[THIS.GetTag]|to=GER"
+		diplomatic_relation = {
+			country = GER
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = GER
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = GER
+					is_subject_of = FRA
+					is_subject_of = GER
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=GER war=W11a_GER"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11a_GER_strat }
+		}
+		set_global_flag = aoh_dip_W11a_GER_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = GER
+						is_subject_of = FRA
+						is_subject_of = GER
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = GER
+					has_guaranteed = GER
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = GER
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11a_GER|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ITA
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = ITA
+					is_subject_of = FRA
+					is_subject_of = ITA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11a_ITA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11a_ITA_pre_guar_ITA
+		log = "AOH|dip|init|war=W11a_ITA|from=[THIS.GetTag]|to=ITA"
+		diplomatic_relation = {
+			country = ITA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ITA
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = ITA
+					is_subject_of = FRA
+					is_subject_of = ITA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ITA war=W11a_ITA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11a_ITA_strat }
+		}
+		set_global_flag = aoh_dip_W11a_ITA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = ITA
+						is_subject_of = FRA
+						is_subject_of = ITA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ITA
+					has_guaranteed = ITA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ITA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11a_ITA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = AUS
+			NOT = {
+				OR = {
+					tag = GER
+					tag = AUS
+					tag = CZE
+					tag = POL
+					is_subject_of = GER
+					is_subject_of = AUS
+					is_subject_of = CZE
+					is_subject_of = POL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P6
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P6_pre_guar_AUS
+		log = "AOH|dip|init|war=P6|from=[THIS.GetTag]|to=AUS"
+		diplomatic_relation = {
+			country = AUS
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = AUS
+			NOT = {
+				OR = {
+					tag = GER
+					tag = AUS
+					tag = CZE
+					tag = POL
+					is_subject_of = GER
+					is_subject_of = AUS
+					is_subject_of = CZE
+					is_subject_of = POL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=AUS war=P6"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = CZE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = AUS
+					tag = CZE
+					tag = POL
+					is_subject_of = GER
+					is_subject_of = AUS
+					is_subject_of = CZE
+					is_subject_of = POL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P6
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P6_pre_guar_CZE
+		log = "AOH|dip|init|war=P6|from=[THIS.GetTag]|to=CZE"
+		diplomatic_relation = {
+			country = CZE
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = CZE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = AUS
+					tag = CZE
+					tag = POL
+					is_subject_of = GER
+					is_subject_of = AUS
+					is_subject_of = CZE
+					is_subject_of = POL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=CZE war=P6"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = POL
+			NOT = {
+				OR = {
+					tag = GER
+					tag = AUS
+					tag = CZE
+					tag = POL
+					is_subject_of = GER
+					is_subject_of = AUS
+					is_subject_of = CZE
+					is_subject_of = POL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P6
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P6_pre_guar_POL
+		log = "AOH|dip|init|war=P6|from=[THIS.GetTag]|to=POL"
+		diplomatic_relation = {
+			country = POL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = POL
+			NOT = {
+				OR = {
+					tag = GER
+					tag = AUS
+					tag = CZE
+					tag = POL
+					is_subject_of = GER
+					is_subject_of = AUS
+					is_subject_of = CZE
+					is_subject_of = POL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=POL war=P6"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P6_strat }
+		}
+		set_global_flag = aoh_dip_P6_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = AUS
+						tag = CZE
+						tag = POL
+						is_subject_of = GER
+						is_subject_of = AUS
+						is_subject_of = CZE
+						is_subject_of = POL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = AUS
+					has_guaranteed = AUS
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = AUS
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = AUS
+						tag = CZE
+						tag = POL
+						is_subject_of = GER
+						is_subject_of = AUS
+						is_subject_of = CZE
+						is_subject_of = POL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = CZE
+					has_guaranteed = CZE
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = CZE
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = AUS
+						tag = CZE
+						tag = POL
+						is_subject_of = GER
+						is_subject_of = AUS
+						is_subject_of = CZE
+						is_subject_of = POL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = POL
+					has_guaranteed = POL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = POL
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P6|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = DEN
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P7
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P7_pre_guar_DEN
+		log = "AOH|dip|init|war=P7|from=[THIS.GetTag]|to=DEN"
+		diplomatic_relation = {
+			country = DEN
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = DEN
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=DEN war=P7"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = SWE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P7
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P7_pre_guar_SWE
+		log = "AOH|dip|init|war=P7|from=[THIS.GetTag]|to=SWE"
+		diplomatic_relation = {
+			country = SWE
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = SWE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=SWE war=P7"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = NOR
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P7
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P7_pre_guar_NOR
+		log = "AOH|dip|init|war=P7|from=[THIS.GetTag]|to=NOR"
+		diplomatic_relation = {
+			country = NOR
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = NOR
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=NOR war=P7"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ICE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P7
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P7_pre_guar_ICE
+		log = "AOH|dip|init|war=P7|from=[THIS.GetTag]|to=ICE"
+		diplomatic_relation = {
+			country = ICE
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ICE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ICE war=P7"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = IRE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P7
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P7_pre_guar_IRE
+		log = "AOH|dip|init|war=P7|from=[THIS.GetTag]|to=IRE"
+		diplomatic_relation = {
+			country = IRE
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = IRE
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					tag = DEN
+					tag = SWE
+					tag = NOR
+					tag = ICE
+					tag = IRE
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = DEN
+					is_subject_of = SWE
+					is_subject_of = NOR
+					is_subject_of = ICE
+					is_subject_of = IRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=IRE war=P7"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P7_strat }
+		}
+		set_global_flag = aoh_dip_P7_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = DEN
+					has_guaranteed = DEN
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = DEN
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = SWE
+					has_guaranteed = SWE
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = SWE
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = NOR
+					has_guaranteed = NOR
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = NOR
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ICE
+					has_guaranteed = ICE
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ICE
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = IRE
+					has_guaranteed = IRE
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = IRE
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P7|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = FRA
+			NOT = {
+				OR = {
+					tag = GER
+					tag = FRA
+					is_subject_of = GER
+					is_subject_of = FRA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11d_FRA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11d_FRA_pre_guar_FRA
+		log = "AOH|dip|init|war=W11d_FRA|from=[THIS.GetTag]|to=FRA"
+		diplomatic_relation = {
+			country = FRA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = FRA
+			NOT = {
+				OR = {
+					tag = GER
+					tag = FRA
+					is_subject_of = GER
+					is_subject_of = FRA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=FRA war=W11d_FRA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11d_FRA_strat }
+		}
+		set_global_flag = aoh_dip_W11d_FRA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = FRA
+						is_subject_of = GER
+						is_subject_of = FRA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = FRA
+					has_guaranteed = FRA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = FRA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11d_FRA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ITA
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ITA
+					is_subject_of = GER
+					is_subject_of = ITA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11d_ITA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11d_ITA_pre_guar_ITA
+		log = "AOH|dip|init|war=W11d_ITA|from=[THIS.GetTag]|to=ITA"
+		diplomatic_relation = {
+			country = ITA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ITA
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ITA
+					is_subject_of = GER
+					is_subject_of = ITA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ITA war=W11d_ITA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11d_ITA_strat }
+		}
+		set_global_flag = aoh_dip_W11d_ITA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ITA
+						is_subject_of = GER
+						is_subject_of = ITA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ITA
+					has_guaranteed = ITA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ITA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11d_ITA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ENG
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11d_ENG
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11d_ENG_pre_guar_ENG
+		log = "AOH|dip|init|war=W11d_ENG|from=[THIS.GetTag]|to=ENG"
+		diplomatic_relation = {
+			country = ENG
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ENG
+			NOT = {
+				OR = {
+					tag = GER
+					tag = ENG
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ENG war=W11d_ENG"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11d_ENG_strat }
+		}
+		set_global_flag = aoh_dip_W11d_ENG_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ENG
+					has_guaranteed = ENG
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ENG
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11d_ENG|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = YUG
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = YUG
+					tag = ALB
+					tag = GRE
+					is_subject_of = ITA
+					is_subject_of = YUG
+					is_subject_of = ALB
+					is_subject_of = GRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P3
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P3_pre_guar_YUG
+		log = "AOH|dip|init|war=P3|from=[THIS.GetTag]|to=YUG"
+		diplomatic_relation = {
+			country = YUG
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = YUG
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = YUG
+					tag = ALB
+					tag = GRE
+					is_subject_of = ITA
+					is_subject_of = YUG
+					is_subject_of = ALB
+					is_subject_of = GRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=YUG war=P3"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ALB
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = YUG
+					tag = ALB
+					tag = GRE
+					is_subject_of = ITA
+					is_subject_of = YUG
+					is_subject_of = ALB
+					is_subject_of = GRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P3
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P3_pre_guar_ALB
+		log = "AOH|dip|init|war=P3|from=[THIS.GetTag]|to=ALB"
+		diplomatic_relation = {
+			country = ALB
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ALB
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = YUG
+					tag = ALB
+					tag = GRE
+					is_subject_of = ITA
+					is_subject_of = YUG
+					is_subject_of = ALB
+					is_subject_of = GRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ALB war=P3"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = GRE
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = YUG
+					tag = ALB
+					tag = GRE
+					is_subject_of = ITA
+					is_subject_of = YUG
+					is_subject_of = ALB
+					is_subject_of = GRE
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P3
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P3_pre_guar_GRE
+		log = "AOH|dip|init|war=P3|from=[THIS.GetTag]|to=GRE"
+		diplomatic_relation = {
+			country = GRE
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = GRE
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = YUG
+					tag = ALB
+					tag = GRE
+					is_subject_of = ITA
+					is_subject_of = YUG
+					is_subject_of = ALB
+					is_subject_of = GRE
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=GRE war=P3"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P3_strat }
+		}
+		set_global_flag = aoh_dip_P3_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = YUG
+						tag = ALB
+						tag = GRE
+						is_subject_of = ITA
+						is_subject_of = YUG
+						is_subject_of = ALB
+						is_subject_of = GRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = YUG
+					has_guaranteed = YUG
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = YUG
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = YUG
+						tag = ALB
+						tag = GRE
+						is_subject_of = ITA
+						is_subject_of = YUG
+						is_subject_of = ALB
+						is_subject_of = GRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ALB
+					has_guaranteed = ALB
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ALB
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = YUG
+						tag = ALB
+						tag = GRE
+						is_subject_of = ITA
+						is_subject_of = YUG
+						is_subject_of = ALB
+						is_subject_of = GRE
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = GRE
+					has_guaranteed = GRE
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = GRE
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P3|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ROM
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = ROM
+					is_subject_of = ITA
+					is_subject_of = ROM
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P5a
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P5a_pre_guar_ROM
+		log = "AOH|dip|init|war=P5a|from=[THIS.GetTag]|to=ROM"
+		diplomatic_relation = {
+			country = ROM
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ROM
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = ROM
+					is_subject_of = ITA
+					is_subject_of = ROM
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ROM war=P5a"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P5a_strat }
+		}
+		set_global_flag = aoh_dip_P5a_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = ROM
+						is_subject_of = ITA
+						is_subject_of = ROM
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ROM
+					has_guaranteed = ROM
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ROM
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P5a|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = FRA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = FRA
+					is_subject_of = ITA
+					is_subject_of = FRA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11b_FRA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11b_FRA_pre_guar_FRA
+		log = "AOH|dip|init|war=W11b_FRA|from=[THIS.GetTag]|to=FRA"
+		diplomatic_relation = {
+			country = FRA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = FRA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = FRA
+					is_subject_of = ITA
+					is_subject_of = FRA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=FRA war=W11b_FRA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11b_FRA_strat }
+		}
+		set_global_flag = aoh_dip_W11b_FRA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = FRA
+						is_subject_of = ITA
+						is_subject_of = FRA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = FRA
+					has_guaranteed = FRA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = FRA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11b_FRA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11b_EQ
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11b_EQ_pre_guar_GER
+		log = "AOH|dip|init|war=W11b_EQ|from=[THIS.GetTag]|to=GER"
+		diplomatic_relation = {
+			country = GER
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=GER war=W11b_EQ"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ENG
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11b_EQ
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11b_EQ_pre_guar_ENG
+		log = "AOH|dip|init|war=W11b_EQ|from=[THIS.GetTag]|to=ENG"
+		diplomatic_relation = {
+			country = ENG
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ENG
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ENG war=W11b_EQ"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11b_EQ_strat }
+		}
+		set_global_flag = aoh_dip_W11b_EQ_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = GER
+					has_guaranteed = GER
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = GER
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ENG
+					has_guaranteed = ENG
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ENG
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11b_EQ|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = UKR
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = UKR
+					is_subject_of = ITA
+					is_subject_of = UKR
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11b_UKR
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11b_UKR_pre_guar_UKR
+		log = "AOH|dip|init|war=W11b_UKR|from=[THIS.GetTag]|to=UKR"
+		diplomatic_relation = {
+			country = UKR
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = UKR
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = UKR
+					is_subject_of = ITA
+					is_subject_of = UKR
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=UKR war=W11b_UKR"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11b_UKR_strat }
+		}
+		set_global_flag = aoh_dip_W11b_UKR_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = UKR
+						is_subject_of = ITA
+						is_subject_of = UKR
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = UKR
+					has_guaranteed = UKR
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = UKR
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11b_UKR|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = USA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = USA
+					is_subject_of = ITA
+					is_subject_of = USA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11b_USA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11b_USA_pre_guar_USA
+		log = "AOH|dip|init|war=W11b_USA|from=[THIS.GetTag]|to=USA"
+		diplomatic_relation = {
+			country = USA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = USA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = USA
+					is_subject_of = ITA
+					is_subject_of = USA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W11b_USA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11b_USA_strat }
+		}
+		set_global_flag = aoh_dip_W11b_USA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = USA
+						is_subject_of = ITA
+						is_subject_of = USA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = USA
+					has_guaranteed = USA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = USA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11b_USA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = FRA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = FRA
+					is_subject_of = ITA
+					is_subject_of = FRA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11c_FRA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11c_FRA_pre_guar_FRA
+		log = "AOH|dip|init|war=W11c_FRA|from=[THIS.GetTag]|to=FRA"
+		diplomatic_relation = {
+			country = FRA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = FRA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = FRA
+					is_subject_of = ITA
+					is_subject_of = FRA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=FRA war=W11c_FRA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11c_FRA_strat }
+		}
+		set_global_flag = aoh_dip_W11c_FRA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = FRA
+						is_subject_of = ITA
+						is_subject_of = FRA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = FRA
+					has_guaranteed = FRA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = FRA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11c_FRA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11c_EQ
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11c_EQ_pre_guar_GER
+		log = "AOH|dip|init|war=W11c_EQ|from=[THIS.GetTag]|to=GER"
+		diplomatic_relation = {
+			country = GER
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=GER war=W11c_EQ"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ENG
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11c_EQ
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11c_EQ_pre_guar_ENG
+		log = "AOH|dip|init|war=W11c_EQ|from=[THIS.GetTag]|to=ENG"
+		diplomatic_relation = {
+			country = ENG
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ENG
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					tag = ENG
+					is_subject_of = ITA
+					is_subject_of = GER
+					is_subject_of = ENG
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ENG war=W11c_EQ"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11c_EQ_strat }
+		}
+		set_global_flag = aoh_dip_W11c_EQ_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = GER
+					has_guaranteed = GER
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = GER
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ENG
+					has_guaranteed = ENG
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ENG
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11c_EQ|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = UKR
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = UKR
+					is_subject_of = ITA
+					is_subject_of = UKR
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11c_UKR
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11c_UKR_pre_guar_UKR
+		log = "AOH|dip|init|war=W11c_UKR|from=[THIS.GetTag]|to=UKR"
+		diplomatic_relation = {
+			country = UKR
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = UKR
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = UKR
+					is_subject_of = ITA
+					is_subject_of = UKR
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=UKR war=W11c_UKR"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11c_UKR_strat }
+		}
+		set_global_flag = aoh_dip_W11c_UKR_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = UKR
+						is_subject_of = ITA
+						is_subject_of = UKR
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = UKR
+					has_guaranteed = UKR
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = UKR
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11c_UKR|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = USA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = USA
+					is_subject_of = ITA
+					is_subject_of = USA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11c_USA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11c_USA_pre_guar_USA
+		log = "AOH|dip|init|war=W11c_USA|from=[THIS.GetTag]|to=USA"
+		diplomatic_relation = {
+			country = USA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = USA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = USA
+					is_subject_of = ITA
+					is_subject_of = USA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W11c_USA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11c_USA_strat }
+		}
+		set_global_flag = aoh_dip_W11c_USA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = USA
+						is_subject_of = ITA
+						is_subject_of = USA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = USA
+					has_guaranteed = USA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = USA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11c_USA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					is_subject_of = ITA
+					is_subject_of = GER
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11b_GER
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11b_GER_pre_guar_GER
+		log = "AOH|dip|init|war=W11b_GER|from=[THIS.GetTag]|to=GER"
+		diplomatic_relation = {
+			country = GER
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					is_subject_of = ITA
+					is_subject_of = GER
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=GER war=W11b_GER"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11b_GER_strat }
+		}
+		set_global_flag = aoh_dip_W11b_GER_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						is_subject_of = ITA
+						is_subject_of = GER
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = GER
+					has_guaranteed = GER
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = GER
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11b_GER|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					is_subject_of = ITA
+					is_subject_of = GER
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W11c_GER
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W11c_GER_pre_guar_GER
+		log = "AOH|dip|init|war=W11c_GER|from=[THIS.GetTag]|to=GER"
+		diplomatic_relation = {
+			country = GER
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = GER
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = GER
+					is_subject_of = ITA
+					is_subject_of = GER
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=GER war=W11c_GER"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W11c_GER_strat }
+		}
+		set_global_flag = aoh_dip_W11c_GER_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						is_subject_of = ITA
+						is_subject_of = GER
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = GER
+					has_guaranteed = GER
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = GER
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W11c_GER|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ENG
+			NOT = {
+				OR = {
+					tag = PAL
+					tag = ENG
+					is_subject_of = PAL
+					is_subject_of = ENG
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W4
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W4_pre_guar_ENG
+		log = "AOH|dip|init|war=W4|from=[THIS.GetTag]|to=ENG"
+		diplomatic_relation = {
+			country = ENG
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ENG
+			NOT = {
+				OR = {
+					tag = PAL
+					tag = ENG
+					is_subject_of = PAL
+					is_subject_of = ENG
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ENG war=W4"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W4_strat }
+		}
+		set_global_flag = aoh_dip_W4_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = PAL
+						tag = ENG
+						is_subject_of = PAL
+						is_subject_of = ENG
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ENG
+					has_guaranteed = ENG
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ENG
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W4|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = FIN
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P8
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P8_pre_guar_FIN
+		log = "AOH|dip|init|war=P8|from=[THIS.GetTag]|to=FIN"
+		diplomatic_relation = {
+			country = FIN
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = FIN
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=FIN war=P8"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = EST
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P8
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P8_pre_guar_EST
+		log = "AOH|dip|init|war=P8|from=[THIS.GetTag]|to=EST"
+		diplomatic_relation = {
+			country = EST
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = EST
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=EST war=P8"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = LAT
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P8
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P8_pre_guar_LAT
+		log = "AOH|dip|init|war=P8|from=[THIS.GetTag]|to=LAT"
+		diplomatic_relation = {
+			country = LAT
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = LAT
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=LAT war=P8"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = LIT
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P8
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P8_pre_guar_LIT
+		log = "AOH|dip|init|war=P8|from=[THIS.GetTag]|to=LIT"
+		diplomatic_relation = {
+			country = LIT
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = LIT
+			NOT = {
+				OR = {
+					tag = SOV
+					tag = FIN
+					tag = EST
+					tag = LAT
+					tag = LIT
+					is_subject_of = SOV
+					is_subject_of = FIN
+					is_subject_of = EST
+					is_subject_of = LAT
+					is_subject_of = LIT
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=LIT war=P8"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P8_strat }
+		}
+		set_global_flag = aoh_dip_P8_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = FIN
+					has_guaranteed = FIN
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = FIN
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = EST
+					has_guaranteed = EST
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = EST
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = LAT
+					has_guaranteed = LAT
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = LAT
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = LIT
+					has_guaranteed = LIT
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = LIT
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P8|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ROM
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ROM
+					tag = BUL
+					is_subject_of = UKR
+					is_subject_of = ROM
+					is_subject_of = BUL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P4
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P4_pre_guar_ROM
+		log = "AOH|dip|init|war=P4|from=[THIS.GetTag]|to=ROM"
+		diplomatic_relation = {
+			country = ROM
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ROM
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ROM
+					tag = BUL
+					is_subject_of = UKR
+					is_subject_of = ROM
+					is_subject_of = BUL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ROM war=P4"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = BUL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ROM
+					tag = BUL
+					is_subject_of = UKR
+					is_subject_of = ROM
+					is_subject_of = BUL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P4
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P4_pre_guar_BUL
+		log = "AOH|dip|init|war=P4|from=[THIS.GetTag]|to=BUL"
+		diplomatic_relation = {
+			country = BUL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = BUL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ROM
+					tag = BUL
+					is_subject_of = UKR
+					is_subject_of = ROM
+					is_subject_of = BUL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=BUL war=P4"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P4_strat }
+		}
+		set_global_flag = aoh_dip_P4_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ROM
+						tag = BUL
+						is_subject_of = UKR
+						is_subject_of = ROM
+						is_subject_of = BUL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ROM
+					has_guaranteed = ROM
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ROM
+				value = -200
+			}
+		}
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ROM
+						tag = BUL
+						is_subject_of = UKR
+						is_subject_of = ROM
+						is_subject_of = BUL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = BUL
+					has_guaranteed = BUL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = BUL
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P4|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = BUL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = BUL
+					is_subject_of = UKR
+					is_subject_of = BUL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P4C
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P4C_pre_guar_BUL
+		log = "AOH|dip|init|war=P4C|from=[THIS.GetTag]|to=BUL"
+		diplomatic_relation = {
+			country = BUL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = BUL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = BUL
+					is_subject_of = UKR
+					is_subject_of = BUL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=BUL war=P4C"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P4C_strat }
+		}
+		set_global_flag = aoh_dip_P4C_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = BUL
+						is_subject_of = UKR
+						is_subject_of = BUL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = BUL
+					has_guaranteed = BUL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = BUL
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P4C|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = HUN
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ITA
+					tag = HUN
+					is_subject_of = UKR
+					is_subject_of = ITA
+					is_subject_of = HUN
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P5
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P5_pre_guar_HUN
+		log = "AOH|dip|init|war=P5|from=[THIS.GetTag]|to=HUN"
+		diplomatic_relation = {
+			country = HUN
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = HUN
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ITA
+					tag = HUN
+					is_subject_of = UKR
+					is_subject_of = ITA
+					is_subject_of = HUN
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=HUN war=P5"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P5_strat }
+		}
+		set_global_flag = aoh_dip_P5_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ITA
+						tag = HUN
+						is_subject_of = UKR
+						is_subject_of = ITA
+						is_subject_of = HUN
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = HUN
+					has_guaranteed = HUN
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = HUN
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P5|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = HUN
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = HUN
+					is_subject_of = UKR
+					is_subject_of = HUN
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P5U
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P5U_pre_guar_HUN
+		log = "AOH|dip|init|war=P5U|from=[THIS.GetTag]|to=HUN"
+		diplomatic_relation = {
+			country = HUN
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = HUN
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = HUN
+					is_subject_of = UKR
+					is_subject_of = HUN
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=HUN war=P5U"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P5U_strat }
+		}
+		set_global_flag = aoh_dip_P5U_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = HUN
+						is_subject_of = UKR
+						is_subject_of = HUN
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = HUN
+					has_guaranteed = HUN
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = HUN
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P5U|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = POL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = SOV
+					tag = POL
+					is_subject_of = UKR
+					is_subject_of = SOV
+					is_subject_of = POL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P6a
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P6a_pre_guar_POL
+		log = "AOH|dip|init|war=P6a|from=[THIS.GetTag]|to=POL"
+		diplomatic_relation = {
+			country = POL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = POL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = SOV
+					tag = POL
+					is_subject_of = UKR
+					is_subject_of = SOV
+					is_subject_of = POL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=POL war=P6a"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P6a_strat }
+		}
+		set_global_flag = aoh_dip_P6a_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = SOV
+						tag = POL
+						is_subject_of = UKR
+						is_subject_of = SOV
+						is_subject_of = POL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = POL
+					has_guaranteed = POL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = POL
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P6a|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = POL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = POL
+					is_subject_of = UKR
+					is_subject_of = POL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_P6aU
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_P6aU_pre_guar_POL
+		log = "AOH|dip|init|war=P6aU|from=[THIS.GetTag]|to=POL"
+		diplomatic_relation = {
+			country = POL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = POL
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = POL
+					is_subject_of = UKR
+					is_subject_of = POL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=POL war=P6aU"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_P6aU_strat }
+		}
+		set_global_flag = aoh_dip_P6aU_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = POL
+						is_subject_of = UKR
+						is_subject_of = POL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = POL
+					has_guaranteed = POL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = POL
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=P6aU|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = ITA
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ITA
+					is_subject_of = UKR
+					is_subject_of = ITA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_BALK
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_BALK_pre_guar_ITA
+		log = "AOH|dip|init|war=BALK|from=[THIS.GetTag]|to=ITA"
+		diplomatic_relation = {
+			country = ITA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = ITA
+			NOT = {
+				OR = {
+					tag = UKR
+					tag = ITA
+					is_subject_of = UKR
+					is_subject_of = ITA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=ITA war=BALK"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_BALK_strat }
+		}
+		set_global_flag = aoh_dip_BALK_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ITA
+						is_subject_of = UKR
+						is_subject_of = ITA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = ITA
+					has_guaranteed = ITA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = ITA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=BALK|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = USA
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = GER
+					tag = ITA
+					tag = ENG
+					tag = USA
+					is_subject_of = FRA
+					is_subject_of = GER
+					is_subject_of = ITA
+					is_subject_of = ENG
+					is_subject_of = USA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W9B_FRA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W9B_FRA_pre_guar_USA
+		log = "AOH|dip|init|war=W9B_FRA|from=[THIS.GetTag]|to=USA"
+		diplomatic_relation = {
+			country = USA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = USA
+			NOT = {
+				OR = {
+					tag = FRA
+					tag = GER
+					tag = ITA
+					tag = ENG
+					tag = USA
+					is_subject_of = FRA
+					is_subject_of = GER
+					is_subject_of = ITA
+					is_subject_of = ENG
+					is_subject_of = USA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_FRA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W9B_FRA_strat }
+		}
+		set_global_flag = aoh_dip_W9B_FRA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = GER
+						tag = ITA
+						tag = ENG
+						tag = USA
+						is_subject_of = FRA
+						is_subject_of = GER
+						is_subject_of = ITA
+						is_subject_of = ENG
+						is_subject_of = USA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = USA
+					has_guaranteed = USA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = USA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W9B_FRA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = USA
+			NOT = {
+				OR = {
+					tag = GER
+					tag = FRA
+					tag = ITA
+					tag = ENG
+					tag = USA
+					is_subject_of = GER
+					is_subject_of = FRA
+					is_subject_of = ITA
+					is_subject_of = ENG
+					is_subject_of = USA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W9B_GER
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W9B_GER_pre_guar_USA
+		log = "AOH|dip|init|war=W9B_GER|from=[THIS.GetTag]|to=USA"
+		diplomatic_relation = {
+			country = USA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = USA
+			NOT = {
+				OR = {
+					tag = GER
+					tag = FRA
+					tag = ITA
+					tag = ENG
+					tag = USA
+					is_subject_of = GER
+					is_subject_of = FRA
+					is_subject_of = ITA
+					is_subject_of = ENG
+					is_subject_of = USA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_GER"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W9B_GER_strat }
+		}
+		set_global_flag = aoh_dip_W9B_GER_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = GER
+						tag = FRA
+						tag = ITA
+						tag = ENG
+						tag = USA
+						is_subject_of = GER
+						is_subject_of = FRA
+						is_subject_of = ITA
+						is_subject_of = ENG
+						is_subject_of = USA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = USA
+					has_guaranteed = USA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = USA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W9B_GER|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = USA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = FRA
+					tag = GER
+					tag = ENG
+					tag = USA
+					is_subject_of = ITA
+					is_subject_of = FRA
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = USA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W9B_ITA
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W9B_ITA_pre_guar_USA
+		log = "AOH|dip|init|war=W9B_ITA|from=[THIS.GetTag]|to=USA"
+		diplomatic_relation = {
+			country = USA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = USA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = FRA
+					tag = GER
+					tag = ENG
+					tag = USA
+					is_subject_of = ITA
+					is_subject_of = FRA
+					is_subject_of = GER
+					is_subject_of = ENG
+					is_subject_of = USA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_ITA"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W9B_ITA_strat }
+		}
+		set_global_flag = aoh_dip_W9B_ITA_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = FRA
+						tag = GER
+						tag = ENG
+						tag = USA
+						is_subject_of = ITA
+						is_subject_of = FRA
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = USA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = USA
+					has_guaranteed = USA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = USA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W9B_ITA|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = USA
+			NOT = {
+				OR = {
+					tag = ENG
+					tag = FRA
+					tag = GER
+					tag = ITA
+					tag = USA
+					is_subject_of = ENG
+					is_subject_of = FRA
+					is_subject_of = GER
+					is_subject_of = ITA
+					is_subject_of = USA
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_W9B_ENG
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_W9B_ENG_pre_guar_USA
+		log = "AOH|dip|init|war=W9B_ENG|from=[THIS.GetTag]|to=USA"
+		diplomatic_relation = {
+			country = USA
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = USA
+			NOT = {
+				OR = {
+					tag = ENG
+					tag = FRA
+					tag = GER
+					tag = ITA
+					tag = USA
+					is_subject_of = ENG
+					is_subject_of = FRA
+					is_subject_of = GER
+					is_subject_of = ITA
+					is_subject_of = USA
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_ENG"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_W9B_ENG_strat }
+		}
+		set_global_flag = aoh_dip_W9B_ENG_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ENG
+						tag = FRA
+						tag = GER
+						tag = ITA
+						tag = USA
+						is_subject_of = ENG
+						is_subject_of = FRA
+						is_subject_of = GER
+						is_subject_of = ITA
+						is_subject_of = USA
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = USA
+					has_guaranteed = USA
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = USA
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=W9B_ENG|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = IRQ
+			NOT = {
+				OR = {
+					tag = PER
+					tag = IRQ
+					is_subject_of = PER
+					is_subject_of = IRQ
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_T5
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_T5_pre_guar_IRQ
+		log = "AOH|dip|init|war=T5|from=[THIS.GetTag]|to=IRQ"
+		diplomatic_relation = {
+			country = IRQ
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = IRQ
+			NOT = {
+				OR = {
+					tag = PER
+					tag = IRQ
+					is_subject_of = PER
+					is_subject_of = IRQ
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=IRQ war=T5"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_T5_strat }
+		}
+		set_global_flag = aoh_dip_T5_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = PER
+						tag = IRQ
+						is_subject_of = PER
+						is_subject_of = IRQ
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = IRQ
+					has_guaranteed = IRQ
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = IRQ
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=T5|set=protect-200"
+	}
+	every_country = {
+		limit = {
+			has_guaranteed = CHL
+			NOT = {
+				OR = {
+					tag = ARG
+					tag = CHL
+					is_subject_of = ARG
+					is_subject_of = CHL
+				}
+			}
+			NOT = {
+				check_variable = {
+					var = aoh_lad_iv_T6
+					value = 0
+					compare = greater_than
+				}
+			}
+		}
+		set_country_flag = aoh_war_T6_pre_guar_CHL
+		log = "AOH|dip|init|war=T6|from=[THIS.GetTag]|to=CHL"
+		diplomatic_relation = {
+			country = CHL
+			relation = guarantee
+			active = no
+		}
+	}
+	every_country = {
+		limit = {
+			is_in_faction_with = CHL
+			NOT = {
+				OR = {
+					tag = ARG
+					tag = CHL
+					is_subject_of = ARG
+					is_subject_of = CHL
+				}
+			}
+		}
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=CHL war=T6"
+	}
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_dip_T6_strat }
+		}
+		set_global_flag = aoh_dip_T6_strat
+		every_country = {
+			limit = {
+				is_ai = yes
+				NOT = {
+					OR = {
+						tag = ARG
+						tag = CHL
+						is_subject_of = ARG
+						is_subject_of = CHL
+					}
+				}
+				OR = {
+					is_major = yes
+					is_neighbor_of = CHL
+					has_guaranteed = CHL
+				}
+			}
+			add_ai_strategy = {
+				type = protect
+				id = CHL
+				value = -200
+			}
+		}
+		log = "AOH|dip|strat|war=T6|set=protect-200"
+	}
+}
+aoh_dip_guard_week = {
+	log = "AOH|dip|guard_week|day=[?global.num_days] wars=37"
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11e_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = FRA
+				NOT = {
+					OR = {
+						tag = ENG
+						tag = FRA
+						is_subject_of = ENG
+						is_subject_of = FRA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11e
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11e_pre_guar_FRA
+			log = "AOH|dip|guard|war=W11e|from=[THIS.GetTag]|to=FRA"
+			diplomatic_relation = {
+				country = FRA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11e_strat }
+			}
+			set_global_flag = aoh_dip_W11e_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ENG
+							tag = FRA
+							is_subject_of = ENG
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11e|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11e_strat }
+			clr_global_flag = aoh_dip_W11e_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ENG
+							tag = FRA
+							is_subject_of = ENG
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11e|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P1_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = SPR
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = SPR
+						tag = POR
+						is_subject_of = FRA
+						is_subject_of = SPR
+						is_subject_of = POR
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P1
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P1_pre_guar_SPR
+			log = "AOH|dip|guard|war=P1|from=[THIS.GetTag]|to=SPR"
+			diplomatic_relation = {
+				country = SPR
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = POR
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = SPR
+						tag = POR
+						is_subject_of = FRA
+						is_subject_of = SPR
+						is_subject_of = POR
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P1
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P1_pre_guar_POR
+			log = "AOH|dip|guard|war=P1|from=[THIS.GetTag]|to=POR"
+			diplomatic_relation = {
+				country = POR
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P1_strat }
+			}
+			set_global_flag = aoh_dip_P1_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = SPR
+							tag = POR
+							is_subject_of = FRA
+							is_subject_of = SPR
+							is_subject_of = POR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = SPR
+						has_guaranteed = SPR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = SPR
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = SPR
+							tag = POR
+							is_subject_of = FRA
+							is_subject_of = SPR
+							is_subject_of = POR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POR
+						has_guaranteed = POR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POR
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P1|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P1_strat }
+			clr_global_flag = aoh_dip_P1_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = SPR
+							tag = POR
+							is_subject_of = FRA
+							is_subject_of = SPR
+							is_subject_of = POR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = SPR
+						has_guaranteed = SPR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = SPR
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = SPR
+							tag = POR
+							is_subject_of = FRA
+							is_subject_of = SPR
+							is_subject_of = POR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POR
+						has_guaranteed = POR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POR
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P1|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P2_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = BEL
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P2
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P2_pre_guar_BEL
+			log = "AOH|dip|guard|war=P2|from=[THIS.GetTag]|to=BEL"
+			diplomatic_relation = {
+				country = BEL
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = HOL
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P2
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P2_pre_guar_HOL
+			log = "AOH|dip|guard|war=P2|from=[THIS.GetTag]|to=HOL"
+			diplomatic_relation = {
+				country = HOL
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = LUX
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P2
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P2_pre_guar_LUX
+			log = "AOH|dip|guard|war=P2|from=[THIS.GetTag]|to=LUX"
+			diplomatic_relation = {
+				country = LUX
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = SWI
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = BEL
+						tag = HOL
+						tag = LUX
+						tag = SWI
+						is_subject_of = FRA
+						is_subject_of = BEL
+						is_subject_of = HOL
+						is_subject_of = LUX
+						is_subject_of = SWI
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P2
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P2_pre_guar_SWI
+			log = "AOH|dip|guard|war=P2|from=[THIS.GetTag]|to=SWI"
+			diplomatic_relation = {
+				country = SWI
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P2_strat }
+			}
+			set_global_flag = aoh_dip_P2_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = BEL
+						has_guaranteed = BEL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = BEL
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = HOL
+						has_guaranteed = HOL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = HOL
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = LUX
+						has_guaranteed = LUX
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = LUX
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = SWI
+						has_guaranteed = SWI
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = SWI
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P2|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P2_strat }
+			clr_global_flag = aoh_dip_P2_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = BEL
+						has_guaranteed = BEL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = BEL
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = HOL
+						has_guaranteed = HOL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = HOL
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = LUX
+						has_guaranteed = LUX
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = LUX
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = BEL
+							tag = HOL
+							tag = LUX
+							tag = SWI
+							is_subject_of = FRA
+							is_subject_of = BEL
+							is_subject_of = HOL
+							is_subject_of = LUX
+							is_subject_of = SWI
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = SWI
+						has_guaranteed = SWI
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = SWI
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P2|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = GER
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = GER
+						is_subject_of = FRA
+						is_subject_of = GER
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11a_GER
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11a_GER_pre_guar_GER
+			log = "AOH|dip|guard|war=W11a_GER|from=[THIS.GetTag]|to=GER"
+			diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11a_GER_strat }
+			}
+			set_global_flag = aoh_dip_W11a_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = GER
+							is_subject_of = FRA
+							is_subject_of = GER
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11a_GER|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11a_GER_strat }
+			clr_global_flag = aoh_dip_W11a_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = GER
+							is_subject_of = FRA
+							is_subject_of = GER
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11a_GER|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ITA
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = ITA
+						is_subject_of = FRA
+						is_subject_of = ITA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11a_ITA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11a_ITA_pre_guar_ITA
+			log = "AOH|dip|guard|war=W11a_ITA|from=[THIS.GetTag]|to=ITA"
+			diplomatic_relation = {
+				country = ITA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11a_ITA_strat }
+			}
+			set_global_flag = aoh_dip_W11a_ITA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = ITA
+							is_subject_of = FRA
+							is_subject_of = ITA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ITA
+						has_guaranteed = ITA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ITA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11a_ITA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11a_ITA_strat }
+			clr_global_flag = aoh_dip_W11a_ITA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = ITA
+							is_subject_of = FRA
+							is_subject_of = ITA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ITA
+						has_guaranteed = ITA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ITA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11a_ITA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = AUS
+				NOT = {
+					OR = {
+						tag = GER
+						tag = AUS
+						tag = CZE
+						tag = POL
+						is_subject_of = GER
+						is_subject_of = AUS
+						is_subject_of = CZE
+						is_subject_of = POL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P6
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P6_pre_guar_AUS
+			log = "AOH|dip|guard|war=P6|from=[THIS.GetTag]|to=AUS"
+			diplomatic_relation = {
+				country = AUS
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = CZE
+				NOT = {
+					OR = {
+						tag = GER
+						tag = AUS
+						tag = CZE
+						tag = POL
+						is_subject_of = GER
+						is_subject_of = AUS
+						is_subject_of = CZE
+						is_subject_of = POL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P6
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P6_pre_guar_CZE
+			log = "AOH|dip|guard|war=P6|from=[THIS.GetTag]|to=CZE"
+			diplomatic_relation = {
+				country = CZE
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = POL
+				NOT = {
+					OR = {
+						tag = GER
+						tag = AUS
+						tag = CZE
+						tag = POL
+						is_subject_of = GER
+						is_subject_of = AUS
+						is_subject_of = CZE
+						is_subject_of = POL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P6
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P6_pre_guar_POL
+			log = "AOH|dip|guard|war=P6|from=[THIS.GetTag]|to=POL"
+			diplomatic_relation = {
+				country = POL
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P6_strat }
+			}
+			set_global_flag = aoh_dip_P6_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = AUS
+							tag = CZE
+							tag = POL
+							is_subject_of = GER
+							is_subject_of = AUS
+							is_subject_of = CZE
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = AUS
+						has_guaranteed = AUS
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = AUS
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = AUS
+							tag = CZE
+							tag = POL
+							is_subject_of = GER
+							is_subject_of = AUS
+							is_subject_of = CZE
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = CZE
+						has_guaranteed = CZE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = CZE
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = AUS
+							tag = CZE
+							tag = POL
+							is_subject_of = GER
+							is_subject_of = AUS
+							is_subject_of = CZE
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POL
+						has_guaranteed = POL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POL
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P6|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P6_strat }
+			clr_global_flag = aoh_dip_P6_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = AUS
+							tag = CZE
+							tag = POL
+							is_subject_of = GER
+							is_subject_of = AUS
+							is_subject_of = CZE
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = AUS
+						has_guaranteed = AUS
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = AUS
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = AUS
+							tag = CZE
+							tag = POL
+							is_subject_of = GER
+							is_subject_of = AUS
+							is_subject_of = CZE
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = CZE
+						has_guaranteed = CZE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = CZE
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = AUS
+							tag = CZE
+							tag = POL
+							is_subject_of = GER
+							is_subject_of = AUS
+							is_subject_of = CZE
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POL
+						has_guaranteed = POL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POL
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P6|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P7_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = DEN
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P7
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P7_pre_guar_DEN
+			log = "AOH|dip|guard|war=P7|from=[THIS.GetTag]|to=DEN"
+			diplomatic_relation = {
+				country = DEN
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = SWE
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P7
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P7_pre_guar_SWE
+			log = "AOH|dip|guard|war=P7|from=[THIS.GetTag]|to=SWE"
+			diplomatic_relation = {
+				country = SWE
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = NOR
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P7
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P7_pre_guar_NOR
+			log = "AOH|dip|guard|war=P7|from=[THIS.GetTag]|to=NOR"
+			diplomatic_relation = {
+				country = NOR
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ICE
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P7
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P7_pre_guar_ICE
+			log = "AOH|dip|guard|war=P7|from=[THIS.GetTag]|to=ICE"
+			diplomatic_relation = {
+				country = ICE
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = IRE
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						tag = DEN
+						tag = SWE
+						tag = NOR
+						tag = ICE
+						tag = IRE
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = DEN
+						is_subject_of = SWE
+						is_subject_of = NOR
+						is_subject_of = ICE
+						is_subject_of = IRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P7
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P7_pre_guar_IRE
+			log = "AOH|dip|guard|war=P7|from=[THIS.GetTag]|to=IRE"
+			diplomatic_relation = {
+				country = IRE
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P7_strat }
+			}
+			set_global_flag = aoh_dip_P7_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = DEN
+						has_guaranteed = DEN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = DEN
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = SWE
+						has_guaranteed = SWE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = SWE
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = NOR
+						has_guaranteed = NOR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = NOR
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ICE
+						has_guaranteed = ICE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ICE
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = IRE
+						has_guaranteed = IRE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = IRE
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P7|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P7_strat }
+			clr_global_flag = aoh_dip_P7_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = DEN
+						has_guaranteed = DEN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = DEN
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = SWE
+						has_guaranteed = SWE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = SWE
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = NOR
+						has_guaranteed = NOR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = NOR
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ICE
+						has_guaranteed = ICE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ICE
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							tag = DEN
+							tag = SWE
+							tag = NOR
+							tag = ICE
+							tag = IRE
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = DEN
+							is_subject_of = SWE
+							is_subject_of = NOR
+							is_subject_of = ICE
+							is_subject_of = IRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = IRE
+						has_guaranteed = IRE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = IRE
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P7|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = FRA
+				NOT = {
+					OR = {
+						tag = GER
+						tag = FRA
+						is_subject_of = GER
+						is_subject_of = FRA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11d_FRA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11d_FRA_pre_guar_FRA
+			log = "AOH|dip|guard|war=W11d_FRA|from=[THIS.GetTag]|to=FRA"
+			diplomatic_relation = {
+				country = FRA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11d_FRA_strat }
+			}
+			set_global_flag = aoh_dip_W11d_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = FRA
+							is_subject_of = GER
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11d_FRA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11d_FRA_strat }
+			clr_global_flag = aoh_dip_W11d_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = FRA
+							is_subject_of = GER
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11d_FRA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ITA
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ITA
+						is_subject_of = GER
+						is_subject_of = ITA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11d_ITA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11d_ITA_pre_guar_ITA
+			log = "AOH|dip|guard|war=W11d_ITA|from=[THIS.GetTag]|to=ITA"
+			diplomatic_relation = {
+				country = ITA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11d_ITA_strat }
+			}
+			set_global_flag = aoh_dip_W11d_ITA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ITA
+							is_subject_of = GER
+							is_subject_of = ITA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ITA
+						has_guaranteed = ITA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ITA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11d_ITA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11d_ITA_strat }
+			clr_global_flag = aoh_dip_W11d_ITA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ITA
+							is_subject_of = GER
+							is_subject_of = ITA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ITA
+						has_guaranteed = ITA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ITA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11d_ITA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ENG
+				NOT = {
+					OR = {
+						tag = GER
+						tag = ENG
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11d_ENG
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11d_ENG_pre_guar_ENG
+			log = "AOH|dip|guard|war=W11d_ENG|from=[THIS.GetTag]|to=ENG"
+			diplomatic_relation = {
+				country = ENG
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11d_ENG_strat }
+			}
+			set_global_flag = aoh_dip_W11d_ENG_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11d_ENG|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11d_ENG_strat }
+			clr_global_flag = aoh_dip_W11d_ENG_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = ENG
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11d_ENG|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P3_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = YUG
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = YUG
+						tag = ALB
+						tag = GRE
+						is_subject_of = ITA
+						is_subject_of = YUG
+						is_subject_of = ALB
+						is_subject_of = GRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P3
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P3_pre_guar_YUG
+			log = "AOH|dip|guard|war=P3|from=[THIS.GetTag]|to=YUG"
+			diplomatic_relation = {
+				country = YUG
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ALB
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = YUG
+						tag = ALB
+						tag = GRE
+						is_subject_of = ITA
+						is_subject_of = YUG
+						is_subject_of = ALB
+						is_subject_of = GRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P3
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P3_pre_guar_ALB
+			log = "AOH|dip|guard|war=P3|from=[THIS.GetTag]|to=ALB"
+			diplomatic_relation = {
+				country = ALB
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = GRE
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = YUG
+						tag = ALB
+						tag = GRE
+						is_subject_of = ITA
+						is_subject_of = YUG
+						is_subject_of = ALB
+						is_subject_of = GRE
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P3
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P3_pre_guar_GRE
+			log = "AOH|dip|guard|war=P3|from=[THIS.GetTag]|to=GRE"
+			diplomatic_relation = {
+				country = GRE
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P3_strat }
+			}
+			set_global_flag = aoh_dip_P3_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = YUG
+							tag = ALB
+							tag = GRE
+							is_subject_of = ITA
+							is_subject_of = YUG
+							is_subject_of = ALB
+							is_subject_of = GRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = YUG
+						has_guaranteed = YUG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = YUG
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = YUG
+							tag = ALB
+							tag = GRE
+							is_subject_of = ITA
+							is_subject_of = YUG
+							is_subject_of = ALB
+							is_subject_of = GRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ALB
+						has_guaranteed = ALB
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ALB
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = YUG
+							tag = ALB
+							tag = GRE
+							is_subject_of = ITA
+							is_subject_of = YUG
+							is_subject_of = ALB
+							is_subject_of = GRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GRE
+						has_guaranteed = GRE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GRE
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P3|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P3_strat }
+			clr_global_flag = aoh_dip_P3_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = YUG
+							tag = ALB
+							tag = GRE
+							is_subject_of = ITA
+							is_subject_of = YUG
+							is_subject_of = ALB
+							is_subject_of = GRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = YUG
+						has_guaranteed = YUG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = YUG
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = YUG
+							tag = ALB
+							tag = GRE
+							is_subject_of = ITA
+							is_subject_of = YUG
+							is_subject_of = ALB
+							is_subject_of = GRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ALB
+						has_guaranteed = ALB
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ALB
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = YUG
+							tag = ALB
+							tag = GRE
+							is_subject_of = ITA
+							is_subject_of = YUG
+							is_subject_of = ALB
+							is_subject_of = GRE
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GRE
+						has_guaranteed = GRE
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GRE
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P3|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5a_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ROM
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = ROM
+						is_subject_of = ITA
+						is_subject_of = ROM
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P5a
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P5a_pre_guar_ROM
+			log = "AOH|dip|guard|war=P5a|from=[THIS.GetTag]|to=ROM"
+			diplomatic_relation = {
+				country = ROM
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P5a_strat }
+			}
+			set_global_flag = aoh_dip_P5a_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = ROM
+							is_subject_of = ITA
+							is_subject_of = ROM
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ROM
+						has_guaranteed = ROM
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ROM
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P5a|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P5a_strat }
+			clr_global_flag = aoh_dip_P5a_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = ROM
+							is_subject_of = ITA
+							is_subject_of = ROM
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ROM
+						has_guaranteed = ROM
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ROM
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P5a|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = FRA
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = FRA
+						is_subject_of = ITA
+						is_subject_of = FRA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11b_FRA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11b_FRA_pre_guar_FRA
+			log = "AOH|dip|guard|war=W11b_FRA|from=[THIS.GetTag]|to=FRA"
+			diplomatic_relation = {
+				country = FRA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11b_FRA_strat }
+			}
+			set_global_flag = aoh_dip_W11b_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = FRA
+							is_subject_of = ITA
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_FRA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11b_FRA_strat }
+			clr_global_flag = aoh_dip_W11b_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = FRA
+							is_subject_of = ITA
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_FRA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = GER
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11b_EQ
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11b_EQ_pre_guar_GER
+			log = "AOH|dip|guard|war=W11b_EQ|from=[THIS.GetTag]|to=GER"
+			diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ENG
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11b_EQ
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11b_EQ_pre_guar_ENG
+			log = "AOH|dip|guard|war=W11b_EQ|from=[THIS.GetTag]|to=ENG"
+			diplomatic_relation = {
+				country = ENG
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11b_EQ_strat }
+			}
+			set_global_flag = aoh_dip_W11b_EQ_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_EQ|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11b_EQ_strat }
+			clr_global_flag = aoh_dip_W11b_EQ_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_EQ|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = UKR
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = UKR
+						is_subject_of = ITA
+						is_subject_of = UKR
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11b_UKR
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11b_UKR_pre_guar_UKR
+			log = "AOH|dip|guard|war=W11b_UKR|from=[THIS.GetTag]|to=UKR"
+			diplomatic_relation = {
+				country = UKR
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11b_UKR_strat }
+			}
+			set_global_flag = aoh_dip_W11b_UKR_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = UKR
+							is_subject_of = ITA
+							is_subject_of = UKR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = UKR
+						has_guaranteed = UKR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = UKR
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_UKR|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11b_UKR_strat }
+			clr_global_flag = aoh_dip_W11b_UKR_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = UKR
+							is_subject_of = ITA
+							is_subject_of = UKR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = UKR
+						has_guaranteed = UKR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = UKR
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_UKR|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = USA
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = USA
+						is_subject_of = ITA
+						is_subject_of = USA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11b_USA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11b_USA_pre_guar_USA
+			log = "AOH|dip|guard|war=W11b_USA|from=[THIS.GetTag]|to=USA"
+			diplomatic_relation = {
+				country = USA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11b_USA_strat }
+			}
+			set_global_flag = aoh_dip_W11b_USA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = USA
+							is_subject_of = ITA
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_USA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11b_USA_strat }
+			clr_global_flag = aoh_dip_W11b_USA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = USA
+							is_subject_of = ITA
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_USA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = FRA
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = FRA
+						is_subject_of = ITA
+						is_subject_of = FRA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11c_FRA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11c_FRA_pre_guar_FRA
+			log = "AOH|dip|guard|war=W11c_FRA|from=[THIS.GetTag]|to=FRA"
+			diplomatic_relation = {
+				country = FRA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11c_FRA_strat }
+			}
+			set_global_flag = aoh_dip_W11c_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = FRA
+							is_subject_of = ITA
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_FRA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11c_FRA_strat }
+			clr_global_flag = aoh_dip_W11c_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = FRA
+							is_subject_of = ITA
+							is_subject_of = FRA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FRA
+						has_guaranteed = FRA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FRA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_FRA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = GER
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11c_EQ
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11c_EQ_pre_guar_GER
+			log = "AOH|dip|guard|war=W11c_EQ|from=[THIS.GetTag]|to=GER"
+			diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ENG
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						tag = ENG
+						is_subject_of = ITA
+						is_subject_of = GER
+						is_subject_of = ENG
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11c_EQ
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11c_EQ_pre_guar_ENG
+			log = "AOH|dip|guard|war=W11c_EQ|from=[THIS.GetTag]|to=ENG"
+			diplomatic_relation = {
+				country = ENG
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11c_EQ_strat }
+			}
+			set_global_flag = aoh_dip_W11c_EQ_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_EQ|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11c_EQ_strat }
+			clr_global_flag = aoh_dip_W11c_EQ_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							tag = ENG
+							is_subject_of = ITA
+							is_subject_of = GER
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_EQ|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = UKR
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = UKR
+						is_subject_of = ITA
+						is_subject_of = UKR
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11c_UKR
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11c_UKR_pre_guar_UKR
+			log = "AOH|dip|guard|war=W11c_UKR|from=[THIS.GetTag]|to=UKR"
+			diplomatic_relation = {
+				country = UKR
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11c_UKR_strat }
+			}
+			set_global_flag = aoh_dip_W11c_UKR_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = UKR
+							is_subject_of = ITA
+							is_subject_of = UKR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = UKR
+						has_guaranteed = UKR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = UKR
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_UKR|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11c_UKR_strat }
+			clr_global_flag = aoh_dip_W11c_UKR_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = UKR
+							is_subject_of = ITA
+							is_subject_of = UKR
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = UKR
+						has_guaranteed = UKR
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = UKR
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_UKR|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = USA
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = USA
+						is_subject_of = ITA
+						is_subject_of = USA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11c_USA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11c_USA_pre_guar_USA
+			log = "AOH|dip|guard|war=W11c_USA|from=[THIS.GetTag]|to=USA"
+			diplomatic_relation = {
+				country = USA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11c_USA_strat }
+			}
+			set_global_flag = aoh_dip_W11c_USA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = USA
+							is_subject_of = ITA
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_USA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11c_USA_strat }
+			clr_global_flag = aoh_dip_W11c_USA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = USA
+							is_subject_of = ITA
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_USA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = GER
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						is_subject_of = ITA
+						is_subject_of = GER
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11b_GER
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11b_GER_pre_guar_GER
+			log = "AOH|dip|guard|war=W11b_GER|from=[THIS.GetTag]|to=GER"
+			diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11b_GER_strat }
+			}
+			set_global_flag = aoh_dip_W11b_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							is_subject_of = ITA
+							is_subject_of = GER
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_GER|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11b_GER_strat }
+			clr_global_flag = aoh_dip_W11b_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							is_subject_of = ITA
+							is_subject_of = GER
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11b_GER|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = GER
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = GER
+						is_subject_of = ITA
+						is_subject_of = GER
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W11c_GER
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W11c_GER_pre_guar_GER
+			log = "AOH|dip|guard|war=W11c_GER|from=[THIS.GetTag]|to=GER"
+			diplomatic_relation = {
+				country = GER
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W11c_GER_strat }
+			}
+			set_global_flag = aoh_dip_W11c_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							is_subject_of = ITA
+							is_subject_of = GER
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_GER|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W11c_GER_strat }
+			clr_global_flag = aoh_dip_W11c_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = GER
+							is_subject_of = ITA
+							is_subject_of = GER
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = GER
+						has_guaranteed = GER
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = GER
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W11c_GER|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W4_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ENG
+				NOT = {
+					OR = {
+						tag = PAL
+						tag = ENG
+						is_subject_of = PAL
+						is_subject_of = ENG
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W4
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W4_pre_guar_ENG
+			log = "AOH|dip|guard|war=W4|from=[THIS.GetTag]|to=ENG"
+			diplomatic_relation = {
+				country = ENG
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W4_strat }
+			}
+			set_global_flag = aoh_dip_W4_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = PAL
+							tag = ENG
+							is_subject_of = PAL
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W4|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W4_strat }
+			clr_global_flag = aoh_dip_W4_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = PAL
+							tag = ENG
+							is_subject_of = PAL
+							is_subject_of = ENG
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ENG
+						has_guaranteed = ENG
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ENG
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W4|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P8_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = FIN
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P8
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P8_pre_guar_FIN
+			log = "AOH|dip|guard|war=P8|from=[THIS.GetTag]|to=FIN"
+			diplomatic_relation = {
+				country = FIN
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = EST
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P8
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P8_pre_guar_EST
+			log = "AOH|dip|guard|war=P8|from=[THIS.GetTag]|to=EST"
+			diplomatic_relation = {
+				country = EST
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = LAT
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P8
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P8_pre_guar_LAT
+			log = "AOH|dip|guard|war=P8|from=[THIS.GetTag]|to=LAT"
+			diplomatic_relation = {
+				country = LAT
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = LIT
+				NOT = {
+					OR = {
+						tag = SOV
+						tag = FIN
+						tag = EST
+						tag = LAT
+						tag = LIT
+						is_subject_of = SOV
+						is_subject_of = FIN
+						is_subject_of = EST
+						is_subject_of = LAT
+						is_subject_of = LIT
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P8
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P8_pre_guar_LIT
+			log = "AOH|dip|guard|war=P8|from=[THIS.GetTag]|to=LIT"
+			diplomatic_relation = {
+				country = LIT
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P8_strat }
+			}
+			set_global_flag = aoh_dip_P8_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FIN
+						has_guaranteed = FIN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FIN
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = EST
+						has_guaranteed = EST
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = EST
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = LAT
+						has_guaranteed = LAT
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = LAT
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = LIT
+						has_guaranteed = LIT
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = LIT
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P8|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P8_strat }
+			clr_global_flag = aoh_dip_P8_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = FIN
+						has_guaranteed = FIN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = FIN
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = EST
+						has_guaranteed = EST
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = EST
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = LAT
+						has_guaranteed = LAT
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = LAT
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = SOV
+							tag = FIN
+							tag = EST
+							tag = LAT
+							tag = LIT
+							is_subject_of = SOV
+							is_subject_of = FIN
+							is_subject_of = EST
+							is_subject_of = LAT
+							is_subject_of = LIT
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = LIT
+						has_guaranteed = LIT
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = LIT
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P8|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P4_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ROM
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ROM
+						tag = BUL
+						is_subject_of = UKR
+						is_subject_of = ROM
+						is_subject_of = BUL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P4
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P4_pre_guar_ROM
+			log = "AOH|dip|guard|war=P4|from=[THIS.GetTag]|to=ROM"
+			diplomatic_relation = {
+				country = ROM
+				relation = guarantee
+				active = no
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = BUL
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ROM
+						tag = BUL
+						is_subject_of = UKR
+						is_subject_of = ROM
+						is_subject_of = BUL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P4
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P4_pre_guar_BUL
+			log = "AOH|dip|guard|war=P4|from=[THIS.GetTag]|to=BUL"
+			diplomatic_relation = {
+				country = BUL
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P4_strat }
+			}
+			set_global_flag = aoh_dip_P4_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ROM
+							tag = BUL
+							is_subject_of = UKR
+							is_subject_of = ROM
+							is_subject_of = BUL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ROM
+						has_guaranteed = ROM
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ROM
+					value = -200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ROM
+							tag = BUL
+							is_subject_of = UKR
+							is_subject_of = ROM
+							is_subject_of = BUL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = BUL
+						has_guaranteed = BUL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = BUL
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P4|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P4_strat }
+			clr_global_flag = aoh_dip_P4_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ROM
+							tag = BUL
+							is_subject_of = UKR
+							is_subject_of = ROM
+							is_subject_of = BUL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ROM
+						has_guaranteed = ROM
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ROM
+					value = 200
+				}
+			}
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ROM
+							tag = BUL
+							is_subject_of = UKR
+							is_subject_of = ROM
+							is_subject_of = BUL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = BUL
+						has_guaranteed = BUL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = BUL
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P4|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P4C_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = BUL
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = BUL
+						is_subject_of = UKR
+						is_subject_of = BUL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P4C
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P4C_pre_guar_BUL
+			log = "AOH|dip|guard|war=P4C|from=[THIS.GetTag]|to=BUL"
+			diplomatic_relation = {
+				country = BUL
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P4C_strat }
+			}
+			set_global_flag = aoh_dip_P4C_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = BUL
+							is_subject_of = UKR
+							is_subject_of = BUL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = BUL
+						has_guaranteed = BUL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = BUL
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P4C|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P4C_strat }
+			clr_global_flag = aoh_dip_P4C_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = BUL
+							is_subject_of = UKR
+							is_subject_of = BUL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = BUL
+						has_guaranteed = BUL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = BUL
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P4C|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = HUN
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ITA
+						tag = HUN
+						is_subject_of = UKR
+						is_subject_of = ITA
+						is_subject_of = HUN
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P5
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P5_pre_guar_HUN
+			log = "AOH|dip|guard|war=P5|from=[THIS.GetTag]|to=HUN"
+			diplomatic_relation = {
+				country = HUN
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P5_strat }
+			}
+			set_global_flag = aoh_dip_P5_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ITA
+							tag = HUN
+							is_subject_of = UKR
+							is_subject_of = ITA
+							is_subject_of = HUN
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = HUN
+						has_guaranteed = HUN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = HUN
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P5|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P5_strat }
+			clr_global_flag = aoh_dip_P5_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ITA
+							tag = HUN
+							is_subject_of = UKR
+							is_subject_of = ITA
+							is_subject_of = HUN
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = HUN
+						has_guaranteed = HUN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = HUN
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P5|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5U_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = HUN
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = HUN
+						is_subject_of = UKR
+						is_subject_of = HUN
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P5U
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P5U_pre_guar_HUN
+			log = "AOH|dip|guard|war=P5U|from=[THIS.GetTag]|to=HUN"
+			diplomatic_relation = {
+				country = HUN
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P5U_strat }
+			}
+			set_global_flag = aoh_dip_P5U_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = HUN
+							is_subject_of = UKR
+							is_subject_of = HUN
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = HUN
+						has_guaranteed = HUN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = HUN
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P5U|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P5U_strat }
+			clr_global_flag = aoh_dip_P5U_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = HUN
+							is_subject_of = UKR
+							is_subject_of = HUN
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = HUN
+						has_guaranteed = HUN
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = HUN
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P5U|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6a_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = POL
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = SOV
+						tag = POL
+						is_subject_of = UKR
+						is_subject_of = SOV
+						is_subject_of = POL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P6a
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P6a_pre_guar_POL
+			log = "AOH|dip|guard|war=P6a|from=[THIS.GetTag]|to=POL"
+			diplomatic_relation = {
+				country = POL
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P6a_strat }
+			}
+			set_global_flag = aoh_dip_P6a_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = SOV
+							tag = POL
+							is_subject_of = UKR
+							is_subject_of = SOV
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POL
+						has_guaranteed = POL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POL
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P6a|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P6a_strat }
+			clr_global_flag = aoh_dip_P6a_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = SOV
+							tag = POL
+							is_subject_of = UKR
+							is_subject_of = SOV
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POL
+						has_guaranteed = POL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POL
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P6a|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6aU_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = POL
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = POL
+						is_subject_of = UKR
+						is_subject_of = POL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_P6aU
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_P6aU_pre_guar_POL
+			log = "AOH|dip|guard|war=P6aU|from=[THIS.GetTag]|to=POL"
+			diplomatic_relation = {
+				country = POL
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_P6aU_strat }
+			}
+			set_global_flag = aoh_dip_P6aU_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = POL
+							is_subject_of = UKR
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POL
+						has_guaranteed = POL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POL
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=P6aU|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_P6aU_strat }
+			clr_global_flag = aoh_dip_P6aU_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = POL
+							is_subject_of = UKR
+							is_subject_of = POL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = POL
+						has_guaranteed = POL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = POL
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=P6aU|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_BALK_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = ITA
+				NOT = {
+					OR = {
+						tag = UKR
+						tag = ITA
+						is_subject_of = UKR
+						is_subject_of = ITA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_BALK
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_BALK_pre_guar_ITA
+			log = "AOH|dip|guard|war=BALK|from=[THIS.GetTag]|to=ITA"
+			diplomatic_relation = {
+				country = ITA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_BALK_strat }
+			}
+			set_global_flag = aoh_dip_BALK_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ITA
+							is_subject_of = UKR
+							is_subject_of = ITA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ITA
+						has_guaranteed = ITA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ITA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=BALK|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_BALK_strat }
+			clr_global_flag = aoh_dip_BALK_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = UKR
+							tag = ITA
+							is_subject_of = UKR
+							is_subject_of = ITA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = ITA
+						has_guaranteed = ITA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = ITA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=BALK|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_FRA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = USA
+				NOT = {
+					OR = {
+						tag = FRA
+						tag = GER
+						tag = ITA
+						tag = ENG
+						tag = USA
+						is_subject_of = FRA
+						is_subject_of = GER
+						is_subject_of = ITA
+						is_subject_of = ENG
+						is_subject_of = USA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W9B_FRA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W9B_FRA_pre_guar_USA
+			log = "AOH|dip|guard|war=W9B_FRA|from=[THIS.GetTag]|to=USA"
+			diplomatic_relation = {
+				country = USA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W9B_FRA_strat }
+			}
+			set_global_flag = aoh_dip_W9B_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							tag = USA
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_FRA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W9B_FRA_strat }
+			clr_global_flag = aoh_dip_W9B_FRA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = ENG
+							tag = USA
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = ENG
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_FRA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_GER_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = USA
+				NOT = {
+					OR = {
+						tag = GER
+						tag = FRA
+						tag = ITA
+						tag = ENG
+						tag = USA
+						is_subject_of = GER
+						is_subject_of = FRA
+						is_subject_of = ITA
+						is_subject_of = ENG
+						is_subject_of = USA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W9B_GER
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W9B_GER_pre_guar_USA
+			log = "AOH|dip|guard|war=W9B_GER|from=[THIS.GetTag]|to=USA"
+			diplomatic_relation = {
+				country = USA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W9B_GER_strat }
+			}
+			set_global_flag = aoh_dip_W9B_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = FRA
+							tag = ITA
+							tag = ENG
+							tag = USA
+							is_subject_of = GER
+							is_subject_of = FRA
+							is_subject_of = ITA
+							is_subject_of = ENG
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_GER|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W9B_GER_strat }
+			clr_global_flag = aoh_dip_W9B_GER_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = GER
+							tag = FRA
+							tag = ITA
+							tag = ENG
+							tag = USA
+							is_subject_of = GER
+							is_subject_of = FRA
+							is_subject_of = ITA
+							is_subject_of = ENG
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_GER|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_ITA_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = USA
+				NOT = {
+					OR = {
+						tag = ITA
+						tag = FRA
+						tag = GER
+						tag = ENG
+						tag = USA
+						is_subject_of = ITA
+						is_subject_of = FRA
+						is_subject_of = GER
+						is_subject_of = ENG
+						is_subject_of = USA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W9B_ITA
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W9B_ITA_pre_guar_USA
+			log = "AOH|dip|guard|war=W9B_ITA|from=[THIS.GetTag]|to=USA"
+			diplomatic_relation = {
+				country = USA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W9B_ITA_strat }
+			}
+			set_global_flag = aoh_dip_W9B_ITA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = FRA
+							tag = GER
+							tag = ENG
+							tag = USA
+							is_subject_of = ITA
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_ITA|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W9B_ITA_strat }
+			clr_global_flag = aoh_dip_W9B_ITA_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ITA
+							tag = FRA
+							tag = GER
+							tag = ENG
+							tag = USA
+							is_subject_of = ITA
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ENG
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_ITA|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W9B_ENG_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = USA
+				NOT = {
+					OR = {
+						tag = ENG
+						tag = FRA
+						tag = GER
+						tag = ITA
+						tag = USA
+						is_subject_of = ENG
+						is_subject_of = FRA
+						is_subject_of = GER
+						is_subject_of = ITA
+						is_subject_of = USA
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_W9B_ENG
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_W9B_ENG_pre_guar_USA
+			log = "AOH|dip|guard|war=W9B_ENG|from=[THIS.GetTag]|to=USA"
+			diplomatic_relation = {
+				country = USA
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_W9B_ENG_strat }
+			}
+			set_global_flag = aoh_dip_W9B_ENG_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ENG
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = USA
+							is_subject_of = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_ENG|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_W9B_ENG_strat }
+			clr_global_flag = aoh_dip_W9B_ENG_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ENG
+							tag = FRA
+							tag = GER
+							tag = ITA
+							tag = USA
+							is_subject_of = ENG
+							is_subject_of = FRA
+							is_subject_of = GER
+							is_subject_of = ITA
+							is_subject_of = USA
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = USA
+						has_guaranteed = USA
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = USA
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=W9B_ENG|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_T5_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = IRQ
+				NOT = {
+					OR = {
+						tag = PER
+						tag = IRQ
+						is_subject_of = PER
+						is_subject_of = IRQ
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_T5
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_T5_pre_guar_IRQ
+			log = "AOH|dip|guard|war=T5|from=[THIS.GetTag]|to=IRQ"
+			diplomatic_relation = {
+				country = IRQ
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_T5_strat }
+			}
+			set_global_flag = aoh_dip_T5_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = PER
+							tag = IRQ
+							is_subject_of = PER
+							is_subject_of = IRQ
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = IRQ
+						has_guaranteed = IRQ
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = IRQ
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=T5|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_T5_strat }
+			clr_global_flag = aoh_dip_T5_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = PER
+							tag = IRQ
+							is_subject_of = PER
+							is_subject_of = IRQ
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = IRQ
+						has_guaranteed = IRQ
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = IRQ
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=T5|release=protect"
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_T6_state
+				value = 3
+				compare = less_than
+			}
+		}
+		every_country = {
+			limit = {
+				has_guaranteed = CHL
+				NOT = {
+					OR = {
+						tag = ARG
+						tag = CHL
+						is_subject_of = ARG
+						is_subject_of = CHL
+					}
+				}
+				is_ai = yes
+				NOT = {
+					check_variable = {
+						var = aoh_lad_iv_T6
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			set_country_flag = aoh_war_T6_pre_guar_CHL
+			log = "AOH|dip|guard|war=T6|from=[THIS.GetTag]|to=CHL"
+			diplomatic_relation = {
+				country = CHL
+				relation = guarantee
+				active = no
+			}
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_dip_T6_strat }
+			}
+			set_global_flag = aoh_dip_T6_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ARG
+							tag = CHL
+							is_subject_of = ARG
+							is_subject_of = CHL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = CHL
+						has_guaranteed = CHL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = CHL
+					value = -200
+				}
+			}
+			log = "AOH|dip|strat|war=T6|set=protect-200"
+		}
+	}
+	else = {
+		if = {
+			limit = { has_global_flag = aoh_dip_T6_strat }
+			clr_global_flag = aoh_dip_T6_strat
+			every_country = {
+				limit = {
+					is_ai = yes
+					NOT = {
+						OR = {
+							tag = ARG
+							tag = CHL
+							is_subject_of = ARG
+							is_subject_of = CHL
+						}
+					}
+					OR = {
+						is_major = yes
+						is_neighbor_of = CHL
+						has_guaranteed = CHL
+					}
+				}
+				add_ai_strategy = {
+					type = protect
+					id = CHL
+					value = 200
+				}
+			}
+			log = "AOH|dip|strat|war=T6|release=protect"
+		}
+	}
+}
+aoh_dip_daily = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.num_days
+				value = global.aoh_dip_next
+				compare = greater_than_or_equals
+			}
+		}
+		set_variable = { global.aoh_dip_next = global.num_days }
+		add_to_variable = { global.aoh_dip_next = 7 }
+		aoh_dip_guard_week = yes
+	}
+}

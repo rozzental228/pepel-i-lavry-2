@@ -14,9 +14,622 @@ focus_tree = {
 	}
 	default = no
 	focus = {
+		id = SOV_dvVII_ural_plants
+		icon = GFX_focus_SOV_dvVII_ural_plants
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_vii_containment }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 45
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 1.8
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.7
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.4
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_reserve_lists
+		icon = GFX_focus_SOV_dvVII_reserve_lists
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_vii_containment }
+		completion_reward = {
+			army_experience = 45
+			add_manpower = 36000
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 1.6
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_war_support < 0.35
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_party_cells
+		icon = GFX_focus_SOV_dvVII_party_cells
+		x = 9
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_vii_containment }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 55
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 1.8
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 2.5
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 0.4
+				NOT = { has_stability < 0.75 }
+			}
+			modifier = {
+				factor = 1.4
+				has_war_support < 0.3
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_defense_orders
+		icon = GFX_focus_SOV_dvVII_defense_orders
+		x = 0
+		y = 2
+		cost = 9
+		prerequisite = { focus = SOV_dvVII_ural_plants }
+		mutually_exclusive = { focus = SOV_dvVII_rail_hub }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			army_experience = 20
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.8
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.7
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.4
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_rail_hub
+		icon = GFX_focus_SOV_dvVII_rail_hub
+		x = 2
+		y = 2
+		cost = 9
+		prerequisite = { focus = SOV_dvVII_ural_plants }
+		mutually_exclusive = { focus = SOV_dvVII_defense_orders }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.03
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.8
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.7
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.4
+			}
+			modifier = {
+				factor = 1.1
+				has_country_flag = SOV_rule_lenin
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_motor_regiments
+		icon = GFX_focus_SOV_dvVII_motor_regiments
+		x = 4
+		y = 2
+		cost = 9
+		prerequisite = { focus = SOV_dvVII_reserve_lists }
+		mutually_exclusive = { focus = SOV_dvVII_infantry_manual }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = motorized_equipment
+			}
+			add_political_power = 35
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.6
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_war_support < 0.35
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_infantry_manual
+		icon = GFX_focus_SOV_dvVII_infantry_manual
+		x = 6
+		y = 2
+		cost = 9
+		prerequisite = { focus = SOV_dvVII_reserve_lists }
+		mutually_exclusive = { focus = SOV_dvVII_motor_regiments }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = land_doctrine
+			}
+			army_experience = 25
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.6
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_war_support < 0.35
+			}
+			modifier = {
+				factor = 0.7
+				has_war = no
+			}
+			modifier = {
+				factor = 1.1
+				has_country_flag = SOV_rule_lenin
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_ration_cards
+		icon = GFX_focus_SOV_dvVII_ration_cards
+		x = 8
+		y = 2
+		cost = 9
+		prerequisite = { focus = SOV_dvVII_party_cells }
+		mutually_exclusive = { focus = SOV_dvVII_youth_drives }
+		completion_reward = {
+			add_stability = 0.03
+			add_war_support = 0.03
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.8
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 2.5
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 0.4
+				NOT = { has_stability < 0.75 }
+			}
+			modifier = {
+				factor = 1.4
+				has_war_support < 0.3
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = SOV_rule_stalin
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_youth_drives
+		icon = GFX_focus_SOV_dvVII_youth_drives
+		x = 10
+		y = 2
+		cost = 9
+		prerequisite = { focus = SOV_dvVII_party_cells }
+		mutually_exclusive = { focus = SOV_dvVII_ration_cards }
+		completion_reward = {
+			add_war_support = 0.04
+			add_manpower = 36000
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.8
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 2.5
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 0.4
+				NOT = { has_stability < 0.75 }
+			}
+			modifier = {
+				factor = 1.4
+				has_war_support < 0.3
+			}
+			modifier = {
+				factor = 1.1
+				has_country_flag = SOV_rule_lenin
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_steppe_airfields
+		icon = GFX_focus_SOV_dvVII_steppe_airfields
+		x = 5
+		y = 3
+		cost = 7
+		prerequisite = {
+			focus = SOV_dvVII_motor_regiments
+			focus = SOV_dvVII_infantry_manual
+		}
+		completion_reward = {
+			air_experience = 35
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 1.4
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 100 }
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_closed_labs
+		icon = GFX_focus_SOV_dvVII_closed_labs
+		x = 1
+		y = 3
+		cost = 7
+		prerequisite = {
+			focus = SOV_dvVII_defense_orders
+			focus = SOV_dvVII_rail_hub
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = industry
+			}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = electronics
+			}
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_political_power < 80 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_night_schools
+		icon = GFX_focus_SOV_dvVII_night_schools
+		x = 5
+		y = 4
+		cost = 8
+		prerequisite = { focus = SOV_dvVII_steppe_airfields }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = air_doctrine
+			}
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 1.4
+				has_country_flag = SOV_rule_stalin
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.8
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 100 }
+			}
+		}
+	}
+	focus = {
+		id = SOV_dvVII_signal_cipher
+		icon = GFX_focus_SOV_dvVII_signal_cipher
+		x = 1
+		y = 4
+		cost = 8
+		prerequisite = { focus = SOV_dvVII_closed_labs }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.4
+				uses = 1
+				category = electronics
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = {
+				factor = 2
+				has_country_flag = SOV_rule_marx
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_political_power < 80 }
+			}
+			modifier = {
+				factor = 0.6
+				has_stability < 0.3
+			}
+		}
+	}
+	focus = {
 		id = SOV_vii_after_doors
 		icon = GFX_goal_generic_fortify_city
-		x = 0
+		x = 5
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -63,12 +676,24 @@ focus_tree = {
 				factor = 2
 				has_global_flag = aoh_ending_ash
 			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.1
+				NOT = { has_stability < 0.5 }
+			}
 		}
 	}
 	focus = {
 		id = SOV_vii_containment
 		icon = GFX_goal_generic_neutrality_focus
-		x = 2
+		x = 7
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -105,6 +730,23 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = SOV_vii_contained
 			country_event = aoh_sov.1160
+			SOV_dv_clear_ideas = yes
+			if = {
+				limit = { has_country_flag = SOV_rule_stalin }
+				add_ideas = SOV_dvid_VII_stalin
+			}
+			if = {
+				limit = { has_country_flag = SOV_rule_lenin }
+				add_ideas = SOV_dvid_VII_lenin
+			}
+			if = {
+				limit = { has_country_flag = SOV_rule_marx }
+				add_ideas = SOV_dvid_VII_marx
+			}
+			if = {
+				limit = { has_country_flag = SOV_rule_other }
+				add_ideas = SOV_dvid_VII_other
+			}
 		}
 		ai_will_do = {
 			factor = 10
@@ -116,12 +758,24 @@ focus_tree = {
 					compare = less_than
 				}
 			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.1
+				NOT = { has_stability < 0.5 }
+			}
 		}
 	}
 	focus = {
 		id = SOV_vii_lenin_mute
 		icon = GFX_goal_generic_national_unity
-		x = 6
+		x = 11
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -158,12 +812,26 @@ focus_tree = {
 			set_country_flag = SOV_vii_lenin_done
 			country_event = aoh_sov.1140
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.1
+				NOT = { has_stability < 0.5 }
+			}
+		}
 	}
 	focus = {
 		id = SOV_vii_marx_page
 		icon = GFX_goal_generic_national_unity
-		x = 8
+		x = 13
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -200,12 +868,26 @@ focus_tree = {
 			set_country_flag = SOV_vii_marx_done
 			country_event = aoh_sov.1141
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.1
+				NOT = { has_stability < 0.5 }
+			}
+		}
 	}
 	focus = {
 		id = SOV_vii_archive
 		icon = GFX_focus_SOV_vii_archive
-		x = 1
+		x = 7
 		y = 1
 		cost = 6
 		prerequisite = {
@@ -241,6 +923,20 @@ focus_tree = {
 				country_event = aoh_sov.1146
 			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				has_country_flag = SOV_rule_lenin
+			}
+			modifier = {
+				factor = 1.1
+				NOT = { has_stability < 0.5 }
+			}
+		}
 	}
 }

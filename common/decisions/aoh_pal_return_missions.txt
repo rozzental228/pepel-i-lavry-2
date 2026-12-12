@@ -1,0 +1,47 @@
+PAL_cat_return_m = {
+	PAL_mis_ret_eng = {
+		icon = GFX_decision_generic_political_rally
+		days_mission_timeout = 140
+		activation = { always = no }
+		available = { always = no }
+		timeout_effect = {
+			country_event = { id = aoh_pal.990 }
+		}
+	}
+	PAL_mis_ret_usa = {
+		icon = GFX_decision_generic_political_rally
+		days_mission_timeout = 140
+		activation = { always = no }
+		available = { always = no }
+		timeout_effect = {
+			country_event = { id = aoh_pal.991 }
+		}
+	}
+	PAL_mis_ret_fra = {
+		icon = GFX_decision_generic_political_rally
+		days_mission_timeout = 140
+		activation = { always = no }
+		available = { always = no }
+		timeout_effect = {
+			country_event = { id = aoh_pal.992 }
+		}
+	}
+	PAL_mis_ret_ger = {
+		icon = GFX_decision_generic_political_rally
+		days_mission_timeout = 140
+		activation = { always = no }
+		available = { always = no }
+		timeout_effect = {
+			country_event = { id = aoh_pal.993 }
+		}
+	}
+	PAL_mis_ret_ita = {
+		icon = GFX_decision_generic_political_rally
+		days_mission_timeout = 140
+		activation = { always = no }
+		available = { always = no }
+		timeout_effect = {
+			country_event = { id = aoh_pal.994 }
+		}
+	}
+}

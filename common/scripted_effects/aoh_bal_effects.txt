@@ -1,0 +1,333 @@
+aoh_bal_P2_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P2_done }
+		}
+		set_global_flag = aoh_bal_P2_done
+		if = {
+			limit = { country_exists = FRA }
+			FRA = {
+				load_oob = "FRA_aoh_bal_P2"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 5760
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 500
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 250
+				}
+				log = "AOH|bal|war|id=P2 tag=FRA divs=12"
+			}
+		}
+	}
+}
+aoh_bal_P3_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P3_done }
+		}
+		set_global_flag = aoh_bal_P3_done
+		if = {
+			limit = { country_exists = ITA }
+			ITA = {
+				load_oob = "ITA_aoh_bal_P3"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 4800
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 400
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 200
+				}
+				log = "AOH|bal|war|id=P3 tag=ITA divs=10"
+			}
+		}
+	}
+}
+aoh_bal_P4_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P4_done }
+		}
+		set_global_flag = aoh_bal_P4_done
+		if = {
+			limit = { country_exists = UKR }
+			UKR = {
+				load_oob = "UKR_aoh_bal_P4"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 15840
+					producer = UKR
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 300
+					producer = UKR
+				}
+				log = "AOH|bal|war|id=P4 tag=UKR divs=22"
+			}
+		}
+	}
+}
+aoh_bal_P4C_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P4C_done }
+		}
+		set_global_flag = aoh_bal_P4C_done
+		if = {
+			limit = { country_exists = BUL }
+			BUL = {
+				load_oob = "BUL_aoh_bal_P4C"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 5280
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 450
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 150
+				}
+				log = "AOH|bal|war|id=P4C tag=BUL divs=11"
+			}
+		}
+	}
+}
+aoh_bal_P6_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P6_done }
+		}
+		set_global_flag = aoh_bal_P6_done
+		if = {
+			limit = { country_exists = GER }
+			GER = {
+				load_oob = "GER_aoh_bal_P6"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 23520
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 3400
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 850
+				}
+				log = "AOH|bal|war|id=P6 tag=GER divs=42"
+			}
+		}
+	}
+}
+aoh_bal_P6a_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P6a_done }
+		}
+		set_global_flag = aoh_bal_P6a_done
+		if = {
+			limit = { country_exists = UKR }
+			UKR = {
+				load_oob = "UKR_aoh_bal_P6a"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 18720
+					producer = UKR
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 350
+					producer = UKR
+				}
+				log = "AOH|bal|war|id=P6a tag=UKR divs=26"
+			}
+		}
+	}
+}
+aoh_bal_P6aU_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P6aU_done }
+		}
+		set_global_flag = aoh_bal_P6aU_done
+		if = {
+			limit = { country_exists = UKR }
+			UKR = {
+				load_oob = "UKR_aoh_bal_P6aU"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 18720
+					producer = UKR
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 350
+					producer = UKR
+				}
+				log = "AOH|bal|war|id=P6aU tag=UKR divs=26"
+			}
+		}
+	}
+}
+aoh_bal_P7_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P7_done }
+		}
+		set_global_flag = aoh_bal_P7_done
+		if = {
+			limit = { country_exists = DEN }
+			DEN = {
+				load_oob = "DEN_aoh_bal_P7"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 1440
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 120
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 60
+				}
+				log = "AOH|bal|war|id=P7 tag=DEN divs=3"
+			}
+		}
+		if = {
+			limit = { country_exists = NOR }
+			NOR = {
+				load_oob = "NOR_aoh_bal_P7"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 1920
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 160
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 80
+				}
+				log = "AOH|bal|war|id=P7 tag=NOR divs=4"
+			}
+		}
+		if = {
+			limit = { country_exists = SWE }
+			SWE = {
+				load_oob = "SWE_aoh_bal_P7"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 2400
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 200
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 100
+				}
+				log = "AOH|bal|war|id=P7 tag=SWE divs=5"
+			}
+		}
+	}
+}
+aoh_bal_P8_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_P8_done }
+		}
+		set_global_flag = aoh_bal_P8_done
+		if = {
+			limit = { country_exists = EST }
+			EST = {
+				load_oob = "EST_aoh_bal_P8"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 3360
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 300
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 150
+				}
+				log = "AOH|bal|war|id=P8 tag=EST divs=7"
+			}
+		}
+		if = {
+			limit = { country_exists = FIN }
+			FIN = {
+				load_oob = "FIN_aoh_bal_P8"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 8160
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 700
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 350
+				}
+				log = "AOH|bal|war|id=P8 tag=FIN divs=17"
+			}
+		}
+		if = {
+			limit = { country_exists = LAT }
+			LAT = {
+				load_oob = "LAT_aoh_bal_P8"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 3360
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 300
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 150
+				}
+				log = "AOH|bal|war|id=P8 tag=LAT divs=7"
+			}
+		}
+		if = {
+			limit = { country_exists = LIT }
+			LIT = {
+				load_oob = "LIT_aoh_bal_P8"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 2880
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 250
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 120
+				}
+				log = "AOH|bal|war|id=P8 tag=LIT divs=6"
+			}
+		}
+	}
+}
+aoh_bal_start_log = { log = "AOH|bal|start|tag=UKR divs=16" }

@@ -174,3 +174,37 @@ SOV_s3a_cat = {
 		ai_will_do = { factor = 0 }
 	}
 }
+SOV_ret_cat = {
+	SOV_ret_hasten_lenin = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 75
+		fire_only_once = yes
+		visible = { has_active_mission = SOV_mis_ret_lenin }
+		available = {
+			has_active_mission = SOV_mis_ret_lenin
+			NOT = { has_stability < 0.35 }
+		}
+		complete_effect = {
+			remove_mission = SOV_mis_ret_lenin
+			add_stability = -0.05
+			SOV_ret_g_outcome = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	SOV_ret_hasten_marx = {
+		icon = GFX_decision_generic_construction
+		cost = 75
+		fire_only_once = yes
+		visible = { has_active_mission = SOV_mis_ret_marx }
+		available = {
+			has_active_mission = SOV_mis_ret_marx
+			NOT = { has_stability < 0.35 }
+		}
+		complete_effect = {
+			remove_mission = SOV_mis_ret_marx
+			add_stability = -0.05
+			SOV_ret_h_outcome = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

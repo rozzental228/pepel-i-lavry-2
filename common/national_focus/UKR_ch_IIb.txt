@@ -14,6 +14,686 @@ focus_tree = {
 	}
 	default = no
 	focus = {
+		id = UKR_dvIIb_odesa_port
+		icon = GFX_focus_UKR_dvIIb_odesa_port
+		x = 14
+		y = 1
+		cost = 7
+		prerequisite = { focus = UKR_bucharest }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 15
+		}
+		ai_will_do = {
+			factor = 12
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_civic
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_frontier_wall
+		icon = GFX_focus_UKR_dvIIb_frontier_wall
+		x = 18
+		y = 1
+		cost = 7
+		prerequisite = { focus = UKR_bucharest }
+		completion_reward = {
+			add_war_support = 0.03
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 300
+				producer = UKR
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_cossack
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_country_flag = UKR_regime_civic
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_sevastopol_base
+		icon = GFX_focus_UKR_dvIIb_sevastopol_base
+		x = 22
+		y = 1
+		cost = 8
+		prerequisite = { focus = UKR_bucharest }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			navy_experience = 20
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_delegation_office
+		icon = GFX_focus_UKR_dvIIb_delegation_office
+		x = 26
+		y = 1
+		cost = 5
+		prerequisite = { focus = UKR_bucharest }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 11
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 2
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_bukovina_oil
+		icon = GFX_focus_UKR_dvIIb_bukovina_oil
+		x = 14
+		y = 2
+		cost = 8
+		prerequisite = { focus = UKR_dvIIb_odesa_port }
+		mutually_exclusive = { focus = UKR_dvIIb_danube_barges }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = {
+			factor = 12
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_civic
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_danube_barges
+		icon = GFX_focus_UKR_dvIIb_danube_barges
+		x = 16
+		y = 2
+		cost = 6
+		prerequisite = { focus = UKR_dvIIb_odesa_port }
+		mutually_exclusive = { focus = UKR_dvIIb_bukovina_oil }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.02
+		}
+		ai_will_do = {
+			factor = 12
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_civic
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_corps_staff
+		icon = GFX_focus_UKR_dvIIb_corps_staff
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = UKR_dvIIb_frontier_wall }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = land_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_cossack
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_country_flag = UKR_regime_civic
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_coast_batteries
+		icon = GFX_focus_UKR_dvIIb_coast_batteries
+		x = 22
+		y = 2
+		cost = 6
+		prerequisite = { focus = UKR_dvIIb_sevastopol_base }
+		completion_reward = {
+			navy_experience = 15
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_cipher_bureau
+		icon = GFX_focus_UKR_dvIIb_cipher_bureau
+		x = 26
+		y = 2
+		cost = 6
+		prerequisite = { focus = UKR_dvIIb_delegation_office }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = electronics
+			}
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 11
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 2
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_western_rails
+		icon = GFX_focus_UKR_dvIIb_western_rails
+		x = 14
+		y = 3
+		cost = 8
+		prerequisite = {
+			focus = UKR_dvIIb_danube_barges
+			focus = UKR_dvIIb_bukovina_oil
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = UKR_dvi_IIb_ind
+		}
+		ai_will_do = {
+			factor = 12
+			modifier = {
+				factor = 2
+				has_war = no
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_civic
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_fighter_regiments
+		icon = GFX_focus_UKR_dvIIb_fighter_regiments
+		x = 18
+		y = 3
+		cost = 7
+		prerequisite = { focus = UKR_dvIIb_corps_staff }
+		mutually_exclusive = { focus = UKR_dvIIb_mountain_rifles }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 400
+				producer = UKR
+			}
+			air_experience = 20
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_cossack
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_country_flag = UKR_regime_civic
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_mountain_rifles
+		icon = GFX_focus_UKR_dvIIb_mountain_rifles
+		x = 20
+		y = 3
+		cost = 7
+		prerequisite = { focus = UKR_dvIIb_corps_staff }
+		mutually_exclusive = { focus = UKR_dvIIb_fighter_regiments }
+		completion_reward = {
+			add_manpower = 8000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = UKR
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_cossack
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_country_flag = UKR_regime_civic
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_harbour_mines
+		icon = GFX_focus_UKR_dvIIb_harbour_mines
+		x = 22
+		y = 3
+		cost = 7
+		prerequisite = { focus = UKR_dvIIb_coast_batteries }
+		mutually_exclusive = { focus = UKR_dvIIb_torpedo_boats }
+		completion_reward = {
+			navy_experience = 15
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_torpedo_boats
+		icon = GFX_focus_UKR_dvIIb_torpedo_boats
+		x = 24
+		y = 3
+		cost = 7
+		prerequisite = { focus = UKR_dvIIb_coast_batteries }
+		mutually_exclusive = { focus = UKR_dvIIb_harbour_mines }
+		completion_reward = {
+			navy_experience = 20
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = dd_tech
+			}
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.7
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_minority_councils
+		icon = GFX_focus_UKR_dvIIb_minority_councils
+		x = 26
+		y = 3
+		cost = 6
+		prerequisite = { focus = UKR_dvIIb_cipher_bureau }
+		mutually_exclusive = { focus = UKR_dvIIb_war_loan }
+		completion_reward = {
+			add_stability = 0.03
+			add_war_support = 0.02
+		}
+		ai_will_do = {
+			factor = 11
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 2
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_war_loan
+		icon = GFX_focus_UKR_dvIIb_war_loan
+		x = 28
+		y = 3
+		cost = 7
+		prerequisite = { focus = UKR_dvIIb_cipher_bureau }
+		mutually_exclusive = { focus = UKR_dvIIb_minority_councils }
+		completion_reward = {
+			add_political_power = 30
+			add_manpower = 4000
+		}
+		ai_will_do = {
+			factor = 11
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 2
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_airfield_net
+		icon = GFX_focus_UKR_dvIIb_airfield_net
+		x = 18
+		y = 4
+		cost = 8
+		prerequisite = {
+			focus = UKR_dvIIb_mountain_rifles
+			focus = UKR_dvIIb_fighter_regiments
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 15
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = cas_bomber
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 2.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_cossack
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 0.6
+				has_country_flag = UKR_regime_civic
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = UKR_dvIIb_tech_exchange
+		icon = GFX_focus_UKR_dvIIb_tech_exchange
+		x = 26
+		y = 4
+		cost = 8
+		prerequisite = {
+			focus = UKR_dvIIb_minority_councils
+			focus = UKR_dvIIb_war_loan
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = motorized_equipment
+			}
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 11
+			modifier = {
+				factor = 3
+				has_stability < 0.5
+			}
+			modifier = {
+				factor = 2
+				has_war_support < 0.4
+			}
+			modifier = {
+				factor = 1.4
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.3
+				has_country_flag = UKR_regime_civic
+			}
+		}
+	}
+	focus = {
 		id = UKR_cos_tavria
 		icon = GFX_goal_generic_occupy_states_coastal
 		x = 10
@@ -38,7 +718,21 @@ focus_tree = {
 			}
 		}
 		completion_reward = { country_event = aoh_ukr.355 }
-		ai_will_do = { factor = 15 }
+		ai_will_do = {
+			factor = 15
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_cossack
+			}
+			modifier = {
+				factor = 1.5
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_war_support < 0.55 }
+			}
+		}
 	}
 	focus = {
 		id = UKR_bucharest
@@ -63,13 +757,30 @@ focus_tree = {
 				has_country_flag = aoh_tskip_2
 			}
 		}
-		completion_reward = { country_event = aoh_ukr.204 }
-		ai_will_do = { factor = 10 }
+		completion_reward = {
+			country_event = aoh_ukr.204
+			add_political_power = 15
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_s2_u_P4c
 		icon = GFX_goal_generic_dangerous_deal
-		x = 5
+		x = 6
 		y = 2
 		cost = 3
 		prerequisite = { focus = UKR_bucharest }
@@ -92,12 +803,30 @@ focus_tree = {
 			aoh_war_P4C_start = yes
 			set_country_flag = UKR_p4_started
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_u_P4
 		icon = GFX_focus_UKR_u_P4
-		x = 7
+		x = 8
 		y = 2
 		cost = 3
 		prerequisite = { focus = UKR_bucharest }
@@ -119,12 +848,30 @@ focus_tree = {
 			aoh_war_P4_start = yes
 			set_country_flag = UKR_p4_started
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_p4_terms
 		icon = GFX_goal_generic_forceful_treaty
-		x = 5
+		x = 6
 		y = 3
 		cost = 3
 		prerequisite = {
@@ -185,12 +932,26 @@ focus_tree = {
 				set_global_flag = UKR_balkan_alone
 			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_u_P5
 		icon = GFX_focus_UKR_u_P5
-		x = 4
+		x = 6
 		y = 4
 		cost = 3
 		prerequisite = { focus = UKR_p4_terms }
@@ -202,22 +963,44 @@ focus_tree = {
 				value = 3
 				compare = greater_than_or_equals
 			}
-			aoh_war_P5_is_waiting = yes
+			OR = {
+				aoh_war_P5_is_waiting = yes
+				aoh_war_P5_is_running = yes
+			}
 			aoh_war_P5U_is_waiting = yes
 			NOT = { has_country_flag = aoh_slot_busy }
 			NOT = { has_country_flag = UKR_balkan_alone }
+			NOT = { aoh_war_P5_is_joined = yes }
 		}
 		completion_reward = {
 			aoh_war_P5U_skip = yes
 			aoh_war_P5_start = yes
 			set_country_flag = UKR_p5_started
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_s2_u_P5u
 		icon = GFX_goal_generic_occupy_states_ongoing_war
-		x = 6
+		x = 8
 		y = 4
 		cost = 3
 		prerequisite = { focus = UKR_p4_terms }
@@ -239,12 +1022,30 @@ focus_tree = {
 			aoh_war_P5U_start = yes
 			set_country_flag = UKR_p5_started
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_rome_protocol
 		icon = GFX_goal_generic_military_deal
-		x = 5
+		x = 6
 		y = 5
 		cost = 3
 		prerequisite = {
@@ -266,13 +1067,28 @@ focus_tree = {
 				country_event = aoh_ukr.208
 			}
 			else = { country_event = aoh_ukr.207 }
+			add_stability = 0.01
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_s2_u_balk
 		icon = GFX_goal_generic_territory_or_war
-		x = 6
+		x = 12
 		y = 6
 		cost = 2
 		prerequisite = { focus = UKR_rome_protocol }
@@ -288,7 +1104,21 @@ focus_tree = {
 			NOT = { has_country_flag = aoh_slot_busy }
 		}
 		completion_reward = { aoh_war_BALK_start = yes }
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+		}
 	}
 	focus = {
 		id = UKR_het_bessar
@@ -329,12 +1159,26 @@ focus_tree = {
 				country_event = aoh_ukr.406
 			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.4
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_warsaw
 		icon = GFX_goal_generic_political_pressure
-		x = 4
+		x = 6
 		y = 6
 		cost = 4
 		prerequisite = { focus = UKR_rome_protocol }
@@ -355,13 +1199,28 @@ focus_tree = {
 				}
 				country_event = aoh_ukr.210
 			}
+			add_political_power = 10
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_u_P6a
 		icon = GFX_focus_UKR_u_P6a
-		x = 2
+		x = 6
 		y = 7
 		cost = 3
 		prerequisite = { focus = UKR_warsaw }
@@ -378,22 +1237,44 @@ focus_tree = {
 				value = 3
 				compare = greater_than_or_equals
 			}
-			aoh_war_P6a_is_waiting = yes
+			OR = {
+				aoh_war_P6a_is_waiting = yes
+				aoh_war_P6a_is_running = yes
+			}
 			aoh_war_P6aU_is_waiting = yes
 			NOT = { has_country_flag = aoh_slot_busy }
 			has_country_flag = UKR_p6a_partner
+			NOT = { aoh_war_P6a_is_joined = yes }
 		}
 		completion_reward = {
 			aoh_war_P6aU_skip = yes
 			aoh_war_P6a_start = yes
 			set_country_flag = UKR_p6a_started
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_s2_u_P6u
 		icon = GFX_goal_generic_occupy_states_coastal
-		x = 4
+		x = 10
 		y = 7
 		cost = 3
 		prerequisite = { focus = UKR_warsaw }
@@ -420,7 +1301,25 @@ focus_tree = {
 			aoh_war_P6aU_start = yes
 			set_country_flag = UKR_p6a_started
 		}
-		ai_will_do = { factor = 100 }
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_het_polissia
@@ -449,7 +1348,21 @@ focus_tree = {
 				country_event = aoh_ukr.405
 			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.4
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 1.2
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_civ_plebs
@@ -496,12 +1409,26 @@ focus_tree = {
 				country_event = aoh_ukr.304
 			}
 		}
-		ai_will_do = { factor = 40 }
+		ai_will_do = {
+			factor = 40
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_civic
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.55 }
+			}
+			modifier = {
+				factor = 0.7
+				has_war = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_s2_final
 		icon = GFX_focus_UKR_s2_final
-		x = 6
+		x = 8
 		y = 7
 		cost = 4
 		prerequisite = { focus = UKR_warsaw }
@@ -550,13 +1477,59 @@ focus_tree = {
 			}
 			country_event = aoh_ukr.211
 			aoh_chapter_3_close = yes
+			if = {
+				limit = { has_country_flag = UKR_regime_civic }
+				if = {
+					limit = { has_idea = UKR_dvc_IIb_civ }
+					remove_ideas = UKR_dvc_IIb_civ
+				}
+				add_ideas = UKR_dvc_III_civ
+			}
+			if = {
+				limit = { has_country_flag = UKR_regime_cossack }
+				if = {
+					limit = { has_idea = UKR_dvc_IIb_cos }
+					remove_ideas = UKR_dvc_IIb_cos
+				}
+				add_ideas = UKR_dvc_III_cos
+			}
+			if = {
+				limit = { has_country_flag = UKR_regime_hetman }
+				if = {
+					limit = { has_idea = UKR_dvc_IIb_het }
+					remove_ideas = UKR_dvc_IIb_het
+				}
+				add_ideas = UKR_dvc_III_het
+			}
+			if = {
+				limit = { has_country_flag = UKR_regime_monomakh }
+				if = {
+					limit = { has_idea = UKR_dvc_IIb_mono }
+					remove_ideas = UKR_dvc_IIb_mono
+				}
+				add_ideas = UKR_dvc_III_mono
+			}
 		}
-		ai_will_do = { factor = 10 }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 1.3
+				has_war = no
+			}
+			modifier = {
+				factor = 1.2
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 0.8
+				has_stability < 0.35
+			}
+		}
 	}
 	focus = {
 		id = UKR_civ_minor
 		icon = GFX_goal_generic_scientific_exchange
-		x = 3
+		x = 4
 		y = 2
 		cost = 5
 		prerequisite = { focus = UKR_civ_plebs }
@@ -581,12 +1554,25 @@ focus_tree = {
 			if = {
 				limit = {
 					92 = { is_owned_by = ROOT }
-					94 = { is_owned_by = ROOT }
 				}
 				country_event = aoh_ukr.305
 			}
 			else = { country_event = aoh_ukr.306 }
 		}
-		ai_will_do = { factor = 20 }
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_civic
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_stability < 0.55 }
+			}
+			modifier = {
+				factor = 0.7
+				has_war = yes
+			}
+		}
 	}
 }

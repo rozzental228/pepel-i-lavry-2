@@ -1,0 +1,57 @@
+ideas = {
+	country = {
+		CHI_tea_vertical = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.06
+				stability_factor = 0.02
+				consumer_goods_factor = 0.02
+			}
+		}
+		CHI_tea_steeping = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+		CHI_tea_canon_press = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.08
+				research_speed_factor = 0.03
+				stability_factor = -0.01
+			}
+		}
+		CHI_tea_oolong_rep = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = -0.08
+				consumer_goods_factor = -0.03
+			}
+		}
+		CHI_tea_puerh_emirate = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				conscription_factor = 0.15
+				war_support_factor = 0.08
+				stability_factor = -0.1
+			}
+		}
+		CHI_tea_hu_council = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+	}
+}

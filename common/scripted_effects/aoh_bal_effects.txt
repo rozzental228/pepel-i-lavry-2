@@ -156,31 +156,6 @@ aoh_bal_P6a_declare = {
 		}
 	}
 }
-aoh_bal_P6aU_declare = {
-	if = {
-		limit = {
-			NOT = { has_global_flag = aoh_bal_P6aU_done }
-		}
-		set_global_flag = aoh_bal_P6aU_done
-		if = {
-			limit = { country_exists = UKR }
-			UKR = {
-				load_oob = "UKR_aoh_bal_P6aU"
-				add_equipment_to_stockpile = {
-					type = infantry_equipment_1
-					amount = 18720
-					producer = UKR
-				}
-				add_equipment_to_stockpile = {
-					type = support_equipment_1
-					amount = 350
-					producer = UKR
-				}
-				log = "AOH|bal|war|id=P6aU tag=UKR divs=26"
-			}
-		}
-	}
-}
 aoh_bal_P7_declare = {
 	if = {
 		limit = {
@@ -326,6 +301,33 @@ aoh_bal_P8_declare = {
 					amount = 120
 				}
 				log = "AOH|bal|war|id=P8 tag=LIT divs=6"
+			}
+		}
+	}
+}
+aoh_bal_WK_ITA_declare = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_bal_WK_ITA_done }
+		}
+		set_global_flag = aoh_bal_WK_ITA_done
+		if = {
+			limit = { country_exists = ITA }
+			ITA = {
+				load_oob = "ITA_aoh_bal_WK_ITA"
+				add_equipment_to_stockpile = {
+					type = infantry_equipment_1
+					amount = 9600
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 400
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = 200
+				}
+				log = "AOH|bal|war|id=WK_ITA tag=ITA divs=20"
 			}
 		}
 	}

@@ -101,6 +101,10 @@ spriteTypes = {
 		texturefile = "gfx/aoh/panels/CHI_mandate.dds"
 	}
 	spriteType = {
+		name = "GFX_aoh_pn_CHI_tea_bg"
+		texturefile = "gfx/aoh/panels/CHI_tea.dds"
+	}
+	spriteType = {
 		name = "GFX_aoh_pn_ENG_crown_bg"
 		texturefile = "gfx/aoh/panels/ENG_crown.dds"
 	}

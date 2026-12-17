@@ -2991,6 +2991,49 @@ country_event = {
 	}
 }
 country_event = {
+	id = aoh_ger.844
+	title = aoh_ger.844.t
+	desc = aoh_ger.844.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.844.oa
+		set_country_flag = GER_p6au_straits_noted
+		add_political_power = 10
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.844.ob
+		set_country_flag = GER_p6au_straits_dispute
+		add_stability = -0.01
+		add_war_support = 0.02
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
+	id = aoh_ger.845
+	title = aoh_ger.845.t
+	desc = aoh_ger.845.d
+	picture = GFX_report_event_generic_conference
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = GER }
+	option = {
+		name = aoh_ger.845.oa
+		set_country_flag = GER_p6au_straits_held
+		add_political_power = 5
+		ai_chance = { factor = 3 }
+	}
+	option = {
+		name = aoh_ger.845.ob
+		set_country_flag = GER_p6au_straits_probe
+		add_war_support = 0.01
+		ai_chance = { factor = 1 }
+	}
+}
+country_event = {
 	id = aoh_ger.960
 	title = aoh_ger.960.t
 	desc = aoh_ger.960.d

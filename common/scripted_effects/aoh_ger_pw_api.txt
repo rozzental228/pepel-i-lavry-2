@@ -430,6 +430,10 @@ GER_pw_civil_start_three = {
 GER_pw_cw_merge = {
 	every_country = {
 		limit = { has_country_flag = GER_cw_rebel }
+		transfer_units_fraction = {
+			target = GER
+			size = 1
+		}
 		every_owned_state = { set_state_owner_to = GER }
 	}
 	clr_country_flag = GER_civil_war
@@ -543,6 +547,7 @@ GER_pw_face_kai = {
 		ruling_party = democratic
 		elections_allowed = no
 	}
+	aoh_chr_on_GER_char_kaiser = yes
 	promote_character = GER_char_kaiser
 }
 GER_pw_front_table = {

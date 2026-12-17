@@ -718,6 +718,12 @@ focus_tree = {
 			PAL_unity_add = yes
 			country_event = aoh_pal.306
 			country_event = aoh_pal.322
+			if = {
+				limit = {
+					FRA = { exists = yes }
+				}
+				FRA = { country_event = aoh_fra.104 }
+			}
 		}
 		ai_will_do = {
 			factor = 20

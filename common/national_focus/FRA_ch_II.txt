@@ -638,17 +638,35 @@ focus_tree = {
 			OR = {
 				has_country_flag = FRA_in_latin_offer
 				has_country_flag = FRA_in_gallic_challenge
+				NOT = {
+					ITA = { exists = yes }
+				}
+				check_variable = {
+					var = global.aoh_step
+					value = 3
+					compare = greater_than_or_equals
+				}
+				has_global_flag = ITA_s2_passed
 			}
 		}
 		completion_reward = {
 			set_country_flag = FRA_s1_16_done
 			if = {
-				limit = { has_country_flag = FRA_in_latin_offer }
+				limit = {
+					has_country_flag = FRA_in_latin_offer
+					NOT = { has_global_flag = ITA_s2_passed }
+				}
 				country_event = aoh_fra.12
 			}
 			else = {
 				set_country_flag = FRA_rome_break
 				country_event = aoh_fra.116
+				if = {
+					limit = {
+						ITA = { exists = yes }
+					}
+					ITA = { country_event = aoh_ita.250 }
+				}
 			}
 			if = {
 				limit = {

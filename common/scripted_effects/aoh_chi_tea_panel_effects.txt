@@ -1,0 +1,304 @@
+CHI_tea_panel_init = {
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_tea_water }
+		}
+		set_variable = { CHI_tea_water = 50 }
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_tea_fire }
+		}
+		set_variable = { CHI_tea_fire = 50 }
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_tea_wind }
+		}
+		set_variable = { CHI_tea_wind = 50 }
+	}
+}
+CHI_tea_panel_recalc = {
+	if = {
+		limit = { has_country_flag = CHI_path_tea }
+		CHI_tea_panel_init = yes
+		clamp_variable = {
+			var = CHI_tea_water
+			min = 0
+			max = 100
+		}
+		clamp_variable = {
+			var = CHI_tea_fire
+			min = 0
+			max = 100
+		}
+		clamp_variable = {
+			var = CHI_tea_wind
+			min = 0
+			max = 100
+		}
+		if = {
+			limit = {
+				has_country_flag = CHI_tea_pride_fire
+				check_variable = { CHI_tea_fire < 65 }
+			}
+			clr_country_flag = CHI_tea_pride_fire
+		}
+		if = {
+			limit = {
+				has_country_flag = CHI_tea_draught
+				check_variable = { CHI_tea_wind < 65 }
+			}
+			clr_country_flag = CHI_tea_draught
+		}
+		if = {
+			limit = {
+				has_country_flag = CHI_tea_cold_lore
+				check_variable = { CHI_tea_water > 34 }
+			}
+			clr_country_flag = CHI_tea_cold_lore
+		}
+		if = {
+			limit = {
+				check_variable = { CHI_tea_water > 34 }
+				check_variable = { CHI_tea_water < 66 }
+				check_variable = { CHI_tea_fire > 34 }
+				check_variable = { CHI_tea_fire < 66 }
+				check_variable = { CHI_tea_wind > 34 }
+				check_variable = { CHI_tea_wind < 66 }
+			}
+			set_country_flag = CHI_tea_balanced
+			set_variable = { CHI_tea_state = 2 }
+		}
+		else = {
+			clr_country_flag = CHI_tea_balanced
+			set_variable = { CHI_tea_state = 1 }
+			if = {
+				limit = {
+					OR = {
+						check_variable = { CHI_tea_water < 20 }
+						check_variable = { CHI_tea_water > 80 }
+						check_variable = { CHI_tea_fire < 20 }
+						check_variable = { CHI_tea_fire > 80 }
+						check_variable = { CHI_tea_wind < 20 }
+						check_variable = { CHI_tea_wind > 80 }
+					}
+				}
+				set_variable = { CHI_tea_state = 0 }
+			}
+		}
+		set_variable = { CHI_tea_m_stab = CHI_tea_water }
+		subtract_from_variable = { CHI_tea_m_stab = 50 }
+		divide_variable = { CHI_tea_m_stab = 1000 }
+		set_variable = { CHI_tea_m_ind = CHI_tea_fire }
+		subtract_from_variable = { CHI_tea_m_ind = 50 }
+		divide_variable = { CHI_tea_m_ind = 800 }
+		set_variable = { CHI_tea_m_atk = CHI_tea_fire }
+		subtract_from_variable = { CHI_tea_m_atk = 50 }
+		divide_variable = { CHI_tea_m_atk = 1000 }
+		set_variable = { CHI_tea_m_trade = CHI_tea_wind }
+		subtract_from_variable = { CHI_tea_m_trade = 50 }
+		divide_variable = { CHI_tea_m_trade = 500 }
+		set_variable = { CHI_tea_m_pp = 0 }
+		set_variable = { CHI_tea_m_ws = 0 }
+		if = {
+			limit = { has_country_flag = CHI_tea_balanced }
+			set_variable = { CHI_tea_m_pp = 0.08 }
+		}
+		if = {
+			limit = { has_country_flag = CHI_tea_draught }
+			add_to_variable = { CHI_tea_m_pp = 0.05 }
+		}
+		if = {
+			limit = { has_country_flag = CHI_tea_pride_fire }
+			add_to_variable = { CHI_tea_m_ws = 0.04 }
+		}
+		if = {
+			limit = { has_country_flag = CHI_tea_cold_lore }
+			add_to_variable = { CHI_tea_m_stab = 0.04 }
+			add_to_variable = { CHI_tea_m_ws = 0.02 }
+		}
+		if = {
+			limit = {
+				check_variable = { global.num_days > CHI_tea_crisis_cd }
+			}
+			if = {
+				limit = {
+					check_variable = { CHI_tea_fire > 80 }
+				}
+				CHI_tea_panel_crisis_cd = yes
+				country_event = aoh_chi.9260
+			}
+			else_if = {
+				limit = {
+					check_variable = { CHI_tea_water < 20 }
+				}
+				CHI_tea_panel_crisis_cd = yes
+				country_event = aoh_chi.9261
+			}
+			else_if = {
+				limit = {
+					check_variable = { CHI_tea_wind > 80 }
+				}
+				CHI_tea_panel_crisis_cd = yes
+				country_event = aoh_chi.9262
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = CHI_tea_balanced
+				NOT = { has_country_flag = CHI_tea_balanced_seen }
+			}
+			set_country_flag = CHI_tea_balanced_seen
+			country_event = aoh_chi.9263
+		}
+	}
+}
+CHI_tea_panel_crisis_cd = {
+	set_variable = { CHI_tea_crisis_cd = global.num_days }
+	add_to_variable = { CHI_tea_crisis_cd = 45 }
+}
+CHI_tea_panel_boil = {
+	add_to_variable = { CHI_tea_fire = 10 }
+	add_to_variable = { CHI_tea_water = -4 }
+	CHI_tea_panel_recalc = yes
+}
+CHI_tea_panel_ladle = {
+	add_to_variable = { CHI_tea_water = 10 }
+	add_to_variable = { CHI_tea_fire = -4 }
+	CHI_tea_panel_recalc = yes
+}
+CHI_tea_panel_fan = {
+	add_to_variable = { CHI_tea_wind = 10 }
+	add_to_variable = { CHI_tea_water = -3 }
+	CHI_tea_panel_recalc = yes
+}
+CHI_tea_panel_lid = {
+	add_to_variable = { CHI_tea_wind = -10 }
+	add_to_variable = { CHI_tea_water = 3 }
+	CHI_tea_panel_recalc = yes
+}
+CHI_tea_panel_blow = {
+	add_to_variable = { CHI_tea_fire = -12 }
+	add_to_variable = { CHI_tea_water = 2 }
+	CHI_tea_panel_recalc = yes
+}
+CHI_tea_panel_stir = {
+	if = {
+		limit = {
+			check_variable = { CHI_tea_water > 55 }
+		}
+		add_to_variable = { CHI_tea_water = -6 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { CHI_tea_water < 45 }
+		}
+		add_to_variable = { CHI_tea_water = 6 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_tea_fire > 55 }
+		}
+		add_to_variable = { CHI_tea_fire = -6 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { CHI_tea_fire < 45 }
+		}
+		add_to_variable = { CHI_tea_fire = 6 }
+	}
+	if = {
+		limit = {
+			check_variable = { CHI_tea_wind > 55 }
+		}
+		add_to_variable = { CHI_tea_wind = -6 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { CHI_tea_wind < 45 }
+		}
+		add_to_variable = { CHI_tea_wind = 6 }
+	}
+	CHI_tea_panel_recalc = yes
+}
+CHI_tea_panel_divine_roll = {
+	random_list = {
+		30 = {
+			set_variable = { CHI_tea_div_res = 1 }
+		}
+		30 = {
+			set_variable = { CHI_tea_div_res = 2 }
+		}
+		20 = {
+			set_variable = { CHI_tea_div_res = 3 }
+		}
+		10 = {
+			set_variable = { CHI_tea_div_res = 4 }
+		}
+		10 = {
+			set_variable = { CHI_tea_div_res = 5 }
+		}
+	}
+}
+CHI_tea_panel_divine = {
+	set_variable = { CHI_tea_div_cd = global.num_days }
+	add_to_variable = { CHI_tea_div_cd = 45 }
+	clr_country_flag = CHI_tea_div_rerolled
+	CHI_tea_panel_divine_roll = yes
+	country_event = aoh_chi.9264
+}
+CHI_tea_panel_divine_apply = {
+	clr_country_flag = CHI_tea_div_rerolled
+	if = {
+		limit = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 1
+			}
+		}
+		army_experience = 25
+		add_war_support = 0.04
+		add_to_variable = { CHI_tea_fire = 5 }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 2
+			}
+		}
+		add_stability = 0.03
+		add_to_variable = { CHI_tea_wind = 5 }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 3
+			}
+		}
+		add_war_support = -0.03
+		add_to_variable = { CHI_tea_water = -5 }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 4
+			}
+		}
+		army_experience = 5
+	}
+	else = {
+		add_war_support = 0.06
+		add_political_power = 40
+		add_to_variable = { CHI_tea_water = 5 }
+	}
+	CHI_tea_panel_recalc = yes
+}
+CHI_tea_panel_divine_reroll = {
+	set_country_flag = CHI_tea_div_rerolled
+	CHI_tea_panel_divine_roll = yes
+	country_event = aoh_chi.9264
+}

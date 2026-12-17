@@ -474,6 +474,10 @@ focus_tree = {
 				}
 			}
 			navy_experience = 15
+			if = {
+				limit = { has_idea = ENG_idea_dvI_escort }
+				remove_ideas = ENG_idea_dvI_escort
+			}
 			add_ideas = ENG_idea_dvII_alexandria
 		}
 		ai_will_do = {

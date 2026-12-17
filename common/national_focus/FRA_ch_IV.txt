@@ -167,6 +167,10 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			if = {
+				limit = { has_idea = FRA_dv_ind_4 }
+				remove_ideas = FRA_dv_ind_4
+			}
 			add_ideas = FRA_dv_ind_5
 		}
 		ai_will_do = {

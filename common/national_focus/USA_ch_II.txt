@@ -249,6 +249,7 @@ focus_tree = {
 				}
 			}
 			add_stability = 0.01
+			USA_dv_clear_ind = yes
 			add_ideas = USA_dv_federal_mills
 		}
 		ai_will_do = {
@@ -694,6 +695,7 @@ focus_tree = {
 		prerequisite = { focus = USA_dvII_labor_truce }
 		completion_reward = {
 			add_political_power = 25
+			USA_dv_clear_pol = yes
 			add_ideas = USA_dv_press_pact
 		}
 		ai_will_do = {

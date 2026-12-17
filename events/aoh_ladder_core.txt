@@ -925,15 +925,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.55.a
-		aoh_war_W4_rung_up = yes
+		aoh_war_WK_ITA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.55.b
-		aoh_war_W4_backdown = yes
+		aoh_war_WK_ITA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.55.c
-		log = "AOH|ladder|wait|id=W4 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=WK_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -944,11 +944,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.56.a
-		aoh_war_W4_concede = yes
+		aoh_war_WK_ITA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.56.b
-		log = "AOH|ladder|wait|id=W4 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=WK_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -959,15 +959,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.57.a
-		aoh_war_W11k_rung_up = yes
+		aoh_war_W4_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.57.b
-		aoh_war_W11k_backdown = yes
+		aoh_war_W4_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.57.c
-		log = "AOH|ladder|wait|id=W11k by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W4 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -978,11 +978,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.58.a
-		aoh_war_W11k_concede = yes
+		aoh_war_W4_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.58.b
-		log = "AOH|ladder|wait|id=W11k by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W4 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -993,15 +993,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.59.a
-		aoh_war_W11k_USA_rung_up = yes
+		aoh_war_W11k_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.59.b
-		aoh_war_W11k_USA_backdown = yes
+		aoh_war_W11k_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.59.c
-		log = "AOH|ladder|wait|id=W11k_USA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1012,11 +1012,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.60.a
-		aoh_war_W11k_USA_concede = yes
+		aoh_war_W11k_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.60.b
-		log = "AOH|ladder|wait|id=W11k_USA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1027,15 +1027,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.61.a
-		aoh_war_W11k_FRA_rung_up = yes
+		aoh_war_W11k_USA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.61.b
-		aoh_war_W11k_FRA_backdown = yes
+		aoh_war_W11k_USA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.61.c
-		log = "AOH|ladder|wait|id=W11k_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_USA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1046,11 +1046,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.62.a
-		aoh_war_W11k_FRA_concede = yes
+		aoh_war_W11k_USA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.62.b
-		log = "AOH|ladder|wait|id=W11k_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_USA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1061,15 +1061,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.63.a
-		aoh_war_W11k_GER_rung_up = yes
+		aoh_war_W11k_FRA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.63.b
-		aoh_war_W11k_GER_backdown = yes
+		aoh_war_W11k_FRA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.63.c
-		log = "AOH|ladder|wait|id=W11k_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1080,11 +1080,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.64.a
-		aoh_war_W11k_GER_concede = yes
+		aoh_war_W11k_FRA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.64.b
-		log = "AOH|ladder|wait|id=W11k_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1095,15 +1095,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.65.a
-		aoh_war_W11k_ITA_rung_up = yes
+		aoh_war_W11k_GER_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.65.b
-		aoh_war_W11k_ITA_backdown = yes
+		aoh_war_W11k_GER_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.65.c
-		log = "AOH|ladder|wait|id=W11k_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1114,11 +1114,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.66.a
-		aoh_war_W11k_ITA_concede = yes
+		aoh_war_W11k_GER_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.66.b
-		log = "AOH|ladder|wait|id=W11k_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1129,15 +1129,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.67.a
-		aoh_war_P8_rung_up = yes
+		aoh_war_W11k_ITA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.67.b
-		aoh_war_P8_backdown = yes
+		aoh_war_W11k_ITA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.67.c
-		log = "AOH|ladder|wait|id=P8 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1148,11 +1148,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.68.a
-		aoh_war_P8_concede = yes
+		aoh_war_W11k_ITA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.68.b
-		log = "AOH|ladder|wait|id=P8 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11k_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1163,15 +1163,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.69.a
-		aoh_war_W8U_rung_up = yes
+		aoh_war_P8_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.69.b
-		aoh_war_W8U_backdown = yes
+		aoh_war_P8_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.69.c
-		log = "AOH|ladder|wait|id=W8U by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P8 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1182,11 +1182,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.70.a
-		aoh_war_W8U_concede = yes
+		aoh_war_P8_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.70.b
-		log = "AOH|ladder|wait|id=W8U by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P8 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1197,15 +1197,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.71.a
-		aoh_war_W8C_rung_up = yes
+		aoh_war_W8U_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.71.b
-		aoh_war_W8C_backdown = yes
+		aoh_war_W8U_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.71.c
-		log = "AOH|ladder|wait|id=W8C by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W8U by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1216,11 +1216,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.72.a
-		aoh_war_W8C_concede = yes
+		aoh_war_W8U_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.72.b
-		log = "AOH|ladder|wait|id=W8C by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W8U by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1231,15 +1231,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.73.a
-		aoh_war_W11g_UKR_rung_up = yes
+		aoh_war_W8C_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.73.b
-		aoh_war_W11g_UKR_backdown = yes
+		aoh_war_W8C_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.73.c
-		log = "AOH|ladder|wait|id=W11g_UKR by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W8C by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1250,11 +1250,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.74.a
-		aoh_war_W11g_UKR_concede = yes
+		aoh_war_W8C_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.74.b
-		log = "AOH|ladder|wait|id=W11g_UKR by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W8C by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1265,15 +1265,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.75.a
-		aoh_war_W11g_CHI_rung_up = yes
+		aoh_war_W11g_UKR_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.75.b
-		aoh_war_W11g_CHI_backdown = yes
+		aoh_war_W11g_UKR_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.75.c
-		log = "AOH|ladder|wait|id=W11g_CHI by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11g_UKR by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1284,11 +1284,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.76.a
-		aoh_war_W11g_CHI_concede = yes
+		aoh_war_W11g_UKR_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.76.b
-		log = "AOH|ladder|wait|id=W11g_CHI by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11g_UKR by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1299,15 +1299,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.77.a
-		aoh_war_W11h_UKR_rung_up = yes
+		aoh_war_W11g_CHI_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.77.b
-		aoh_war_W11h_UKR_backdown = yes
+		aoh_war_W11g_CHI_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.77.c
-		log = "AOH|ladder|wait|id=W11h_UKR by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11g_CHI by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1318,11 +1318,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.78.a
-		aoh_war_W11h_UKR_concede = yes
+		aoh_war_W11g_CHI_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.78.b
-		log = "AOH|ladder|wait|id=W11h_UKR by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11g_CHI by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1333,15 +1333,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.79.a
-		aoh_war_W11h_CHI_rung_up = yes
+		aoh_war_W11h_UKR_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.79.b
-		aoh_war_W11h_CHI_backdown = yes
+		aoh_war_W11h_UKR_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.79.c
-		log = "AOH|ladder|wait|id=W11h_CHI by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11h_UKR by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1352,11 +1352,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.80.a
-		aoh_war_W11h_CHI_concede = yes
+		aoh_war_W11h_UKR_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.80.b
-		log = "AOH|ladder|wait|id=W11h_CHI by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11h_UKR by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1367,15 +1367,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.81.a
-		aoh_war_W11f_SOV_rung_up = yes
+		aoh_war_W11h_CHI_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.81.b
-		aoh_war_W11f_SOV_backdown = yes
+		aoh_war_W11h_CHI_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.81.c
-		log = "AOH|ladder|wait|id=W11f_SOV by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11h_CHI by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1386,11 +1386,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.82.a
-		aoh_war_W11f_SOV_concede = yes
+		aoh_war_W11h_CHI_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.82.b
-		log = "AOH|ladder|wait|id=W11f_SOV by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11h_CHI by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1401,15 +1401,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.83.a
-		aoh_war_W11f_GER_rung_up = yes
+		aoh_war_W11f_SOV_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.83.b
-		aoh_war_W11f_GER_backdown = yes
+		aoh_war_W11f_SOV_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.83.c
-		log = "AOH|ladder|wait|id=W11f_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_SOV by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1420,11 +1420,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.84.a
-		aoh_war_W11f_GER_concede = yes
+		aoh_war_W11f_SOV_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.84.b
-		log = "AOH|ladder|wait|id=W11f_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_SOV by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1435,15 +1435,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.85.a
-		aoh_war_W11f_FRA_rung_up = yes
+		aoh_war_W11f_GER_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.85.b
-		aoh_war_W11f_FRA_backdown = yes
+		aoh_war_W11f_GER_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.85.c
-		log = "AOH|ladder|wait|id=W11f_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1454,11 +1454,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.86.a
-		aoh_war_W11f_FRA_concede = yes
+		aoh_war_W11f_GER_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.86.b
-		log = "AOH|ladder|wait|id=W11f_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1469,15 +1469,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.87.a
-		aoh_war_W11f_ITA_rung_up = yes
+		aoh_war_W11f_FRA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.87.b
-		aoh_war_W11f_ITA_backdown = yes
+		aoh_war_W11f_FRA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.87.c
-		log = "AOH|ladder|wait|id=W11f_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1488,11 +1488,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.88.a
-		aoh_war_W11f_ITA_concede = yes
+		aoh_war_W11f_FRA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.88.b
-		log = "AOH|ladder|wait|id=W11f_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1503,15 +1503,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.89.a
-		aoh_war_P4_rung_up = yes
+		aoh_war_W11f_ITA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.89.b
-		aoh_war_P4_backdown = yes
+		aoh_war_W11f_ITA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.89.c
-		log = "AOH|ladder|wait|id=P4 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1522,11 +1522,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.90.a
-		aoh_war_P4_concede = yes
+		aoh_war_W11f_ITA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.90.b
-		log = "AOH|ladder|wait|id=P4 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11f_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1537,15 +1537,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.91.a
-		aoh_war_P4C_rung_up = yes
+		aoh_war_P4_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.91.b
-		aoh_war_P4C_backdown = yes
+		aoh_war_P4_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.91.c
-		log = "AOH|ladder|wait|id=P4C by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P4 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1556,11 +1556,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.92.a
-		aoh_war_P4C_concede = yes
+		aoh_war_P4_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.92.b
-		log = "AOH|ladder|wait|id=P4C by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P4 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1571,15 +1571,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.93.a
-		aoh_war_P5_rung_up = yes
+		aoh_war_P4C_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.93.b
-		aoh_war_P5_backdown = yes
+		aoh_war_P4C_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.93.c
-		log = "AOH|ladder|wait|id=P5 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P4C by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1590,11 +1590,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.94.a
-		aoh_war_P5_concede = yes
+		aoh_war_P4C_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.94.b
-		log = "AOH|ladder|wait|id=P5 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P4C by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1605,15 +1605,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.95.a
-		aoh_war_P5U_rung_up = yes
+		aoh_war_P5_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.95.b
-		aoh_war_P5U_backdown = yes
+		aoh_war_P5_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.95.c
-		log = "AOH|ladder|wait|id=P5U by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P5 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1624,11 +1624,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.96.a
-		aoh_war_P5U_concede = yes
+		aoh_war_P5_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.96.b
-		log = "AOH|ladder|wait|id=P5U by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P5 by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1639,15 +1639,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.97.a
-		aoh_war_P6a_rung_up = yes
+		aoh_war_P5U_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.97.b
-		aoh_war_P6a_backdown = yes
+		aoh_war_P5U_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.97.c
-		log = "AOH|ladder|wait|id=P6a by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P5U by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1658,11 +1658,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.98.a
-		aoh_war_P6a_concede = yes
+		aoh_war_P5U_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.98.b
-		log = "AOH|ladder|wait|id=P6a by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P5U by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1673,15 +1673,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.99.a
-		aoh_war_P6aU_rung_up = yes
+		aoh_war_P6a_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.99.b
-		aoh_war_P6aU_backdown = yes
+		aoh_war_P6a_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.99.c
-		log = "AOH|ladder|wait|id=P6aU by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P6a by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1692,11 +1692,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.100.a
-		aoh_war_P6aU_concede = yes
+		aoh_war_P6a_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.100.b
-		log = "AOH|ladder|wait|id=P6aU by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P6a by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1707,15 +1707,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.101.a
-		aoh_war_BALK_rung_up = yes
+		aoh_war_P6aU_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.101.b
-		aoh_war_BALK_backdown = yes
+		aoh_war_P6aU_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.101.c
-		log = "AOH|ladder|wait|id=BALK by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P6aU by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1726,11 +1726,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.102.a
-		aoh_war_BALK_concede = yes
+		aoh_war_P6aU_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.102.b
-		log = "AOH|ladder|wait|id=BALK by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=P6aU by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1741,15 +1741,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.103.a
-		aoh_war_W7_SOV_rung_up = yes
+		aoh_war_BALK_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.103.b
-		aoh_war_W7_SOV_backdown = yes
+		aoh_war_BALK_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.103.c
-		log = "AOH|ladder|wait|id=W7_SOV by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=BALK by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1760,11 +1760,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.104.a
-		aoh_war_W7_SOV_concede = yes
+		aoh_war_BALK_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.104.b
-		log = "AOH|ladder|wait|id=W7_SOV by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=BALK by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1775,15 +1775,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.105.a
-		aoh_war_W9A_GER_rung_up = yes
+		aoh_war_W7_SOV_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.105.b
-		aoh_war_W9A_GER_backdown = yes
+		aoh_war_W7_SOV_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.105.c
-		log = "AOH|ladder|wait|id=W9A_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W7_SOV by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1794,11 +1794,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.106.a
-		aoh_war_W9A_GER_concede = yes
+		aoh_war_W7_SOV_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.106.b
-		log = "AOH|ladder|wait|id=W9A_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W7_SOV by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1809,15 +1809,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.107.a
-		aoh_war_W9A_FRA_rung_up = yes
+		aoh_war_W9A_GER_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.107.b
-		aoh_war_W9A_FRA_backdown = yes
+		aoh_war_W9A_GER_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.107.c
-		log = "AOH|ladder|wait|id=W9A_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9A_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1828,11 +1828,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.108.a
-		aoh_war_W9A_FRA_concede = yes
+		aoh_war_W9A_GER_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.108.b
-		log = "AOH|ladder|wait|id=W9A_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9A_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1843,15 +1843,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.109.a
-		aoh_war_W9A_ITA_rung_up = yes
+		aoh_war_W9A_FRA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.109.b
-		aoh_war_W9A_ITA_backdown = yes
+		aoh_war_W9A_FRA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.109.c
-		log = "AOH|ladder|wait|id=W9A_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9A_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1862,11 +1862,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.110.a
-		aoh_war_W9A_ITA_concede = yes
+		aoh_war_W9A_FRA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.110.b
-		log = "AOH|ladder|wait|id=W9A_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9A_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1877,15 +1877,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.111.a
-		aoh_war_W9B_FRA_rung_up = yes
+		aoh_war_W9A_ITA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.111.b
-		aoh_war_W9B_FRA_backdown = yes
+		aoh_war_W9A_ITA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.111.c
-		log = "AOH|ladder|wait|id=W9B_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9A_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1896,11 +1896,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.112.a
-		aoh_war_W9B_FRA_concede = yes
+		aoh_war_W9A_ITA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.112.b
-		log = "AOH|ladder|wait|id=W9B_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9A_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1911,15 +1911,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.113.a
-		aoh_war_W9B_GER_rung_up = yes
+		aoh_war_W9B_FRA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.113.b
-		aoh_war_W9B_GER_backdown = yes
+		aoh_war_W9B_FRA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.113.c
-		log = "AOH|ladder|wait|id=W9B_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1930,11 +1930,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.114.a
-		aoh_war_W9B_GER_concede = yes
+		aoh_war_W9B_FRA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.114.b
-		log = "AOH|ladder|wait|id=W9B_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1945,15 +1945,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.115.a
-		aoh_war_W9B_ITA_rung_up = yes
+		aoh_war_W9B_GER_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.115.b
-		aoh_war_W9B_ITA_backdown = yes
+		aoh_war_W9B_GER_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.115.c
-		log = "AOH|ladder|wait|id=W9B_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1964,11 +1964,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.116.a
-		aoh_war_W9B_ITA_concede = yes
+		aoh_war_W9B_GER_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.116.b
-		log = "AOH|ladder|wait|id=W9B_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1979,15 +1979,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.117.a
-		aoh_war_W9B_ENG_rung_up = yes
+		aoh_war_W9B_ITA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.117.b
-		aoh_war_W9B_ENG_backdown = yes
+		aoh_war_W9B_ITA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.117.c
-		log = "AOH|ladder|wait|id=W9B_ENG by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1998,11 +1998,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.118.a
-		aoh_war_W9B_ENG_concede = yes
+		aoh_war_W9B_ITA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.118.b
-		log = "AOH|ladder|wait|id=W9B_ENG by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2013,15 +2013,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.119.a
-		aoh_war_W11j_FRA_rung_up = yes
+		aoh_war_W9B_ENG_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.119.b
-		aoh_war_W11j_FRA_backdown = yes
+		aoh_war_W9B_ENG_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.119.c
-		log = "AOH|ladder|wait|id=W11j_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_ENG by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2032,11 +2032,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.120.a
-		aoh_war_W11j_FRA_concede = yes
+		aoh_war_W9B_ENG_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.120.b
-		log = "AOH|ladder|wait|id=W11j_FRA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W9B_ENG by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2047,15 +2047,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.121.a
-		aoh_war_W11j_GER_rung_up = yes
+		aoh_war_W11j_FRA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.121.b
-		aoh_war_W11j_GER_backdown = yes
+		aoh_war_W11j_FRA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.121.c
-		log = "AOH|ladder|wait|id=W11j_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2066,11 +2066,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.122.a
-		aoh_war_W11j_GER_concede = yes
+		aoh_war_W11j_FRA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.122.b
-		log = "AOH|ladder|wait|id=W11j_GER by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_FRA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2081,15 +2081,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.123.a
-		aoh_war_W11j_ITA_rung_up = yes
+		aoh_war_W11j_GER_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.123.b
-		aoh_war_W11j_ITA_backdown = yes
+		aoh_war_W11j_GER_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.123.c
-		log = "AOH|ladder|wait|id=W11j_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2100,11 +2100,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.124.a
-		aoh_war_W11j_ITA_concede = yes
+		aoh_war_W11j_GER_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.124.b
-		log = "AOH|ladder|wait|id=W11j_ITA by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_GER by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2115,15 +2115,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.125.a
-		aoh_war_W11j_ENG_rung_up = yes
+		aoh_war_W11j_ITA_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.125.b
-		aoh_war_W11j_ENG_backdown = yes
+		aoh_war_W11j_ITA_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.125.c
-		log = "AOH|ladder|wait|id=W11j_ENG by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2134,11 +2134,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.126.a
-		aoh_war_W11j_ENG_concede = yes
+		aoh_war_W11j_ITA_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.126.b
-		log = "AOH|ladder|wait|id=W11j_ENG by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_ITA by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2149,15 +2149,15 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.127.a
-		aoh_war_T1_rung_up = yes
+		aoh_war_W11j_ENG_rung_up = yes
 	}
 	option = {
 		name = aoh_ladder_core.127.b
-		aoh_war_T1_backdown = yes
+		aoh_war_W11j_ENG_backdown = yes
 	}
 	option = {
 		name = aoh_ladder_core.127.c
-		log = "AOH|ladder|wait|id=T1 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_ENG by=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -2168,146 +2168,10 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_ladder_core.128.a
-		aoh_war_T1_concede = yes
+		aoh_war_W11j_ENG_concede = yes
 	}
 	option = {
 		name = aoh_ladder_core.128.b
-		log = "AOH|ladder|wait|id=T1 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.129
-	title = aoh_ladder_core.129.t
-	desc = aoh_ladder_core.129.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.129.a
-		aoh_war_T2_rung_up = yes
-	}
-	option = {
-		name = aoh_ladder_core.129.b
-		aoh_war_T2_backdown = yes
-	}
-	option = {
-		name = aoh_ladder_core.129.c
-		log = "AOH|ladder|wait|id=T2 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.130
-	title = aoh_ladder_core.130.t
-	desc = aoh_ladder_core.130.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.130.a
-		aoh_war_T2_concede = yes
-	}
-	option = {
-		name = aoh_ladder_core.130.b
-		log = "AOH|ladder|wait|id=T2 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.131
-	title = aoh_ladder_core.131.t
-	desc = aoh_ladder_core.131.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.131.a
-		aoh_war_T3_rung_up = yes
-	}
-	option = {
-		name = aoh_ladder_core.131.b
-		aoh_war_T3_backdown = yes
-	}
-	option = {
-		name = aoh_ladder_core.131.c
-		log = "AOH|ladder|wait|id=T3 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.132
-	title = aoh_ladder_core.132.t
-	desc = aoh_ladder_core.132.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.132.a
-		aoh_war_T3_concede = yes
-	}
-	option = {
-		name = aoh_ladder_core.132.b
-		log = "AOH|ladder|wait|id=T3 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.133
-	title = aoh_ladder_core.133.t
-	desc = aoh_ladder_core.133.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.133.a
-		aoh_war_T5_rung_up = yes
-	}
-	option = {
-		name = aoh_ladder_core.133.b
-		aoh_war_T5_backdown = yes
-	}
-	option = {
-		name = aoh_ladder_core.133.c
-		log = "AOH|ladder|wait|id=T5 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.134
-	title = aoh_ladder_core.134.t
-	desc = aoh_ladder_core.134.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.134.a
-		aoh_war_T5_concede = yes
-	}
-	option = {
-		name = aoh_ladder_core.134.b
-		log = "AOH|ladder|wait|id=T5 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.135
-	title = aoh_ladder_core.135.t
-	desc = aoh_ladder_core.135.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.135.a
-		aoh_war_T6_rung_up = yes
-	}
-	option = {
-		name = aoh_ladder_core.135.b
-		aoh_war_T6_backdown = yes
-	}
-	option = {
-		name = aoh_ladder_core.135.c
-		log = "AOH|ladder|wait|id=T6 by=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_ladder_core.136
-	title = aoh_ladder_core.136.t
-	desc = aoh_ladder_core.136.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_ladder_core.136.a
-		aoh_war_T6_concede = yes
-	}
-	option = {
-		name = aoh_ladder_core.136.b
-		log = "AOH|ladder|wait|id=T6 by=[ROOT.GetTag]"
+		log = "AOH|ladder|wait|id=W11j_ENG by=[ROOT.GetTag]"
 	}
 }

@@ -162,6 +162,41 @@ aoh_war_W2_B_controls = {
 				is_subject_of = SIK
 			}
 		}
+		is_controlled_by = GDC
+		controller = {
+			OR = {
+				is_in_faction_with = GDC
+				is_subject_of = GDC
+			}
+		}
+		is_controlled_by = KHM
+		controller = {
+			OR = {
+				is_in_faction_with = KHM
+				is_subject_of = KHM
+			}
+		}
+		is_controlled_by = HBC
+		controller = {
+			OR = {
+				is_in_faction_with = HBC
+				is_subject_of = HBC
+			}
+		}
+		is_controlled_by = SIC
+		controller = {
+			OR = {
+				is_in_faction_with = SIC
+				is_subject_of = SIC
+			}
+		}
+		is_controlled_by = SND
+		controller = {
+			OR = {
+				is_in_faction_with = SND
+				is_subject_of = SND
+			}
+		}
 	}
 }
 aoh_war_W2_is_joined = {
@@ -216,6 +251,55 @@ aoh_war_W3_A_controls = {
 				is_subject_of = SIK
 			}
 		}
+		is_controlled_by = XSM
+		controller = {
+			OR = {
+				is_in_faction_with = XSM
+				is_subject_of = XSM
+			}
+		}
+		is_controlled_by = NXM
+		controller = {
+			OR = {
+				is_in_faction_with = NXM
+				is_subject_of = NXM
+			}
+		}
+		is_controlled_by = GSM
+		controller = {
+			OR = {
+				is_in_faction_with = GSM
+				is_subject_of = GSM
+			}
+		}
+		is_controlled_by = KHM
+		controller = {
+			OR = {
+				is_in_faction_with = KHM
+				is_subject_of = KHM
+			}
+		}
+		is_controlled_by = XIC
+		controller = {
+			OR = {
+				is_in_faction_with = XIC
+				is_subject_of = XIC
+			}
+		}
+		is_controlled_by = HBC
+		controller = {
+			OR = {
+				is_in_faction_with = HBC
+				is_subject_of = HBC
+			}
+		}
+		is_controlled_by = SND
+		controller = {
+			OR = {
+				is_in_faction_with = SND
+				is_subject_of = SND
+			}
+		}
 	}
 }
 aoh_war_W3_B_controls = {
@@ -241,6 +325,20 @@ aoh_war_W3_B_controls = {
 				is_subject_of = YUN
 			}
 		}
+		is_controlled_by = GDC
+		controller = {
+			OR = {
+				is_in_faction_with = GDC
+				is_subject_of = GDC
+			}
+		}
+		is_controlled_by = SIC
+		controller = {
+			OR = {
+				is_in_faction_with = SIC
+				is_subject_of = SIC
+			}
+		}
 	}
 }
 aoh_war_W3_is_joined = {
@@ -258,12 +356,48 @@ aoh_war_W3_is_joined = {
 			has_global_flag = aoh_war_W3_joined_SIK
 		}
 		AND = {
+			tag = XSM
+			has_global_flag = aoh_war_W3_joined_XSM
+		}
+		AND = {
+			tag = NXM
+			has_global_flag = aoh_war_W3_joined_NXM
+		}
+		AND = {
+			tag = GSM
+			has_global_flag = aoh_war_W3_joined_GSM
+		}
+		AND = {
+			tag = KHM
+			has_global_flag = aoh_war_W3_joined_KHM
+		}
+		AND = {
+			tag = XIC
+			has_global_flag = aoh_war_W3_joined_XIC
+		}
+		AND = {
+			tag = HBC
+			has_global_flag = aoh_war_W3_joined_HBC
+		}
+		AND = {
+			tag = SND
+			has_global_flag = aoh_war_W3_joined_SND
+		}
+		AND = {
 			tag = GXC
 			has_global_flag = aoh_war_W3_joined_GXC
 		}
 		AND = {
 			tag = YUN
 			has_global_flag = aoh_war_W3_joined_YUN
+		}
+		AND = {
+			tag = GDC
+			has_global_flag = aoh_war_W3_joined_GDC
+		}
+		AND = {
+			tag = SIC
+			has_global_flag = aoh_war_W3_joined_SIC
 		}
 	}
 }
@@ -311,6 +445,20 @@ aoh_war_W3M_A_controls = {
 				is_subject_of = YUN
 			}
 		}
+		is_controlled_by = GDC
+		controller = {
+			OR = {
+				is_in_faction_with = GDC
+				is_subject_of = GDC
+			}
+		}
+		is_controlled_by = SIC
+		controller = {
+			OR = {
+				is_in_faction_with = SIC
+				is_subject_of = SIC
+			}
+		}
 	}
 }
 aoh_war_W3M_B_controls = {
@@ -336,6 +484,48 @@ aoh_war_W3M_B_controls = {
 				is_subject_of = SIK
 			}
 		}
+		is_controlled_by = NXM
+		controller = {
+			OR = {
+				is_in_faction_with = NXM
+				is_subject_of = NXM
+			}
+		}
+		is_controlled_by = GSM
+		controller = {
+			OR = {
+				is_in_faction_with = GSM
+				is_subject_of = GSM
+			}
+		}
+		is_controlled_by = KHM
+		controller = {
+			OR = {
+				is_in_faction_with = KHM
+				is_subject_of = KHM
+			}
+		}
+		is_controlled_by = XIC
+		controller = {
+			OR = {
+				is_in_faction_with = XIC
+				is_subject_of = XIC
+			}
+		}
+		is_controlled_by = HBC
+		controller = {
+			OR = {
+				is_in_faction_with = HBC
+				is_subject_of = HBC
+			}
+		}
+		is_controlled_by = SND
+		controller = {
+			OR = {
+				is_in_faction_with = SND
+				is_subject_of = SND
+			}
+		}
 	}
 }
 aoh_war_W3M_is_joined = {
@@ -353,12 +543,44 @@ aoh_war_W3M_is_joined = {
 			has_global_flag = aoh_war_W3M_joined_YUN
 		}
 		AND = {
+			tag = GDC
+			has_global_flag = aoh_war_W3M_joined_GDC
+		}
+		AND = {
+			tag = SIC
+			has_global_flag = aoh_war_W3M_joined_SIC
+		}
+		AND = {
 			tag = SHX
 			has_global_flag = aoh_war_W3M_joined_SHX
 		}
 		AND = {
 			tag = SIK
 			has_global_flag = aoh_war_W3M_joined_SIK
+		}
+		AND = {
+			tag = NXM
+			has_global_flag = aoh_war_W3M_joined_NXM
+		}
+		AND = {
+			tag = GSM
+			has_global_flag = aoh_war_W3M_joined_GSM
+		}
+		AND = {
+			tag = KHM
+			has_global_flag = aoh_war_W3M_joined_KHM
+		}
+		AND = {
+			tag = XIC
+			has_global_flag = aoh_war_W3M_joined_XIC
+		}
+		AND = {
+			tag = HBC
+			has_global_flag = aoh_war_W3M_joined_HBC
+		}
+		AND = {
+			tag = SND
+			has_global_flag = aoh_war_W3M_joined_SND
 		}
 	}
 }
@@ -1895,6 +2117,57 @@ aoh_war_W11c_GER_is_joined = {
 		AND = {
 			tag = ITA
 			aoh_war_W11c_GER_is_running = yes
+		}
+	}
+}
+aoh_war_WK_ITA_is_waiting = {
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 0
+		compare = equals
+	}
+}
+aoh_war_WK_ITA_is_running = {
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 2
+		compare = equals
+	}
+}
+aoh_war_WK_ITA_is_done = {
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 4
+		compare = equals
+	}
+}
+aoh_war_WK_ITA_A_controls = {
+	OR = {
+		is_controlled_by = ITA
+		controller = {
+			OR = {
+				is_in_faction_with = ITA
+				is_subject_of = ITA
+			}
+		}
+	}
+}
+aoh_war_WK_ITA_B_controls = {
+	OR = {
+		is_controlled_by = UKR
+		controller = {
+			OR = {
+				is_in_faction_with = UKR
+				is_subject_of = UKR
+			}
+		}
+	}
+}
+aoh_war_WK_ITA_is_joined = {
+	OR = {
+		AND = {
+			tag = ITA
+			aoh_war_WK_ITA_is_running = yes
 		}
 	}
 }
@@ -3571,11 +3844,11 @@ aoh_war_P6aU_A_controls = {
 }
 aoh_war_P6aU_B_controls = {
 	OR = {
-		is_controlled_by = POL
+		is_controlled_by = TUR
 		controller = {
 			OR = {
-				is_in_faction_with = POL
-				is_subject_of = POL
+				is_in_faction_with = TUR
+				is_subject_of = TUR
 			}
 		}
 	}
@@ -4198,18 +4471,6 @@ aoh_war_W9B_ENG_is_joined = {
 			tag = ENG
 			aoh_war_W9B_ENG_is_running = yes
 		}
-		AND = {
-			tag = FRA
-			has_global_flag = aoh_war_W9B_ENG_joined_FRA
-		}
-		AND = {
-			tag = GER
-			has_global_flag = aoh_war_W9B_ENG_joined_GER
-		}
-		AND = {
-			tag = ITA
-			has_global_flag = aoh_war_W9B_ENG_joined_ITA
-		}
 	}
 }
 aoh_war_W11j_FRA_is_waiting = {
@@ -4413,326 +4674,6 @@ aoh_war_W11j_ENG_is_joined = {
 		AND = {
 			tag = USA
 			aoh_war_W11j_ENG_is_running = yes
-		}
-	}
-}
-aoh_war_T1_is_waiting = {
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 0
-		compare = equals
-	}
-}
-aoh_war_T1_is_running = {
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 2
-		compare = equals
-	}
-}
-aoh_war_T1_is_done = {
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 4
-		compare = equals
-	}
-}
-aoh_war_T1_A_controls = {
-	OR = {
-		is_controlled_by = GER
-		controller = {
-			OR = {
-				is_in_faction_with = GER
-				is_subject_of = GER
-			}
-		}
-	}
-}
-aoh_war_T1_B_controls = {
-	OR = {
-		is_controlled_by = CZE
-		controller = {
-			OR = {
-				is_in_faction_with = CZE
-				is_subject_of = CZE
-			}
-		}
-	}
-}
-aoh_war_T1_is_joined = {
-	OR = {
-		AND = {
-			tag = GER
-			aoh_war_T1_is_running = yes
-		}
-	}
-}
-aoh_war_T2_is_waiting = {
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 0
-		compare = equals
-	}
-}
-aoh_war_T2_is_running = {
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 2
-		compare = equals
-	}
-}
-aoh_war_T2_is_done = {
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 4
-		compare = equals
-	}
-}
-aoh_war_T2_A_controls = {
-	OR = {
-		is_controlled_by = POL
-		controller = {
-			OR = {
-				is_in_faction_with = POL
-				is_subject_of = POL
-			}
-		}
-	}
-}
-aoh_war_T2_B_controls = {
-	OR = {
-		is_controlled_by = LIT
-		controller = {
-			OR = {
-				is_in_faction_with = LIT
-				is_subject_of = LIT
-			}
-		}
-	}
-}
-aoh_war_T2_is_joined = {
-	OR = {
-		AND = {
-			tag = POL
-			aoh_war_T2_is_running = yes
-		}
-	}
-}
-aoh_war_T3_is_waiting = {
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 0
-		compare = equals
-	}
-}
-aoh_war_T3_is_running = {
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 2
-		compare = equals
-	}
-}
-aoh_war_T3_is_done = {
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 4
-		compare = equals
-	}
-}
-aoh_war_T3_A_controls = {
-	OR = {
-		is_controlled_by = ITA
-		controller = {
-			OR = {
-				is_in_faction_with = ITA
-				is_subject_of = ITA
-			}
-		}
-		is_controlled_by = HUN
-		controller = {
-			OR = {
-				is_in_faction_with = HUN
-				is_subject_of = HUN
-			}
-		}
-	}
-}
-aoh_war_T3_B_controls = {
-	OR = {
-		is_controlled_by = YUG
-		controller = {
-			OR = {
-				is_in_faction_with = YUG
-				is_subject_of = YUG
-			}
-		}
-		is_controlled_by = ALB
-		controller = {
-			OR = {
-				is_in_faction_with = ALB
-				is_subject_of = ALB
-			}
-		}
-	}
-}
-aoh_war_T3_is_joined = {
-	OR = {
-		AND = {
-			tag = ITA
-			aoh_war_T3_is_running = yes
-		}
-	}
-}
-aoh_war_T4_is_waiting = {
-	check_variable = {
-		var = global.aoh_war_T4_state
-		value = 0
-		compare = equals
-	}
-}
-aoh_war_T4_is_running = {
-	check_variable = {
-		var = global.aoh_war_T4_state
-		value = 2
-		compare = equals
-	}
-}
-aoh_war_T4_is_done = {
-	check_variable = {
-		var = global.aoh_war_T4_state
-		value = 4
-		compare = equals
-	}
-}
-aoh_war_T4_A_controls = {
-	OR = {
-		is_controlled_by = CHI
-		controller = {
-			OR = {
-				is_in_faction_with = CHI
-				is_subject_of = CHI
-			}
-		}
-	}
-}
-aoh_war_T4_B_controls = {
-	OR = {
-		is_controlled_by = GXC
-		controller = {
-			OR = {
-				is_in_faction_with = GXC
-				is_subject_of = GXC
-			}
-		}
-	}
-}
-aoh_war_T4_is_joined = {
-	OR = {
-		AND = {
-			tag = CHI
-			aoh_war_T4_is_running = yes
-		}
-	}
-}
-aoh_war_T5_is_waiting = {
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 0
-		compare = equals
-	}
-}
-aoh_war_T5_is_running = {
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 2
-		compare = equals
-	}
-}
-aoh_war_T5_is_done = {
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 4
-		compare = equals
-	}
-}
-aoh_war_T5_A_controls = {
-	OR = {
-		is_controlled_by = PER
-		controller = {
-			OR = {
-				is_in_faction_with = PER
-				is_subject_of = PER
-			}
-		}
-	}
-}
-aoh_war_T5_B_controls = {
-	OR = {
-		is_controlled_by = IRQ
-		controller = {
-			OR = {
-				is_in_faction_with = IRQ
-				is_subject_of = IRQ
-			}
-		}
-	}
-}
-aoh_war_T5_is_joined = {
-	OR = {
-		AND = {
-			tag = PER
-			aoh_war_T5_is_running = yes
-		}
-	}
-}
-aoh_war_T6_is_waiting = {
-	check_variable = {
-		var = global.aoh_war_T6_state
-		value = 0
-		compare = equals
-	}
-}
-aoh_war_T6_is_running = {
-	check_variable = {
-		var = global.aoh_war_T6_state
-		value = 2
-		compare = equals
-	}
-}
-aoh_war_T6_is_done = {
-	check_variable = {
-		var = global.aoh_war_T6_state
-		value = 4
-		compare = equals
-	}
-}
-aoh_war_T6_A_controls = {
-	OR = {
-		is_controlled_by = ARG
-		controller = {
-			OR = {
-				is_in_faction_with = ARG
-				is_subject_of = ARG
-			}
-		}
-	}
-}
-aoh_war_T6_B_controls = {
-	OR = {
-		is_controlled_by = CHL
-		controller = {
-			OR = {
-				is_in_faction_with = CHL
-				is_subject_of = CHL
-			}
-		}
-	}
-}
-aoh_war_T6_is_joined = {
-	OR = {
-		AND = {
-			tag = ARG
-			aoh_war_T6_is_running = yes
 		}
 	}
 }

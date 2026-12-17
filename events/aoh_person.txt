@@ -428,3 +428,42 @@ country_event = {
 		ai_chance = { factor = 0 }
 	}
 }
+country_event = {
+	id = aoh_person.23
+	title = aoh_person.23.t
+	desc = aoh_person.23.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_wind_brazier_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_wind_brazier_seal = yes
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = aoh_person_opt_break
+		aoh_a_wind_brazier_break = yes
+		ai_chance = { factor = 0 }
+	}
+}
+country_event = {
+	id = aoh_person.24
+	title = aoh_person.24.t
+	desc = aoh_person.24.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_person_opt_trophy
+		aoh_a_wind_brazier_trophy = yes
+		ai_chance = { factor = 100 }
+	}
+	option = {
+		name = aoh_person_opt_seal
+		aoh_a_wind_brazier_seal = yes
+		ai_chance = { factor = 0 }
+	}
+}

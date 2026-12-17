@@ -315,6 +315,10 @@ focus_tree = {
 				}
 			}
 			add_stability = -0.01
+			if = {
+				limit = { has_idea = FRA_dv_ind_6 }
+				remove_ideas = FRA_dv_ind_6
+			}
 			add_ideas = FRA_dv_ind_7
 		}
 		ai_will_do = {

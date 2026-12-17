@@ -12,7 +12,18 @@ SOV_w1_army_split_stalin = {
 	}
 	else = {
 		set_temp_variable = { SOV_t_x = SOV_force_lenin }
-		multiply_temp_variable = { SOV_t_x = 1 }
+		multiply_temp_variable = { SOV_t_x = 100 }
+		set_temp_variable = { SOV_t_sum = SOV_force_stalin }
+		add_to_temp_variable = { SOV_t_sum = SOV_force_lenin }
+		add_to_temp_variable = { SOV_t_sum = SOV_force_marx }
+		set_temp_variable = { SOV_t_sum_safe = SOV_t_sum }
+		if = {
+			limit = {
+				check_variable = { SOV_t_sum_safe < 1 }
+			}
+			set_temp_variable = { SOV_t_sum_safe = 1 }
+		}
+		divide_temp_variable = { SOV_t_x = SOV_t_sum_safe }
 		set_temp_variable = { SOV_t_y = SOV_force_marx }
 		multiply_temp_variable = { SOV_t_y = 100 }
 		set_temp_variable = { SOV_t_den = SOV_force_stalin }
@@ -24,6 +35,13 @@ SOV_w1_army_split_stalin = {
 			set_temp_variable = { SOV_t_den = 1 }
 		}
 		divide_temp_variable = { SOV_t_y = SOV_t_den }
+		if = {
+			limit = {
+				check_variable = { SOV_t_sum < 1 }
+			}
+			set_temp_variable = { SOV_t_x = 33.33 }
+			set_temp_variable = { SOV_t_y = 50 }
+		}
 		if = {
 			limit = {
 				check_variable = { SOV_t_x > 87.49 }
@@ -376,7 +394,18 @@ SOV_w1_army_split_lenin = {
 	}
 	else = {
 		set_temp_variable = { SOV_t_x = SOV_force_stalin }
-		multiply_temp_variable = { SOV_t_x = 1 }
+		multiply_temp_variable = { SOV_t_x = 100 }
+		set_temp_variable = { SOV_t_sum = SOV_force_lenin }
+		add_to_temp_variable = { SOV_t_sum = SOV_force_stalin }
+		add_to_temp_variable = { SOV_t_sum = SOV_force_marx }
+		set_temp_variable = { SOV_t_sum_safe = SOV_t_sum }
+		if = {
+			limit = {
+				check_variable = { SOV_t_sum_safe < 1 }
+			}
+			set_temp_variable = { SOV_t_sum_safe = 1 }
+		}
+		divide_temp_variable = { SOV_t_x = SOV_t_sum_safe }
 		set_temp_variable = { SOV_t_y = SOV_force_marx }
 		multiply_temp_variable = { SOV_t_y = 100 }
 		set_temp_variable = { SOV_t_den = SOV_force_lenin }
@@ -388,6 +417,13 @@ SOV_w1_army_split_lenin = {
 			set_temp_variable = { SOV_t_den = 1 }
 		}
 		divide_temp_variable = { SOV_t_y = SOV_t_den }
+		if = {
+			limit = {
+				check_variable = { SOV_t_sum < 1 }
+			}
+			set_temp_variable = { SOV_t_x = 33.33 }
+			set_temp_variable = { SOV_t_y = 50 }
+		}
 		if = {
 			limit = {
 				check_variable = { SOV_t_x > 87.49 }
@@ -740,7 +776,18 @@ SOV_w1_army_split_marx = {
 	}
 	else = {
 		set_temp_variable = { SOV_t_x = SOV_force_stalin }
-		multiply_temp_variable = { SOV_t_x = 1 }
+		multiply_temp_variable = { SOV_t_x = 100 }
+		set_temp_variable = { SOV_t_sum = SOV_force_marx }
+		add_to_temp_variable = { SOV_t_sum = SOV_force_stalin }
+		add_to_temp_variable = { SOV_t_sum = SOV_force_lenin }
+		set_temp_variable = { SOV_t_sum_safe = SOV_t_sum }
+		if = {
+			limit = {
+				check_variable = { SOV_t_sum_safe < 1 }
+			}
+			set_temp_variable = { SOV_t_sum_safe = 1 }
+		}
+		divide_temp_variable = { SOV_t_x = SOV_t_sum_safe }
 		set_temp_variable = { SOV_t_y = SOV_force_lenin }
 		multiply_temp_variable = { SOV_t_y = 100 }
 		set_temp_variable = { SOV_t_den = SOV_force_marx }
@@ -752,6 +799,13 @@ SOV_w1_army_split_marx = {
 			set_temp_variable = { SOV_t_den = 1 }
 		}
 		divide_temp_variable = { SOV_t_y = SOV_t_den }
+		if = {
+			limit = {
+				check_variable = { SOV_t_sum < 1 }
+			}
+			set_temp_variable = { SOV_t_x = 33.33 }
+			set_temp_variable = { SOV_t_y = 50 }
+		}
 		if = {
 			limit = {
 				check_variable = { SOV_t_x > 87.49 }

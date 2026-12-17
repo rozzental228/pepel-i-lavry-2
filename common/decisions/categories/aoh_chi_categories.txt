@@ -7,6 +7,16 @@ CHI_m_cat = {
 	}
 	visible = { tag = CHI }
 }
+CHI_b2_cat_debt = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		has_country_flag = CHI_b2_d1
+	}
+}
 CHI_s1_cat_ledger = {
 	icon = GFX_decision_category_generic_political_actions
 	allowed = {
@@ -117,5 +127,111 @@ CHI_s7_cat_measure = {
 			value = 8
 			compare = greater_than_or_equals
 		}
+	}
+}
+CHI_tea_eco_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		has_country_flag = CHI_path_tea
+	}
+}
+CHI_tea_coffee_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		has_country_flag = CHI_path_tea
+		has_global_flag = CHI_tea_coffee_open
+	}
+}
+CHI_tea_dip_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		has_country_flag = CHI_path_tea
+	}
+}
+CHI_tea_cat_houses = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		check_variable = {
+			var = global.aoh_step
+			value = 2
+			compare = greater_than_or_equals
+		}
+		check_variable = {
+			var = global.aoh_step
+			value = 5
+			compare = less_than
+		}
+		check_variable = {
+			var = global.AOH_resonance
+			value = 25
+			compare = greater_than_or_equals
+		}
+		OR = {
+			aoh_war_W2_is_running = yes
+			aoh_war_W3_is_running = yes
+		}
+		OR = {
+			NOT = {
+				OR = {
+					has_country_flag = CHI_path_qin
+					has_country_flag = CHI_path_mao
+				}
+			}
+			has_global_flag = aoh_a_jade_sealed
+			check_variable = {
+				var = global.aoh_a_jade_st
+				value = 2
+				compare = equals
+			}
+			has_country_flag = CHI_seal_shards
+		}
+	}
+}
+CHI_tea_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	scripted_gui = aoh_pn_CHI_tea
+	visible_when_empty = yes
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		has_country_flag = CHI_path_tea
+	}
+}
+CHI_tea_cat_divine = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		has_country_flag = CHI_path_tea
+	}
+}
+CHI_tea_meme_cat = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = CHI }
+	}
+	visible = {
+		tag = CHI
+		has_country_flag = CHI_tea_thinking
 	}
 }

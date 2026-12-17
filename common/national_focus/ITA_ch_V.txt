@@ -414,7 +414,11 @@ focus_tree = {
 		cost = 8
 		prerequisite = { focus = ITA_dvV_barkenko_archive }
 		completion_reward = {
-			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = industry
+			}
 			add_tech_bonus = {
 				bonus = 0.25
 				uses = 1

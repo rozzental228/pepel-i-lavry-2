@@ -219,6 +219,11 @@ CHI_m_advance_clique = {
 				value = 0
 				compare = equals
 			}
+			check_variable = { CHI_m_s_shx > 1 }
+			check_variable = { CHI_m_s_gxc > 1 }
+			check_variable = { CHI_m_s_yun > 1 }
+			check_variable = { CHI_m_s_xsm > 1 }
+			check_variable = { CHI_m_s_sik > 1 }
 		}
 		set_country_flag = CHI_m_ladder_full
 	}
@@ -439,6 +444,7 @@ CHI_m_w2_lost = {
 		}
 		set_variable = { CHI_m_s_sik = 0 }
 	}
+	clr_country_flag = CHI_m_ladder_full
 }
 CHI_m_seal_seat = {
 	set_variable = { CHI_m_s_seal = 0 }

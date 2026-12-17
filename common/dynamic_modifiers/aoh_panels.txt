@@ -5,6 +5,16 @@ aoh_pn_CHI_mandate = {
 	political_power_gain = CHI_m_pp
 	war_support_factor = CHI_m_ws
 }
+aoh_pn_CHI_tea = {
+	enable = { always = yes }
+	icon = "GFX_idea_generic_political_support"
+	stability_factor = CHI_tea_m_stab
+	industrial_capacity_factory = CHI_tea_m_ind
+	army_attack_factor = CHI_tea_m_atk
+	trade_opinion_factor = CHI_tea_m_trade
+	political_power_gain = CHI_tea_m_pp
+	war_support_factor = CHI_tea_m_ws
+}
 aoh_pn_ENG_crown = {
 	enable = { always = yes }
 	icon = "GFX_idea_generic_political_support"

@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_rebuild_rails
 		icon = GFX_focus_UKR_dvVI_rebuild_rails
-		x = 18
+		x = 20
 		y = 0
 		cost = 7
 		completion_reward = {
@@ -66,7 +66,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_veteran_registry
 		icon = GFX_focus_UKR_dvVI_veteran_registry
-		x = 24
+		x = 26
 		y = 0
 		cost = 7
 		completion_reward = {
@@ -97,7 +97,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_lessons_bureau
 		icon = GFX_focus_UKR_dvVI_lessons_bureau
-		x = 30
+		x = 32
 		y = 0
 		cost = 7
 		completion_reward = {
@@ -135,7 +135,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_new_kombinat
 		icon = GFX_focus_UKR_dvVI_new_kombinat
-		x = 18
+		x = 20
 		y = 1
 		cost = 9
 		prerequisite = { focus = UKR_dvVI_rebuild_rails }
@@ -209,7 +209,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_new_doctrine
 		icon = GFX_focus_UKR_dvVI_new_doctrine
-		x = 24
+		x = 26
 		y = 1
 		cost = 9
 		prerequisite = { focus = UKR_dvVI_veteran_registry }
@@ -245,7 +245,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_reconcile_boards
 		icon = GFX_focus_UKR_dvVI_reconcile_boards
-		x = 30
+		x = 32
 		y = 1
 		cost = 6
 		prerequisite = { focus = UKR_dvVI_lessons_bureau }
@@ -276,7 +276,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_air_rebirth
 		icon = GFX_focus_UKR_dvVI_air_rebirth
-		x = 17
+		x = 19
 		y = 2
 		cost = 8
 		prerequisite = { focus = UKR_dvVI_new_kombinat }
@@ -327,12 +327,32 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_fuel_stores
 		icon = GFX_focus_UKR_dvVI_fuel_stores
-		x = 19
+		x = 21
 		y = 2
 		cost = 8
 		prerequisite = { focus = UKR_dvVI_new_kombinat }
 		mutually_exclusive = { focus = UKR_dvVI_air_rebirth }
 		completion_reward = {
+			if = {
+				limit = { has_idea = UKR_dvi_I_ind }
+				remove_ideas = UKR_dvi_I_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_II_ind }
+				remove_ideas = UKR_dvi_II_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_IIb_ind }
+				remove_ideas = UKR_dvi_IIb_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_III_ind }
+				remove_ideas = UKR_dvi_III_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_IV_ind }
+				remove_ideas = UKR_dvi_IV_ind
+			}
 			add_ideas = UKR_dvi_VI_ind
 			add_political_power = 15
 		}
@@ -359,7 +379,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_air_cadets
 		icon = GFX_focus_UKR_dvVI_air_cadets
-		x = 23
+		x = 25
 		y = 2
 		cost = 7
 		prerequisite = { focus = UKR_dvVI_new_doctrine }
@@ -392,7 +412,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_garrison_pacts
 		icon = GFX_focus_UKR_dvVI_garrison_pacts
-		x = 25
+		x = 27
 		y = 2
 		cost = 8
 		prerequisite = { focus = UKR_dvVI_new_doctrine }
@@ -429,7 +449,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_memory_commission
 		icon = GFX_focus_UKR_dvVI_memory_commission
-		x = 29
+		x = 31
 		y = 2
 		cost = 7
 		prerequisite = { focus = UKR_dvVI_reconcile_boards }
@@ -461,7 +481,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_new_charter
 		icon = GFX_focus_UKR_dvVI_new_charter
-		x = 31
+		x = 33
 		y = 2
 		cost = 8
 		prerequisite = { focus = UKR_dvVI_reconcile_boards }
@@ -493,7 +513,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvVI_open_archives
 		icon = GFX_focus_UKR_dvVI_open_archives
-		x = 30
+		x = 32
 		y = 3
 		cost = 8
 		prerequisite = {
@@ -501,7 +521,11 @@ focus_tree = {
 			focus = UKR_dvVI_new_charter
 		}
 		completion_reward = {
-			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = industry
+			}
 			add_political_power = 25
 		}
 		ai_will_do = {
@@ -527,7 +551,7 @@ focus_tree = {
 	focus = {
 		id = UKR_w8u_front
 		icon = GFX_goal_generic_defence
-		x = 34
+		x = 36
 		y = 0
 		cost = 4
 		allow_branch = {
@@ -576,7 +600,7 @@ focus_tree = {
 	focus = {
 		id = UKR_future_document
 		icon = GFX_goal_generic_dangerous_deal
-		x = 4
+		x = 2
 		y = 0
 		cost = 4
 		allow_branch = {
@@ -627,7 +651,7 @@ focus_tree = {
 	focus = {
 		id = UKR_mono_cell
 		icon = GFX_goal_generic_intelligence_exchange
-		x = 11
+		x = 13
 		y = 0
 		cost = 5
 		allow_branch = { has_country_flag = UKR_mono_removed }
@@ -697,9 +721,56 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = UKR_s6_tsargrad_ring
+		icon = GFX_goal_generic_fortify_city
+		x = 0
+		y = 0
+		cost = 4
+		allow_branch = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			797 = { is_owned_by = UKR }
+			OR = {
+				has_country_flag = aoh_fd_UKR_s5_final
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			797 = { is_owned_by = UKR }
+			OR = {
+				has_country_flag = aoh_fd_UKR_s5_final
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_ideas = UKR_s6_tsargrad_ring
+			set_country_flag = UKR_s6_tsargrad_ring
+		}
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0.8
+				has_war = no
+			}
+		}
+	}
+	focus = {
 		id = UKR_w9a_front
 		icon = GFX_goal_generic_fortify_city
-		x = 4
+		x = 2
 		y = 1
 		cost = 4
 		prerequisite = { focus = UKR_future_document }
@@ -773,7 +844,7 @@ focus_tree = {
 	focus = {
 		id = UKR_u_W11f
 		icon = GFX_focus_UKR_u_W11f
-		x = 8
+		x = 10
 		y = 1
 		cost = 5
 		prerequisite = { focus = UKR_mono_cell }
@@ -826,7 +897,7 @@ focus_tree = {
 	focus = {
 		id = UKR_mono_u_W11f_ger
 		icon = GFX_goal_generic_major_war
-		x = 12
+		x = 14
 		y = 1
 		cost = 5
 		prerequisite = { focus = UKR_mono_cell }
@@ -879,7 +950,7 @@ focus_tree = {
 	focus = {
 		id = UKR_mono_u_W11f_fra
 		icon = GFX_goal_generic_major_war
-		x = 14
+		x = 16
 		y = 1
 		cost = 5
 		prerequisite = { focus = UKR_mono_cell }
@@ -932,7 +1003,7 @@ focus_tree = {
 	focus = {
 		id = UKR_mono_u_W11f_ita
 		icon = GFX_goal_generic_major_war
-		x = 10
+		x = 12
 		y = 1
 		cost = 5
 		prerequisite = { focus = UKR_mono_cell }
@@ -985,7 +1056,7 @@ focus_tree = {
 	focus = {
 		id = UKR_map_after
 		icon = GFX_goal_generic_more_territorial_claims
-		x = 0
+		x = 6
 		y = 0
 		cost = 5
 		allow_branch = {
@@ -1137,7 +1208,7 @@ focus_tree = {
 	focus = {
 		id = UKR_s6_final
 		icon = GFX_focus_UKR_s6_final
-		x = 0
+		x = 6
 		y = 1
 		cost = 3
 		prerequisite = { focus = UKR_map_after }
@@ -1175,7 +1246,7 @@ focus_tree = {
 	focus = {
 		id = UKR_doors
 		icon = GFX_focus_UKR_doors
-		x = 0
+		x = 6
 		y = 2
 		cost = 5
 		prerequisite = { focus = UKR_s6_final }
@@ -1224,7 +1295,7 @@ focus_tree = {
 	focus = {
 		id = UKR_epilogue
 		icon = GFX_focus_UKR_epilogue
-		x = 0
+		x = 6
 		y = 3
 		cost = 4
 		prerequisite = { focus = UKR_doors }

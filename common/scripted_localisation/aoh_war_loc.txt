@@ -3027,6 +3027,110 @@ defined_text = {
 	text = { localization_key = aoh_warloc_status_free }
 }
 defined_text = {
+	name = AohWar_WK_ITA_Winner
+	text = {
+		trigger = { has_global_flag = aoh_war_WK_ITA_won_A }
+		localization_key = aoh_warloc_win_A
+	}
+	text = {
+		trigger = { has_global_flag = aoh_war_WK_ITA_won_B }
+		localization_key = aoh_warloc_win_B
+	}
+	text = { localization_key = aoh_warloc_win_none }
+}
+defined_text = {
+	name = AohWar_WK_ITA_Tier
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_tier_1
+	}
+	text = { localization_key = aoh_warloc_tier_0 }
+}
+defined_text = {
+	name = AohWar_WK_ITA_Fate
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_tier
+				value = 3
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_tier
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_tier
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_fate_1
+	}
+	text = { localization_key = aoh_warloc_fate_0 }
+}
+defined_text = {
+	name = AohWar_WK_ITA_Status
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_lstat
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_under
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_lstat
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = aoh_warloc_status_puppet
+	}
+	text = { localization_key = aoh_warloc_status_free }
+}
+defined_text = {
 	name = AohWar_W4_Winner
 	text = {
 		trigger = { has_global_flag = aoh_war_W4_won_A }
@@ -7158,570 +7262,6 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				var = global.aoh_war_W11j_ENG_lstat
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_puppet
-	}
-	text = { localization_key = aoh_warloc_status_free }
-}
-defined_text = {
-	name = AohWar_T1_Winner
-	text = {
-		trigger = { has_global_flag = aoh_war_T1_won_A }
-		localization_key = aoh_warloc_win_A
-	}
-	text = {
-		trigger = { has_global_flag = aoh_war_T1_won_B }
-		localization_key = aoh_warloc_win_B
-	}
-	text = { localization_key = aoh_warloc_win_none }
-}
-defined_text = {
-	name = AohWar_T1_Tier
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_1
-	}
-	text = { localization_key = aoh_warloc_tier_0 }
-}
-defined_text = {
-	name = AohWar_T1_Fate
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_1
-	}
-	text = { localization_key = aoh_warloc_fate_0 }
-}
-defined_text = {
-	name = AohWar_T1_Status
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_lstat
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_under
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T1_lstat
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_puppet
-	}
-	text = { localization_key = aoh_warloc_status_free }
-}
-defined_text = {
-	name = AohWar_T2_Winner
-	text = {
-		trigger = { has_global_flag = aoh_war_T2_won_A }
-		localization_key = aoh_warloc_win_A
-	}
-	text = {
-		trigger = { has_global_flag = aoh_war_T2_won_B }
-		localization_key = aoh_warloc_win_B
-	}
-	text = { localization_key = aoh_warloc_win_none }
-}
-defined_text = {
-	name = AohWar_T2_Tier
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_1
-	}
-	text = { localization_key = aoh_warloc_tier_0 }
-}
-defined_text = {
-	name = AohWar_T2_Fate
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_1
-	}
-	text = { localization_key = aoh_warloc_fate_0 }
-}
-defined_text = {
-	name = AohWar_T2_Status
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_lstat
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_under
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T2_lstat
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_puppet
-	}
-	text = { localization_key = aoh_warloc_status_free }
-}
-defined_text = {
-	name = AohWar_T3_Winner
-	text = {
-		trigger = { has_global_flag = aoh_war_T3_won_A }
-		localization_key = aoh_warloc_win_A
-	}
-	text = {
-		trigger = { has_global_flag = aoh_war_T3_won_B }
-		localization_key = aoh_warloc_win_B
-	}
-	text = { localization_key = aoh_warloc_win_none }
-}
-defined_text = {
-	name = AohWar_T3_Tier
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_1
-	}
-	text = { localization_key = aoh_warloc_tier_0 }
-}
-defined_text = {
-	name = AohWar_T3_Fate
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_1
-	}
-	text = { localization_key = aoh_warloc_fate_0 }
-}
-defined_text = {
-	name = AohWar_T3_Status
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_lstat
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_under
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T3_lstat
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_puppet
-	}
-	text = { localization_key = aoh_warloc_status_free }
-}
-defined_text = {
-	name = AohWar_T4_Winner
-	text = {
-		trigger = { has_global_flag = aoh_war_T4_won_A }
-		localization_key = aoh_warloc_win_A
-	}
-	text = {
-		trigger = { has_global_flag = aoh_war_T4_won_B }
-		localization_key = aoh_warloc_win_B
-	}
-	text = { localization_key = aoh_warloc_win_none }
-}
-defined_text = {
-	name = AohWar_T4_Tier
-	text = { localization_key = aoh_warloc_tier_all }
-}
-defined_text = {
-	name = AohWar_T4_Fate
-	text = { localization_key = aoh_warloc_fate_all }
-}
-defined_text = {
-	name = AohWar_T4_Status
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T4_lstat
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_under
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T4_lstat
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_puppet
-	}
-	text = { localization_key = aoh_warloc_status_free }
-}
-defined_text = {
-	name = AohWar_T5_Winner
-	text = {
-		trigger = { has_global_flag = aoh_war_T5_won_A }
-		localization_key = aoh_warloc_win_A
-	}
-	text = {
-		trigger = { has_global_flag = aoh_war_T5_won_B }
-		localization_key = aoh_warloc_win_B
-	}
-	text = { localization_key = aoh_warloc_win_none }
-}
-defined_text = {
-	name = AohWar_T5_Tier
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_1
-	}
-	text = { localization_key = aoh_warloc_tier_0 }
-}
-defined_text = {
-	name = AohWar_T5_Fate
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_1
-	}
-	text = { localization_key = aoh_warloc_fate_0 }
-}
-defined_text = {
-	name = AohWar_T5_Status
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_lstat
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_under
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T5_lstat
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_puppet
-	}
-	text = { localization_key = aoh_warloc_status_free }
-}
-defined_text = {
-	name = AohWar_T6_Winner
-	text = {
-		trigger = { has_global_flag = aoh_war_T6_won_A }
-		localization_key = aoh_warloc_win_A
-	}
-	text = {
-		trigger = { has_global_flag = aoh_war_T6_won_B }
-		localization_key = aoh_warloc_win_B
-	}
-	text = { localization_key = aoh_warloc_win_none }
-}
-defined_text = {
-	name = AohWar_T6_Tier
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_tier_1
-	}
-	text = { localization_key = aoh_warloc_tier_0 }
-}
-defined_text = {
-	name = AohWar_T6_Fate
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_tier
-				value = 3
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_tier
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_tier
-				value = 1
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_fate_1
-	}
-	text = { localization_key = aoh_warloc_fate_0 }
-}
-defined_text = {
-	name = AohWar_T6_Status
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_lstat
-				value = 2
-				compare = equals
-			}
-		}
-		localization_key = aoh_warloc_status_under
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = global.aoh_war_T6_lstat
 				value = 1
 				compare = equals
 			}

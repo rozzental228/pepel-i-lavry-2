@@ -372,6 +372,26 @@ focus_tree = {
 		prerequisite = { focus = ENG_049 }
 		completion_reward = {
 			navy_experience = 20
+			if = {
+				limit = { has_idea = ENG_idea_dvI_escort }
+				remove_ideas = ENG_idea_dvI_escort
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvII_alexandria }
+				remove_ideas = ENG_idea_dvII_alexandria
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIIb_scapa }
+				remove_ideas = ENG_idea_dvIIb_scapa
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIII_dover }
+				remove_ideas = ENG_idea_dvIII_dover
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_refit }
+				remove_ideas = ENG_idea_dvIV_refit
+			}
 			add_ideas = ENG_idea_dvV_far_station
 		}
 		ai_will_do = {
@@ -678,6 +698,18 @@ focus_tree = {
 			add_war_support = 0.03
 			add_political_power = 10
 			add_stability = -0.02
+			if = {
+				limit = { has_idea = ENG_idea_dvII_conference }
+				remove_ideas = ENG_idea_dvII_conference
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIIb_commands }
+				remove_ideas = ENG_idea_dvIIb_commands
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_closed_hall }
+				remove_ideas = ENG_idea_dvIV_closed_hall
+			}
 			add_ideas = ENG_idea_dvV_far_charter
 		}
 		ai_will_do = {

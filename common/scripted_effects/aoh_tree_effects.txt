@@ -117,6 +117,19 @@ aoh_tree_CHI_go_2 = {
 	}
 	if = {
 		limit = {
+			NOT = { has_completed_focus = CHI_1_6d_tea_blanket_roll }
+			focus_progress = {
+				focus = CHI_1_6d_tea_blanket_roll
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			has_country_flag = CHI_tea_coup
+		}
+		complete_national_focus = CHI_1_6d_tea_blanket_roll
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_1_6d_tea_blanket_roll"
+	}
+	if = {
+		limit = {
 			NOT = { has_completed_focus = CHI_1_7a_qin_legalist_censorate }
 			focus_progress = {
 				focus = CHI_1_7a_qin_legalist_censorate
@@ -150,6 +163,19 @@ aoh_tree_CHI_go_2 = {
 		}
 		complete_national_focus = CHI_1_7c_kmt_nanjing_balance
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_1_7c_kmt_nanjing_balance"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_1_7d_tea_steeped_agenda }
+			focus_progress = {
+				focus = CHI_1_7d_tea_steeped_agenda
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			has_country_flag = CHI_tea_coup
+		}
+		complete_national_focus = CHI_1_7d_tea_steeped_agenda
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_1_7d_tea_steeped_agenda"
 	}
 	if = {
 		limit = {
@@ -305,6 +331,10 @@ aoh_tree_CHI_go_2 = {
 		set_country_flag = aoh_fd_CHI_1_6c_kmt_silver_and_seals
 	}
 	if = {
+		limit = { has_completed_focus = CHI_1_6d_tea_blanket_roll }
+		set_country_flag = aoh_fd_CHI_1_6d_tea_blanket_roll
+	}
+	if = {
 		limit = { has_completed_focus = CHI_1_7a_qin_legalist_censorate }
 		set_country_flag = aoh_fd_CHI_1_7a_qin_legalist_censorate
 	}
@@ -315,6 +345,10 @@ aoh_tree_CHI_go_2 = {
 	if = {
 		limit = { has_completed_focus = CHI_1_7c_kmt_nanjing_balance }
 		set_country_flag = aoh_fd_CHI_1_7c_kmt_nanjing_balance
+	}
+	if = {
+		limit = { has_completed_focus = CHI_1_7d_tea_steeped_agenda }
+		set_country_flag = aoh_fd_CHI_1_7d_tea_steeped_agenda
 	}
 	if = {
 		limit = { has_completed_focus = CHI_dvI_rail_hankou }
@@ -396,10 +430,24 @@ aoh_tree_CHI_go_3 = {
 				has_country_flag = aoh_tskip_1
 				has_country_flag = aoh_fd_CHI_1_7c_kmt_nanjing_balance
 				has_country_flag = aoh_tskip_1
+				has_country_flag = aoh_fd_CHI_1_7d_tea_steeped_agenda
+				has_country_flag = aoh_tskip_1
 			}
 		}
 		complete_national_focus = CHI_2_1_warlord_ultimatum_prep
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_2_1_warlord_ultimatum_prep"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_2_1_boil_state }
+			focus_progress = {
+				focus = CHI_tea_2_1_boil_state
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_2_1_boil_state
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_2_1_boil_state"
 	}
 	if = {
 		limit = {
@@ -416,6 +464,18 @@ aoh_tree_CHI_go_3 = {
 		}
 		complete_national_focus = CHI_2_2_warlord_concessions_or_iron
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_2_2_warlord_concessions_or_iron"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_2_2_ministry_steam }
+			focus_progress = {
+				focus = CHI_tea_2_2_ministry_steam
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_2_2_ministry_steam
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_2_2_ministry_steam"
 	}
 	if = {
 		limit = {
@@ -588,12 +648,88 @@ aoh_tree_CHI_go_3 = {
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvII_warlord_stipends"
 	}
 	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvII_t_plantations }
+			focus_progress = {
+				focus = CHI_dvII_t_plantations
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvII_t_plantations
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvII_t_plantations"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvII_t_kettle_state }
+			focus_progress = {
+				focus = CHI_dvII_t_kettle_state
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvII_t_kettle_state
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvII_t_kettle_state"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvII_t_brewers_school }
+			focus_progress = {
+				focus = CHI_dvII_t_brewers_school
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvII_t_brewers_school
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvII_t_brewers_school"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvII_t_pony_stud }
+			focus_progress = {
+				focus = CHI_dvII_t_pony_stud
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 2
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvII_t_pony_stud
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvII_t_pony_stud"
+	}
+	if = {
 		limit = { has_completed_focus = CHI_2_1_warlord_ultimatum_prep }
 		set_country_flag = aoh_fd_CHI_2_1_warlord_ultimatum_prep
 	}
 	if = {
+		limit = { has_completed_focus = CHI_tea_2_1_boil_state }
+		set_country_flag = aoh_fd_CHI_tea_2_1_boil_state
+	}
+	if = {
 		limit = { has_completed_focus = CHI_2_2_warlord_concessions_or_iron }
 		set_country_flag = aoh_fd_CHI_2_2_warlord_concessions_or_iron
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_2_2_ministry_steam }
+		set_country_flag = aoh_fd_CHI_tea_2_2_ministry_steam
 	}
 	if = {
 		limit = { has_completed_focus = CHI_2_3_u_W2 }
@@ -660,6 +796,22 @@ aoh_tree_CHI_go_3 = {
 		set_country_flag = aoh_fd_CHI_dvII_warlord_stipends
 	}
 	if = {
+		limit = { has_completed_focus = CHI_dvII_t_plantations }
+		set_country_flag = aoh_fd_CHI_dvII_t_plantations
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvII_t_kettle_state }
+		set_country_flag = aoh_fd_CHI_dvII_t_kettle_state
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvII_t_brewers_school }
+		set_country_flag = aoh_fd_CHI_dvII_t_brewers_school
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvII_t_pony_stud }
+		set_country_flag = aoh_fd_CHI_dvII_t_pony_stud
+	}
+	if = {
 		limit = {
 			NOT = { has_country_flag = aoh_chapter_2 }
 		}
@@ -706,6 +858,18 @@ aoh_tree_CHI_go_4 = {
 	}
 	if = {
 		limit = {
+			NOT = { has_completed_focus = CHI_tea_2b_1_five_brews }
+			focus_progress = {
+				focus = CHI_tea_2b_1_five_brews
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_2b_1_five_brews
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_2b_1_five_brews"
+	}
+	if = {
+		limit = {
 			NOT = { has_completed_focus = CHI_2_7_two_measures_choice }
 			focus_progress = {
 				focus = CHI_2_7_two_measures_choice
@@ -719,6 +883,18 @@ aoh_tree_CHI_go_4 = {
 		}
 		complete_national_focus = CHI_2_7_two_measures_choice
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_2_7_two_measures_choice"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_2b_2_leaf_staff }
+			focus_progress = {
+				focus = CHI_tea_2b_2_leaf_staff
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_2b_2_leaf_staff
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_2b_2_leaf_staff"
 	}
 	if = {
 		limit = {
@@ -1009,8 +1185,16 @@ aoh_tree_CHI_go_4 = {
 		set_country_flag = aoh_fd_CHI_2_6_echo_of_partition_IIb
 	}
 	if = {
+		limit = { has_completed_focus = CHI_tea_2b_1_five_brews }
+		set_country_flag = aoh_fd_CHI_tea_2b_1_five_brews
+	}
+	if = {
 		limit = { has_completed_focus = CHI_2_7_two_measures_choice }
 		set_country_flag = aoh_fd_CHI_2_7_two_measures_choice
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_2b_2_leaf_staff }
+		set_country_flag = aoh_fd_CHI_tea_2b_2_leaf_staff
 	}
 	if = {
 		limit = { has_completed_focus = CHI_2_8a_qin_burning_of_scrolls }
@@ -1161,6 +1345,18 @@ aoh_tree_CHI_go_5 = {
 	}
 	if = {
 		limit = {
+			NOT = { has_completed_focus = CHI_tea_3_1_no_sugar }
+			focus_progress = {
+				focus = CHI_tea_3_1_no_sugar
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_3_1_no_sugar
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_3_1_no_sugar"
+	}
+	if = {
+		limit = {
 			NOT = { has_completed_focus = CHI_3_2a_qin_new_wall }
 			focus_progress = {
 				focus = CHI_3_2a_qin_new_wall
@@ -1243,6 +1439,30 @@ aoh_tree_CHI_go_5 = {
 		}
 		complete_national_focus = CHI_3_3b_mao_rectification
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_3_3b_mao_rectification"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_3_2_bag_capitalism }
+			focus_progress = {
+				focus = CHI_tea_3_2_bag_capitalism
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_3_2_bag_capitalism
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_3_2_bag_capitalism"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_3_3_tea_cavalry }
+			focus_progress = {
+				focus = CHI_tea_3_3_tea_cavalry
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_3_3_tea_cavalry
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_3_3_tea_cavalry"
 	}
 	if = {
 		limit = {
@@ -1485,12 +1705,71 @@ aoh_tree_CHI_go_5 = {
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIII_clique_oaths"
 	}
 	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvIII_t_kilns }
+			focus_progress = {
+				focus = CHI_dvIII_t_kilns
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_7_two_measures_choice
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		complete_national_focus = CHI_dvIII_t_kilns
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIII_t_kilns"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvIII_t_canals }
+			focus_progress = {
+				focus = CHI_dvIII_t_canals
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvIII_t_canals
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIII_t_canals"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvIII_t_dragoons }
+			focus_progress = {
+				focus = CHI_dvIII_t_dragoons
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvIII_t_dragoons
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIII_t_dragoons"
+	}
+	if = {
 		limit = { has_completed_focus = CHI_3_1a_qin_great_roads }
 		set_country_flag = aoh_fd_CHI_3_1a_qin_great_roads
 	}
 	if = {
 		limit = { has_completed_focus = CHI_3_1b_mao_agrarian_republic }
 		set_country_flag = aoh_fd_CHI_3_1b_mao_agrarian_republic
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_3_1_no_sugar }
+		set_country_flag = aoh_fd_CHI_tea_3_1_no_sugar
 	}
 	if = {
 		limit = { has_completed_focus = CHI_3_2a_qin_new_wall }
@@ -1511,6 +1790,14 @@ aoh_tree_CHI_go_5 = {
 	if = {
 		limit = { has_completed_focus = CHI_3_3b_mao_rectification }
 		set_country_flag = aoh_fd_CHI_3_3b_mao_rectification
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_3_2_bag_capitalism }
+		set_country_flag = aoh_fd_CHI_tea_3_2_bag_capitalism
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_3_3_tea_cavalry }
+		set_country_flag = aoh_fd_CHI_tea_3_3_tea_cavalry
 	}
 	if = {
 		limit = { has_completed_focus = CHI_3_4a_qin_drift_census }
@@ -1589,6 +1876,18 @@ aoh_tree_CHI_go_5 = {
 		set_country_flag = aoh_fd_CHI_dvIII_clique_oaths
 	}
 	if = {
+		limit = { has_completed_focus = CHI_dvIII_t_kilns }
+		set_country_flag = aoh_fd_CHI_dvIII_t_kilns
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvIII_t_canals }
+		set_country_flag = aoh_fd_CHI_dvIII_t_canals
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvIII_t_dragoons }
+		set_country_flag = aoh_fd_CHI_dvIII_t_dragoons
+	}
+	if = {
 		limit = {
 			NOT = { has_country_flag = aoh_chapter_4 }
 		}
@@ -1656,6 +1955,42 @@ aoh_tree_CHI_go_6 = {
 		}
 		complete_national_focus = CHI_4_3_northern_railways
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_4_3_northern_railways"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_4_1_coffee_outlaw }
+			focus_progress = {
+				focus = CHI_tea_4_1_coffee_outlaw
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			OR = {
+				has_country_flag = aoh_fd_CHI_tea_3_2_bag_capitalism
+				AND = {
+					has_country_flag = aoh_tskip_4
+					NOT = { has_country_flag = aoh_fd_CHI_tea_3_3_tea_cavalry }
+				}
+				has_country_flag = aoh_fd_CHI_tea_3_3_tea_cavalry
+				AND = {
+					has_country_flag = aoh_tskip_4
+					NOT = { has_country_flag = aoh_fd_CHI_tea_3_2_bag_capitalism }
+				}
+			}
+		}
+		complete_national_focus = CHI_tea_4_1_coffee_outlaw
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_4_1_coffee_outlaw"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_4_2_water_pilgrimage }
+			focus_progress = {
+				focus = CHI_tea_4_2_water_pilgrimage
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+		}
+		complete_national_focus = CHI_tea_4_2_water_pilgrimage
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_4_2_water_pilgrimage"
 	}
 	if = {
 		limit = {
@@ -1761,6 +2096,73 @@ aoh_tree_CHI_go_6 = {
 	}
 	if = {
 		limit = {
+			NOT = { has_completed_focus = CHI_tea_5_1_eurasia }
+			focus_progress = {
+				focus = CHI_tea_5_1_eurasia
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			OR = {
+				has_country_flag = CHI_tea_coffee_outlawed
+				has_country_flag = CHI_tea_coffee_truce
+			}
+		}
+		complete_national_focus = CHI_tea_5_1_eurasia
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_5_1_eurasia"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_5b_vertical }
+			focus_progress = {
+				focus = CHI_tea_5b_vertical
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_tea_5b_vertical
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_5b_vertical"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_5b_temperature_law }
+			focus_progress = {
+				focus = CHI_tea_5b_temperature_law
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_tea_5b_temperature_law
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_5b_temperature_law"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_5b_steep_day }
+			focus_progress = {
+				focus = CHI_tea_5b_steep_day
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_tea_5b_steep_day
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_5b_steep_day"
+	}
+	if = {
+		limit = {
 			NOT = { has_completed_focus = CHI_dvIV_rail_north }
 			focus_progress = {
 				focus = CHI_dvIV_rail_north
@@ -1859,6 +2261,108 @@ aoh_tree_CHI_go_6 = {
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIV_camp_discipline"
 	}
 	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvIV_t_steam_ministry }
+			focus_progress = {
+				focus = CHI_dvIV_t_steam_ministry
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvIV_t_steam_ministry
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIV_t_steam_ministry"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvIV_t_samovar_works }
+			focus_progress = {
+				focus = CHI_dvIV_t_samovar_works
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvIV_t_samovar_works
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIV_t_samovar_works"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvIV_t_leaf_staff }
+			focus_progress = {
+				focus = CHI_dvIV_t_leaf_staff
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvIV_t_leaf_staff
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvIV_t_leaf_staff"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvV_t_tea_standard }
+			focus_progress = {
+				focus = CHI_dvV_t_tea_standard
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvV_t_tea_standard
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvV_t_tea_standard"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvV_t_brewers_academy }
+			focus_progress = {
+				focus = CHI_dvV_t_brewers_academy
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvV_t_brewers_academy
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvV_t_brewers_academy"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvV_t_puer_strike }
+			focus_progress = {
+				focus = CHI_dvV_t_puer_strike
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 6
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvV_t_puer_strike
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvV_t_puer_strike"
+	}
+	if = {
 		limit = { has_completed_focus = CHI_4_1_echo_of_w7 }
 		set_country_flag = aoh_fd_CHI_4_1_echo_of_w7
 	}
@@ -1869,6 +2373,14 @@ aoh_tree_CHI_go_6 = {
 	if = {
 		limit = { has_completed_focus = CHI_4_3_northern_railways }
 		set_country_flag = aoh_fd_CHI_4_3_northern_railways
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_4_1_coffee_outlaw }
+		set_country_flag = aoh_fd_CHI_tea_4_1_coffee_outlaw
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_4_2_water_pilgrimage }
+		set_country_flag = aoh_fd_CHI_tea_4_2_water_pilgrimage
 	}
 	if = {
 		limit = { has_completed_focus = CHI_4_4a_qin_legend_command }
@@ -1893,6 +2405,22 @@ aoh_tree_CHI_go_6 = {
 	if = {
 		limit = { has_completed_focus = CHI_5_1_russia_chooses }
 		set_country_flag = aoh_fd_CHI_5_1_russia_chooses
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_5_1_eurasia }
+		set_country_flag = aoh_fd_CHI_tea_5_1_eurasia
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_5b_vertical }
+		set_country_flag = aoh_fd_CHI_tea_5b_vertical
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_5b_temperature_law }
+		set_country_flag = aoh_fd_CHI_tea_5b_temperature_law
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_5b_steep_day }
+		set_country_flag = aoh_fd_CHI_tea_5b_steep_day
 	}
 	if = {
 		limit = { has_completed_focus = CHI_dvIV_rail_north }
@@ -1929,6 +2457,30 @@ aoh_tree_CHI_go_6 = {
 	if = {
 		limit = { has_completed_focus = CHI_dvIV_camp_discipline }
 		set_country_flag = aoh_fd_CHI_dvIV_camp_discipline
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvIV_t_steam_ministry }
+		set_country_flag = aoh_fd_CHI_dvIV_t_steam_ministry
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvIV_t_samovar_works }
+		set_country_flag = aoh_fd_CHI_dvIV_t_samovar_works
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvIV_t_leaf_staff }
+		set_country_flag = aoh_fd_CHI_dvIV_t_leaf_staff
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvV_t_tea_standard }
+		set_country_flag = aoh_fd_CHI_dvV_t_tea_standard
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvV_t_brewers_academy }
+		set_country_flag = aoh_fd_CHI_dvV_t_brewers_academy
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvV_t_puer_strike }
+		set_country_flag = aoh_fd_CHI_dvV_t_puer_strike
 	}
 	if = {
 		limit = {
@@ -2177,6 +2729,7 @@ aoh_tree_CHI_go_7 = {
 			}
 			OR = {
 				744 = { is_controlled_by = ROOT }
+				XIC = { is_subject_of = ROOT }
 				has_country_flag = CHI_barkenko_secret
 			}
 			OR = {
@@ -2230,6 +2783,61 @@ aoh_tree_CHI_go_7 = {
 		}
 		complete_national_focus = CHI_6_4b_w11i_defeat
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_6_4b_w11i_defeat"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_6_1_second_steep }
+			focus_progress = {
+				focus = CHI_tea_6_1_second_steep
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_CHI_tea_5b_steep_day
+				has_country_flag = aoh_tskip_5
+			}
+		}
+		complete_national_focus = CHI_tea_6_1_second_steep
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_6_1_second_steep"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_6b_steam_weapon }
+			focus_progress = {
+				focus = CHI_tea_6b_steam_weapon
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_tea_6b_steam_weapon
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_6b_steam_weapon"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_tea_6_3_canon_print }
+			focus_progress = {
+				focus = CHI_tea_6_3_canon_print
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_tea_6_3_canon_print
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_tea_6_3_canon_print"
 	}
 	if = {
 		limit = {
@@ -2386,6 +2994,74 @@ aoh_tree_CHI_go_7 = {
 		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvVI_silence_order"
 	}
 	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvVI_t_grand_canal }
+			focus_progress = {
+				focus = CHI_dvVI_t_grand_canal
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvVI_t_grand_canal
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvVI_t_grand_canal"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvVI_t_no_coffee }
+			focus_progress = {
+				focus = CHI_dvVI_t_no_coffee
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvVI_t_no_coffee
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvVI_t_no_coffee"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvVI_t_battle_samovar }
+			focus_progress = {
+				focus = CHI_dvVI_t_battle_samovar
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvVI_t_battle_samovar
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvVI_t_battle_samovar"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = CHI_dvVI_t_steam_lab }
+			focus_progress = {
+				focus = CHI_dvVI_t_steam_lab
+				progress > 0
+			}
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 7
+				compare = greater_than_or_equals
+			}
+		}
+		complete_national_focus = CHI_dvVI_t_steam_lab
+		log = "AOH|tree|finish_running|tag=CHI focus=CHI_dvVI_t_steam_lab"
+	}
+	if = {
 		limit = { has_completed_focus = CHI_5_2a_w8c_wall_of_earth }
 		set_country_flag = aoh_fd_CHI_5_2a_w8c_wall_of_earth
 	}
@@ -2442,6 +3118,18 @@ aoh_tree_CHI_go_7 = {
 		set_country_flag = aoh_fd_CHI_6_4b_w11i_defeat
 	}
 	if = {
+		limit = { has_completed_focus = CHI_tea_6_1_second_steep }
+		set_country_flag = aoh_fd_CHI_tea_6_1_second_steep
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_6b_steam_weapon }
+		set_country_flag = aoh_fd_CHI_tea_6b_steam_weapon
+	}
+	if = {
+		limit = { has_completed_focus = CHI_tea_6_3_canon_print }
+		set_country_flag = aoh_fd_CHI_tea_6_3_canon_print
+	}
+	if = {
 		limit = { has_completed_focus = CHI_dvVI_rail_north_double }
 		set_country_flag = aoh_fd_CHI_dvVI_rail_north_double
 	}
@@ -2496,6 +3184,22 @@ aoh_tree_CHI_go_7 = {
 	if = {
 		limit = { has_completed_focus = CHI_dvVI_silence_order }
 		set_country_flag = aoh_fd_CHI_dvVI_silence_order
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvVI_t_grand_canal }
+		set_country_flag = aoh_fd_CHI_dvVI_t_grand_canal
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvVI_t_no_coffee }
+		set_country_flag = aoh_fd_CHI_dvVI_t_no_coffee
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvVI_t_battle_samovar }
+		set_country_flag = aoh_fd_CHI_dvVI_t_battle_samovar
+	}
+	if = {
+		limit = { has_completed_focus = CHI_dvVI_t_steam_lab }
+		set_country_flag = aoh_fd_CHI_dvVI_t_steam_lab
 	}
 	if = {
 		limit = {
@@ -6100,6 +6804,15 @@ aoh_tree_FRA_go_3 = {
 			OR = {
 				has_country_flag = FRA_in_latin_offer
 				has_country_flag = FRA_in_gallic_challenge
+				NOT = {
+					ITA = { exists = yes }
+				}
+				check_variable = {
+					var = global.aoh_step
+					value = 3
+					compare = greater_than_or_equals
+				}
+				has_global_flag = ITA_s2_passed
 			}
 		}
 		complete_national_focus = FRA_16
@@ -15584,6 +16297,10 @@ aoh_tree_ITA_go_8 = {
 		set_country_flag = aoh_fd_ITA_s6_finale_gate_unsealed
 	}
 	if = {
+		limit = { has_completed_focus = ITA_s6_wk_mare_nostrum }
+		set_country_flag = aoh_fd_ITA_s6_wk_mare_nostrum
+	}
+	if = {
 		limit = {
 			NOT = { has_country_flag = aoh_chapter_7 }
 		}
@@ -20995,6 +21712,7 @@ aoh_tree_UKR_go_2 = {
 				progress > 0
 			}
 			has_country_flag = UKR_path_cossack
+			NOT = { has_country_flag = UKR_mono_form_coup }
 		}
 		complete_national_focus = UKR_cos_root
 		log = "AOH|tree|finish_running|tag=UKR focus=UKR_cos_root"
@@ -21400,6 +22118,7 @@ aoh_tree_UKR_go_2 = {
 				progress > 0
 			}
 			has_country_flag = UKR_path_hetman
+			NOT = { has_country_flag = UKR_mono_form_coup }
 		}
 		complete_national_focus = UKR_het_root
 		log = "AOH|tree|finish_running|tag=UKR focus=UKR_het_root"
@@ -21528,34 +22247,6 @@ aoh_tree_UKR_go_2 = {
 		}
 		complete_national_focus = UKR_civ_s1
 		log = "AOH|tree|finish_running|tag=UKR focus=UKR_civ_s1"
-	}
-	if = {
-		limit = {
-			NOT = { has_completed_focus = UKR_het_w7win }
-			focus_progress = {
-				focus = UKR_het_w7win
-				progress > 0
-			}
-			has_global_flag = UKR_w7_win
-			has_country_flag = UKR_regime_hetman
-			NOT = { has_country_flag = UKR_regime_monomakh }
-		}
-		complete_national_focus = UKR_het_w7win
-		log = "AOH|tree|finish_running|tag=UKR focus=UKR_het_w7win"
-	}
-	if = {
-		limit = {
-			NOT = { has_completed_focus = UKR_het_w7loss }
-			focus_progress = {
-				focus = UKR_het_w7loss
-				progress > 0
-			}
-			has_global_flag = UKR_w7_loss
-			has_country_flag = UKR_regime_hetman
-			NOT = { has_country_flag = UKR_regime_monomakh }
-		}
-		complete_national_focus = UKR_het_w7loss
-		log = "AOH|tree|finish_running|tag=UKR focus=UKR_het_w7loss"
 	}
 	if = {
 		limit = {
@@ -21757,14 +22448,6 @@ aoh_tree_UKR_go_2 = {
 	if = {
 		limit = { has_completed_focus = UKR_civ_s1 }
 		set_country_flag = aoh_fd_UKR_civ_s1
-	}
-	if = {
-		limit = { has_completed_focus = UKR_het_w7win }
-		set_country_flag = aoh_fd_UKR_het_w7win
-	}
-	if = {
-		limit = { has_completed_focus = UKR_het_w7loss }
-		set_country_flag = aoh_fd_UKR_het_w7loss
 	}
 	if = {
 		limit = { has_completed_focus = UKR_mono_lavra_leave }
@@ -22595,15 +23278,6 @@ aoh_tree_UKR_go_4 = {
 				var = global.aoh_step
 				value = 3
 				compare = greater_than_or_equals
-			}
-			OR = {
-				aoh_war_P6a_is_running = yes
-				aoh_war_P6a_is_done = yes
-				aoh_war_P6aU_is_running = yes
-				aoh_war_P6aU_is_done = yes
-				NOT = {
-					POL = { exists = yes }
-				}
 			}
 			NOT = { has_country_flag = UKR_mono_form_coup }
 		}
@@ -23466,6 +24140,62 @@ aoh_tree_UKR_go_6 = {
 	}
 	if = {
 		limit = {
+			NOT = { has_completed_focus = UKR_het_w7win }
+			focus_progress = {
+				focus = UKR_het_w7win
+				progress > 0
+			}
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_global_flag = UKR_w7_win
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_root
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_UKR_civ_root }
+					NOT = { has_country_flag = aoh_fd_UKR_cos_root }
+					NOT = { has_country_flag = aoh_fd_UKR_mono_root }
+				}
+			}
+		}
+		complete_national_focus = UKR_het_w7win
+		log = "AOH|tree|finish_running|tag=UKR focus=UKR_het_w7win"
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = UKR_het_w7loss }
+			focus_progress = {
+				focus = UKR_het_w7loss
+				progress > 0
+			}
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_global_flag = UKR_w7_loss
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_root
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_UKR_civ_root }
+					NOT = { has_country_flag = aoh_fd_UKR_cos_root }
+					NOT = { has_country_flag = aoh_fd_UKR_mono_root }
+				}
+			}
+		}
+		complete_national_focus = UKR_het_w7loss
+		log = "AOH|tree|finish_running|tag=UKR focus=UKR_het_w7loss"
+	}
+	if = {
+		limit = {
 			NOT = { has_completed_focus = UKR_civ_w7win }
 			focus_progress = {
 				focus = UKR_civ_w7win
@@ -23565,35 +24295,6 @@ aoh_tree_UKR_go_6 = {
 				var = global.aoh_step
 				value = 5
 				compare = greater_than_or_equals
-			}
-			OR = {
-				has_country_flag = aoh_fd_UKR_civ_w7win
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_civ_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_cos_w7win
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_cos_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_het_w7win
-				AND = {
-					has_country_flag = aoh_tskip_1
-					NOT = { has_country_flag = aoh_fd_UKR_het_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_mono_rus
-				has_country_flag = aoh_tskip_5
-				has_country_flag = aoh_fd_UKR_rebuild
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_underground }
-				}
-				has_country_flag = aoh_fd_UKR_underground
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_rebuild }
-				}
 			}
 		}
 		complete_national_focus = UKR_s4_final
@@ -23711,6 +24412,14 @@ aoh_tree_UKR_go_6 = {
 	if = {
 		limit = { has_completed_focus = UKR_u_W7 }
 		set_country_flag = aoh_fd_UKR_u_W7
+	}
+	if = {
+		limit = { has_completed_focus = UKR_het_w7win }
+		set_country_flag = aoh_fd_UKR_het_w7win
+	}
+	if = {
+		limit = { has_completed_focus = UKR_het_w7loss }
+		set_country_flag = aoh_fd_UKR_het_w7loss
 	}
 	if = {
 		limit = { has_completed_focus = UKR_civ_w7win }

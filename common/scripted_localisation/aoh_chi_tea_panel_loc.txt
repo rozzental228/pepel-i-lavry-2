@@ -1,0 +1,49 @@
+defined_text = {
+	name = CHI_tea_div_text
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 1
+			}
+		}
+		localization_key = CHI_tea_div_txt_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 2
+			}
+		}
+		localization_key = CHI_tea_div_txt_2
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 3
+			}
+		}
+		localization_key = CHI_tea_div_txt_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 4
+			}
+		}
+		localization_key = CHI_tea_div_txt_4
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_div_res
+				value = 5
+			}
+		}
+		localization_key = CHI_tea_div_txt_5
+	}
+	text = { localization_key = CHI_tea_div_txt_4 }
+}

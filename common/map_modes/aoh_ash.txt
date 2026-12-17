@@ -449,6 +449,46 @@ scripted_map_modes = {
 				}
 				if = {
 					limit = {
+						FROM = { state = 596 }
+						check_variable = {
+							var = global.aoh_a_wind_brazier_st
+							value = 2
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.38
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.38 }
+					}
+				}
+				if = {
+					limit = {
+						FROM = { state = 596 }
+						check_variable = {
+							var = global.aoh_a_wind_brazier_st
+							value = 3
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.55
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.55 }
+					}
+				}
+				if = {
+					limit = {
 						check_variable = {
 							var = global.aoh_war_W11iR_state
 							value = 2
@@ -511,6 +551,11 @@ scripted_map_modes = {
 								is_controlled_by = GXC
 								is_controlled_by = YUN
 								is_controlled_by = SIK
+								is_controlled_by = GDC
+								is_controlled_by = KHM
+								is_controlled_by = HBC
+								is_controlled_by = SIC
+								is_controlled_by = SND
 							}
 						}
 					}
@@ -537,9 +582,18 @@ scripted_map_modes = {
 								is_controlled_by = CHI
 								is_controlled_by = SHX
 								is_controlled_by = SIK
+								is_controlled_by = XSM
+								is_controlled_by = NXM
+								is_controlled_by = GSM
+								is_controlled_by = KHM
+								is_controlled_by = XIC
+								is_controlled_by = HBC
+								is_controlled_by = SND
 								is_controlled_by = PRC
 								is_controlled_by = GXC
 								is_controlled_by = YUN
+								is_controlled_by = GDC
+								is_controlled_by = SIC
 							}
 						}
 					}
@@ -566,9 +620,17 @@ scripted_map_modes = {
 								is_controlled_by = CHI
 								is_controlled_by = GXC
 								is_controlled_by = YUN
+								is_controlled_by = GDC
+								is_controlled_by = SIC
 								is_controlled_by = XSM
 								is_controlled_by = SHX
 								is_controlled_by = SIK
+								is_controlled_by = NXM
+								is_controlled_by = GSM
+								is_controlled_by = KHM
+								is_controlled_by = XIC
+								is_controlled_by = HBC
+								is_controlled_by = SND
 							}
 						}
 					}
@@ -1265,6 +1327,31 @@ scripted_map_modes = {
 							OR = {
 								is_controlled_by = ITA
 								is_controlled_by = GER
+							}
+						}
+					}
+					if = {
+						limit = {
+							check_variable = {
+								var = alpha
+								value = 0.3
+								compare = less_than
+							}
+						}
+						set_temp_variable = { alpha = 0.3 }
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							var = global.aoh_war_WK_ITA_state
+							value = 2
+							compare = equals
+						}
+						FROM = {
+							OR = {
+								is_controlled_by = ITA
+								is_controlled_by = UKR
 							}
 						}
 					}
@@ -2070,7 +2157,7 @@ scripted_map_modes = {
 						FROM = {
 							OR = {
 								is_controlled_by = UKR
-								is_controlled_by = POL
+								is_controlled_by = TUR
 							}
 						}
 					}

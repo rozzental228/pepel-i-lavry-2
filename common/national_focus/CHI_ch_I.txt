@@ -299,6 +299,41 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = CHI_1_6d_tea_blanket_roll
+		icon = GFX_focus_CHI_1_6d_tea_blanket_roll
+		x = 20
+		y = 5
+		cost = 6
+		prerequisite = { focus = CHI_1_5_jade_seal_verdict }
+		allow_branch = { has_country_flag = CHI_tea_coup }
+		available = {
+			has_country_flag = CHI_path_tea
+			has_country_flag = CHI_tea_coup
+		}
+		completion_reward = {
+			add_stability = 0.02
+			add_to_variable = { CHI_tea_water = 3 }
+			clamp_variable = {
+				var = CHI_tea_water
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+			country_event = aoh_chi.9213
+		}
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.5
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+		}
+	}
+	focus = {
 		id = CHI_1_7a_qin_legalist_censorate
 		icon = GFX_focus_CHI_1_7a_qin_legalist_censorate
 		x = 4
@@ -409,6 +444,54 @@ focus_tree = {
 			}
 			modifier = {
 				factor = 1.3
+				NOT = { has_stability < 0.5 }
+			}
+			modifier = {
+				factor = 1.2
+				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = CHI_1_7d_tea_steeped_agenda
+		icon = GFX_focus_CHI_1_7d_tea_steeped_agenda
+		x = 20
+		y = 6
+		cost = 8
+		prerequisite = { focus = CHI_1_6d_tea_blanket_roll }
+		allow_branch = { has_country_flag = CHI_tea_coup }
+		available = {
+			has_country_flag = CHI_path_tea
+			has_country_flag = CHI_tea_coup
+		}
+		completion_reward = {
+			remove_ideas = CHI_s1_scattered_measures
+			add_political_power = 10
+			if = {
+				limit = { has_country_flag = CHI_tea_wake_strong }
+				add_war_support = 0.03
+			}
+			if = {
+				limit = { has_country_flag = CHI_tea_wake_leave }
+				add_stability = 0.02
+			}
+			if = {
+				limit = { has_country_flag = CHI_tea_wake_oath }
+				add_political_power = 10
+			}
+			add_to_variable = { CHI_tea_fire = 3 }
+			clamp_variable = {
+				var = CHI_tea_fire
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+			aoh_chapter_1_close = yes
+		}
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 1.5
 				NOT = { has_stability < 0.5 }
 			}
 			modifier = {

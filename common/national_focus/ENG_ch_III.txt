@@ -612,6 +612,18 @@ focus_tree = {
 		prerequisite = { focus = ENG_034 }
 		completion_reward = {
 			navy_experience = 20
+			if = {
+				limit = { has_idea = ENG_idea_dvI_escort }
+				remove_ideas = ENG_idea_dvI_escort
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvII_alexandria }
+				remove_ideas = ENG_idea_dvII_alexandria
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIIb_scapa }
+				remove_ideas = ENG_idea_dvIIb_scapa
+			}
 			add_ideas = ENG_idea_dvIII_dover
 			random_owned_controlled_state = {
 				limit = {
@@ -829,6 +841,10 @@ focus_tree = {
 				bonus = 0.3
 				uses = 1
 				category = industry
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvI_shadow }
+				remove_ideas = ENG_idea_dvI_shadow
 			}
 			add_ideas = ENG_idea_dvIII_spitfire
 		}

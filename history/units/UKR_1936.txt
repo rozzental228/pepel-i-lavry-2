@@ -62,119 +62,119 @@ units = {
 	}
 	division = {
 		name = "3-я стрелковая дивизия"
-		location = 6557
+		location = 11411
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "4-я стрелковая дивизия"
-		location = 418
+		location = 6557
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "5-я стрелковая дивизия"
-		location = 3568
+		location = 3392
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "6-я стрелковая дивизия"
-		location = 476
+		location = 6232
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "7-я стрелковая дивизия"
-		location = 6474
-		division_template = "Стрелковая дивизия"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.8
-	}
-	division = {
-		name = "8-я стрелковая дивизия"
-		location = 11670
-		division_template = "Стрелковая дивизия"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.8
-	}
-	division = {
-		name = "9-я стрелковая дивизия"
-		location = 525
-		division_template = "Стрелковая дивизия"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.8
-	}
-	division = {
-		name = "10-я стрелковая дивизия"
-		location = 11479
-		division_template = "Стрелковая дивизия"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.8
-	}
-	division = {
-		name = "11-я стрелковая дивизия"
-		location = 422
-		division_template = "Стрелковая дивизия"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.8
-	}
-	division = {
-		name = "12-я стрелковая дивизия"
 		location = 418
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		name = "13-я стрелковая дивизия"
+		name = "8-я стрелковая дивизия"
 		location = 3568
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		name = "14-я стрелковая дивизия"
+		name = "9-я стрелковая дивизия"
 		location = 476
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		name = "15-я стрелковая дивизия"
+		name = "10-я стрелковая дивизия"
 		location = 6474
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		name = "16-я стрелковая дивизия"
+		name = "11-я стрелковая дивизия"
 		location = 11670
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		name = "17-я стрелковая дивизия"
+		name = "12-я стрелковая дивизия"
+		location = 11437
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "13-я стрелковая дивизия"
+		location = 11504
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "14-я стрелковая дивизия"
 		location = 525
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		name = "18-я стрелковая дивизия"
+		name = "15-я стрелковая дивизия"
 		location = 11479
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
+		name = "16-я стрелковая дивизия"
+		location = 11411
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "17-я стрелковая дивизия"
+		location = 422
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "18-я стрелковая дивизия"
+		location = 560
+		division_template = "Стрелковая дивизия"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
 		name = "19-я стрелковая дивизия"
-		location = 6557
+		location = 6232
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
@@ -216,42 +216,42 @@ units = {
 	}
 	division = {
 		name = "25-я стрелковая дивизия"
-		location = 525
+		location = 11561
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "26-я стрелковая дивизия"
-		location = 11479
+		location = 11504
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "27-я стрелковая дивизия"
-		location = 422
+		location = 525
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "28-я стрелковая дивизия"
-		location = 418
+		location = 11479
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "29-я стрелковая дивизия"
-		location = 3568
+		location = 11411
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
 		name = "30-я стрелковая дивизия"
-		location = 476
+		location = 6557
 		division_template = "Стрелковая дивизия"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8

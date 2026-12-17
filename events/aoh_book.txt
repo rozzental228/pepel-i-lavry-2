@@ -254,19 +254,6 @@ country_event = {
 	is_triggered_only = yes
 	immediate = { log = "AOH|book|page|n=20 tag=[ROOT.GetTag]" }
 	option = {
-		name = aoh_book_next
-		country_event = { id = aoh_book.21 }
-	}
-	option = { name = aoh_book_close }
-}
-country_event = {
-	id = aoh_book.21
-	title = aoh_book.21.t
-	desc = aoh_book.21.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	immediate = { log = "AOH|book|page|n=21 tag=[ROOT.GetTag]" }
-	option = {
 		name = aoh_book_home
 		country_event = { id = aoh_book.1 }
 	}

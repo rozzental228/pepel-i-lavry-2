@@ -183,6 +183,10 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			if = {
+				limit = { has_idea = UKR_dvi_I_ind }
+				remove_ideas = UKR_dvi_I_ind
+			}
 			add_ideas = UKR_dvi_II_ind
 		}
 		ai_will_do = {

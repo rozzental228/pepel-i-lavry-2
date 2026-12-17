@@ -530,6 +530,34 @@ focus_tree = {
 		prerequisite = { focus = ENG_069 }
 		completion_reward = {
 			navy_experience = 20
+			if = {
+				limit = { has_idea = ENG_idea_dvI_escort }
+				remove_ideas = ENG_idea_dvI_escort
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvII_alexandria }
+				remove_ideas = ENG_idea_dvII_alexandria
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIIb_scapa }
+				remove_ideas = ENG_idea_dvIIb_scapa
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIII_dover }
+				remove_ideas = ENG_idea_dvIII_dover
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_refit }
+				remove_ideas = ENG_idea_dvIV_refit
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvV_far_station }
+				remove_ideas = ENG_idea_dvV_far_station
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvVI_convoy_wall }
+				remove_ideas = ENG_idea_dvVI_convoy_wall
+			}
 			add_ideas = ENG_idea_dvVII_home_fleet
 		}
 		ai_will_do = {
@@ -714,6 +742,22 @@ focus_tree = {
 				}
 			}
 			add_stability = 0.03
+			if = {
+				limit = { has_idea = ENG_idea_dvI_shadow }
+				remove_ideas = ENG_idea_dvI_shadow
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIII_spitfire }
+				remove_ideas = ENG_idea_dvIII_spitfire
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_export }
+				remove_ideas = ENG_idea_dvIV_export
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvVI_munitions }
+				remove_ideas = ENG_idea_dvVI_munitions
+			}
 			add_ideas = ENG_idea_dvVII_hospitals
 		}
 		ai_will_do = {
@@ -836,6 +880,26 @@ focus_tree = {
 			add_war_support = 0.03
 			add_stability = -0.01
 			add_political_power = 10
+			if = {
+				limit = { has_idea = ENG_idea_dvII_conference }
+				remove_ideas = ENG_idea_dvII_conference
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIIb_commands }
+				remove_ideas = ENG_idea_dvIIb_commands
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_closed_hall }
+				remove_ideas = ENG_idea_dvIV_closed_hall
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvV_far_charter }
+				remove_ideas = ENG_idea_dvV_far_charter
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvVI_watch_order }
+				remove_ideas = ENG_idea_dvVI_watch_order
+			}
 			add_ideas = ENG_idea_dvVII_council_oath
 		}
 		ai_will_do = {

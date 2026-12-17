@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_evac_plants
 		icon = GFX_focus_UKR_dvIV_evac_plants
-		x = 18
+		x = 20
 		y = 0
 		cost = 8
 		completion_reward = {
@@ -75,7 +75,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_winter_coats
 		icon = GFX_focus_UKR_dvIV_winter_coats
-		x = 24
+		x = 26
 		y = 0
 		cost = 6
 		completion_reward = {
@@ -106,7 +106,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_home_front
 		icon = GFX_focus_UKR_dvIV_home_front
-		x = 30
+		x = 32
 		y = 0
 		cost = 6
 		completion_reward = {
@@ -136,7 +136,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_rear_workshops
 		icon = GFX_focus_UKR_dvIV_rear_workshops
-		x = 18
+		x = 20
 		y = 1
 		cost = 7
 		prerequisite = { focus = UKR_dvIV_evac_plants }
@@ -171,6 +171,22 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			if = {
+				limit = { has_idea = UKR_dvi_I_ind }
+				remove_ideas = UKR_dvi_I_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_II_ind }
+				remove_ideas = UKR_dvi_II_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_IIb_ind }
+				remove_ideas = UKR_dvi_IIb_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_III_ind }
+				remove_ideas = UKR_dvi_III_ind
+			}
 			add_ideas = UKR_dvi_IV_ind
 		}
 		ai_will_do = {
@@ -196,7 +212,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_reserve_corps
 		icon = GFX_focus_UKR_dvIV_reserve_corps
-		x = 24
+		x = 26
 		y = 1
 		cost = 8
 		prerequisite = { focus = UKR_dvIV_winter_coats }
@@ -232,7 +248,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_field_hospitals
 		icon = GFX_focus_UKR_dvIV_field_hospitals
-		x = 30
+		x = 32
 		y = 1
 		cost = 6
 		prerequisite = { focus = UKR_dvIV_home_front }
@@ -267,7 +283,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_air_supply
 		icon = GFX_focus_UKR_dvIV_air_supply
-		x = 17
+		x = 19
 		y = 2
 		cost = 7
 		prerequisite = { focus = UKR_dvIV_rear_workshops }
@@ -312,7 +328,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_food_ration
 		icon = GFX_focus_UKR_dvIV_food_ration
-		x = 19
+		x = 21
 		y = 2
 		cost = 6
 		prerequisite = { focus = UKR_dvIV_rear_workshops }
@@ -344,7 +360,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_anti_tank_ditches
 		icon = GFX_focus_UKR_dvIV_anti_tank_ditches
-		x = 23
+		x = 25
 		y = 2
 		cost = 7
 		prerequisite = { focus = UKR_dvIV_reserve_corps }
@@ -385,7 +401,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_fighter_cover
 		icon = GFX_focus_UKR_dvIV_fighter_cover
-		x = 25
+		x = 27
 		y = 2
 		cost = 8
 		prerequisite = { focus = UKR_dvIV_reserve_corps }
@@ -422,7 +438,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_martial_courts
 		icon = GFX_focus_UKR_dvIV_martial_courts
-		x = 29
+		x = 31
 		y = 2
 		cost = 6
 		prerequisite = { focus = UKR_dvIV_field_hospitals }
@@ -454,7 +470,7 @@ focus_tree = {
 	focus = {
 		id = UKR_dvIV_radio_intercept
 		icon = GFX_focus_UKR_dvIV_radio_intercept
-		x = 31
+		x = 33
 		y = 2
 		cost = 8
 		prerequisite = { focus = UKR_dvIV_field_hospitals }
@@ -490,7 +506,7 @@ focus_tree = {
 	focus = {
 		id = UKR_cos_w7win
 		icon = GFX_goal_generic_national_unity
-		x = 0
+		x = 2
 		y = 1
 		cost = 5
 		prerequisite = { focus = UKR_u_W7 }
@@ -578,7 +594,7 @@ focus_tree = {
 	focus = {
 		id = UKR_cos_w7loss
 		icon = GFX_goal_generic_defence
-		x = 2
+		x = 0
 		y = 1
 		cost = 5
 		prerequisite = { focus = UKR_u_W7 }
@@ -631,8 +647,8 @@ focus_tree = {
 	focus = {
 		id = UKR_mono_rus
 		icon = GFX_focus_UKR_mono_rus
-		x = 34
-		y = 0
+		x = 16
+		y = 1
 		cost = 6
 		allow_branch = {
 			has_country_flag = UKR_regime_monomakh
@@ -723,7 +739,7 @@ focus_tree = {
 	focus = {
 		id = UKR_u_W7
 		icon = GFX_focus_UKR_u_W7
-		x = 3
+		x = 7
 		y = 0
 		cost = 3
 		allow_branch = {
@@ -781,10 +797,199 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = UKR_het_w7win
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		x = 6
+		y = 1
+		cost = 5
+		mutually_exclusive = { focus = UKR_het_w7loss }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_root
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_UKR_civ_root }
+					NOT = { has_country_flag = aoh_fd_UKR_cos_root }
+					NOT = { has_country_flag = aoh_fd_UKR_mono_root }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_global_flag = UKR_w7_win
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_root
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_UKR_civ_root }
+					NOT = { has_country_flag = aoh_fd_UKR_cos_root }
+					NOT = { has_country_flag = aoh_fd_UKR_mono_root }
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = UKR_w7_t1 }
+				if = {
+					limit = {
+						224 = {
+							owner = {
+								OR = {
+									tag = UKR
+									tag = SOV
+									is_subject_of = UKR
+									is_subject_of = SOV
+								}
+							}
+							NOT = { is_owned_by = ROOT }
+						}
+					}
+					transfer_state = 224
+					log = "AOH|diplo|take|by=[THIS.GetTag] state=224"
+				}
+				if = {
+					limit = {
+						222 = {
+							owner = {
+								OR = {
+									tag = UKR
+									tag = SOV
+									is_subject_of = UKR
+									is_subject_of = SOV
+								}
+							}
+							NOT = { is_owned_by = ROOT }
+						}
+					}
+					transfer_state = 222
+					log = "AOH|diplo|take|by=[THIS.GetTag] state=222"
+				}
+				set_country_flag = UKR_het_bryansk
+				country_event = aoh_ukr.414
+			}
+			if = {
+				limit = { has_global_flag = UKR_w7_t2 }
+				if = {
+					limit = {
+						222 = {
+							owner = {
+								OR = {
+									tag = UKR
+									tag = SOV
+									is_subject_of = UKR
+									is_subject_of = SOV
+								}
+							}
+							NOT = { is_owned_by = ROOT }
+						}
+					}
+					transfer_state = 222
+					log = "AOH|diplo|take|by=[THIS.GetTag] state=222"
+				}
+				set_country_flag = UKR_het_bryansk
+				country_event = aoh_ukr.414
+			}
+			country_event = aoh_ukr.410
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.4
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
+		id = UKR_het_w7loss
+		icon = GFX_goal_generic_dangerous_deal
+		x = 4
+		y = 1
+		cost = 5
+		mutually_exclusive = { focus = UKR_het_w7win }
+		allow_branch = {
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_root
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_UKR_civ_root }
+					NOT = { has_country_flag = aoh_fd_UKR_cos_root }
+					NOT = { has_country_flag = aoh_fd_UKR_mono_root }
+				}
+			}
+		}
+		available = {
+			check_variable = {
+				var = global.aoh_step
+				value = 5
+				compare = greater_than_or_equals
+			}
+			has_global_flag = UKR_w7_loss
+			has_country_flag = UKR_regime_hetman
+			NOT = { has_country_flag = UKR_regime_monomakh }
+			OR = {
+				has_country_flag = aoh_fd_UKR_het_root
+				AND = {
+					has_country_flag = aoh_tskip_1
+					NOT = { has_country_flag = aoh_fd_UKR_civ_root }
+					NOT = { has_country_flag = aoh_fd_UKR_cos_root }
+					NOT = { has_country_flag = aoh_fd_UKR_mono_root }
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					OR = {
+						has_global_flag = UKR_w7_t0
+						has_global_flag = UKR_w7_t1
+					}
+				}
+				country_event = aoh_ukr.411
+			}
+			if = {
+				limit = { has_global_flag = UKR_w7_t2 }
+				country_event = aoh_ukr.412
+			}
+			if = {
+				limit = { has_global_flag = UKR_w7_t3 }
+				country_event = aoh_ukr.413
+			}
+		}
+		ai_will_do = {
+			factor = 20
+			modifier = {
+				factor = 1.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.5
+				has_country_flag = UKR_regime_hetman
+			}
+			modifier = {
+				factor = 1.4
+				has_stability < 0.45
+			}
+		}
+	}
+	focus = {
 		id = UKR_civ_w7win
 		icon = GFX_goal_generic_major_alliance
-		x = 12
-		y = 0
+		x = 10
+		y = 1
 		cost = 5
 		mutually_exclusive = { focus = UKR_civ_w7loss }
 		allow_branch = {
@@ -852,8 +1057,8 @@ focus_tree = {
 	focus = {
 		id = UKR_civ_w7loss
 		icon = GFX_goal_generic_defence
-		x = 14
-		y = 0
+		x = 8
+		y = 1
 		cost = 5
 		mutually_exclusive = { focus = UKR_civ_w7win }
 		allow_branch = {
@@ -913,7 +1118,7 @@ focus_tree = {
 	focus = {
 		id = UKR_rebuild
 		icon = GFX_goal_generic_construct_civilian
-		x = 4
+		x = 12
 		y = 1
 		cost = 6
 		prerequisite = { focus = UKR_u_W7 }
@@ -968,7 +1173,7 @@ focus_tree = {
 	focus = {
 		id = UKR_underground
 		icon = GFX_goal_generic_special_forces
-		x = 6
+		x = 14
 		y = 1
 		cost = 6
 		prerequisite = { focus = UKR_u_W7 }
@@ -1020,74 +1225,22 @@ focus_tree = {
 	focus = {
 		id = UKR_s4_final
 		icon = GFX_focus_UKR_s4_final
-		x = 8
-		y = 0
+		x = 10
+		y = 2
 		cost = 4
-		allow_branch = {
-			OR = {
-				has_country_flag = aoh_fd_UKR_civ_w7win
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_civ_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_cos_w7win
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_cos_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_het_w7win
-				AND = {
-					has_country_flag = aoh_tskip_1
-					NOT = { has_country_flag = aoh_fd_UKR_het_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_mono_rus
-				has_country_flag = aoh_tskip_5
-				has_country_flag = aoh_fd_UKR_rebuild
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_underground }
-				}
-				has_country_flag = aoh_fd_UKR_underground
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_rebuild }
-				}
-			}
+		prerequisite = {
+			focus = UKR_civ_w7win
+			focus = UKR_cos_w7win
+			focus = UKR_het_w7win
+			focus = UKR_mono_rus
+			focus = UKR_rebuild
+			focus = UKR_underground
 		}
 		available = {
 			check_variable = {
 				var = global.aoh_step
 				value = 5
 				compare = greater_than_or_equals
-			}
-			OR = {
-				has_country_flag = aoh_fd_UKR_civ_w7win
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_civ_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_cos_w7win
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_cos_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_het_w7win
-				AND = {
-					has_country_flag = aoh_tskip_1
-					NOT = { has_country_flag = aoh_fd_UKR_het_w7loss }
-				}
-				has_country_flag = aoh_fd_UKR_mono_rus
-				has_country_flag = aoh_tskip_5
-				has_country_flag = aoh_fd_UKR_rebuild
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_underground }
-				}
-				has_country_flag = aoh_fd_UKR_underground
-				AND = {
-					has_country_flag = aoh_tskip_5
-					NOT = { has_country_flag = aoh_fd_UKR_rebuild }
-				}
 			}
 		}
 		completion_reward = {
@@ -1122,8 +1275,8 @@ focus_tree = {
 	focus = {
 		id = UKR_russia_gathers
 		icon = GFX_goal_generic_intelligence_exchange
-		x = 8
-		y = 1
+		x = 10
+		y = 3
 		cost = 4
 		prerequisite = { focus = UKR_s4_final }
 		allow_branch = {
@@ -1173,8 +1326,8 @@ focus_tree = {
 	focus = {
 		id = UKR_two_roads
 		icon = GFX_goal_generic_position_armies
-		x = 8
-		y = 2
+		x = 10
+		y = 4
 		cost = 3
 		prerequisite = { focus = UKR_russia_gathers }
 		allow_branch = {
@@ -1207,8 +1360,8 @@ focus_tree = {
 	focus = {
 		id = UKR_s5_final
 		icon = GFX_focus_UKR_s5_final
-		x = 8
-		y = 3
+		x = 10
+		y = 5
 		cost = 3
 		prerequisite = { focus = UKR_two_roads }
 		allow_branch = {

@@ -9,9 +9,58 @@ scripted_gui = {
 					limit = {
 						NOT = { has_country_flag = CHI_m_ladder_full }
 						NOT = { has_political_power < 40 }
+						OR = {
+							check_variable = {
+								var = CHI_m_s_shx
+								value = 0
+							}
+							check_variable = {
+								var = CHI_m_s_gxc
+								value = 0
+							}
+							check_variable = {
+								var = CHI_m_s_yun
+								value = 0
+							}
+							check_variable = {
+								var = CHI_m_s_xsm
+								value = 0
+							}
+							check_variable = {
+								var = CHI_m_s_sik
+								value = 0
+							}
+							AND = {
+								check_variable = { CHI_m_measure > 19 }
+								OR = {
+									check_variable = {
+										var = CHI_m_s_shx
+										value = 1
+									}
+									check_variable = {
+										var = CHI_m_s_gxc
+										value = 1
+									}
+									check_variable = {
+										var = CHI_m_s_yun
+										value = 1
+									}
+									check_variable = {
+										var = CHI_m_s_xsm
+										value = 1
+									}
+									check_variable = {
+										var = CHI_m_s_sik
+										value = 1
+									}
+								}
+							}
+						}
 					}
 					add_political_power = -40
 					country_event = aoh_chi.912
+					set_variable = { aoh_pn_CHI_mandate_silver_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_mandate_silver_cd = 30 }
 					aoh_pn_CHI_mandate_refresh = yes
 					log = "AOH|panel|click|mech=CHI_mandate btn=silver tag=[ROOT.GetTag]"
 				}
@@ -25,6 +74,8 @@ scripted_gui = {
 					}
 					add_political_power = -25
 					country_event = aoh_chi.913
+					set_variable = { aoh_pn_CHI_mandate_measure_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_mandate_measure_cd = 30 }
 					aoh_pn_CHI_mandate_refresh = yes
 					log = "AOH|panel|click|mech=CHI_mandate btn=measure tag=[ROOT.GetTag]"
 				}
@@ -38,6 +89,8 @@ scripted_gui = {
 					}
 					add_political_power = -50
 					country_event = aoh_chi.914
+					set_variable = { aoh_pn_CHI_mandate_ritual_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_mandate_ritual_cd = 30 }
 					aoh_pn_CHI_mandate_refresh = yes
 					log = "AOH|panel|click|mech=CHI_mandate btn=ritual tag=[ROOT.GetTag]"
 				}
@@ -51,6 +104,53 @@ scripted_gui = {
 			aoh_pn_CHI_mandate_silver_click_enabled = {
 				NOT = { has_political_power < 40 }
 				NOT = { has_country_flag = CHI_m_ladder_full }
+				OR = {
+					check_variable = {
+						var = CHI_m_s_shx
+						value = 0
+					}
+					check_variable = {
+						var = CHI_m_s_gxc
+						value = 0
+					}
+					check_variable = {
+						var = CHI_m_s_yun
+						value = 0
+					}
+					check_variable = {
+						var = CHI_m_s_xsm
+						value = 0
+					}
+					check_variable = {
+						var = CHI_m_s_sik
+						value = 0
+					}
+					AND = {
+						check_variable = { CHI_m_measure > 19 }
+						OR = {
+							check_variable = {
+								var = CHI_m_s_shx
+								value = 1
+							}
+							check_variable = {
+								var = CHI_m_s_gxc
+								value = 1
+							}
+							check_variable = {
+								var = CHI_m_s_yun
+								value = 1
+							}
+							check_variable = {
+								var = CHI_m_s_xsm
+								value = 1
+							}
+							check_variable = {
+								var = CHI_m_s_sik
+								value = 1
+							}
+						}
+					}
+				}
 			}
 			aoh_pn_CHI_mandate_measure_click_enabled = {
 				NOT = { has_political_power < 25 }
@@ -88,10 +188,36 @@ scripted_gui = {
 							compare = less_than
 						}
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 90
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_mandate_silver_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_CHI_mandate_measure_click = {
-				ai_will_do = { factor = 5 }
+				ai_will_do = {
+					factor = 5
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_mandate_measure_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 			aoh_pn_CHI_mandate_ritual_click = {
 				ai_will_do = {
@@ -99,6 +225,471 @@ scripted_gui = {
 					modifier = {
 						factor = 3
 						check_variable = { CHI_m_mandate < 30 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 100
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_mandate_ritual_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
+			}
+		}
+	}
+	aoh_pn_CHI_tea = {
+		context_type = decision_category
+		window_name = "aoh_pn_CHI_tea_window"
+		visible = { has_country_flag = CHI_path_tea }
+		effects = {
+			aoh_pn_CHI_tea_boil_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 30 }
+						OR = {
+							check_variable = {
+								var = CHI_tea_fire
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = CHI_tea_water
+								value = 0
+								compare = greater_than
+							}
+						}
+					}
+					add_political_power = -30
+					CHI_tea_panel_boil = yes
+					set_variable = { aoh_pn_CHI_tea_boil_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_tea_boil_cd = 30 }
+					aoh_pn_CHI_tea_refresh = yes
+					log = "AOH|panel|click|mech=CHI_tea btn=boil tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_tea btn=boil tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_CHI_tea_ladle_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 30 }
+						OR = {
+							check_variable = {
+								var = CHI_tea_fire
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = CHI_tea_water
+								value = 100
+								compare = less_than
+							}
+						}
+					}
+					add_political_power = -30
+					CHI_tea_panel_ladle = yes
+					set_variable = { aoh_pn_CHI_tea_ladle_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_tea_ladle_cd = 30 }
+					aoh_pn_CHI_tea_refresh = yes
+					log = "AOH|panel|click|mech=CHI_tea btn=ladle tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_tea btn=ladle tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_CHI_tea_fan_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 25 }
+						OR = {
+							check_variable = {
+								var = CHI_tea_water
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = CHI_tea_wind
+								value = 100
+								compare = less_than
+							}
+						}
+					}
+					add_political_power = -25
+					CHI_tea_panel_fan = yes
+					set_variable = { aoh_pn_CHI_tea_fan_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_tea_fan_cd = 30 }
+					aoh_pn_CHI_tea_refresh = yes
+					log = "AOH|panel|click|mech=CHI_tea btn=fan tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_tea btn=fan tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_CHI_tea_lid_click = {
+				if = {
+					limit = {
+						NOT = { has_political_power < 25 }
+						OR = {
+							check_variable = {
+								var = CHI_tea_water
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = CHI_tea_wind
+								value = 0
+								compare = greater_than
+							}
+						}
+					}
+					add_political_power = -25
+					CHI_tea_panel_lid = yes
+					set_variable = { aoh_pn_CHI_tea_lid_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_tea_lid_cd = 30 }
+					aoh_pn_CHI_tea_refresh = yes
+					log = "AOH|panel|click|mech=CHI_tea btn=lid tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_tea btn=lid tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_CHI_tea_blow_click = {
+				if = {
+					limit = {
+						NOT = { has_war_support < 0.25 }
+						OR = {
+							check_variable = {
+								var = CHI_tea_fire
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = CHI_tea_water
+								value = 100
+								compare = less_than
+							}
+						}
+					}
+					add_war_support = -0.02
+					CHI_tea_panel_blow = yes
+					set_variable = { aoh_pn_CHI_tea_blow_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_tea_blow_cd = 30 }
+					aoh_pn_CHI_tea_refresh = yes
+					log = "AOH|panel|click|mech=CHI_tea btn=blow tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_tea btn=blow tag=[ROOT.GetTag]" }
+			}
+			aoh_pn_CHI_tea_stir_click = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = CHI_tea_balanced }
+						NOT = { has_political_power < 60 }
+						OR = {
+							check_variable = {
+								var = CHI_tea_fire
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = CHI_tea_fire
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = CHI_tea_water
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = CHI_tea_water
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = CHI_tea_wind
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = CHI_tea_wind
+								value = 0
+								compare = greater_than
+							}
+						}
+					}
+					add_political_power = -60
+					CHI_tea_panel_stir = yes
+					set_variable = { aoh_pn_CHI_tea_stir_cd = global.num_days }
+					add_to_variable = { aoh_pn_CHI_tea_stir_cd = 30 }
+					aoh_pn_CHI_tea_refresh = yes
+					log = "AOH|panel|click|mech=CHI_tea btn=stir tag=[ROOT.GetTag]"
+				}
+				else = { log = "AOH|panel|refused|mech=CHI_tea btn=stir tag=[ROOT.GetTag]" }
+			}
+		}
+		triggers = {
+			aoh_pn_CHI_tea_boil_click_enabled = {
+				NOT = { has_political_power < 30 }
+				OR = {
+					check_variable = {
+						var = CHI_tea_fire
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = CHI_tea_water
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			aoh_pn_CHI_tea_ladle_click_enabled = {
+				NOT = { has_political_power < 30 }
+				OR = {
+					check_variable = {
+						var = CHI_tea_fire
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = CHI_tea_water
+						value = 100
+						compare = less_than
+					}
+				}
+			}
+			aoh_pn_CHI_tea_fan_click_enabled = {
+				NOT = { has_political_power < 25 }
+				OR = {
+					check_variable = {
+						var = CHI_tea_water
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = CHI_tea_wind
+						value = 100
+						compare = less_than
+					}
+				}
+			}
+			aoh_pn_CHI_tea_lid_click_enabled = {
+				NOT = { has_political_power < 25 }
+				OR = {
+					check_variable = {
+						var = CHI_tea_water
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = CHI_tea_wind
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+			aoh_pn_CHI_tea_blow_click_enabled = {
+				NOT = { has_war_support < 0.25 }
+				OR = {
+					check_variable = {
+						var = CHI_tea_fire
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = CHI_tea_water
+						value = 100
+						compare = less_than
+					}
+				}
+			}
+			aoh_pn_CHI_tea_stir_visible = {
+				NOT = { has_country_flag = CHI_tea_balanced }
+			}
+			aoh_pn_CHI_tea_stir_click_enabled = {
+				NOT = { has_political_power < 60 }
+				NOT = { has_country_flag = CHI_tea_balanced }
+				OR = {
+					check_variable = {
+						var = CHI_tea_fire
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = CHI_tea_fire
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = CHI_tea_water
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = CHI_tea_water
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = CHI_tea_wind
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = CHI_tea_wind
+						value = 0
+						compare = greater_than
+					}
+				}
+			}
+		}
+		properties = {
+			aoh_pn_CHI_tea_water_bar = { image = "[aoh_pn_CHI_tea_water_img]" }
+			aoh_pn_CHI_tea_fire_bar = { image = "[aoh_pn_CHI_tea_fire_img]" }
+			aoh_pn_CHI_tea_wind_bar = { image = "[aoh_pn_CHI_tea_wind_img]" }
+		}
+		ai_enabled = { original_tag = CHI }
+		ai_check = { has_country_flag = CHI_path_tea }
+		ai_test_interval = 168
+		ai_test_variance = 48
+		ai_weights = {
+			aoh_pn_CHI_tea_boil_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 0
+						check_variable = { CHI_tea_fire > 55 }
+					}
+					modifier = {
+						factor = 3
+						check_variable = { CHI_tea_fire < 40 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_tea_boil_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
+			}
+			aoh_pn_CHI_tea_ladle_click = {
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 0
+						check_variable = { CHI_tea_water > 60 }
+					}
+					modifier = {
+						factor = 3
+						check_variable = { CHI_tea_water < 40 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_tea_ladle_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
+			}
+			aoh_pn_CHI_tea_fan_click = {
+				ai_will_do = {
+					factor = 3
+					modifier = {
+						factor = 0
+						check_variable = { CHI_tea_wind > 55 }
+					}
+					modifier = {
+						factor = 3
+						check_variable = { CHI_tea_wind < 40 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_tea_fan_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
+			}
+			aoh_pn_CHI_tea_lid_click = {
+				ai_will_do = {
+					factor = 3
+					modifier = {
+						factor = 0
+						check_variable = { CHI_tea_wind < 45 }
+					}
+					modifier = {
+						factor = 4
+						check_variable = { CHI_tea_wind > 65 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_tea_lid_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
+			}
+			aoh_pn_CHI_tea_blow_click = {
+				ai_will_do = {
+					factor = 3
+					modifier = {
+						factor = 0
+						check_variable = { CHI_tea_fire < 55 }
+					}
+					modifier = {
+						factor = 4
+						check_variable = { CHI_tea_fire > 70 }
+					}
+					modifier = {
+						factor = 0
+						has_war_support < 0.17
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_tea_blow_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
+			}
+			aoh_pn_CHI_tea_stir_click = {
+				ai_will_do = {
+					factor = 2
+					modifier = {
+						factor = 0
+						has_political_power < 110
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_CHI_tea_stir_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}
@@ -118,11 +709,18 @@ scripted_gui = {
 						has_country_flag = ENG_cm_live
 						NOT = { has_political_power < 40 }
 						check_variable = { ENG_cm_parl < 95 }
+						check_variable = {
+							var = ENG_cm_parl
+							value = 100
+							compare = less_than
+						}
 					}
 					add_political_power = -40
 					add_war_support = -0.01
 					add_to_variable = { ENG_cm_parl = 10 }
 					country_event = aoh_eng.601
+					set_variable = { aoh_pn_ENG_crown_house_cd = global.num_days }
+					add_to_variable = { aoh_pn_ENG_crown_house_cd = 30 }
 					aoh_pn_ENG_crown_refresh = yes
 					log = "AOH|panel|click|mech=ENG_crown btn=house tag=[ROOT.GetTag]"
 				}
@@ -138,12 +736,26 @@ scripted_gui = {
 						}
 						NOT = { has_political_power < 60 }
 						check_variable = { ENG_cm_dom < 95 }
+						OR = {
+							check_variable = {
+								var = ENG_cm_dom
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = ENG_cm_parl
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -60
 					add_to_variable = { ENG_cm_dom = 12 }
 					add_to_variable = { ENG_cm_parl = -3 }
 					set_variable = { ENG_cm_seat_conf = 1 }
 					country_event = aoh_eng.601
+					set_variable = { aoh_pn_ENG_crown_conf_cd = global.num_days }
+					add_to_variable = { aoh_pn_ENG_crown_conf_cd = 30 }
 					aoh_pn_ENG_crown_refresh = yes
 					log = "AOH|panel|click|mech=ENG_crown btn=conf tag=[ROOT.GetTag]"
 				}
@@ -179,12 +791,26 @@ scripted_gui = {
 						}
 						NOT = { has_political_power < 30 }
 						check_variable = { ENG_cm_far > 5 }
+						OR = {
+							check_variable = {
+								var = ENG_cm_far
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = ENG_cm_parl
+								value = 100
+								compare = less_than
+							}
+						}
 					}
 					add_political_power = -30
 					add_war_support = -0.02
 					add_to_variable = { ENG_cm_far = -8 }
 					add_to_variable = { ENG_cm_parl = 4 }
 					country_event = aoh_eng.601
+					set_variable = { aoh_pn_ENG_crown_inventory_cd = global.num_days }
+					add_to_variable = { aoh_pn_ENG_crown_inventory_cd = 30 }
 					aoh_pn_ENG_crown_refresh = yes
 					log = "AOH|panel|click|mech=ENG_crown btn=inventory tag=[ROOT.GetTag]"
 				}
@@ -196,6 +822,11 @@ scripted_gui = {
 			aoh_pn_ENG_crown_house_click_enabled = {
 				NOT = { has_political_power < 40 }
 				check_variable = { ENG_cm_parl < 95 }
+				check_variable = {
+					var = ENG_cm_parl
+					value = 100
+					compare = less_than
+				}
 			}
 			aoh_pn_ENG_crown_conf_visible = {
 				check_variable = {
@@ -207,6 +838,18 @@ scripted_gui = {
 			aoh_pn_ENG_crown_conf_click_enabled = {
 				NOT = { has_political_power < 60 }
 				check_variable = { ENG_cm_dom < 95 }
+				OR = {
+					check_variable = {
+						var = ENG_cm_dom
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = ENG_cm_parl
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_ENG_crown_fleet_visible = { has_country_flag = ENG_cm_live }
 			aoh_pn_ENG_crown_fleet_click_enabled = {
@@ -222,6 +865,18 @@ scripted_gui = {
 			aoh_pn_ENG_crown_inventory_click_enabled = {
 				NOT = { has_political_power < 30 }
 				check_variable = { ENG_cm_far > 5 }
+				OR = {
+					check_variable = {
+						var = ENG_cm_far
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = ENG_cm_parl
+						value = 100
+						compare = less_than
+					}
+				}
 			}
 		}
 		properties = {
@@ -253,6 +908,22 @@ scripted_gui = {
 						factor = 0.2
 						check_variable = { ENG_cm_parl > 75 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 90
+					}
+					modifier = {
+						factor = 0
+						has_war_support < 0.16
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_ENG_crown_house_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_ENG_crown_conf_click = {
@@ -266,6 +937,18 @@ scripted_gui = {
 						factor = 0.2
 						check_variable = { ENG_cm_dom > 75 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 110
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_ENG_crown_conf_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_ENG_crown_inventory_click = {
@@ -278,6 +961,22 @@ scripted_gui = {
 					modifier = {
 						factor = 0.1
 						check_variable = { ENG_cm_far < 25 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						has_war_support < 0.17
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_ENG_crown_inventory_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}
@@ -304,10 +1003,24 @@ scripted_gui = {
 							compare = greater_than_or_equals
 						}
 						NOT = { has_political_power < 30 }
+						OR = {
+							check_variable = {
+								var = FRA_asm
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = FRA_mar
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -30
 					FRA_asm_p10 = yes
 					FRA_mar_m5 = yes
+					set_variable = { aoh_pn_FRA_republic_convene_cd = global.num_days }
+					add_to_variable = { aoh_pn_FRA_republic_convene_cd = 30 }
 					aoh_pn_FRA_republic_refresh = yes
 					log = "AOH|panel|click|mech=FRA_republic btn=convene tag=[ROOT.GetTag]"
 				}
@@ -322,10 +1035,24 @@ scripted_gui = {
 							compare = greater_than_or_equals
 						}
 						NOT = { has_political_power < 30 }
+						OR = {
+							check_variable = {
+								var = FRA_asm
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = FRA_mar
+								value = 100
+								compare = less_than
+							}
+						}
 					}
 					add_political_power = -30
 					FRA_mar_p10 = yes
 					FRA_asm_m5 = yes
+					set_variable = { aoh_pn_FRA_republic_review_cd = global.num_days }
+					add_to_variable = { aoh_pn_FRA_republic_review_cd = 30 }
 					aoh_pn_FRA_republic_refresh = yes
 					log = "AOH|panel|click|mech=FRA_republic btn=review tag=[ROOT.GetTag]"
 				}
@@ -337,11 +1064,25 @@ scripted_gui = {
 						has_country_flag = FRA_napoleon_seen
 						NOT = { has_political_power < 25 }
 						check_variable = { FRA_seat_record < 3 }
+						OR = {
+							check_variable = {
+								var = FRA_asm
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = FRA_legit
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -25
 					FRA_asm_p5 = yes
 					FRA_legit_m5 = yes
 					set_variable = { FRA_seat_record = 1 }
+					set_variable = { aoh_pn_FRA_republic_correct_cd = global.num_days }
+					add_to_variable = { aoh_pn_FRA_republic_correct_cd = 30 }
 					aoh_pn_FRA_republic_refresh = yes
 					log = "AOH|panel|click|mech=FRA_republic btn=correct tag=[ROOT.GetTag]"
 				}
@@ -353,11 +1094,25 @@ scripted_gui = {
 						has_country_flag = FRA_napoleon_seen
 						NOT = { has_political_power < 25 }
 						check_variable = { FRA_seat_record < 3 }
+						OR = {
+							check_variable = {
+								var = FRA_asm
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = FRA_legit
+								value = 100
+								compare = less_than
+							}
+						}
 					}
 					add_political_power = -25
 					FRA_legit_p5 = yes
 					FRA_asm_m5 = yes
 					set_variable = { FRA_seat_record = 2 }
+					set_variable = { aoh_pn_FRA_republic_official_cd = global.num_days }
+					add_to_variable = { aoh_pn_FRA_republic_official_cd = 30 }
 					aoh_pn_FRA_republic_refresh = yes
 					log = "AOH|panel|click|mech=FRA_republic btn=official tag=[ROOT.GetTag]"
 				}
@@ -374,6 +1129,18 @@ scripted_gui = {
 			}
 			aoh_pn_FRA_republic_convene_click_enabled = {
 				NOT = { has_political_power < 30 }
+				OR = {
+					check_variable = {
+						var = FRA_asm
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = FRA_mar
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_FRA_republic_review_visible = {
 				check_variable = {
@@ -384,16 +1151,52 @@ scripted_gui = {
 			}
 			aoh_pn_FRA_republic_review_click_enabled = {
 				NOT = { has_political_power < 30 }
+				OR = {
+					check_variable = {
+						var = FRA_asm
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = FRA_mar
+						value = 100
+						compare = less_than
+					}
+				}
 			}
 			aoh_pn_FRA_republic_correct_visible = { has_country_flag = FRA_napoleon_seen }
 			aoh_pn_FRA_republic_correct_click_enabled = {
 				NOT = { has_political_power < 25 }
 				check_variable = { FRA_seat_record < 3 }
+				OR = {
+					check_variable = {
+						var = FRA_asm
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = FRA_legit
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_FRA_republic_official_visible = { has_country_flag = FRA_napoleon_seen }
 			aoh_pn_FRA_republic_official_click_enabled = {
 				NOT = { has_political_power < 25 }
 				check_variable = { FRA_seat_record < 3 }
+				OR = {
+					check_variable = {
+						var = FRA_asm
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = FRA_legit
+						value = 100
+						compare = less_than
+					}
+				}
 			}
 		}
 		properties = {
@@ -429,6 +1232,18 @@ scripted_gui = {
 						factor = 2
 						has_country_flag = FRA_charter
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_FRA_republic_convene_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_FRA_republic_review_click = {
@@ -442,6 +1257,18 @@ scripted_gui = {
 						factor = 2
 						has_country_flag = FRA_revanche
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_FRA_republic_review_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_FRA_republic_correct_click = {
@@ -451,6 +1278,18 @@ scripted_gui = {
 						factor = 3
 						has_country_flag = FRA_charter
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_FRA_republic_correct_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_FRA_republic_official_click = {
@@ -459,6 +1298,18 @@ scripted_gui = {
 					modifier = {
 						factor = 3
 						has_country_flag = FRA_revanche
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_FRA_republic_official_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}
@@ -497,6 +1348,8 @@ scripted_gui = {
 						has_country_flag = GER_war_busy
 					}
 					GER_pw_civil_arbitrate = yes
+					set_variable = { aoh_pn_GER_front_arbitrate_cd = global.num_days }
+					add_to_variable = { aoh_pn_GER_front_arbitrate_cd = 30 }
 					aoh_pn_GER_front_refresh = yes
 					log = "AOH|panel|click|mech=GER_front btn=arbitrate tag=[ROOT.GetTag]"
 				}
@@ -532,7 +1385,17 @@ scripted_gui = {
 		ai_test_variance = 48
 		ai_weights = {
 			aoh_pn_GER_front_arbitrate_click = {
-				ai_will_do = { factor = 30 }
+				ai_will_do = {
+					factor = 30
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_GER_front_arbitrate_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 		}
 	}
@@ -615,6 +1478,8 @@ scripted_gui = {
 					add_political_power = -50
 					GER_pw_restore_table = yes
 					clr_country_flag = GER_restore_open
+					set_variable = { aoh_pn_GER_limit_restore_table_cd = global.num_days }
+					add_to_variable = { aoh_pn_GER_limit_restore_table_cd = 30 }
 					aoh_pn_GER_limit_refresh = yes
 					log = "AOH|panel|click|mech=GER_limit btn=restore_table tag=[ROOT.GetTag]"
 				}
@@ -865,7 +1730,21 @@ scripted_gui = {
 		ai_test_variance = 48
 		ai_weights = {
 			aoh_pn_GER_limit_restore_table_click = {
-				ai_will_do = { factor = 20 }
+				ai_will_do = {
+					factor = 20
+					modifier = {
+						factor = 0
+						has_political_power < 100
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_GER_limit_restore_table_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 		}
 	}
@@ -898,6 +1777,23 @@ scripted_gui = {
 						}
 						NOT = { has_country_flag = GER_lever_used_bis }
 						NOT = { has_political_power < 25 }
+						OR = {
+							check_variable = {
+								var = GER_w_bis
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = GER_w_hit
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = GER_w_kai
+								value = 100
+								compare = less_than
+							}
+						}
 					}
 					add_political_power = -25
 					GER_pw_lever_bis = yes
@@ -916,6 +1812,23 @@ scripted_gui = {
 						NOT = { has_country_flag = GER_civil_war }
 						NOT = { has_country_flag = GER_lever_used_hit }
 						NOT = { has_political_power < 25 }
+						OR = {
+							check_variable = {
+								var = GER_w_bis
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = GER_w_hit
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = GER_w_kai
+								value = 100
+								compare = less_than
+							}
+						}
 					}
 					add_political_power = -25
 					GER_pw_lever_hit = yes
@@ -932,6 +1845,23 @@ scripted_gui = {
 						NOT = { has_country_flag = GER_civil_war }
 						NOT = { has_country_flag = GER_lever_used_kai }
 						NOT = { has_political_power < 25 }
+						OR = {
+							check_variable = {
+								var = GER_w_bis
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = GER_w_hit
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = GER_w_kai
+								value = 100
+								compare = less_than
+							}
+						}
 					}
 					add_political_power = -25
 					GER_pw_lever_kai = yes
@@ -994,6 +1924,8 @@ scripted_gui = {
 						aoh_p_bismarck_design_p20 = yes
 						clr_country_flag = GER_tbl_owed_304
 					}
+					set_variable = { aoh_pn_GER_table_present_limit_cd = global.num_days }
+					add_to_variable = { aoh_pn_GER_table_present_limit_cd = 30 }
 					aoh_pn_GER_table_refresh = yes
 					log = "AOH|panel|click|mech=GER_table btn=present_limit tag=[ROOT.GetTag]"
 				}
@@ -1017,6 +1949,23 @@ scripted_gui = {
 				}
 				NOT = { has_country_flag = GER_lever_used_bis }
 				NOT = { has_political_power < 25 }
+				OR = {
+					check_variable = {
+						var = GER_w_bis
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = GER_w_hit
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = GER_w_kai
+						value = 100
+						compare = less_than
+					}
+				}
 			}
 			aoh_pn_GER_table_lever_apparatus_visible = {
 				OR = {
@@ -1032,6 +1981,23 @@ scripted_gui = {
 				NOT = { has_country_flag = GER_civil_war }
 				NOT = { has_country_flag = GER_lever_used_hit }
 				NOT = { has_political_power < 25 }
+				OR = {
+					check_variable = {
+						var = GER_w_bis
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = GER_w_hit
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = GER_w_kai
+						value = 100
+						compare = less_than
+					}
+				}
 			}
 			aoh_pn_GER_table_lever_oath_visible = { has_country_flag = GER_seat_kai_in }
 			aoh_pn_GER_table_lever_oath_click_enabled = {
@@ -1039,6 +2005,23 @@ scripted_gui = {
 				NOT = { has_country_flag = GER_civil_war }
 				NOT = { has_country_flag = GER_lever_used_kai }
 				NOT = { has_political_power < 25 }
+				OR = {
+					check_variable = {
+						var = GER_w_bis
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = GER_w_hit
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = GER_w_kai
+						value = 100
+						compare = less_than
+					}
+				}
 			}
 			aoh_pn_GER_table_present_limit_visible = { has_country_flag = GER_tbl_open }
 			aoh_pn_GER_table_present_limit_click_enabled = {
@@ -1085,7 +2068,17 @@ scripted_gui = {
 		ai_test_variance = 48
 		ai_weights = {
 			aoh_pn_GER_table_present_limit_click = {
-				ai_will_do = { factor = 8 }
+				ai_will_do = {
+					factor = 8
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_GER_table_present_limit_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 		}
 	}
@@ -1103,10 +2096,17 @@ scripted_gui = {
 					limit = {
 						has_country_flag = ITA_mech_open
 						NOT = { has_political_power < 25 }
+						check_variable = {
+							var = ITA_auspices
+							value = 100
+							compare = less_than
+						}
 					}
 					add_political_power = -25
 					add_to_variable = { ITA_auspices = 15 }
 					country_event = aoh_ita.901
+					set_variable = { aoh_pn_ITA_senate_sacrifice_cd = global.num_days }
+					add_to_variable = { aoh_pn_ITA_senate_sacrifice_cd = 30 }
 					aoh_pn_ITA_senate_refresh = yes
 					log = "AOH|panel|click|mech=ITA_senate btn=sacrifice tag=[ROOT.GetTag]"
 				}
@@ -1120,6 +2120,8 @@ scripted_gui = {
 					}
 					add_political_power = -40
 					country_event = aoh_ita.920
+					set_variable = { aoh_pn_ITA_senate_convene_cd = global.num_days }
+					add_to_variable = { aoh_pn_ITA_senate_convene_cd = 30 }
 					aoh_pn_ITA_senate_refresh = yes
 					log = "AOH|panel|click|mech=ITA_senate btn=convene tag=[ROOT.GetTag]"
 				}
@@ -1142,6 +2144,18 @@ scripted_gui = {
 						has_country_flag = aoh_hosts_augustus
 						NOT = { has_political_power < 75 }
 						check_variable = { ITA_auth_aug > ITA_auth_caes }
+						OR = {
+							check_variable = {
+								var = ITA_auth_aug
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = ITA_auth_caes
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -75
 					aoh_p_augustus_to_ruler = yes
@@ -1153,6 +2167,8 @@ scripted_gui = {
 					set_country_flag = ITA_path_augustus
 					country_event = aoh_ita.922
 					country_event = aoh_ita.901
+					set_variable = { aoh_pn_ITA_senate_demote_caesar_cd = global.num_days }
+					add_to_variable = { aoh_pn_ITA_senate_demote_caesar_cd = 30 }
 					aoh_pn_ITA_senate_refresh = yes
 					log = "AOH|panel|click|mech=ITA_senate btn=demote_caesar tag=[ROOT.GetTag]"
 				}
@@ -1175,6 +2191,18 @@ scripted_gui = {
 						has_country_flag = aoh_hosts_caesar
 						NOT = { has_political_power < 75 }
 						check_variable = { ITA_auth_caes > ITA_auth_aug }
+						OR = {
+							check_variable = {
+								var = ITA_auth_aug
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = ITA_auth_caes
+								value = 100
+								compare = less_than
+							}
+						}
 					}
 					add_political_power = -75
 					aoh_p_caesar_to_ruler = yes
@@ -1186,6 +2214,8 @@ scripted_gui = {
 					set_country_flag = ITA_path_caesar
 					country_event = aoh_ita.923
 					country_event = aoh_ita.901
+					set_variable = { aoh_pn_ITA_senate_demote_augustus_cd = global.num_days }
+					add_to_variable = { aoh_pn_ITA_senate_demote_augustus_cd = 30 }
 					aoh_pn_ITA_senate_refresh = yes
 					log = "AOH|panel|click|mech=ITA_senate btn=demote_augustus tag=[ROOT.GetTag]"
 				}
@@ -1196,6 +2226,11 @@ scripted_gui = {
 			aoh_pn_ITA_senate_sacrifice_visible = { has_country_flag = ITA_mech_open }
 			aoh_pn_ITA_senate_sacrifice_click_enabled = {
 				NOT = { has_political_power < 25 }
+				check_variable = {
+					var = ITA_auspices
+					value = 100
+					compare = less_than
+				}
 			}
 			aoh_pn_ITA_senate_convene_visible = { has_country_flag = ITA_mech_open }
 			aoh_pn_ITA_senate_convene_click_enabled = {
@@ -1218,6 +2253,18 @@ scripted_gui = {
 			aoh_pn_ITA_senate_demote_caesar_click_enabled = {
 				NOT = { has_political_power < 75 }
 				check_variable = { ITA_auth_aug > ITA_auth_caes }
+				OR = {
+					check_variable = {
+						var = ITA_auth_aug
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = ITA_auth_caes
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_ITA_senate_demote_augustus_visible = {
 				check_variable = {
@@ -1236,6 +2283,18 @@ scripted_gui = {
 			aoh_pn_ITA_senate_demote_augustus_click_enabled = {
 				NOT = { has_political_power < 75 }
 				check_variable = { ITA_auth_caes > ITA_auth_aug }
+				OR = {
+					check_variable = {
+						var = ITA_auth_aug
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = ITA_auth_caes
+						value = 100
+						compare = less_than
+					}
+				}
 			}
 		}
 		properties = {
@@ -1268,6 +2327,18 @@ scripted_gui = {
 						factor = 0
 						check_variable = { ITA_auspices > 70 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_ITA_senate_sacrifice_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_ITA_senate_convene_click = {
@@ -1281,6 +2352,18 @@ scripted_gui = {
 						factor = 0.2
 						check_variable = { ITA_concord > 75 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 90
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_ITA_senate_convene_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_ITA_senate_demote_caesar_click = {
@@ -1290,6 +2373,18 @@ scripted_gui = {
 						factor = 3
 						check_variable = { ITA_auth_caes < 25 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 125
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_ITA_senate_demote_caesar_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_ITA_senate_demote_augustus_click = {
@@ -1298,6 +2393,18 @@ scripted_gui = {
 					modifier = {
 						factor = 3
 						check_variable = { ITA_auth_aug < 25 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 125
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_ITA_senate_demote_augustus_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}
@@ -1318,10 +2425,17 @@ scripted_gui = {
 							value = 85
 							compare = less_than
 						}
+						check_variable = {
+							var = PAL_unity
+							value = 100
+							compare = less_than
+						}
 					}
 					add_political_power = -30
 					set_temp_variable = { PAL_unity_d = 4 }
 					PAL_unity_add = yes
+					set_variable = { aoh_pn_PAL_tribes_assembly_cd = global.num_days }
+					add_to_variable = { aoh_pn_PAL_tribes_assembly_cd = 30 }
 					aoh_pn_PAL_tribes_refresh = yes
 					log = "AOH|panel|click|mech=PAL_tribes btn=assembly tag=[ROOT.GetTag]"
 				}
@@ -1337,12 +2451,19 @@ scripted_gui = {
 							value = 30
 							compare = greater_than
 						}
+						check_variable = {
+							var = PAL_unity
+							value = 0
+							compare = greater_than
+						}
 					}
 					add_political_power = -30
 					add_war_support = 0.03
 					add_manpower = 1500
 					set_temp_variable = { PAL_unity_d = -3 }
 					PAL_unity_add = yes
+					set_variable = { aoh_pn_PAL_tribes_horn_cd = global.num_days }
+					add_to_variable = { aoh_pn_PAL_tribes_horn_cd = 30 }
 					aoh_pn_PAL_tribes_refresh = yes
 					log = "AOH|panel|click|mech=PAL_tribes btn=horn tag=[ROOT.GetTag]"
 				}
@@ -1354,11 +2475,18 @@ scripted_gui = {
 						tag = PAL
 						NOT = { has_political_power < 20 }
 						has_stability < 0.8
+						check_variable = {
+							var = PAL_unity
+							value = 100
+							compare = less_than
+						}
 					}
 					add_political_power = -20
 					add_stability = 0.01
 					set_temp_variable = { PAL_unity_d = 2 }
 					PAL_unity_add = yes
+					set_variable = { aoh_pn_PAL_tribes_gate_cd = global.num_days }
+					add_to_variable = { aoh_pn_PAL_tribes_gate_cd = 30 }
 					aoh_pn_PAL_tribes_refresh = yes
 					log = "AOH|panel|click|mech=PAL_tribes btn=gate tag=[ROOT.GetTag]"
 				}
@@ -1375,6 +2503,8 @@ scripted_gui = {
 					clr_country_flag = PAL_north_revolt
 					set_temp_variable = { PAL_unity_d = 30 }
 					PAL_unity_floor = yes
+					set_variable = { aoh_pn_PAL_tribes_shechem_cd = global.num_days }
+					add_to_variable = { aoh_pn_PAL_tribes_shechem_cd = 30 }
 					aoh_pn_PAL_tribes_refresh = yes
 					log = "AOH|panel|click|mech=PAL_tribes btn=shechem tag=[ROOT.GetTag]"
 				}
@@ -1390,6 +2520,11 @@ scripted_gui = {
 					value = 85
 					compare = less_than
 				}
+				check_variable = {
+					var = PAL_unity
+					value = 100
+					compare = less_than
+				}
 			}
 			aoh_pn_PAL_tribes_horn_visible = { has_country_flag = PAL_path_covenant }
 			aoh_pn_PAL_tribes_horn_click_enabled = {
@@ -1399,11 +2534,21 @@ scripted_gui = {
 					value = 30
 					compare = greater_than
 				}
+				check_variable = {
+					var = PAL_unity
+					value = 0
+					compare = greater_than
+				}
 			}
 			aoh_pn_PAL_tribes_gate_visible = { tag = PAL }
 			aoh_pn_PAL_tribes_gate_click_enabled = {
 				NOT = { has_political_power < 20 }
 				has_stability < 0.8
+				check_variable = {
+					var = PAL_unity
+					value = 100
+					compare = less_than
+				}
 			}
 			aoh_pn_PAL_tribes_shechem_visible = { has_country_flag = PAL_split_open }
 			aoh_pn_PAL_tribes_shechem_click_enabled = {
@@ -1437,16 +2582,70 @@ scripted_gui = {
 							compare = less_than
 						}
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_PAL_tribes_assembly_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_PAL_tribes_horn_click = {
-				ai_will_do = { factor = 3 }
+				ai_will_do = {
+					factor = 3
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_PAL_tribes_horn_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 			aoh_pn_PAL_tribes_gate_click = {
-				ai_will_do = { factor = 4 }
+				ai_will_do = {
+					factor = 4
+					modifier = {
+						factor = 0
+						has_political_power < 70
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_PAL_tribes_gate_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 			aoh_pn_PAL_tribes_shechem_click = {
-				ai_will_do = { factor = 10 }
+				ai_will_do = {
+					factor = 10
+					modifier = {
+						factor = 0
+						has_political_power < 100
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_PAL_tribes_shechem_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 		}
 	}
@@ -1463,6 +2662,11 @@ scripted_gui = {
 					limit = {
 						NOT = { has_political_power < 25 }
 						check_variable = { SOV_inventory < 100 }
+						check_variable = {
+							var = SOV_inventory
+							value = 100
+							compare = less_than
+						}
 					}
 					add_political_power = -25
 					add_to_variable = { SOV_inventory = 10 }
@@ -1522,6 +2726,8 @@ scripted_gui = {
 						set_variable = { SOV_seat_marshal = 2 }
 					}
 					SOV_clamp_state = yes
+					set_variable = { aoh_pn_SOV_mausoleum_check_cd = global.num_days }
+					add_to_variable = { aoh_pn_SOV_mausoleum_check_cd = 30 }
 					aoh_pn_SOV_mausoleum_refresh = yes
 					log = "AOH|panel|click|mech=SOV_mausoleum btn=check tag=[ROOT.GetTag]"
 				}
@@ -1532,6 +2738,23 @@ scripted_gui = {
 					limit = {
 						NOT = { has_political_power < 50 }
 						check_variable = { SOV_inventory < 90 }
+						OR = {
+							check_variable = {
+								var = SOV_inventory
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = SOV_nkvd_pressure
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = SOV_party_support
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -50
 					add_to_variable = { SOV_inventory = 15 }
@@ -1545,6 +2768,8 @@ scripted_gui = {
 						country_event = aoh_sov.1401
 					}
 					SOV_clamp_state = yes
+					set_variable = { aoh_pn_SOV_mausoleum_protocol_cd = global.num_days }
+					add_to_variable = { aoh_pn_SOV_mausoleum_protocol_cd = 30 }
 					aoh_pn_SOV_mausoleum_refresh = yes
 					log = "AOH|panel|click|mech=SOV_mausoleum btn=protocol tag=[ROOT.GetTag]"
 				}
@@ -1557,6 +2782,8 @@ scripted_gui = {
 					}
 					add_political_power = -40
 					country_event = aoh_sov.1402
+					set_variable = { aoh_pn_SOV_mausoleum_session_cd = global.num_days }
+					add_to_variable = { aoh_pn_SOV_mausoleum_session_cd = 30 }
 					aoh_pn_SOV_mausoleum_refresh = yes
 					log = "AOH|panel|click|mech=SOV_mausoleum btn=session tag=[ROOT.GetTag]"
 				}
@@ -1567,10 +2794,32 @@ scripted_gui = {
 			aoh_pn_SOV_mausoleum_check_click_enabled = {
 				NOT = { has_political_power < 25 }
 				check_variable = { SOV_inventory < 100 }
+				check_variable = {
+					var = SOV_inventory
+					value = 100
+					compare = less_than
+				}
 			}
 			aoh_pn_SOV_mausoleum_protocol_click_enabled = {
 				NOT = { has_political_power < 50 }
 				check_variable = { SOV_inventory < 90 }
+				OR = {
+					check_variable = {
+						var = SOV_inventory
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = SOV_nkvd_pressure
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = SOV_party_support
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_SOV_mausoleum_session_click_enabled = {
 				NOT = { has_political_power < 40 }
@@ -1602,6 +2851,18 @@ scripted_gui = {
 						factor = 3
 						check_variable = { SOV_inventory < 40 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_SOV_mausoleum_check_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_SOV_mausoleum_protocol_click = {
@@ -1615,6 +2876,18 @@ scripted_gui = {
 						factor = 0.2
 						check_variable = { SOV_party_support < 30 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 100
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_SOV_mausoleum_protocol_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_SOV_mausoleum_session_click = {
@@ -1623,6 +2896,18 @@ scripted_gui = {
 					modifier = {
 						factor = 2
 						check_variable = { SOV_force_stalin < 40 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 90
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_SOV_mausoleum_session_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}
@@ -1665,11 +2950,45 @@ scripted_gui = {
 						NOT = { has_country_flag = UKR_regime_monomakh }
 						NOT = { has_political_power < 40 }
 						check_variable = { UKR_unity < 90 }
+						OR = {
+							check_variable = {
+								var = UKR_cap
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_cap
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -40
 					add_to_variable = { UKR_unity = 6 }
 					add_to_variable = { UKR_mace = -2 }
 					UKR_mech_refresh = yes
+					set_variable = { aoh_pn_UKR_rada_session_cd = global.num_days }
+					add_to_variable = { aoh_pn_UKR_rada_session_cd = 30 }
 					aoh_pn_UKR_rada_refresh = yes
 					log = "AOH|panel|click|mech=UKR_rada btn=session tag=[ROOT.GetTag]"
 				}
@@ -1685,12 +3004,46 @@ scripted_gui = {
 						}
 						NOT = { has_political_power < 30 }
 						check_variable = { UKR_mace < 95 }
+						OR = {
+							check_variable = {
+								var = UKR_cap
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_cap
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -30
 					add_war_support = 0.02
 					add_to_variable = { UKR_mace = 6 }
 					add_to_variable = { UKR_unity = -3 }
 					UKR_mech_refresh = yes
+					set_variable = { aoh_pn_UKR_rada_circle_cd = global.num_days }
+					add_to_variable = { aoh_pn_UKR_rada_circle_cd = 30 }
 					aoh_pn_UKR_rada_refresh = yes
 					log = "AOH|panel|click|mech=UKR_rada btn=circle tag=[ROOT.GetTag]"
 				}
@@ -1703,11 +3056,45 @@ scripted_gui = {
 						NOT = { has_political_power < 30 }
 						NOT = { has_country_flag = UKR_mono_removed }
 						check_variable = { UKR_cap < 90 }
+						OR = {
+							check_variable = {
+								var = UKR_cap
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_cap
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -30
 					add_to_variable = { UKR_cap = 6 }
 					add_to_variable = { UKR_unity = -2 }
 					UKR_mech_refresh = yes
+					set_variable = { aoh_pn_UKR_rada_lavra_cd = global.num_days }
+					add_to_variable = { aoh_pn_UKR_rada_lavra_cd = 30 }
 					aoh_pn_UKR_rada_refresh = yes
 					log = "AOH|panel|click|mech=UKR_rada btn=lavra tag=[ROOT.GetTag]"
 				}
@@ -1720,6 +3107,38 @@ scripted_gui = {
 						NOT = { has_political_power < 60 }
 						check_variable = { UKR_mace > 19 }
 						check_variable = { UKR_cap > 19 }
+						OR = {
+							check_variable = {
+								var = UKR_cap
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_cap
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_mace
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = UKR_unity
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -60
 					country_event = aoh_ukr.906
@@ -1727,6 +3146,8 @@ scripted_gui = {
 					add_to_variable = { UKR_mace = -4 }
 					add_to_variable = { UKR_cap = -4 }
 					UKR_mech_refresh = yes
+					set_variable = { aoh_pn_UKR_rada_reconcile_cd = global.num_days }
+					add_to_variable = { aoh_pn_UKR_rada_reconcile_cd = 30 }
 					aoh_pn_UKR_rada_refresh = yes
 					log = "AOH|panel|click|mech=UKR_rada btn=reconcile tag=[ROOT.GetTag]"
 				}
@@ -1764,6 +3185,38 @@ scripted_gui = {
 			aoh_pn_UKR_rada_session_click_enabled = {
 				NOT = { has_political_power < 40 }
 				check_variable = { UKR_unity < 90 }
+				OR = {
+					check_variable = {
+						var = UKR_cap
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_cap
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_UKR_rada_circle_visible = {
 				OR = {
@@ -1775,18 +3228,114 @@ scripted_gui = {
 			aoh_pn_UKR_rada_circle_click_enabled = {
 				NOT = { has_political_power < 30 }
 				check_variable = { UKR_mace < 95 }
+				OR = {
+					check_variable = {
+						var = UKR_cap
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_cap
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_UKR_rada_lavra_visible = { has_country_flag = UKR_lavra_seen }
 			aoh_pn_UKR_rada_lavra_click_enabled = {
 				NOT = { has_political_power < 30 }
 				NOT = { has_country_flag = UKR_mono_removed }
 				check_variable = { UKR_cap < 90 }
+				OR = {
+					check_variable = {
+						var = UKR_cap
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_cap
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_UKR_rada_reconcile_visible = { has_country_flag = UKR_lavra_seen }
 			aoh_pn_UKR_rada_reconcile_click_enabled = {
 				NOT = { has_political_power < 60 }
 				check_variable = { UKR_mace > 19 }
 				check_variable = { UKR_cap > 19 }
+				OR = {
+					check_variable = {
+						var = UKR_cap
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_cap
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_mace
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = UKR_unity
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 		}
 		properties = {
@@ -1814,6 +3363,18 @@ scripted_gui = {
 						factor = 0.2
 						check_variable = { UKR_unity > 70 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 90
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_UKR_rada_session_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_UKR_rada_circle_click = {
@@ -1826,6 +3387,18 @@ scripted_gui = {
 					modifier = {
 						factor = 0.2
 						check_variable = { UKR_mace > 75 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_UKR_rada_circle_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}
@@ -1840,6 +3413,18 @@ scripted_gui = {
 						factor = 0.1
 						check_variable = { UKR_cap > 55 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 80
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_UKR_rada_lavra_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_UKR_rada_reconcile_click = {
@@ -1852,6 +3437,18 @@ scripted_gui = {
 					modifier = {
 						factor = 0
 						check_variable = { UKR_tension < 15 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 110
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_UKR_rada_reconcile_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}
@@ -1868,6 +3465,28 @@ scripted_gui = {
 						tag = USA
 						NOT = { has_political_power < 25 }
 						check_variable = { USA_cong_north < 95 }
+						OR = {
+							check_variable = {
+								var = USA_cong_north
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = USA_cong_south
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = USA_cong_votes
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = USA_cong_votes
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -25
 					add_to_variable = { USA_cong_north = 10 }
@@ -1881,6 +3500,8 @@ scripted_gui = {
 						set_country_flag = USA_cong_walkout
 						country_event = aoh_usa.806
 					}
+					set_variable = { aoh_pn_USA_congress_north_cd = global.num_days }
+					add_to_variable = { aoh_pn_USA_congress_north_cd = 30 }
 					aoh_pn_USA_congress_refresh = yes
 					log = "AOH|panel|click|mech=USA_congress btn=north tag=[ROOT.GetTag]"
 				}
@@ -1892,6 +3513,28 @@ scripted_gui = {
 						tag = USA
 						NOT = { has_political_power < 25 }
 						check_variable = { USA_cong_south < 95 }
+						OR = {
+							check_variable = {
+								var = USA_cong_north
+								value = 0
+								compare = greater_than
+							}
+							check_variable = {
+								var = USA_cong_south
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = USA_cong_votes
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = USA_cong_votes
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -25
 					add_to_variable = { USA_cong_south = 10 }
@@ -1905,6 +3548,8 @@ scripted_gui = {
 						set_country_flag = USA_cong_northrev
 						country_event = aoh_usa.807
 					}
+					set_variable = { aoh_pn_USA_congress_south_cd = global.num_days }
+					add_to_variable = { aoh_pn_USA_congress_south_cd = 30 }
 					aoh_pn_USA_congress_refresh = yes
 					log = "AOH|panel|click|mech=USA_congress btn=south tag=[ROOT.GetTag]"
 				}
@@ -1916,12 +3561,36 @@ scripted_gui = {
 						tag = USA
 						NOT = { has_political_power < 40 }
 						NOT = { has_stability < 0.3 }
+						OR = {
+							check_variable = {
+								var = USA_cong_north
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = USA_cong_south
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = USA_cong_votes
+								value = 100
+								compare = less_than
+							}
+							check_variable = {
+								var = USA_cong_votes
+								value = 0
+								compare = greater_than
+							}
+						}
 					}
 					add_political_power = -40
 					add_stability = -0.01
 					add_to_variable = { USA_cong_north = 5 }
 					add_to_variable = { USA_cong_south = 5 }
 					USA_cong_apply = yes
+					set_variable = { aoh_pn_USA_congress_whip_cd = global.num_days }
+					add_to_variable = { aoh_pn_USA_congress_whip_cd = 30 }
 					aoh_pn_USA_congress_refresh = yes
 					log = "AOH|panel|click|mech=USA_congress btn=whip tag=[ROOT.GetTag]"
 				}
@@ -1981,6 +3650,8 @@ scripted_gui = {
 							else = { country_event = aoh_usa.801 }
 						}
 					}
+					set_variable = { aoh_pn_USA_congress_session_cd = global.num_days }
+					add_to_variable = { aoh_pn_USA_congress_session_cd = 30 }
 					aoh_pn_USA_congress_refresh = yes
 					log = "AOH|panel|click|mech=USA_congress btn=session tag=[ROOT.GetTag]"
 				}
@@ -1992,16 +3663,82 @@ scripted_gui = {
 			aoh_pn_USA_congress_north_click_enabled = {
 				NOT = { has_political_power < 25 }
 				check_variable = { USA_cong_north < 95 }
+				OR = {
+					check_variable = {
+						var = USA_cong_north
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = USA_cong_south
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = USA_cong_votes
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = USA_cong_votes
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_USA_congress_south_visible = { tag = USA }
 			aoh_pn_USA_congress_south_click_enabled = {
 				NOT = { has_political_power < 25 }
 				check_variable = { USA_cong_south < 95 }
+				OR = {
+					check_variable = {
+						var = USA_cong_north
+						value = 0
+						compare = greater_than
+					}
+					check_variable = {
+						var = USA_cong_south
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = USA_cong_votes
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = USA_cong_votes
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_USA_congress_whip_visible = { tag = USA }
 			aoh_pn_USA_congress_whip_click_enabled = {
 				NOT = { has_political_power < 40 }
 				NOT = { has_stability < 0.3 }
+				OR = {
+					check_variable = {
+						var = USA_cong_north
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = USA_cong_south
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = USA_cong_votes
+						value = 100
+						compare = less_than
+					}
+					check_variable = {
+						var = USA_cong_votes
+						value = 0
+						compare = greater_than
+					}
+				}
 			}
 			aoh_pn_USA_congress_session_visible = { tag = USA }
 			aoh_pn_USA_congress_session_click_enabled = {
@@ -2031,6 +3768,18 @@ scripted_gui = {
 						factor = 3
 						check_variable = { USA_cong_north < 45 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_USA_congress_north_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_USA_congress_south_click = {
@@ -2040,10 +3789,40 @@ scripted_gui = {
 						factor = 3
 						check_variable = { USA_cong_south < 45 }
 					}
+					modifier = {
+						factor = 0
+						has_political_power < 75
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_USA_congress_south_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
 				}
 			}
 			aoh_pn_USA_congress_whip_click = {
-				ai_will_do = { factor = 2 }
+				ai_will_do = {
+					factor = 2
+					modifier = {
+						factor = 0
+						has_political_power < 90
+					}
+					modifier = {
+						factor = 0
+						has_stability < 0.16
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_USA_congress_whip_cd
+							value = global.num_days
+							compare = greater_than
+						}
+					}
+				}
 			}
 			aoh_pn_USA_congress_session_click = {
 				ai_will_do = {
@@ -2051,6 +3830,18 @@ scripted_gui = {
 					modifier = {
 						factor = 0.3
 						check_variable = { USA_cong_votes < 40 }
+					}
+					modifier = {
+						factor = 0
+						has_political_power < 85
+					}
+					modifier = {
+						factor = 0
+						check_variable = {
+							var = aoh_pn_USA_congress_session_cd
+							value = global.num_days
+							compare = greater_than
+						}
 					}
 				}
 			}

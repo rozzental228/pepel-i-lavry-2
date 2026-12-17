@@ -413,7 +413,11 @@ focus_tree = {
 		cost = 8
 		prerequisite = { focus = ITA_dvVII_threshold_inscriptions }
 		completion_reward = {
-			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = air_doctrine
+			}
 			add_tech_bonus = {
 				bonus = 0.25
 				uses = 1

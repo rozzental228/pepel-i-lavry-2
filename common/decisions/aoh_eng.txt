@@ -307,3 +307,33 @@ ENG_cat_archive = {
 		ai_will_do = { factor = 1 }
 	}
 }
+ENG_cat_debt = {
+	ENG_dec_settle_debt = {
+		icon = GFX_decision_generic_welfare
+		cost = 25
+		fire_only_once = no
+		visible = { has_country_flag = ENG_b2_d1 }
+		available = {
+			has_country_flag = ENG_b2_d1
+			NOT = { has_political_power < 75 }
+		}
+		complete_effect = {
+			remove_ideas = ENG_b2_debt_1
+			remove_ideas = ENG_b2_debt_2
+			clr_country_flag = ENG_b2_d1
+			clr_country_flag = ENG_b2_d2
+			add_stability = 0.01
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 2
+				has_country_flag = ENG_b2_d2
+			}
+			modifier = {
+				factor = 0
+				has_political_power < 75
+			}
+		}
+	}
+}

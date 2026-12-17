@@ -1,3 +1,25 @@
+CHI_b2_cat_debt = {
+	CHI_b2_dec_repay_debt = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 35
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_b2_d1 }
+		available = { has_country_flag = CHI_b2_d1 }
+		complete_effect = {
+			remove_ideas = CHI_b2_debt_1
+			remove_ideas = CHI_b2_debt_2
+			clr_country_flag = CHI_b2_d1
+			clr_country_flag = CHI_b2_d2
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 3
+				has_country_flag = CHI_b2_d2
+			}
+		}
+	}
+}
 CHI_s1_cat_ledger = {
 	CHI_s1_dec_audit_ledgers = {
 		icon = GFX_decision_generic_political_discourse
@@ -271,7 +293,7 @@ CHI_s3_cat_measure = {
 			modifier = {
 				factor = 0
 				NOT = {
-					AND = {
+					OR = {
 						OR = {
 							has_completed_focus = CHI_3_5a_qin_price_of_terror
 							has_country_flag = aoh_fd_CHI_3_5a_qin_price_of_terror
@@ -409,8 +431,16 @@ CHI_s5_cat_north = {
 			}
 		}
 		complete_effect = {
-			add_political_power = 8
-			add_stability = -0.01
+			if = {
+				limit = { has_country_flag = CHI_s5x_grain_requisitioned }
+				add_manpower = 15000
+				add_war_support = 0.02
+				add_stability = -0.01
+			}
+			else = {
+				add_stability = 0.02
+				add_war_support = 0.01
+			}
 		}
 		ai_will_do = { factor = 2 }
 	}
@@ -540,5 +570,521 @@ CHI_s7_cat_measure = {
 			set_country_flag = CHI_s7_memorial_kept
 		}
 		ai_will_do = { factor = 2 }
+	}
+}
+CHI_tea_eco_cat = {
+	CHI_tea_dec_rifles = {
+		icon = GFX_decision_generic_military
+		cost = 40
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_path_tea }
+		available = {
+			has_country_flag = CHI_path_tea
+			NOT = { has_stability < 0.4 }
+		}
+		complete_effect = {
+			division_template = {
+				name = "Чайные стрелки"
+				division_names_group = CHI_INF_01
+				regiments = {
+					infantry = {
+						x = 0
+						y = 0
+					}
+					infantry = {
+						x = 0
+						y = 1
+					}
+					infantry = {
+						x = 0
+						y = 2
+					}
+					infantry = {
+						x = 1
+						y = 0
+					}
+					infantry = {
+						x = 1
+						y = 1
+					}
+					infantry = {
+						x = 1
+						y = 2
+					}
+				}
+				support = {
+					engineer = {
+						x = 0
+						y = 0
+					}
+					recon = {
+						x = 0
+						y = 1
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1-я Пуэрская ударная\" division_template = \"Чайные стрелки\" start_experience_factor = 0.3 start_equipment_factor = 0.7"
+					owner = CHI
+				}
+				create_unit = {
+					division = "name = \"2-я Лунцзинская\" division_template = \"Чайные стрелки\" start_experience_factor = 0.2 start_equipment_factor = 0.6"
+					owner = CHI
+				}
+			}
+			set_country_flag = CHI_tea_rifles_done
+			add_war_support = 0.02
+		}
+		ai_will_do = { factor = 3 }
+	}
+	CHI_tea_dec_guard = {
+		icon = GFX_decision_generic_military
+		cost = 60
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_tea_rifles_done }
+		available = {
+			has_country_flag = CHI_tea_rifles_done
+			NOT = { has_political_power < 60 }
+		}
+		complete_effect = {
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Гвардейский Те Гуань Инь\" division_template = \"Чайные стрелки\" start_experience_factor = 0.6 start_equipment_factor = 0.9"
+					owner = CHI
+				}
+			}
+			army_experience = 10
+			set_country_flag = CHI_tea_guard_done
+		}
+		ai_will_do = { factor = 2 }
+	}
+	CHI_tea_dec_samovar = {
+		icon = GFX_decision_generic_military
+		cost = 50
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_tea_rifles_done }
+		available = { has_country_flag = CHI_tea_rifles_done }
+		complete_effect = {
+			add_ideas = CHI_tea_battle_samovar
+			add_to_variable = { CHI_tea_fire = 5 }
+			CHI_tea_panel_recalc = yes
+			set_country_flag = CHI_tea_samovar_on
+		}
+		ai_will_do = { factor = 2 }
+	}
+	CHI_tea_dec_standard = {
+		icon = GFX_decision_generic_construction
+		cost = 45
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_path_tea }
+		available = { has_country_flag = CHI_path_tea }
+		complete_effect = {
+			add_ideas = CHI_tea_standard
+			add_to_variable = { CHI_tea_water = 5 }
+			CHI_tea_panel_recalc = yes
+			set_country_flag = CHI_tea_standard_on
+		}
+		ai_will_do = { factor = 3 }
+	}
+	CHI_tea_dec_chits = {
+		icon = GFX_decision_generic_construction
+		cost = 20
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_tea_standard_on }
+		available = { has_country_flag = CHI_tea_standard_on }
+		complete_effect = {
+			set_country_flag = CHI_tea_chits_out
+			country_event = aoh_chi.9290
+		}
+		ai_will_do = { factor = 1 }
+	}
+	CHI_tea_dec_exchange = {
+		icon = GFX_decision_generic_research
+		cost = 25
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_tea_standard_on }
+		available = { has_country_flag = CHI_tea_standard_on }
+		complete_effect = {
+			set_country_flag = CHI_tea_exchange_open
+			country_event = aoh_chi.9291
+		}
+		ai_will_do = { factor = 1 }
+	}
+	CHI_tea_dec_reopen = {
+		icon = GFX_decision_generic_research
+		cost = 15
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_tea_exchange_closed }
+		available = { has_country_flag = CHI_tea_exchange_closed }
+		complete_effect = {
+			add_stability = 0.02
+			set_country_flag = CHI_tea_exchange_reopened
+		}
+		ai_will_do = { factor = 2 }
+	}
+	CHI_tea_dec_sell_oolong = {
+		icon = GFX_decision_generic_construction
+		cost = 10
+		fire_only_once = yes
+		visible = { has_country_flag = CHI_tea_oolong_bailed }
+		available = { has_country_flag = CHI_tea_oolong_bailed }
+		complete_effect = {
+			add_political_power = 15
+			set_country_flag = CHI_tea_oolong_sold
+		}
+		ai_will_do = { factor = 2 }
+	}
+}
+CHI_tea_coffee_cat = {
+	CHI_tea_dec_leaflets = {
+		icon = GFX_decision_generic_political_rally
+		cost = 20
+		fire_only_once = no
+		visible = {
+			has_country_flag = CHI_path_tea
+			has_global_flag = CHI_tea_coffee_open
+		}
+		available = {
+			has_country_flag = CHI_path_tea
+			has_global_flag = CHI_tea_coffee_open
+		}
+		complete_effect = {
+			set_country_flag = CHI_tea_leaflets
+			every_country = {
+				limit = {
+					is_major = yes
+					NOT = { tag = PREV }
+				}
+				add_opinion_modifier = {
+					target = PREV
+					modifier = aoh_wd_op_m5
+				}
+			}
+			add_war_support = 0.01
+			if = {
+				limit = {
+					ENG = { exists = yes }
+				}
+				ENG = { country_event = aoh_chi.9283 }
+			}
+			if = {
+				limit = {
+					USA = { exists = yes }
+				}
+				USA = { country_event = aoh_chi.9283 }
+			}
+			if = {
+				limit = {
+					SOV = { exists = yes }
+				}
+				SOV = { country_event = aoh_chi.9283 }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				has_political_power < 80
+			}
+			modifier = {
+				factor = 2
+				OR = {
+					has_country_flag = CHI_tea_ult_counter_1701
+					has_country_flag = CHI_tea_ult_clocks_moved
+					has_country_flag = CHI_tea_usa_harbor_bill
+					has_country_flag = CHI_tea_duel_won
+				}
+			}
+		}
+	}
+	CHI_tea_dec_press_rebrew = {
+		icon = GFX_decision_generic_political_address
+		cost = 30
+		fire_only_once = no
+		visible = {
+			has_country_flag = CHI_path_tea
+			has_global_flag = CHI_tea_coffee_open
+		}
+		available = {
+			has_country_flag = CHI_path_tea
+			has_global_flag = CHI_tea_coffee_open
+			has_country_flag = CHI_tea_leaflets
+		}
+		complete_effect = {
+			set_country_flag = CHI_tea_press_rebrew
+			every_neighbor_country = {
+				add_opinion_modifier = {
+					target = PREV
+					modifier = aoh_wd_op_m5
+				}
+			}
+			add_stability = 0.01
+			if = {
+				limit = {
+					ENG = { exists = yes }
+				}
+				ENG = { country_event = aoh_chi.9283 }
+			}
+			if = {
+				limit = {
+					USA = { exists = yes }
+				}
+				USA = { country_event = aoh_chi.9283 }
+			}
+			if = {
+				limit = {
+					SOV = { exists = yes }
+				}
+				SOV = { country_event = aoh_chi.9283 }
+			}
+			if = {
+				limit = {
+					JAP = { exists = yes }
+				}
+				JAP = { country_event = aoh_chi.9283 }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				has_political_power < 100
+			}
+		}
+	}
+	CHI_tea_dec_boycott = {
+		icon = GFX_decision_generic_break_treaty
+		cost = 40
+		fire_only_once = yes
+		visible = {
+			has_country_flag = CHI_path_tea
+			has_global_flag = CHI_tea_coffee_open
+		}
+		available = {
+			has_country_flag = CHI_path_tea
+			has_global_flag = CHI_tea_coffee_open
+			has_country_flag = CHI_tea_press_rebrew
+		}
+		complete_effect = {
+			set_country_flag = CHI_tea_boycott
+			every_country = {
+				limit = {
+					is_major = yes
+					NOT = { tag = PREV }
+				}
+				add_opinion_modifier = {
+					target = PREV
+					modifier = aoh_wd_op_m10
+				}
+			}
+			every_neighbor_country = {
+				add_opinion_modifier = {
+					target = PREV
+					modifier = aoh_wd_op_m5
+				}
+			}
+			add_ideas = CHI_tea_dip_boycott
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				factor = 1
+				NOT = { has_political_power < 140 }
+			}
+			modifier = {
+				factor = 0.3
+				OR = {
+					has_country_flag = CHI_tea_ult_tea_at_five
+					has_country_flag = CHI_tea_duel_draw
+					has_country_flag = CHI_tea_eng_restitution_paid
+					has_country_flag = CHI_tea_usa_museum
+					has_country_flag = CHI_tea_sov_samovar_wins
+					has_country_flag = CHI_tea_sov_podstakannik
+				}
+			}
+		}
+	}
+}
+CHI_tea_dip_cat = {
+	CHI_tea_dec_send_tea = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 15
+		fire_only_once = no
+		visible = { has_country_flag = CHI_path_tea }
+		available = {
+			has_country_flag = CHI_path_tea
+			OR = {
+				NOT = { has_country_flag = CHI_tea_sent_eng }
+				NOT = { has_country_flag = CHI_tea_sent_usa }
+				NOT = { has_country_flag = CHI_tea_sent_jap }
+				NOT = { has_country_flag = CHI_tea_sent_sov }
+				NOT = { has_country_flag = CHI_tea_sent_steppe }
+			}
+		}
+		complete_effect = { country_event = aoh_chi.9282 }
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				has_political_power < 60
+			}
+		}
+	}
+}
+CHI_tea_cat_houses = {
+	CHI_tea_dec_shelter_merchants = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 40
+		fire_only_once = yes
+		visible = {
+			NOT = { has_country_flag = CHI_path_tea }
+		}
+		available = {
+			NOT = { has_country_flag = CHI_path_tea }
+			NOT = { has_stability < 0.25 }
+		}
+		complete_effect = {
+			set_country_flag = CHI_tea_s1_done
+			add_stability = -0.02
+			country_event = aoh_chi.9200
+		}
+		ai_will_do = {
+			factor = 0.2
+			modifier = {
+				factor = 3
+				check_variable = {
+					var = global.AOH_resonance
+					value = 50
+					compare = greater_than_or_equals
+				}
+			}
+			modifier = {
+				factor = 0.3
+				has_stability < 0.4
+			}
+		}
+	}
+	CHI_tea_dec_ban_requisition = {
+		icon = GFX_decision_generic_construction
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_country_flag = CHI_tea_s1_done
+			NOT = { has_country_flag = CHI_path_tea }
+		}
+		available = {
+			has_country_flag = CHI_tea_s1_done
+			NOT = { has_country_flag = CHI_path_tea }
+			NOT = { has_war_support < 0.2 }
+		}
+		complete_effect = {
+			set_country_flag = CHI_tea_s2_done
+			add_war_support = -0.03
+			country_event = aoh_chi.9201
+		}
+		ai_will_do = {
+			factor = 0.2
+			modifier = {
+				factor = 3
+				check_variable = {
+					var = global.AOH_resonance
+					value = 50
+					compare = greater_than_or_equals
+				}
+			}
+			modifier = {
+				factor = 0.3
+				has_stability < 0.4
+			}
+		}
+	}
+	CHI_tea_dec_send_runner = {
+		icon = GFX_decision_generic_research
+		cost = 60
+		fire_only_once = yes
+		visible = {
+			has_country_flag = CHI_tea_s2_done
+			NOT = { has_country_flag = CHI_path_tea }
+		}
+		available = {
+			has_country_flag = CHI_tea_s2_done
+			NOT = { has_country_flag = CHI_path_tea }
+		}
+		complete_effect = {
+			set_global_flag = CHI_path_tea_open
+			CHI_clear_rulers = yes
+			aoh_p_luyu_arrive_ruler = yes
+			set_country_flag = CHI_path_tea
+			set_country_flag = CHI_tea_excl_qin
+			set_country_flag = CHI_tea_excl_mao
+			clr_country_flag = CHI_path_qin
+			clr_country_flag = CHI_path_mao
+			clr_country_flag = CHI_path_kmt
+			add_stability = -0.02
+			country_event = aoh_chi.9202
+		}
+		ai_will_do = {
+			factor = 0.2
+			modifier = {
+				factor = 3
+				check_variable = {
+					var = global.AOH_resonance
+					value = 50
+					compare = greater_than_or_equals
+				}
+			}
+			modifier = {
+				factor = 0.3
+				has_stability < 0.4
+			}
+		}
+	}
+}
+CHI_tea_cat_divine = {
+	CHI_tea_dec_divine = {
+		icon = GFX_decision_generic_research
+		cost = 35
+		fire_only_once = no
+		visible = { has_country_flag = CHI_path_tea }
+		available = {
+			has_country_flag = CHI_path_tea
+			NOT = { has_stability < 0.4 }
+			has_war = yes
+			check_variable = { global.num_days > CHI_tea_div_cd }
+		}
+		complete_effect = { CHI_tea_panel_divine = yes }
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0
+				has_stability < 0.45
+			}
+			modifier = {
+				factor = 0
+				has_political_power < 90
+			}
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_tea_balanced
+			}
+		}
+	}
+}
+CHI_tea_meme_cat = {
+	CHI_tea_dec_raw_earth_waits = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 5
+		fire_only_once = no
+		visible = { has_country_flag = CHI_tea_thinking }
+		available = {
+			has_country_flag = CHI_tea_thinking
+			check_variable = { global.num_days > CHI_tea_think_cd }
+		}
+		complete_effect = {
+			clr_country_flag = CHI_tea_thinking
+			country_event = aoh_chi.1
+		}
+		ai_will_do = { factor = 100 }
 	}
 }

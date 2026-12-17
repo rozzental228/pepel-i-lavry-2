@@ -22,11 +22,6 @@ characters = {
 	}
 	GER_char_kaiser = {
 		name = GER_char_kaiser
-		country_leader = {
-			ideology = conservatism
-			expire = "1965.1.1.1"
-			id = -1
-		}
 		advisor = {
 			slot = high_command
 			idea_token = GER_adv_kaiser
@@ -34,6 +29,7 @@ characters = {
 			traits = { }
 			cost = 0
 			can_be_fired = no
+			visible = { has_global_flag = aoh_chr_GER_char_kaiser }
 		}
 		portraits = {
 			civilian = {

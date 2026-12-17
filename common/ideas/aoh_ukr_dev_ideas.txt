@@ -24,6 +24,14 @@ ideas = {
 				political_power_gain = 0.04
 			}
 		}
+		UKR_dvi_III_pol = {
+			picture = generic_political_support
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.04
+				political_power_gain = 0.05
+			}
+		}
 		UKR_dvi_II_ind = {
 			picture = generic_improved_industries
 			allowed_civil_war = { always = no }

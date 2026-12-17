@@ -1672,6 +1672,7 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			USA_dv_clear_ind = yes
 			add_ideas = USA_dv_oak_works
 		}
 		ai_will_do = {
@@ -2042,6 +2043,7 @@ focus_tree = {
 		prerequisite = { focus = USA_dvVI_state_militias }
 		completion_reward = {
 			army_experience = 35
+			USA_dv_clear_army = yes
 			add_ideas = USA_dv_veterans
 			navy_experience = 20
 			air_experience = 20
@@ -2145,6 +2147,7 @@ focus_tree = {
 				uses = 1
 				category = rocketry
 			}
+			USA_dv_clear_res = yes
 			add_ideas = USA_dv_anchor_physics
 		}
 		ai_will_do = {
@@ -2352,8 +2355,10 @@ focus_tree = {
 		x = 34
 		y = 8
 		cost = 7
-		prerequisite = { focus = USA_dvVI_loyalty_boards }
-		prerequisite = { focus = USA_dvVI_bill_of_rights_watch }
+		prerequisite = {
+			focus = USA_dvVI_loyalty_boards
+			focus = USA_dvVI_bill_of_rights_watch
+		}
 		completion_reward = {
 			add_political_power = 35
 			add_war_support = 0.02
@@ -2392,6 +2397,7 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 25
 			add_stability = 0.01
+			USA_dv_clear_pol = yes
 			add_ideas = USA_dv_bonds
 		}
 		ai_will_do = {
@@ -2427,6 +2433,7 @@ focus_tree = {
 		prerequisite = { focus = USA_dvVI_war_bonds_drive }
 		completion_reward = {
 			add_stability = 0.03
+			USA_dv_clear_pol = yes
 			add_ideas = USA_dv_congress_order
 		}
 		ai_will_do = {

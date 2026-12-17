@@ -659,10 +659,12 @@ focus_tree = {
 					}
 				}
 			}
-			create_unit = {
-				division = "name = \"Тридцать храбрых\" division_template = \"Тридцать храбрых\" start_experience_factor = 0.4 start_equipment_factor = 0.8"
-				owner = PAL
-				prioritize_location = 7176
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Тридцать храбрых\" division_template = \"Тридцать храбрых\" start_experience_factor = 0.4 start_equipment_factor = 0.8"
+					owner = PAL
+					prioritize_location = 7176
+				}
 			}
 			set_country_flag = PAL_s2_thirty_done
 			country_event = aoh_pal.207

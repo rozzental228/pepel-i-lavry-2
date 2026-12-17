@@ -731,6 +731,12 @@ focus_tree = {
 		completion_reward = {
 			aoh_war_W5_start = yes
 			country_event = aoh_ita.300
+			if = {
+				limit = {
+					FRA = { exists = yes }
+				}
+				FRA = { country_event = aoh_fra.301 }
+			}
 		}
 		ai_will_do = {
 			factor = 200

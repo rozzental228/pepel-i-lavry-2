@@ -1,0 +1,70 @@
+USA_dv_clear_ind = {
+	if = {
+		limit = { has_idea = USA_dv_tva_grid }
+		remove_ideas = USA_dv_tva_grid
+	}
+	if = {
+		limit = { has_idea = USA_dv_federal_mills }
+		remove_ideas = USA_dv_federal_mills
+	}
+	if = {
+		limit = { has_idea = USA_dv_arsenal }
+		remove_ideas = USA_dv_arsenal
+	}
+	if = {
+		limit = { has_idea = USA_dv_shield_foundries }
+		remove_ideas = USA_dv_shield_foundries
+	}
+	if = {
+		limit = { has_idea = USA_dv_wpb }
+		remove_ideas = USA_dv_wpb
+	}
+	if = {
+		limit = { has_idea = USA_dv_oak_works }
+		remove_ideas = USA_dv_oak_works
+	}
+}
+USA_dv_clear_navy = {
+	if = {
+		limit = { has_idea = USA_dv_navy_yards }
+		remove_ideas = USA_dv_navy_yards
+	}
+}
+USA_dv_clear_pol = {
+	if = {
+		limit = { has_idea = USA_dv_safety_net }
+		remove_ideas = USA_dv_safety_net
+	}
+	if = {
+		limit = { has_idea = USA_dv_press_pact }
+		remove_ideas = USA_dv_press_pact
+	}
+	if = {
+		limit = { has_idea = USA_dv_bonds }
+		remove_ideas = USA_dv_bonds
+	}
+	if = {
+		limit = { has_idea = USA_dv_congress_order }
+		remove_ideas = USA_dv_congress_order
+	}
+}
+USA_dv_clear_res = {
+	if = {
+		limit = { has_idea = USA_dv_refugee_scholars }
+		remove_ideas = USA_dv_refugee_scholars
+	}
+	if = {
+		limit = { has_idea = USA_dv_vault_labs }
+		remove_ideas = USA_dv_vault_labs
+	}
+	if = {
+		limit = { has_idea = USA_dv_anchor_physics }
+		remove_ideas = USA_dv_anchor_physics
+	}
+}
+USA_dv_clear_army = {
+	if = {
+		limit = { has_idea = USA_dv_veterans }
+		remove_ideas = USA_dv_veterans
+	}
+}

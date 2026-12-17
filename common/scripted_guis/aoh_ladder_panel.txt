@@ -239,7 +239,7 @@ scripted_gui = {
 							value = 33
 							compare = equals
 						}
-						aoh_war_W4_can_rung_up = yes
+						aoh_war_WK_ITA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -247,7 +247,7 @@ scripted_gui = {
 							value = 34
 							compare = equals
 						}
-						aoh_war_W11k_can_rung_up = yes
+						aoh_war_W4_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -255,7 +255,7 @@ scripted_gui = {
 							value = 35
 							compare = equals
 						}
-						aoh_war_W11k_USA_can_rung_up = yes
+						aoh_war_W11k_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -263,7 +263,7 @@ scripted_gui = {
 							value = 36
 							compare = equals
 						}
-						aoh_war_W11k_FRA_can_rung_up = yes
+						aoh_war_W11k_USA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -271,7 +271,7 @@ scripted_gui = {
 							value = 37
 							compare = equals
 						}
-						aoh_war_W11k_GER_can_rung_up = yes
+						aoh_war_W11k_FRA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -279,7 +279,7 @@ scripted_gui = {
 							value = 38
 							compare = equals
 						}
-						aoh_war_W11k_ITA_can_rung_up = yes
+						aoh_war_W11k_GER_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -287,7 +287,7 @@ scripted_gui = {
 							value = 39
 							compare = equals
 						}
-						aoh_war_P8_can_rung_up = yes
+						aoh_war_W11k_ITA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -295,7 +295,7 @@ scripted_gui = {
 							value = 40
 							compare = equals
 						}
-						aoh_war_W8U_can_rung_up = yes
+						aoh_war_P8_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -303,15 +303,15 @@ scripted_gui = {
 							value = 41
 							compare = equals
 						}
-						aoh_war_W8C_can_rung_up = yes
+						aoh_war_W8U_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
 							var = aoh_lad_sel
-							value = 51
+							value = 42
 							compare = equals
 						}
-						aoh_war_W11g_UKR_can_rung_up = yes
+						aoh_war_W8C_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -319,7 +319,7 @@ scripted_gui = {
 							value = 52
 							compare = equals
 						}
-						aoh_war_W11g_CHI_can_rung_up = yes
+						aoh_war_W11g_UKR_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -327,7 +327,7 @@ scripted_gui = {
 							value = 53
 							compare = equals
 						}
-						aoh_war_W11h_UKR_can_rung_up = yes
+						aoh_war_W11g_CHI_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -335,7 +335,7 @@ scripted_gui = {
 							value = 54
 							compare = equals
 						}
-						aoh_war_W11h_CHI_can_rung_up = yes
+						aoh_war_W11h_UKR_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -343,7 +343,7 @@ scripted_gui = {
 							value = 55
 							compare = equals
 						}
-						aoh_war_W11f_SOV_can_rung_up = yes
+						aoh_war_W11h_CHI_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -351,7 +351,7 @@ scripted_gui = {
 							value = 56
 							compare = equals
 						}
-						aoh_war_W11f_GER_can_rung_up = yes
+						aoh_war_W11f_SOV_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -359,7 +359,7 @@ scripted_gui = {
 							value = 57
 							compare = equals
 						}
-						aoh_war_W11f_FRA_can_rung_up = yes
+						aoh_war_W11f_GER_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -367,7 +367,7 @@ scripted_gui = {
 							value = 58
 							compare = equals
 						}
-						aoh_war_W11f_ITA_can_rung_up = yes
+						aoh_war_W11f_FRA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -375,7 +375,7 @@ scripted_gui = {
 							value = 59
 							compare = equals
 						}
-						aoh_war_P4_can_rung_up = yes
+						aoh_war_W11f_ITA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -383,7 +383,7 @@ scripted_gui = {
 							value = 60
 							compare = equals
 						}
-						aoh_war_P4C_can_rung_up = yes
+						aoh_war_P4_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -391,7 +391,7 @@ scripted_gui = {
 							value = 61
 							compare = equals
 						}
-						aoh_war_P5_can_rung_up = yes
+						aoh_war_P4C_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -399,7 +399,7 @@ scripted_gui = {
 							value = 62
 							compare = equals
 						}
-						aoh_war_P5U_can_rung_up = yes
+						aoh_war_P5_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -407,7 +407,7 @@ scripted_gui = {
 							value = 63
 							compare = equals
 						}
-						aoh_war_P6a_can_rung_up = yes
+						aoh_war_P5U_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -415,7 +415,7 @@ scripted_gui = {
 							value = 64
 							compare = equals
 						}
-						aoh_war_P6aU_can_rung_up = yes
+						aoh_war_P6a_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -423,7 +423,7 @@ scripted_gui = {
 							value = 65
 							compare = equals
 						}
-						aoh_war_BALK_can_rung_up = yes
+						aoh_war_P6aU_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -431,7 +431,7 @@ scripted_gui = {
 							value = 66
 							compare = equals
 						}
-						aoh_war_W7_SOV_can_rung_up = yes
+						aoh_war_BALK_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -439,7 +439,7 @@ scripted_gui = {
 							value = 67
 							compare = equals
 						}
-						aoh_war_W9A_GER_can_rung_up = yes
+						aoh_war_W7_SOV_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -447,7 +447,7 @@ scripted_gui = {
 							value = 68
 							compare = equals
 						}
-						aoh_war_W9A_FRA_can_rung_up = yes
+						aoh_war_W9A_GER_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -455,7 +455,7 @@ scripted_gui = {
 							value = 69
 							compare = equals
 						}
-						aoh_war_W9A_ITA_can_rung_up = yes
+						aoh_war_W9A_FRA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -463,7 +463,7 @@ scripted_gui = {
 							value = 70
 							compare = equals
 						}
-						aoh_war_W9B_FRA_can_rung_up = yes
+						aoh_war_W9A_ITA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -471,7 +471,7 @@ scripted_gui = {
 							value = 71
 							compare = equals
 						}
-						aoh_war_W9B_GER_can_rung_up = yes
+						aoh_war_W9B_FRA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -479,7 +479,7 @@ scripted_gui = {
 							value = 72
 							compare = equals
 						}
-						aoh_war_W9B_ITA_can_rung_up = yes
+						aoh_war_W9B_GER_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -487,7 +487,7 @@ scripted_gui = {
 							value = 73
 							compare = equals
 						}
-						aoh_war_W9B_ENG_can_rung_up = yes
+						aoh_war_W9B_ITA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -495,7 +495,7 @@ scripted_gui = {
 							value = 74
 							compare = equals
 						}
-						aoh_war_W11j_FRA_can_rung_up = yes
+						aoh_war_W9B_ENG_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -503,7 +503,7 @@ scripted_gui = {
 							value = 75
 							compare = equals
 						}
-						aoh_war_W11j_GER_can_rung_up = yes
+						aoh_war_W11j_FRA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -511,7 +511,7 @@ scripted_gui = {
 							value = 76
 							compare = equals
 						}
-						aoh_war_W11j_ITA_can_rung_up = yes
+						aoh_war_W11j_GER_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -519,7 +519,7 @@ scripted_gui = {
 							value = 77
 							compare = equals
 						}
-						aoh_war_W11j_ENG_can_rung_up = yes
+						aoh_war_W11j_ITA_can_rung_up = yes
 					}
 					AND = {
 						check_variable = {
@@ -527,39 +527,7 @@ scripted_gui = {
 							value = 78
 							compare = equals
 						}
-						aoh_war_T1_can_rung_up = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 79
-							compare = equals
-						}
-						aoh_war_T2_can_rung_up = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 80
-							compare = equals
-						}
-						aoh_war_T3_can_rung_up = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 82
-							compare = equals
-						}
-						aoh_war_T5_can_rung_up = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 83
-							compare = equals
-						}
-						aoh_war_T6_can_rung_up = yes
+						aoh_war_W11j_ENG_can_rung_up = yes
 					}
 				}
 			}
@@ -787,7 +755,7 @@ scripted_gui = {
 							value = 33
 							compare = equals
 						}
-						aoh_war_W4_can_intervene_A = yes
+						aoh_war_WK_ITA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -795,7 +763,7 @@ scripted_gui = {
 							value = 34
 							compare = equals
 						}
-						aoh_war_W11k_can_intervene_A = yes
+						aoh_war_W4_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -803,7 +771,7 @@ scripted_gui = {
 							value = 35
 							compare = equals
 						}
-						aoh_war_W11k_USA_can_intervene_A = yes
+						aoh_war_W11k_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -811,7 +779,7 @@ scripted_gui = {
 							value = 36
 							compare = equals
 						}
-						aoh_war_W11k_FRA_can_intervene_A = yes
+						aoh_war_W11k_USA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -819,7 +787,7 @@ scripted_gui = {
 							value = 37
 							compare = equals
 						}
-						aoh_war_W11k_GER_can_intervene_A = yes
+						aoh_war_W11k_FRA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -827,7 +795,7 @@ scripted_gui = {
 							value = 38
 							compare = equals
 						}
-						aoh_war_W11k_ITA_can_intervene_A = yes
+						aoh_war_W11k_GER_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -835,7 +803,7 @@ scripted_gui = {
 							value = 39
 							compare = equals
 						}
-						aoh_war_P8_can_intervene_A = yes
+						aoh_war_W11k_ITA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -843,7 +811,7 @@ scripted_gui = {
 							value = 40
 							compare = equals
 						}
-						aoh_war_W8U_can_intervene_A = yes
+						aoh_war_P8_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -851,15 +819,15 @@ scripted_gui = {
 							value = 41
 							compare = equals
 						}
-						aoh_war_W8C_can_intervene_A = yes
+						aoh_war_W8U_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
 							var = aoh_lad_sel
-							value = 51
+							value = 42
 							compare = equals
 						}
-						aoh_war_W11g_UKR_can_intervene_A = yes
+						aoh_war_W8C_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -867,7 +835,7 @@ scripted_gui = {
 							value = 52
 							compare = equals
 						}
-						aoh_war_W11g_CHI_can_intervene_A = yes
+						aoh_war_W11g_UKR_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -875,7 +843,7 @@ scripted_gui = {
 							value = 53
 							compare = equals
 						}
-						aoh_war_W11h_UKR_can_intervene_A = yes
+						aoh_war_W11g_CHI_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -883,7 +851,7 @@ scripted_gui = {
 							value = 54
 							compare = equals
 						}
-						aoh_war_W11h_CHI_can_intervene_A = yes
+						aoh_war_W11h_UKR_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -891,7 +859,7 @@ scripted_gui = {
 							value = 55
 							compare = equals
 						}
-						aoh_war_W11f_SOV_can_intervene_A = yes
+						aoh_war_W11h_CHI_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -899,7 +867,7 @@ scripted_gui = {
 							value = 56
 							compare = equals
 						}
-						aoh_war_W11f_GER_can_intervene_A = yes
+						aoh_war_W11f_SOV_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -907,7 +875,7 @@ scripted_gui = {
 							value = 57
 							compare = equals
 						}
-						aoh_war_W11f_FRA_can_intervene_A = yes
+						aoh_war_W11f_GER_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -915,7 +883,7 @@ scripted_gui = {
 							value = 58
 							compare = equals
 						}
-						aoh_war_W11f_ITA_can_intervene_A = yes
+						aoh_war_W11f_FRA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -923,7 +891,7 @@ scripted_gui = {
 							value = 59
 							compare = equals
 						}
-						aoh_war_P4_can_intervene_A = yes
+						aoh_war_W11f_ITA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -931,7 +899,7 @@ scripted_gui = {
 							value = 60
 							compare = equals
 						}
-						aoh_war_P4C_can_intervene_A = yes
+						aoh_war_P4_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -939,7 +907,7 @@ scripted_gui = {
 							value = 61
 							compare = equals
 						}
-						aoh_war_P5_can_intervene_A = yes
+						aoh_war_P4C_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -947,7 +915,7 @@ scripted_gui = {
 							value = 62
 							compare = equals
 						}
-						aoh_war_P5U_can_intervene_A = yes
+						aoh_war_P5_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -955,7 +923,7 @@ scripted_gui = {
 							value = 63
 							compare = equals
 						}
-						aoh_war_P6a_can_intervene_A = yes
+						aoh_war_P5U_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -963,7 +931,7 @@ scripted_gui = {
 							value = 64
 							compare = equals
 						}
-						aoh_war_P6aU_can_intervene_A = yes
+						aoh_war_P6a_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -971,7 +939,7 @@ scripted_gui = {
 							value = 65
 							compare = equals
 						}
-						aoh_war_BALK_can_intervene_A = yes
+						aoh_war_P6aU_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -979,7 +947,7 @@ scripted_gui = {
 							value = 66
 							compare = equals
 						}
-						aoh_war_W7_SOV_can_intervene_A = yes
+						aoh_war_BALK_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -987,7 +955,7 @@ scripted_gui = {
 							value = 67
 							compare = equals
 						}
-						aoh_war_W9A_GER_can_intervene_A = yes
+						aoh_war_W7_SOV_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -995,7 +963,7 @@ scripted_gui = {
 							value = 68
 							compare = equals
 						}
-						aoh_war_W9A_FRA_can_intervene_A = yes
+						aoh_war_W9A_GER_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1003,7 +971,7 @@ scripted_gui = {
 							value = 69
 							compare = equals
 						}
-						aoh_war_W9A_ITA_can_intervene_A = yes
+						aoh_war_W9A_FRA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1011,7 +979,7 @@ scripted_gui = {
 							value = 70
 							compare = equals
 						}
-						aoh_war_W9B_FRA_can_intervene_A = yes
+						aoh_war_W9A_ITA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1019,7 +987,7 @@ scripted_gui = {
 							value = 71
 							compare = equals
 						}
-						aoh_war_W9B_GER_can_intervene_A = yes
+						aoh_war_W9B_FRA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1027,7 +995,7 @@ scripted_gui = {
 							value = 72
 							compare = equals
 						}
-						aoh_war_W9B_ITA_can_intervene_A = yes
+						aoh_war_W9B_GER_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1035,7 +1003,7 @@ scripted_gui = {
 							value = 73
 							compare = equals
 						}
-						aoh_war_W9B_ENG_can_intervene_A = yes
+						aoh_war_W9B_ITA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1043,7 +1011,7 @@ scripted_gui = {
 							value = 74
 							compare = equals
 						}
-						aoh_war_W11j_FRA_can_intervene_A = yes
+						aoh_war_W9B_ENG_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1051,7 +1019,7 @@ scripted_gui = {
 							value = 75
 							compare = equals
 						}
-						aoh_war_W11j_GER_can_intervene_A = yes
+						aoh_war_W11j_FRA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1059,7 +1027,7 @@ scripted_gui = {
 							value = 76
 							compare = equals
 						}
-						aoh_war_W11j_ITA_can_intervene_A = yes
+						aoh_war_W11j_GER_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1067,7 +1035,7 @@ scripted_gui = {
 							value = 77
 							compare = equals
 						}
-						aoh_war_W11j_ENG_can_intervene_A = yes
+						aoh_war_W11j_ITA_can_intervene_A = yes
 					}
 					AND = {
 						check_variable = {
@@ -1075,39 +1043,7 @@ scripted_gui = {
 							value = 78
 							compare = equals
 						}
-						aoh_war_T1_can_intervene_A = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 79
-							compare = equals
-						}
-						aoh_war_T2_can_intervene_A = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 80
-							compare = equals
-						}
-						aoh_war_T3_can_intervene_A = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 82
-							compare = equals
-						}
-						aoh_war_T5_can_intervene_A = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 83
-							compare = equals
-						}
-						aoh_war_T6_can_intervene_A = yes
+						aoh_war_W11j_ENG_can_intervene_A = yes
 					}
 				}
 			}
@@ -1335,7 +1271,7 @@ scripted_gui = {
 							value = 33
 							compare = equals
 						}
-						aoh_war_W4_can_intervene_B = yes
+						aoh_war_WK_ITA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1343,7 +1279,7 @@ scripted_gui = {
 							value = 34
 							compare = equals
 						}
-						aoh_war_W11k_can_intervene_B = yes
+						aoh_war_W4_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1351,7 +1287,7 @@ scripted_gui = {
 							value = 35
 							compare = equals
 						}
-						aoh_war_W11k_USA_can_intervene_B = yes
+						aoh_war_W11k_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1359,7 +1295,7 @@ scripted_gui = {
 							value = 36
 							compare = equals
 						}
-						aoh_war_W11k_FRA_can_intervene_B = yes
+						aoh_war_W11k_USA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1367,7 +1303,7 @@ scripted_gui = {
 							value = 37
 							compare = equals
 						}
-						aoh_war_W11k_GER_can_intervene_B = yes
+						aoh_war_W11k_FRA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1375,7 +1311,7 @@ scripted_gui = {
 							value = 38
 							compare = equals
 						}
-						aoh_war_W11k_ITA_can_intervene_B = yes
+						aoh_war_W11k_GER_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1383,7 +1319,7 @@ scripted_gui = {
 							value = 39
 							compare = equals
 						}
-						aoh_war_P8_can_intervene_B = yes
+						aoh_war_W11k_ITA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1391,7 +1327,7 @@ scripted_gui = {
 							value = 40
 							compare = equals
 						}
-						aoh_war_W8U_can_intervene_B = yes
+						aoh_war_P8_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1399,15 +1335,15 @@ scripted_gui = {
 							value = 41
 							compare = equals
 						}
-						aoh_war_W8C_can_intervene_B = yes
+						aoh_war_W8U_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
 							var = aoh_lad_sel
-							value = 51
+							value = 42
 							compare = equals
 						}
-						aoh_war_W11g_UKR_can_intervene_B = yes
+						aoh_war_W8C_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1415,7 +1351,7 @@ scripted_gui = {
 							value = 52
 							compare = equals
 						}
-						aoh_war_W11g_CHI_can_intervene_B = yes
+						aoh_war_W11g_UKR_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1423,7 +1359,7 @@ scripted_gui = {
 							value = 53
 							compare = equals
 						}
-						aoh_war_W11h_UKR_can_intervene_B = yes
+						aoh_war_W11g_CHI_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1431,7 +1367,7 @@ scripted_gui = {
 							value = 54
 							compare = equals
 						}
-						aoh_war_W11h_CHI_can_intervene_B = yes
+						aoh_war_W11h_UKR_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1439,7 +1375,7 @@ scripted_gui = {
 							value = 55
 							compare = equals
 						}
-						aoh_war_W11f_SOV_can_intervene_B = yes
+						aoh_war_W11h_CHI_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1447,7 +1383,7 @@ scripted_gui = {
 							value = 56
 							compare = equals
 						}
-						aoh_war_W11f_GER_can_intervene_B = yes
+						aoh_war_W11f_SOV_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1455,7 +1391,7 @@ scripted_gui = {
 							value = 57
 							compare = equals
 						}
-						aoh_war_W11f_FRA_can_intervene_B = yes
+						aoh_war_W11f_GER_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1463,7 +1399,7 @@ scripted_gui = {
 							value = 58
 							compare = equals
 						}
-						aoh_war_W11f_ITA_can_intervene_B = yes
+						aoh_war_W11f_FRA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1471,7 +1407,7 @@ scripted_gui = {
 							value = 59
 							compare = equals
 						}
-						aoh_war_P4_can_intervene_B = yes
+						aoh_war_W11f_ITA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1479,7 +1415,7 @@ scripted_gui = {
 							value = 60
 							compare = equals
 						}
-						aoh_war_P4C_can_intervene_B = yes
+						aoh_war_P4_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1487,7 +1423,7 @@ scripted_gui = {
 							value = 61
 							compare = equals
 						}
-						aoh_war_P5_can_intervene_B = yes
+						aoh_war_P4C_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1495,7 +1431,7 @@ scripted_gui = {
 							value = 62
 							compare = equals
 						}
-						aoh_war_P5U_can_intervene_B = yes
+						aoh_war_P5_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1503,7 +1439,7 @@ scripted_gui = {
 							value = 63
 							compare = equals
 						}
-						aoh_war_P6a_can_intervene_B = yes
+						aoh_war_P5U_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1511,7 +1447,7 @@ scripted_gui = {
 							value = 64
 							compare = equals
 						}
-						aoh_war_P6aU_can_intervene_B = yes
+						aoh_war_P6a_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1519,7 +1455,7 @@ scripted_gui = {
 							value = 65
 							compare = equals
 						}
-						aoh_war_BALK_can_intervene_B = yes
+						aoh_war_P6aU_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1527,7 +1463,7 @@ scripted_gui = {
 							value = 66
 							compare = equals
 						}
-						aoh_war_W7_SOV_can_intervene_B = yes
+						aoh_war_BALK_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1535,7 +1471,7 @@ scripted_gui = {
 							value = 67
 							compare = equals
 						}
-						aoh_war_W9A_GER_can_intervene_B = yes
+						aoh_war_W7_SOV_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1543,7 +1479,7 @@ scripted_gui = {
 							value = 68
 							compare = equals
 						}
-						aoh_war_W9A_FRA_can_intervene_B = yes
+						aoh_war_W9A_GER_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1551,7 +1487,7 @@ scripted_gui = {
 							value = 69
 							compare = equals
 						}
-						aoh_war_W9A_ITA_can_intervene_B = yes
+						aoh_war_W9A_FRA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1559,7 +1495,7 @@ scripted_gui = {
 							value = 70
 							compare = equals
 						}
-						aoh_war_W9B_FRA_can_intervene_B = yes
+						aoh_war_W9A_ITA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1567,7 +1503,7 @@ scripted_gui = {
 							value = 71
 							compare = equals
 						}
-						aoh_war_W9B_GER_can_intervene_B = yes
+						aoh_war_W9B_FRA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1575,7 +1511,7 @@ scripted_gui = {
 							value = 72
 							compare = equals
 						}
-						aoh_war_W9B_ITA_can_intervene_B = yes
+						aoh_war_W9B_GER_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1583,7 +1519,7 @@ scripted_gui = {
 							value = 73
 							compare = equals
 						}
-						aoh_war_W9B_ENG_can_intervene_B = yes
+						aoh_war_W9B_ITA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1591,7 +1527,7 @@ scripted_gui = {
 							value = 74
 							compare = equals
 						}
-						aoh_war_W11j_FRA_can_intervene_B = yes
+						aoh_war_W9B_ENG_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1599,7 +1535,7 @@ scripted_gui = {
 							value = 75
 							compare = equals
 						}
-						aoh_war_W11j_GER_can_intervene_B = yes
+						aoh_war_W11j_FRA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1607,7 +1543,7 @@ scripted_gui = {
 							value = 76
 							compare = equals
 						}
-						aoh_war_W11j_ITA_can_intervene_B = yes
+						aoh_war_W11j_GER_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1615,7 +1551,7 @@ scripted_gui = {
 							value = 77
 							compare = equals
 						}
-						aoh_war_W11j_ENG_can_intervene_B = yes
+						aoh_war_W11j_ITA_can_intervene_B = yes
 					}
 					AND = {
 						check_variable = {
@@ -1623,43 +1559,11 @@ scripted_gui = {
 							value = 78
 							compare = equals
 						}
-						aoh_war_T1_can_intervene_B = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 79
-							compare = equals
-						}
-						aoh_war_T2_can_intervene_B = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 80
-							compare = equals
-						}
-						aoh_war_T3_can_intervene_B = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 82
-							compare = equals
-						}
-						aoh_war_T5_can_intervene_B = yes
-					}
-					AND = {
-						check_variable = {
-							var = aoh_lad_sel
-							value = 83
-							compare = equals
-						}
-						aoh_war_T6_can_intervene_B = yes
+						aoh_war_W11j_ENG_can_intervene_B = yes
 					}
 				}
 			}
-			aoh_lad_offer_click_enabled = { has_political_power = 25 }
+			aoh_lad_offer_click_enabled = { has_political_power > 24.99 }
 			aoh_lad_up_visible = {
 				check_variable = {
 					var = aoh_lad_v_valid

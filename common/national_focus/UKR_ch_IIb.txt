@@ -389,6 +389,14 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			if = {
+				limit = { has_idea = UKR_dvi_I_ind }
+				remove_ideas = UKR_dvi_I_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_II_ind }
+				remove_ideas = UKR_dvi_II_ind
+			}
 			add_ideas = UKR_dvi_IIb_ind
 		}
 		ai_will_do = {
@@ -671,7 +679,11 @@ focus_tree = {
 				uses = 1
 				category = motorized_equipment
 			}
-			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = electronics
+			}
 		}
 		ai_will_do = {
 			factor = 11
@@ -1194,7 +1206,8 @@ focus_tree = {
 			country_event = aoh_ukr.209
 			if = {
 				limit = {
-					73 = { is_owned_by = GER }
+					73 = { is_owned_by = UKR }
+					GER = { exists = yes }
 					has_global_flag = aoh_war_P6_settled_CZE
 				}
 				country_event = aoh_ukr.210
@@ -1281,7 +1294,7 @@ focus_tree = {
 		mutually_exclusive = { focus = UKR_u_P6a }
 		bypass = {
 			NOT = {
-				POL = { exists = yes }
+				TUR = { exists = yes }
 			}
 		}
 		available = {
@@ -1295,11 +1308,13 @@ focus_tree = {
 			aoh_war_P6aU_is_waiting = yes
 			NOT = { has_country_flag = aoh_slot_busy }
 			has_country_flag = UKR_p6a_alone
+			TUR = { exists = yes }
 		}
 		completion_reward = {
 			aoh_war_P6a_skip = yes
 			aoh_war_P6aU_start = yes
 			set_country_flag = UKR_p6a_started
+			country_event = aoh_ukr.223
 		}
 		ai_will_do = {
 			factor = 100
@@ -1539,26 +1554,9 @@ focus_tree = {
 				value = 3
 				compare = greater_than_or_equals
 			}
-			OR = {
-				aoh_war_P6a_is_running = yes
-				aoh_war_P6a_is_done = yes
-				aoh_war_P6aU_is_running = yes
-				aoh_war_P6aU_is_done = yes
-				NOT = {
-					POL = { exists = yes }
-				}
-			}
 			NOT = { has_country_flag = UKR_mono_form_coup }
 		}
-		completion_reward = {
-			if = {
-				limit = {
-					92 = { is_owned_by = ROOT }
-				}
-				country_event = aoh_ukr.305
-			}
-			else = { country_event = aoh_ukr.306 }
-		}
+		completion_reward = { country_event = aoh_ukr.305 }
 		ai_will_do = {
 			factor = 20
 			modifier = {

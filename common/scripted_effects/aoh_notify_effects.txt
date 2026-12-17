@@ -55,6 +55,7 @@ aoh_notify_arrive_lincoln = {
 		}
 	}
 }
+aoh_notify_arrive_luyu = { log = "AOH|notify|arrive_luyu|subs=0" }
 aoh_notify_arrive_marx = { log = "AOH|notify|arrive_marx|subs=0" }
 aoh_notify_arrive_monomakh = {
 	log = "AOH|notify|arrive_monomakh|subs=3"
@@ -162,6 +163,7 @@ aoh_notify_death_lincoln = {
 		}
 	}
 }
+aoh_notify_death_luyu = { log = "AOH|notify|death_luyu|subs=0" }
 aoh_notify_death_marx = { log = "AOH|notify|death_marx|subs=0" }
 aoh_notify_death_monomakh = {
 	log = "AOH|notify|death_monomakh|subs=1"
@@ -320,6 +322,72 @@ aoh_notify_drift_lincoln_3 = {
 				has_country_flag = aoh_hosts_lincoln
 			}
 			country_event = { id = aoh_usa.312 }
+		}
+	}
+}
+aoh_notify_drift_luyu_1 = {
+	log = "AOH|notify|drift_luyu_1|subs=1"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_luyu_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_luyu
+			}
+			country_event = { id = aoh_chi.9300 }
+		}
+	}
+}
+aoh_notify_drift_luyu_2 = {
+	log = "AOH|notify|drift_luyu_2|subs=1"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_luyu_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_luyu
+			}
+			country_event = { id = aoh_chi.9301 }
+		}
+	}
+}
+aoh_notify_drift_luyu_3 = {
+	log = "AOH|notify|drift_luyu_3|subs=1"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 1
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_luyu_role
+					value = 1
+					compare = equals
+				}
+				has_country_flag = aoh_hosts_luyu
+			}
+			country_event = { id = aoh_chi.9302 }
 		}
 	}
 }
@@ -648,6 +716,7 @@ aoh_notify_fulfilled_lincoln = {
 		}
 	}
 }
+aoh_notify_fulfilled_luyu = { log = "AOH|notify|fulfilled_luyu|subs=0" }
 aoh_notify_fulfilled_marx = { log = "AOH|notify|fulfilled_marx|subs=0" }
 aoh_notify_fulfilled_monomakh = { log = "AOH|notify|fulfilled_monomakh|subs=0" }
 aoh_notify_fulfilled_napoleon = { log = "AOH|notify|fulfilled_napoleon|subs=0" }
@@ -831,6 +900,7 @@ aoh_notify_role_lincoln = {
 		}
 	}
 }
+aoh_notify_role_luyu = { log = "AOH|notify|role_luyu|subs=0" }
 aoh_notify_role_marx = { log = "AOH|notify|role_marx|subs=0" }
 aoh_notify_role_monomakh = {
 	log = "AOH|notify|role_monomakh|subs=1"
@@ -844,7 +914,16 @@ aoh_notify_role_monomakh = {
 aoh_notify_role_napoleon = { log = "AOH|notify|role_napoleon|subs=0" }
 aoh_notify_role_qin = { log = "AOH|notify|role_qin|subs=0" }
 aoh_notify_step_2 = {
-	log = "AOH|notify|step_2|subs=4"
+	log = "AOH|notify|step_2|subs=5"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9210 }
+		}
+	}
 	ITA = {
 		if = {
 			limit = { exists = yes }
@@ -871,11 +950,20 @@ aoh_notify_step_2 = {
 	}
 }
 aoh_notify_step_3 = {
-	log = "AOH|notify|step_3|subs=6"
+	log = "AOH|notify|step_3|subs=7"
 	CHI = {
 		if = {
 			limit = { exists = yes }
 			country_event = { id = aoh_chi.911 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9210 }
 		}
 	}
 	ENG = {
@@ -910,7 +998,16 @@ aoh_notify_step_3 = {
 	}
 }
 aoh_notify_step_4 = {
-	log = "AOH|notify|step_4|subs=7"
+	log = "AOH|notify|step_4|subs=8"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9210 }
+		}
+	}
 	ENG = {
 		if = {
 			limit = { exists = yes }
@@ -971,11 +1068,20 @@ aoh_notify_step_4 = {
 	}
 }
 aoh_notify_step_5 = {
-	log = "AOH|notify|step_5|subs=6"
+	log = "AOH|notify|step_5|subs=7"
 	CHI = {
 		if = {
 			limit = { exists = yes }
 			country_event = { id = aoh_chi.911 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9210 }
 		}
 	}
 	ENG = {
@@ -1010,7 +1116,16 @@ aoh_notify_step_5 = {
 	}
 }
 aoh_notify_step_6 = {
-	log = "AOH|notify|step_6|subs=5"
+	log = "AOH|notify|step_6|subs=6"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9210 }
+		}
+	}
 	ENG = {
 		if = {
 			limit = { exists = yes }
@@ -1043,11 +1158,20 @@ aoh_notify_step_6 = {
 	}
 }
 aoh_notify_step_7 = {
-	log = "AOH|notify|step_7|subs=6"
+	log = "AOH|notify|step_7|subs=7"
 	CHI = {
 		if = {
 			limit = { exists = yes }
 			country_event = { id = aoh_chi.911 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9210 }
 		}
 	}
 	ENG = {
@@ -1082,7 +1206,16 @@ aoh_notify_step_7 = {
 	}
 }
 aoh_notify_step_8 = {
-	log = "AOH|notify|step_8|subs=5"
+	log = "AOH|notify|step_8|subs=6"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9210 }
+		}
+	}
 	ENG = {
 		if = {
 			limit = { exists = yes }
@@ -1170,10 +1303,11 @@ aoh_notify_war_P6_won_A = {
 		if = {
 			limit = {
 				exists = yes
-				73 = { is_owned_by = GER }
+				73 = { is_owned_by = UKR }
+				GER = { exists = yes }
 				has_global_flag = aoh_war_P6_settled_CZE
-				NOT = { has_country_flag = UKR_carpathia_asked }
-				NOT = { has_country_flag = UKR_carpathia_silent }
+				NOT = { has_country_flag = UKR_carpathia_held }
+				NOT = { has_country_flag = UKR_carpathia_yield }
 			}
 			country_event = { id = aoh_ukr.210 }
 		}
@@ -1196,7 +1330,7 @@ aoh_notify_war_P6_won_B = {
 }
 aoh_notify_war_P6aU_start = { log = "AOH|notify|war_P6aU_start|subs=0" }
 aoh_notify_war_P6aU_won_A = {
-	log = "AOH|notify|war_P6aU_won_A|subs=2"
+	log = "AOH|notify|war_P6aU_won_A|subs=3"
 	GER = {
 		if = {
 			limit = { exists = yes }
@@ -1206,7 +1340,13 @@ aoh_notify_war_P6aU_won_A = {
 	GER = {
 		if = {
 			limit = { exists = yes }
-			country_event = { id = aoh_ger.841 }
+			country_event = { id = aoh_ger.844 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = { exists = yes }
+			country_event = { id = aoh_ukr.224 }
 		}
 	}
 }
@@ -1221,7 +1361,7 @@ aoh_notify_war_P6aU_won_B = {
 	GER = {
 		if = {
 			limit = { exists = yes }
-			country_event = { id = aoh_ger.841 }
+			country_event = { id = aoh_ger.845 }
 		}
 	}
 }
@@ -1303,24 +1443,6 @@ aoh_notify_war_RomeFall_won_B = {
 		}
 	}
 }
-aoh_notify_war_T1_start = { log = "AOH|notify|war_T1_start|subs=0" }
-aoh_notify_war_T1_won_A = { log = "AOH|notify|war_T1_won_A|subs=0" }
-aoh_notify_war_T1_won_B = { log = "AOH|notify|war_T1_won_B|subs=0" }
-aoh_notify_war_T2_start = { log = "AOH|notify|war_T2_start|subs=0" }
-aoh_notify_war_T2_won_A = { log = "AOH|notify|war_T2_won_A|subs=0" }
-aoh_notify_war_T2_won_B = { log = "AOH|notify|war_T2_won_B|subs=0" }
-aoh_notify_war_T3_start = { log = "AOH|notify|war_T3_start|subs=0" }
-aoh_notify_war_T3_won_A = { log = "AOH|notify|war_T3_won_A|subs=0" }
-aoh_notify_war_T3_won_B = { log = "AOH|notify|war_T3_won_B|subs=0" }
-aoh_notify_war_T4_start = { log = "AOH|notify|war_T4_start|subs=0" }
-aoh_notify_war_T4_won_A = { log = "AOH|notify|war_T4_won_A|subs=0" }
-aoh_notify_war_T4_won_B = { log = "AOH|notify|war_T4_won_B|subs=0" }
-aoh_notify_war_T5_start = { log = "AOH|notify|war_T5_start|subs=0" }
-aoh_notify_war_T5_won_A = { log = "AOH|notify|war_T5_won_A|subs=0" }
-aoh_notify_war_T5_won_B = { log = "AOH|notify|war_T5_won_B|subs=0" }
-aoh_notify_war_T6_start = { log = "AOH|notify|war_T6_start|subs=0" }
-aoh_notify_war_T6_won_A = { log = "AOH|notify|war_T6_won_A|subs=0" }
-aoh_notify_war_T6_won_B = { log = "AOH|notify|war_T6_won_B|subs=0" }
 aoh_notify_war_W11a_GER_start = {
 	log = "AOH|notify|war_W11a_GER_start|subs=1"
 	FRA = {
@@ -1680,7 +1802,18 @@ aoh_notify_war_W11f_SOV_won_B = {
 		}
 	}
 }
-aoh_notify_war_W11g_CHI_start = { log = "AOH|notify|war_W11g_CHI_start|subs=0" }
+aoh_notify_war_W11g_CHI_start = {
+	log = "AOH|notify|war_W11g_CHI_start|subs=1"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9211 }
+		}
+	}
+}
 aoh_notify_war_W11g_CHI_won_A = {
 	log = "AOH|notify|war_W11g_CHI_won_A|subs=1"
 	SOV = {
@@ -1718,7 +1851,18 @@ aoh_notify_war_W11g_UKR_won_B = {
 		}
 	}
 }
-aoh_notify_war_W11h_CHI_start = { log = "AOH|notify|war_W11h_CHI_start|subs=0" }
+aoh_notify_war_W11h_CHI_start = {
+	log = "AOH|notify|war_W11h_CHI_start|subs=1"
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9211 }
+		}
+	}
+}
 aoh_notify_war_W11h_CHI_won_A = {
 	log = "AOH|notify|war_W11h_CHI_won_A|subs=1"
 	SOV = {
@@ -2018,11 +2162,20 @@ aoh_notify_war_W1_S_MRX_start = { log = "AOH|notify|war_W1_S_MRX_start|subs=0" }
 aoh_notify_war_W1_S_MRX_won_A = { log = "AOH|notify|war_W1_S_MRX_won_A|subs=0" }
 aoh_notify_war_W1_S_MRX_won_B = { log = "AOH|notify|war_W1_S_MRX_won_B|subs=0" }
 aoh_notify_war_W2_start = {
-	log = "AOH|notify|war_W2_start|subs=1"
+	log = "AOH|notify|war_W2_start|subs=2"
 	CHI = {
 		if = {
 			limit = { exists = yes }
 			country_event = { id = aoh_chi.915 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9211 }
 		}
 	}
 }
@@ -2045,7 +2198,7 @@ aoh_notify_war_W2_won_B = {
 	}
 }
 aoh_notify_war_W3M_start = {
-	log = "AOH|notify|war_W3M_start|subs=6"
+	log = "AOH|notify|war_W3M_start|subs=7"
 	CHI = {
 		if = {
 			limit = { exists = yes }
@@ -2074,6 +2227,15 @@ aoh_notify_war_W3M_start = {
 		if = {
 			limit = { exists = yes }
 			country_event = { id = aoh_chi.983 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9211 }
 		}
 	}
 	SOV = {
@@ -2114,7 +2276,7 @@ aoh_notify_war_W3M_won_B = {
 	}
 }
 aoh_notify_war_W3_start = {
-	log = "AOH|notify|war_W3_start|subs=6"
+	log = "AOH|notify|war_W3_start|subs=7"
 	CHI = {
 		if = {
 			limit = { exists = yes }
@@ -2143,6 +2305,15 @@ aoh_notify_war_W3_start = {
 		if = {
 			limit = { exists = yes }
 			country_event = { id = aoh_chi.981 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9211 }
 		}
 	}
 	SOV = {
@@ -2686,7 +2857,7 @@ aoh_notify_war_W7_SOV_won_B = {
 	}
 }
 aoh_notify_war_W8C_start = {
-	log = "AOH|notify|war_W8C_start|subs=5"
+	log = "AOH|notify|war_W8C_start|subs=6"
 	CHI = {
 		if = {
 			limit = { exists = yes }
@@ -2697,6 +2868,15 @@ aoh_notify_war_W8C_start = {
 		if = {
 			limit = { exists = yes }
 			country_event = { id = aoh_chi.902 }
+		}
+	}
+	CHI = {
+		if = {
+			limit = {
+				exists = yes
+				has_country_flag = CHI_path_tea
+			}
+			country_event = { id = aoh_chi.9211 }
 		}
 	}
 	ENG = {
@@ -3825,6 +4005,9 @@ aoh_notify_war_W9B_ITA_won_B = {
 		}
 	}
 }
+aoh_notify_war_WK_ITA_start = { log = "AOH|notify|war_WK_ITA_start|subs=0" }
+aoh_notify_war_WK_ITA_won_A = { log = "AOH|notify|war_WK_ITA_won_A|subs=0" }
+aoh_notify_war_WK_ITA_won_B = { log = "AOH|notify|war_WK_ITA_won_B|subs=0" }
 aoh_notify_wave_0 = { log = "AOH|notify|wave_0|subs=0" }
 aoh_notify_wave_1 = {
 	log = "AOH|notify|wave_1|subs=1"

@@ -196,3 +196,16 @@ country_event = {
 		aoh_p_lincoln_arrive_witness = yes
 	}
 }
+country_event = {
+	id = aoh_cascade.12
+	title = aoh_cascade.12.t
+	desc = aoh_cascade.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = aoh_cascade.12.a
+		ai_chance = { factor = 100 }
+		log = "AOH|cascade|echo|p=luyu as=ruler tag=[ROOT.GetTag]"
+		aoh_p_luyu_arrive_ruler = yes
+	}
+}

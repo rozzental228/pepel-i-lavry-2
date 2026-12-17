@@ -3,9 +3,9 @@ aoh_core_boot = {
 		limit = {
 			NOT = { has_global_flag = aoh_core_initialized }
 		}
-		log = "AOH|core|boot|build=2589599d9b game=1.20.2.0 mode=release tag=[THIS.GetTag]"
+		log = "AOH|core|boot|build=a4e7f0a3a0 game=1.20.2.0 mode=release tag=[THIS.GetTag]"
 		set_global_flag = aoh_core_initialized
-		set_variable = { global.aoh_build_num = 459993 }
+		set_variable = { global.aoh_build_num = 807280 }
 		set_variable = { global.aoh_tick_day = -1 }
 		set_variable = { global.aoh_tick_n = 0 }
 		aoh_bal_start_log = yes
@@ -26,21 +26,21 @@ aoh_core_boot = {
 		log = "AOH|core|init_step|done=aoh_pn_refresh_all"
 		aoh_dip_init = yes
 		log = "AOH|core|init_step|done=aoh_dip_init"
-		log = "AOH|core|init|build=2589599d9b game=1.20.2.0 mode=release"
+		log = "AOH|core|init|build=a4e7f0a3a0 game=1.20.2.0 mode=release"
 	}
 	else = {
-		log = "AOH|core|load|build=2589599d9b day=[?global.num_days]"
+		log = "AOH|core|load|build=a4e7f0a3a0 day=[?global.num_days]"
 		if = {
 			limit = {
 				NOT = {
 					check_variable = {
 						var = global.aoh_build_num
-						value = 459993
+						value = 807280
 						compare = equals
 					}
 				}
 			}
-			log = "AOH|core|build_mismatch|saved=[?global.aoh_build_num] now=459993"
+			log = "AOH|core|build_mismatch|saved=[?global.aoh_build_num] now=807280"
 		}
 		aoh_core_snapshot = yes
 	}
@@ -88,6 +88,7 @@ aoh_core_tick = {
 		aoh_tree_sync_all = yes
 		aoh_war_watch = yes
 		aoh_war_months = yes
+		aoh_war_queue_month = yes
 		aoh_ladder_limited_month = yes
 		aoh_ladder_ai_month = yes
 		aoh_pn_refresh_all = yes
@@ -98,7 +99,7 @@ aoh_core_tick = {
 	}
 }
 aoh_core_snapshot = {
-	log = "AOH|state|core|build=2589599d9b day=[?global.num_days]"
+	log = "AOH|state|core|build=a4e7f0a3a0 day=[?global.num_days]"
 	aoh_res_snapshot = yes
 	aoh_persons_snapshot = yes
 	aoh_cascade_snapshot = yes

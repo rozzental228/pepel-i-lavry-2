@@ -142,4 +142,17 @@ characters = {
 			}
 		}
 	}
+	AOH_luyu = {
+		name = aoh_person_luyu
+		portraits = {
+			civilian = {
+				large = GFX_aoh_portrait_AOH_luyu
+				small = GFX_aoh_portrait_AOH_luyu_small
+			}
+			army = {
+				large = GFX_aoh_portrait_AOH_luyu
+				small = GFX_aoh_portrait_AOH_luyu_small
+			}
+		}
+	}
 }

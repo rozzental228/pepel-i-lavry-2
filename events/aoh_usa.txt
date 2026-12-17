@@ -1320,6 +1320,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.124.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s12_operator_sealed
 		add_tech_bonus = {
 			bonus = 0.1
@@ -1406,6 +1409,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.126.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s12_hearing_closed
 		add_stability = 0.02
 		if = {
@@ -1437,21 +1443,31 @@ news_event = {
 	picture = GFX_report_event_generic_read_write
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = USA }
+	trigger = {
+		tag = USA
+		NOT = { has_global_flag = aoh_news_once_aoh_usa_127 }
+	}
 	option = {
 		name = aoh_usa.127.a
-		set_country_flag = USA_s12_front_page
-		add_stability = -0.03
-		add_war_support = 0.02
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s12_front_page
+			add_stability = -0.03
+			add_war_support = 0.02
+			set_global_flag = aoh_news_once_aoh_usa_127
+		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_usa.127.b
-		set_country_flag = USA_s12_front_page
-		add_stability = -0.04
-		add_war_support = 0.02
-		add_political_power = 3
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s12_front_page
+			add_stability = -0.04
+			add_war_support = 0.02
+			add_political_power = 3
+			set_global_flag = aoh_news_once_aoh_usa_127
+		}
 		ai_chance = { factor = 0 }
 	}
 }
@@ -1548,6 +1564,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.130.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s12_convoy_recalled
 		add_stability = 0.03
 		add_war_support = -0.01
@@ -1753,6 +1772,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.104.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_hearst_commission
 		add_war_support = 0.02
 		country_event = aoh_usa.121
@@ -1803,6 +1825,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.105.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_south_compromise
 		add_stability = 0.02
 		if = {
@@ -1865,6 +1890,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.106.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_industry_federal
 		add_stability = -0.03
 		random_owned_controlled_state = {
@@ -2234,6 +2262,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.112.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_quiet_watch
 		aoh_res_suppress = yes
 		if = {
@@ -2286,6 +2317,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.113.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_quiet_watch
 		add_tech_bonus = {
 			bonus = 0.15
@@ -2442,6 +2476,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.118.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_ideas = USA_union_labor_pact
 		set_country_flag = USA_arm_unions
 		add_stability = 0.04
@@ -2824,6 +2861,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.234.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s35_coalition_posts
 		add_stability = 0.03
 		if = {
@@ -2855,28 +2895,38 @@ news_event = {
 	picture = GFX_report_event_generic_usa_treaty
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = USA }
+	trigger = {
+		tag = USA
+		NOT = { has_global_flag = aoh_news_once_aoh_usa_235 }
+	}
 	option = {
 		name = aoh_usa.235.a
-		set_country_flag = USA_s35_news_shores
-		add_tech_bonus = {
-			bonus = 0.05
-			uses = 1
-			category = electronics
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s35_news_shores
+			add_tech_bonus = {
+				bonus = 0.05
+				uses = 1
+				category = electronics
+			}
+			set_global_flag = aoh_news_once_aoh_usa_235
 		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_usa.235.b
-		set_country_flag = USA_s35_news_shores
-		add_tech_bonus = {
-			bonus = 0.05
-			uses = 1
-			category = electronics
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s35_news_shores
+			add_tech_bonus = {
+				bonus = 0.05
+				uses = 1
+				category = electronics
+			}
+			add_political_power = 3
+			add_stability = -0.01
+			set_global_flag = aoh_news_once_aoh_usa_235
 		}
-		add_political_power = 3
-		add_stability = -0.01
 		ai_chance = { factor = 0 }
 	}
 }
@@ -2904,6 +2954,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.236.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s35_tax_yards
 		add_stability = -0.03
 		if = {
@@ -2962,6 +3015,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.237.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s35_bonds_guaranteed
 		random_owned_controlled_state = {
 			add_building_construction = {
@@ -3074,6 +3130,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.240.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s35_evac_list_kept
 		add_tech_bonus = {
 			bonus = 0.05
@@ -3130,6 +3189,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.241.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s35_kyiv_letter_public
 		add_war_support = 0.03
 		add_stability = -0.02
@@ -3162,28 +3224,38 @@ news_event = {
 	picture = GFX_report_event_generic_research_lab
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = USA }
+	trigger = {
+		tag = USA
+		NOT = { has_global_flag = aoh_news_once_aoh_usa_242 }
+	}
 	option = {
 		name = aoh_usa.242.a
-		set_country_flag = USA_s35_two_notes
-		add_tech_bonus = {
-			bonus = 0.05
-			uses = 1
-			category = electronics
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s35_two_notes
+			add_tech_bonus = {
+				bonus = 0.05
+				uses = 1
+				category = electronics
+			}
+			set_global_flag = aoh_news_once_aoh_usa_242
 		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_usa.242.b
-		set_country_flag = USA_s35_two_notes
-		add_tech_bonus = {
-			bonus = 0.05
-			uses = 1
-			category = electronics
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s35_two_notes
+			add_tech_bonus = {
+				bonus = 0.05
+				uses = 1
+				category = electronics
+			}
+			add_political_power = 3
+			add_stability = -0.01
+			set_global_flag = aoh_news_once_aoh_usa_242
 		}
-		add_political_power = 3
-		add_stability = -0.01
 		ai_chance = { factor = 0 }
 	}
 }
@@ -3211,6 +3283,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.243.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s35_senate_inquiry
 		add_stability = -0.02
 		add_war_support = 0.04
@@ -3418,6 +3493,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.200.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_war_support = 0.03
 		add_tech_bonus = {
 			bonus = 0.1
@@ -3469,6 +3547,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.201.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_war_support = 0.03
 		navy_experience = 15
 		if = {
@@ -3826,6 +3907,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.208.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_clue_2
 		set_country_flag = USA_lincoln_society
 		add_stability = 0.02
@@ -4051,6 +4135,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.214.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_shield_tax
 		add_stability = -0.02
 		random_owned_controlled_state = {
@@ -4133,6 +4220,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.215.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_ideas = USA_port_command
 		set_country_flag = USA_ports_command
 		add_stability = -0.04
@@ -4201,6 +4291,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.216.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_ideas = USA_evac_archives
 		set_country_flag = USA_evac_archives
 		random_owned_controlled_state = {
@@ -4272,6 +4365,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.217.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_ukr_humanitarian
 		add_stability = -0.01
 		add_tech_bonus = {
@@ -4458,6 +4554,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.221.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_lisbon_senate
 		add_war_support = 0.06
 		add_stability = -0.02
@@ -4513,6 +4612,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.222.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_marble_cordon
 		add_stability = -0.01
 		country_event = aoh_usa.245
@@ -4567,6 +4669,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.223.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_marble_cordon
 		add_stability = -0.01
 		if = {
@@ -4826,6 +4931,9 @@ news_event = {
 	}
 	option = {
 		name = aoh_usa.325.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6a_forum_open
 		add_stability = 0.02
 		add_war_support = 0.03
@@ -4888,6 +4996,9 @@ news_event = {
 	}
 	option = {
 		name = aoh_usa.326.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6a_cordon_lifted
 		add_stability = 0.01
 		add_war_support = 0.02
@@ -4949,6 +5060,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.327.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6a_stops_open
 		add_stability = 0.02
 		add_war_support = 0.04
@@ -5259,6 +5373,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.304.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_witness_travels
 		add_stability = 0.03
 		add_war_support = 0.03
@@ -5309,6 +5426,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.305.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_ideas = USA_witness_voice
 		aoh_p_lincoln_drift_m5 = yes
 		add_stability = 0.05
@@ -5379,6 +5499,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.307.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_stability = 0.03
 		country_event = aoh_usa.329
 		if = {
@@ -5438,6 +5561,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.310.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		aoh_p_lincoln_drift_m5 = yes
 		if = {
 			limit = {
@@ -5495,6 +5621,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.311.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_memory_filed
 		add_stability = 0.01
 		if = {
@@ -5557,6 +5686,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.312.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_legend_refused
 		add_stability = -0.01
 		if = {
@@ -5636,6 +5768,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.420.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6b_habeas_strict
 		add_stability = -0.04
 		add_war_support = 0.04
@@ -5698,6 +5833,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.421.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6b_guard_council
 		add_stability = 0.02
 		if = {
@@ -5759,6 +5897,9 @@ news_event = {
 	}
 	option = {
 		name = aoh_usa.422.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6b_south_compensated
 		add_stability = 0.02
 		if = {
@@ -5821,6 +5962,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.423.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6b_equal_pay
 		add_stability = 0.02
 		add_war_support = 0.02
@@ -6000,6 +6144,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.400.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_stability = -0.03
 		add_war_support = 0.03
 		if = {
@@ -6050,6 +6197,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.401.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_guard_federalized
 		aoh_p_lincoln_design_p15 = yes
 		add_stability = -0.05
@@ -6189,6 +6339,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.402.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		random_owned_controlled_state = {
 			limit = {
 				free_building_slots = {
@@ -6510,6 +6663,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.408.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_ideas = USA_hemisphere_fortress
 		add_stability = 0.03
 		random_owned_controlled_state = {
@@ -6573,6 +6729,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.409.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_war_support = 0.03
 		add_stability = 0.02
 		if = {
@@ -6766,21 +6925,31 @@ news_event = {
 	picture = GFX_report_event_generic_ruins
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = USA }
+	trigger = {
+		tag = USA
+		NOT = { has_global_flag = aoh_news_once_aoh_usa_542 }
+	}
 	option = {
 		name = aoh_usa.542.a
-		add_war_support = -0.03
-		add_stability = -0.01
-		set_country_flag = USA_s6c_beachhead_held
+		if = {
+			limit = { tag = USA }
+			add_war_support = -0.03
+			add_stability = -0.01
+			set_country_flag = USA_s6c_beachhead_held
+			set_global_flag = aoh_news_once_aoh_usa_542
+		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_usa.542.b
-		set_country_flag = USA_s6c_beachhead_held
-		add_war_support = -0.02
-		add_stability = -0.01
-		add_political_power = -5
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s6c_beachhead_held
+			add_war_support = -0.02
+			add_stability = -0.01
+			add_political_power = -5
+			set_global_flag = aoh_news_once_aoh_usa_542
+		}
 		ai_chance = { factor = 0 }
 	}
 }
@@ -6866,6 +7035,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.545.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6c_bases_accepted
 		add_stability = -0.02
 		add_war_support = -0.02
@@ -6916,6 +7088,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.546.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6c_security_signed
 		add_stability = -0.03
 		if = {
@@ -6966,6 +7141,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.547.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s6c_remnant_loyal
 		add_stability = -0.02
 		add_war_support = -0.03
@@ -8255,6 +8433,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.525.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		add_manpower = 60000
 		add_stability = 0.03
 		add_war_support = 0.05
@@ -8305,6 +8486,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.526.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		aoh_p_lincoln_abdicate = yes
 		set_country_flag = USA_springfield_abdicated
 		add_stability = -0.02
@@ -8352,6 +8536,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.527.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_w11j_ready
 		add_war_support = 0.05
 		if = {
@@ -8487,6 +8674,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.532.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_copy_moved
 		add_tech_bonus = {
 			bonus = 0.1
@@ -8544,21 +8734,31 @@ news_event = {
 	picture = GFX_report_event_generic_ruins
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = USA }
+	trigger = {
+		tag = USA
+		NOT = { has_global_flag = aoh_news_once_aoh_usa_620 }
+	}
 	option = {
 		name = aoh_usa.620.a
-		add_stability = -0.02
-		add_war_support = -0.02
-		set_country_flag = USA_s7_first_reports
+		if = {
+			limit = { tag = USA }
+			add_stability = -0.02
+			add_war_support = -0.02
+			set_country_flag = USA_s7_first_reports
+			set_global_flag = aoh_news_once_aoh_usa_620
+		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_usa.620.b
-		set_country_flag = USA_s7_first_reports
-		add_stability = -0.03
-		add_war_support = -0.02
-		add_political_power = 3
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s7_first_reports
+			add_stability = -0.03
+			add_war_support = -0.02
+			add_political_power = 3
+			set_global_flag = aoh_news_once_aoh_usa_620
+		}
 		ai_chance = { factor = 0 }
 	}
 }
@@ -8587,6 +8787,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.621.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s7_gates_closed
 		add_stability = 0.02
 		add_war_support = -0.04
@@ -8651,6 +8854,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.622.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s7_capital_public
 		add_stability = 0.03
 		random_owned_controlled_state = {
@@ -8714,6 +8920,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.623.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_s7_names_written
 		add_stability = 0.03
 		add_war_support = 0.02
@@ -8797,21 +9006,31 @@ news_event = {
 	picture = GFX_report_event_generic_read_write
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = USA }
+	trigger = {
+		tag = USA
+		NOT = { has_global_flag = aoh_news_once_aoh_usa_626 }
+	}
 	option = {
 		name = aoh_usa.626.a
-		add_stability = -0.01
-		add_war_support = 0.02
-		set_country_flag = USA_s7_roll_published
+		if = {
+			limit = { tag = USA }
+			add_stability = -0.01
+			add_war_support = 0.02
+			set_country_flag = USA_s7_roll_published
+			set_global_flag = aoh_news_once_aoh_usa_626
+		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_usa.626.b
-		set_country_flag = USA_s7_roll_published
-		add_stability = -0.01
-		add_war_support = 0.03
-		add_political_power = -5
+		if = {
+			limit = { tag = USA }
+			set_country_flag = USA_s7_roll_published
+			add_stability = -0.01
+			add_war_support = 0.03
+			add_political_power = -5
+			set_global_flag = aoh_news_once_aoh_usa_626
+		}
 		ai_chance = { factor = 0 }
 	}
 }
@@ -8857,6 +9076,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_usa.601.c
+		trigger = {
+			NOT = { has_country_flag = USA_b2_d2 }
+		}
 		set_country_flag = USA_copy_sealed
 		add_stability = 0.02
 		country_event = aoh_usa.625

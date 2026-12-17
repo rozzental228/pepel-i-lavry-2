@@ -160,6 +160,23 @@ aoh_cascade_on_arrive_lincoln = {
 	else = { log = "AOH|cascade|start_skip|p=lincoln" }
 	aoh_cascade_step = yes
 }
+aoh_cascade_on_arrive_luyu = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_cascade_started }
+		}
+		set_global_flag = aoh_cascade_started
+		set_global_flag = aoh_p_luyu_first
+		set_variable = { global.aoh_wave_0 = 2 }
+		log = "AOH|cascade|start|first=luyu"
+		aoh_notify_wave_0 = yes
+	}
+	else = { log = "AOH|cascade|start_skip|p=luyu" }
+	set_global_flag = aoh_p_luyu_called
+	set_global_flag = aoh_p_luyu_deferred
+	clr_global_flag = aoh_p_luyu_deferred
+	aoh_cascade_step = yes
+}
 aoh_cascade_decline_bismarck = {
 	if = {
 		limit = {

@@ -921,6 +921,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.910.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		if = {
 			limit = {
 				check_variable = {
@@ -1152,6 +1155,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.913.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		add_war_support = 0.1
 		add_manpower = 40000
 		add_to_variable = { ITA_auspices = -25 }
@@ -1375,6 +1381,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.922.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		add_stability = -0.03
 		add_to_variable = { ITA_concord = -5 }
 		country_event = aoh_ita.924
@@ -1422,6 +1431,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.923.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		add_war_support = -0.03
 		add_to_variable = { ITA_concord = -5 }
 		country_event = aoh_ita.924
@@ -1794,6 +1806,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.130.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_shadow_ides
 		set_country_flag = ITA_s1_amnesty
 		add_stability = 0.04
@@ -1852,6 +1867,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.131.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_fiscus_hide
 		add_stability = 0.03
 		if = {
@@ -1906,6 +1924,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.132.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_duum_veto
 		add_stability = 0.02
 		if = {
@@ -2102,6 +2123,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.144.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s1x_augur_sign
 		add_stability = 0.01
 		aoh_p_augustus_design_p3 = yes
@@ -2162,6 +2186,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.145.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s1x_bells_vatican
 		add_stability = 0.02
 		add_war_support = -0.01
@@ -2635,6 +2662,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.255.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_annona_hoard
 		add_manpower = 40000
 		random_owned_controlled_state = {
@@ -2729,6 +2759,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.256.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_fleet_adriatic
 		navy_experience = 25
 		random_owned_controlled_state = {
@@ -2845,6 +2878,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.260.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_p3_provinces
 		add_manpower = 60000
 		add_stability = -0.03
@@ -3158,6 +3194,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.274.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_dacia_settled
 		set_country_flag = ITA_danube_direct
 		add_manpower = 50000
@@ -3834,6 +3873,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.281.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s2y_tariff_open
 		add_stability = 0.02
 		add_war_support = -0.02
@@ -3917,6 +3959,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.283.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s2y_yard_new
 		random_owned_controlled_state = {
 			limit = {
@@ -4584,6 +4629,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.310.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_duum_resolved
 		set_country_flag = ITA_s3_alone
 		if = {
@@ -4851,6 +4899,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.330.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s3_tribute_petition
 		add_stability = 0.04
 		if = {
@@ -4900,6 +4951,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.331.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s3_keys_direct
 		add_manpower = 60000
 		add_stability = -0.03
@@ -4950,6 +5004,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.332.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s3_def_signed
 		add_stability = -0.04
 		if = {
@@ -5275,6 +5332,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.324.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s3x_senate_elections
 		add_stability = 0.03
 		add_war_support = 0.04
@@ -5325,6 +5385,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.325.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s3x_savoy_crown
 		add_stability = 0.05
 		add_war_support = -0.02
@@ -5376,6 +5439,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.326.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s3x_blackshirts_barracks
 		add_stability = 0.02
 		add_war_support = -0.02
@@ -5427,6 +5493,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.327.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s3x_rome_lost_surrender
 		add_stability = -0.08
 		add_war_support = -0.06
@@ -5581,6 +5650,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.203.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		aoh_p_caesar_legend_accept = yes
 		set_country_flag = ITA_legend_obeyed
 		set_country_flag = ITA_s5_river_goal
@@ -6422,6 +6494,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.408.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s5_net_dossier
 		army_experience = 20
 		if = {
@@ -7939,6 +8014,7 @@ country_event = {
 				value = 1
 				compare = equals
 			}
+			NOT = { has_country_flag = ITA_b2_d2 }
 		}
 		aoh_p_caesar_die = yes
 		set_country_flag = ITA_s7_caesar_ides
@@ -8046,6 +8122,7 @@ country_event = {
 				value = 1
 				compare = equals
 			}
+			NOT = { has_country_flag = ITA_b2_d2 }
 		}
 		aoh_p_augustus_depart = yes
 		set_country_flag = ITA_s7_augustus_capri
@@ -8581,6 +8658,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.234.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s7_shatter_accept
 		add_stability = -0.03
 		if = {
@@ -8682,6 +8762,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ita.731.c
+		trigger = {
+			NOT = { has_country_flag = ITA_b2_d2 }
+		}
 		set_country_flag = ITA_s7_vaults_sealed
 		add_stability = 0.03
 		add_war_support = -0.02
@@ -9095,18 +9178,28 @@ news_event = {
 	picture = GFX_report_event_europe_funeral
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = ITA }
+	trigger = {
+		tag = ITA
+		NOT = { has_global_flag = aoh_news_once_aoh_ita_756 }
+	}
 	option = {
 		name = aoh_ita.756.a
-		set_country_flag = ITA_s7x_news_caesar
+		if = {
+			limit = { tag = ITA }
+			set_country_flag = ITA_s7x_news_caesar
+			set_global_flag = aoh_news_once_aoh_ita_756
+		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_ita.756.b
-		set_country_flag = ITA_s7x_news_caesar
-		add_political_power = -5
-		add_war_support = 0.01
+		if = {
+			limit = { tag = ITA }
+			set_country_flag = ITA_s7x_news_caesar
+			add_political_power = -5
+			add_war_support = 0.01
+			set_global_flag = aoh_news_once_aoh_ita_756
+		}
 		ai_chance = { factor = 0 }
 	}
 }
@@ -9117,18 +9210,28 @@ news_event = {
 	picture = GFX_report_event_generic_calm_farmers
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = ITA }
+	trigger = {
+		tag = ITA
+		NOT = { has_global_flag = aoh_news_once_aoh_ita_757 }
+	}
 	option = {
 		name = aoh_ita.757.a
-		set_country_flag = ITA_s7x_news_augustus
+		if = {
+			limit = { tag = ITA }
+			set_country_flag = ITA_s7x_news_augustus
+			set_global_flag = aoh_news_once_aoh_ita_757
+		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
 		name = aoh_ita.757.b
-		set_country_flag = ITA_s7x_news_augustus
-		add_political_power = -5
-		add_war_support = 0.01
+		if = {
+			limit = { tag = ITA }
+			set_country_flag = ITA_s7x_news_augustus
+			add_political_power = -5
+			add_war_support = 0.01
+			set_global_flag = aoh_news_once_aoh_ita_757
+		}
 		ai_chance = { factor = 0 }
 	}
 }

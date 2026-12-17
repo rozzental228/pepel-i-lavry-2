@@ -132,6 +132,54 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/aoh/cave_adullam_news.dds"
 	}
 	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_coup"
+		texturefile = "gfx/aoh/pictures/chi_tea_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_coup_event"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_coup_news"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_coup_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_houses"
+		texturefile = "gfx/aoh/pictures/chi_tea_houses.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_houses_event"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_houses.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_houses_news"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_houses_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_source"
+		texturefile = "gfx/aoh/pictures/chi_tea_source.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_source_event"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_source.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_source_news"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_source_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_stores"
+		texturefile = "gfx/aoh/pictures/chi_tea_stores.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_stores_event"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_stores.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_chi_tea_stores_news"
+		texturefile = "gfx/event_pictures/aoh/chi_tea_stores_news.dds"
+	}
+	spriteType = {
 		name = "GFX_aoh_pic_cinnabar_cup"
 		texturefile = "gfx/aoh/pictures/cinnabar_cup.dds"
 	}
@@ -576,6 +624,18 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/aoh/se_return_lincoln_news.dds"
 	}
 	spriteType = {
+		name = "GFX_aoh_pic_se_return_luyu"
+		texturefile = "gfx/aoh/pictures/se_return_luyu.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_luyu_event"
+		texturefile = "gfx/event_pictures/aoh/se_return_luyu.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_return_luyu_news"
+		texturefile = "gfx/event_pictures/aoh/se_return_luyu_news.dds"
+	}
+	spriteType = {
 		name = "GFX_aoh_pic_se_return_marx"
 		texturefile = "gfx/aoh/pictures/se_return_marx.dds"
 	}
@@ -622,6 +682,18 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_aoh_pic_se_return_qin_news"
 		texturefile = "gfx/event_pictures/aoh/se_return_qin_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_tea_coup"
+		texturefile = "gfx/aoh/pictures/se_tea_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_tea_coup_event"
+		texturefile = "gfx/event_pictures/aoh/se_tea_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_se_tea_coup_news"
+		texturefile = "gfx/event_pictures/aoh/se_tea_coup_news.dds"
 	}
 	spriteType = {
 		name = "GFX_aoh_pic_se_w6"
@@ -766,6 +838,30 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_aoh_pic_sov_se_three_speeches_news"
 		texturefile = "gfx/event_pictures/aoh/sov_se_three_speeches_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tea_cold_kettle"
+		texturefile = "gfx/aoh/pictures/tea_cold_kettle.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tea_cold_kettle_event"
+		texturefile = "gfx/event_pictures/aoh/tea_cold_kettle.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tea_cold_kettle_news"
+		texturefile = "gfx/event_pictures/aoh/tea_cold_kettle_news.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tea_cup_world"
+		texturefile = "gfx/aoh/pictures/tea_cup_world.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tea_cup_world_event"
+		texturefile = "gfx/event_pictures/aoh/tea_cup_world.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_pic_tea_cup_world_news"
+		texturefile = "gfx/event_pictures/aoh/tea_cup_world_news.dds"
 	}
 	spriteType = {
 		name = "GFX_aoh_pic_tribes_hall"

@@ -119,6 +119,17 @@ aoh_a_hat_keep_here = {
 	set_country_flag = aoh_keeps_hat
 	set_variable = { global.aoh_a_hat_keeper = THIS }
 }
+aoh_a_wind_brazier_unkeep = {
+	every_possible_country = {
+		limit = { has_country_flag = aoh_keeps_wind_brazier }
+		clr_country_flag = aoh_keeps_wind_brazier
+	}
+	set_variable = { global.aoh_a_wind_brazier_keeper = 0 }
+}
+aoh_a_wind_brazier_keep_here = {
+	set_country_flag = aoh_keeps_wind_brazier
+	set_variable = { global.aoh_a_wind_brazier_keeper = THIS }
+}
 aoh_anchors_recount = {
 	set_variable = { global.AOH_anchors = 0 }
 	if = {
@@ -225,6 +236,16 @@ aoh_anchors_recount = {
 		limit = {
 			check_variable = {
 				var = global.aoh_a_hat_st
+				value = 1
+				compare = equals
+			}
+		}
+		add_to_variable = { global.AOH_anchors = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
 				value = 1
 				compare = equals
 			}
@@ -1905,6 +1926,158 @@ aoh_a_hat_annihilate = {
 		log = "AOH|anchor|annihilate|a=hat st=[?global.aoh_a_hat_st] was=inactive"
 	}
 }
+aoh_a_wind_brazier_trophy = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|trophy_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=gone"
+	}
+	else = {
+		aoh_a_wind_brazier_unkeep = yes
+		aoh_a_wind_brazier_keep_here = yes
+		capital_scope = {
+			set_variable = { global.aoh_a_wind_brazier_store = THIS }
+		}
+		set_global_flag = aoh_a_wind_brazier_trophy
+		clr_global_flag = aoh_a_wind_brazier_sealed
+		log = "AOH|anchor|trophy|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] keeper=[THIS.GetTag]"
+		aoh_anchors_recount = yes
+	}
+}
+aoh_a_wind_brazier_seal = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|seal_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=gone"
+	}
+	else = {
+		aoh_a_wind_brazier_unkeep = yes
+		aoh_a_wind_brazier_keep_here = yes
+		set_global_flag = aoh_a_wind_brazier_sealed
+		clr_global_flag = aoh_a_wind_brazier_trophy
+		log = "AOH|anchor|seal|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] keeper=[THIS.GetTag]"
+		aoh_anchors_recount = yes
+	}
+}
+aoh_a_wind_brazier_give_here = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|give_here_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=gone"
+	}
+	else = {
+		aoh_a_wind_brazier_unkeep = yes
+		aoh_a_wind_brazier_keep_here = yes
+		clr_global_flag = aoh_a_wind_brazier_trophy
+		clr_global_flag = aoh_a_wind_brazier_sealed
+		log = "AOH|anchor|give_here|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] keeper=[THIS.GetTag]"
+		aoh_anchors_recount = yes
+	}
+}
+aoh_a_wind_brazier_break = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_pw_hn = 0 }
+		every_possible_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			set_country_flag = aoh_anchor_crisis
+		}
+		aoh_p_luyu_die = yes
+		set_variable = { global.aoh_a_wind_brazier_st = 2 }
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_break_wind_brazier }
+			}
+			set_global_flag = aoh_rk_break_wind_brazier
+			aoh_res_m15 = yes
+		}
+		aoh_anchors_recount = yes
+		log = "AOH|anchor|break|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] was=active"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 0
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_a_wind_brazier_st = 2 }
+		log = "AOH|anchor|break|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] was=asleep"
+	}
+	else = { log = "AOH|anchor|break_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=state" }
+}
+aoh_a_wind_brazier_destroy = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 2
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_a_wind_brazier_st = 3 }
+		log = "AOH|anchor|destroy|a=wind_brazier st=[?global.aoh_a_wind_brazier_st]"
+	}
+	else = { log = "AOH|anchor|destroy_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=not_shards" }
+}
+aoh_a_wind_brazier_annihilate = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|annihilate_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=gone"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 1
+				compare = equals
+			}
+		}
+		aoh_p_luyu_die = yes
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_break_wind_brazier }
+			}
+			set_global_flag = aoh_rk_break_wind_brazier
+			aoh_res_m15 = yes
+		}
+		set_variable = { global.aoh_a_wind_brazier_st = 3 }
+		aoh_anchors_recount = yes
+		log = "AOH|anchor|annihilate|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] was=active"
+	}
+	else = {
+		set_variable = { global.aoh_a_wind_brazier_st = 3 }
+		log = "AOH|anchor|annihilate|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] was=inactive"
+	}
+}
 aoh_a_eagle_offer_pick = {
 	if = {
 		limit = {
@@ -3566,6 +3739,157 @@ aoh_a_hat_offer_nobreak = {
 		log = "AOH|anchor|claim|a=hat by=[THIS.GetTag] mode=nobreak"
 	}
 }
+aoh_a_wind_brazier_offer_pick = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|offer_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=gone"
+	}
+	else_if = {
+		limit = { is_ai = yes }
+		log = "AOH|anchor|offer|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] to=[THIS.GetTag] auto=trophy"
+		aoh_a_wind_brazier_trophy = yes
+	}
+	else = {
+		log = "AOH|anchor|offer|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] to=[THIS.GetTag] auto=no"
+		country_event = { id = aoh_person.23 }
+	}
+}
+aoh_a_wind_brazier_offer_nobreak_pick = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|offer_nobreak_skip|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] reason=gone"
+	}
+	else_if = {
+		limit = { is_ai = yes }
+		log = "AOH|anchor|offer_nobreak|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] to=[THIS.GetTag] auto=trophy"
+		aoh_a_wind_brazier_trophy = yes
+	}
+	else = {
+		log = "AOH|anchor|offer_nobreak|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] to=[THIS.GetTag] auto=no"
+		country_event = { id = aoh_person.24 }
+	}
+}
+aoh_a_wind_brazier_claim_end = {
+	every_possible_country = {
+		limit = {
+			OR = {
+				has_country_flag = aoh_a_wind_brazier_claimant_is
+				has_country_flag = aoh_a_wind_brazier_claim_kept
+			}
+		}
+		clr_country_flag = aoh_a_wind_brazier_claimant_is
+		clr_country_flag = aoh_a_wind_brazier_claim_kept
+	}
+	clr_global_flag = aoh_a_wind_brazier_claim
+	clr_global_flag = aoh_a_wind_brazier_claim_nb
+	set_variable = { global.aoh_a_wind_brazier_claimant = 0 }
+	set_variable = { global.aoh_a_wind_brazier_claim_m = 0 }
+}
+aoh_a_wind_brazier_offer = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|claim_skip|a=wind_brazier by=[THIS.GetTag] reason=gone"
+	}
+	else_if = {
+		limit = {
+			has_global_flag = aoh_a_wind_brazier_claim
+			has_country_flag = aoh_a_wind_brazier_claimant_is
+		}
+		log = "AOH|anchor|claim_skip|a=wind_brazier by=[THIS.GetTag] reason=same"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_a_wind_brazier_claim }
+		log = "AOH|anchor|claim_replace|a=wind_brazier by=[THIS.GetTag]"
+		aoh_a_wind_brazier_claim_end = yes
+		every_possible_country = {
+			limit = { has_country_flag = aoh_keeps_wind_brazier }
+			set_country_flag = aoh_a_wind_brazier_claim_kept
+		}
+		set_variable = { global.aoh_a_wind_brazier_claimant = THIS }
+		set_variable = { global.aoh_a_wind_brazier_claim_m = 0 }
+		set_country_flag = aoh_a_wind_brazier_claimant_is
+		set_global_flag = aoh_a_wind_brazier_claim
+		clr_global_flag = aoh_a_wind_brazier_claim_nb
+		log = "AOH|anchor|claim|a=wind_brazier by=[THIS.GetTag]"
+	}
+	else = {
+		every_possible_country = {
+			limit = { has_country_flag = aoh_keeps_wind_brazier }
+			set_country_flag = aoh_a_wind_brazier_claim_kept
+		}
+		set_variable = { global.aoh_a_wind_brazier_claimant = THIS }
+		set_variable = { global.aoh_a_wind_brazier_claim_m = 0 }
+		set_country_flag = aoh_a_wind_brazier_claimant_is
+		set_global_flag = aoh_a_wind_brazier_claim
+		clr_global_flag = aoh_a_wind_brazier_claim_nb
+		log = "AOH|anchor|claim|a=wind_brazier by=[THIS.GetTag]"
+	}
+}
+aoh_a_wind_brazier_offer_nobreak = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|anchor|claim_skip|a=wind_brazier by=[THIS.GetTag] reason=gone"
+	}
+	else_if = {
+		limit = {
+			has_global_flag = aoh_a_wind_brazier_claim
+			has_country_flag = aoh_a_wind_brazier_claimant_is
+		}
+		set_global_flag = aoh_a_wind_brazier_claim_nb
+		log = "AOH|anchor|claim_skip|a=wind_brazier by=[THIS.GetTag] reason=same"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_a_wind_brazier_claim }
+		log = "AOH|anchor|claim_replace|a=wind_brazier by=[THIS.GetTag]"
+		aoh_a_wind_brazier_claim_end = yes
+		every_possible_country = {
+			limit = { has_country_flag = aoh_keeps_wind_brazier }
+			set_country_flag = aoh_a_wind_brazier_claim_kept
+		}
+		set_variable = { global.aoh_a_wind_brazier_claimant = THIS }
+		set_variable = { global.aoh_a_wind_brazier_claim_m = 0 }
+		set_country_flag = aoh_a_wind_brazier_claimant_is
+		set_global_flag = aoh_a_wind_brazier_claim
+		set_global_flag = aoh_a_wind_brazier_claim_nb
+		log = "AOH|anchor|claim|a=wind_brazier by=[THIS.GetTag] mode=nobreak"
+	}
+	else = {
+		every_possible_country = {
+			limit = { has_country_flag = aoh_keeps_wind_brazier }
+			set_country_flag = aoh_a_wind_brazier_claim_kept
+		}
+		set_variable = { global.aoh_a_wind_brazier_claimant = THIS }
+		set_variable = { global.aoh_a_wind_brazier_claim_m = 0 }
+		set_country_flag = aoh_a_wind_brazier_claimant_is
+		set_global_flag = aoh_a_wind_brazier_claim
+		set_global_flag = aoh_a_wind_brazier_claim_nb
+		log = "AOH|anchor|claim|a=wind_brazier by=[THIS.GetTag] mode=nobreak"
+	}
+}
 aoh_p_napoleon_host_here = {
 	set_country_flag = aoh_hosts_napoleon
 	set_variable = { global.aoh_p_napoleon_host = THIS }
@@ -3880,6 +4204,37 @@ aoh_p_napoleon_crown = {
 		}
 		log = "AOH|person|demote|p=lincoln by=napoleon host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=napoleon host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
 	}
 	set_politics = {
 		ruling_party = neutrality
@@ -5578,6 +5933,37 @@ aoh_p_caesar_crown = {
 		log = "AOH|person|demote|p=lincoln by=caesar host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=caesar host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
+	}
 	set_politics = {
 		ruling_party = neutrality
 		elections_allowed = no
@@ -7274,6 +7660,37 @@ aoh_p_augustus_crown = {
 		}
 		log = "AOH|person|demote|p=lincoln by=augustus host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=augustus host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
 	}
 	set_politics = {
 		ruling_party = neutrality
@@ -8972,6 +9389,37 @@ aoh_p_monomakh_crown = {
 		log = "AOH|person|demote|p=lincoln by=monomakh host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=monomakh host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
+	}
 	set_politics = {
 		ruling_party = neutrality
 		elections_allowed = no
@@ -10669,6 +11117,37 @@ aoh_p_david_crown = {
 		log = "AOH|person|demote|p=lincoln by=david host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=david host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
+	}
 	set_politics = {
 		ruling_party = neutrality
 		elections_allowed = no
@@ -12365,6 +12844,37 @@ aoh_p_qin_crown = {
 		}
 		log = "AOH|person|demote|p=lincoln by=qin host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=qin host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
 	}
 	set_politics = {
 		ruling_party = neutrality
@@ -14075,6 +14585,37 @@ aoh_p_bismarck_crown = {
 		aoh_notify_role_lincoln = yes
 	}
 	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=bismarck host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
+	}
+	if = {
 		limit = { has_character = AOH_bismarck }
 		if = {
 			limit = {
@@ -15768,6 +16309,37 @@ aoh_p_arthur_crown = {
 		}
 		log = "AOH|person|demote|p=lincoln by=arthur host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=arthur host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
 	}
 	set_politics = {
 		ruling_party = neutrality
@@ -17466,6 +18038,37 @@ aoh_p_lenin_crown = {
 		log = "AOH|person|demote|p=lincoln by=lenin host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=lenin host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
+	}
 	set_politics = {
 		ruling_party = communism
 		elections_allowed = no
@@ -19162,6 +19765,37 @@ aoh_p_marx_crown = {
 		}
 		log = "AOH|person|demote|p=lincoln by=marx host=[THIS.GetTag]"
 		aoh_notify_role_lincoln = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=marx host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
 	}
 	set_politics = {
 		ruling_party = communism
@@ -20860,6 +21494,37 @@ aoh_p_lincoln_crown = {
 		log = "AOH|person|demote|p=marx by=lincoln host=[THIS.GetTag]"
 		aoh_notify_role_marx = yes
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+			remove_country_leader_role = {
+				character = AOH_luyu
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_luyu_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_luyu }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_luyu
+		}
+		log = "AOH|person|demote|p=luyu by=lincoln host=[THIS.GetTag]"
+		aoh_notify_role_luyu = yes
+	}
 	set_politics = {
 		ruling_party = democratic
 		elections_allowed = no
@@ -22242,6 +22907,1673 @@ aoh_p_lincoln_legend_accept = {
 		log = "AOH|person|legend|p=lincoln"
 	}
 }
+aoh_p_luyu_host_here = {
+	set_country_flag = aoh_hosts_luyu
+	set_variable = { global.aoh_p_luyu_host = THIS }
+}
+aoh_p_luyu_crown = {
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_napoleon
+			check_variable = {
+				var = global.aoh_p_napoleon_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_napoleon_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_napoleon_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_napoleon_role }
+			remove_country_leader_role = {
+				character = AOH_napoleon
+				ideology = despotism
+			}
+			clr_global_flag = aoh_chr_AOH_napoleon_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_napoleon }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_napoleon
+		}
+		log = "AOH|person|demote|p=napoleon by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_napoleon = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_caesar
+			check_variable = {
+				var = global.aoh_p_caesar_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_caesar_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_caesar_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_caesar_role }
+			remove_country_leader_role = {
+				character = AOH_caesar
+				ideology = despotism
+			}
+			clr_global_flag = aoh_chr_AOH_caesar_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_caesar }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_caesar
+		}
+		log = "AOH|person|demote|p=caesar by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_caesar = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_augustus
+			check_variable = {
+				var = global.aoh_p_augustus_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_augustus_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_augustus_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_augustus_role }
+			remove_country_leader_role = {
+				character = AOH_augustus
+				ideology = despotism
+			}
+			clr_global_flag = aoh_chr_AOH_augustus_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_augustus }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_augustus
+		}
+		log = "AOH|person|demote|p=augustus by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_augustus = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_monomakh
+			check_variable = {
+				var = global.aoh_p_monomakh_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_monomakh_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_monomakh_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_monomakh_role }
+			remove_country_leader_role = {
+				character = AOH_monomakh
+				ideology = despotism
+			}
+			clr_global_flag = aoh_chr_AOH_monomakh_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_monomakh }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_monomakh
+		}
+		log = "AOH|person|demote|p=monomakh by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_monomakh = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_david
+			check_variable = {
+				var = global.aoh_p_david_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_david_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_david_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_david_role }
+			remove_country_leader_role = {
+				character = AOH_david
+				ideology = despotism
+			}
+			clr_global_flag = aoh_chr_AOH_david_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_david }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_david
+		}
+		log = "AOH|person|demote|p=david by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_david = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_qin
+			check_variable = {
+				var = global.aoh_p_qin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_qin_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_qin_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_qin_role }
+			remove_country_leader_role = {
+				character = AOH_qin
+				ideology = despotism
+			}
+			clr_global_flag = aoh_chr_AOH_qin_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_qin }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_qin
+		}
+		log = "AOH|person|demote|p=qin by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_qin = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_bismarck
+			check_variable = {
+				var = global.aoh_p_bismarck_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_bismarck_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_bismarck_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_bismarck_role }
+			remove_country_leader_role = {
+				character = AOH_bismarck
+				ideology = oligarchism
+			}
+			clr_global_flag = aoh_chr_AOH_bismarck_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_bismarck }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_bismarck
+		}
+		log = "AOH|person|demote|p=bismarck by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_bismarck = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_arthur
+			check_variable = {
+				var = global.aoh_p_arthur_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_arthur_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_arthur_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_arthur_role }
+			remove_country_leader_role = {
+				character = AOH_arthur
+				ideology = despotism
+			}
+			clr_global_flag = aoh_chr_AOH_arthur_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_arthur }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_arthur
+		}
+		log = "AOH|person|demote|p=arthur by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_arthur = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_lenin
+			check_variable = {
+				var = global.aoh_p_lenin_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lenin_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_lenin_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_lenin_role }
+			remove_country_leader_role = {
+				character = AOH_lenin
+				ideology = leninism
+			}
+			clr_global_flag = aoh_chr_AOH_lenin_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_lenin }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_lenin
+		}
+		log = "AOH|person|demote|p=lenin by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_lenin = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_marx
+			check_variable = {
+				var = global.aoh_p_marx_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_marx_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_marx_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_marx_role }
+			remove_country_leader_role = {
+				character = AOH_marx
+				ideology = marxism
+			}
+			clr_global_flag = aoh_chr_AOH_marx_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_marx }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_marx
+		}
+		log = "AOH|person|demote|p=marx by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_marx = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_lincoln
+			check_variable = {
+				var = global.aoh_p_lincoln_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_lincoln_role
+				value = 1
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_p_lincoln_role = 2 }
+		if = {
+			limit = { has_global_flag = aoh_chr_AOH_lincoln_role }
+			remove_country_leader_role = {
+				character = AOH_lincoln
+				ideology = conservatism
+			}
+			clr_global_flag = aoh_chr_AOH_lincoln_role
+		}
+		if = {
+			limit = { has_country_flag = aoh_fcrown_lincoln }
+			kill_country_leader = yes
+			clr_country_flag = aoh_fcrown_lincoln
+		}
+		log = "AOH|person|demote|p=lincoln by=luyu host=[THIS.GetTag]"
+		aoh_notify_role_lincoln = yes
+	}
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = no
+	}
+	if = {
+		limit = { has_character = AOH_luyu }
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_chr_AOH_luyu_role }
+			}
+			add_country_leader_role = {
+				character = AOH_luyu
+				promote_leader = no
+				country_leader = {
+					ideology = conservatism
+					expire = "1965.1.1.1"
+				}
+			}
+			set_global_flag = aoh_chr_AOH_luyu_role
+		}
+		promote_character = {
+			character = AOH_luyu
+			ideology = conservatism
+		}
+	}
+	else = {
+		create_country_leader = {
+			name = aoh_person_luyu_h
+			picture = GFX_aoh_portrait_AOH_luyu
+			expire = "1965.1.1.1"
+			ideology = conservatism
+		}
+		set_country_flag = aoh_fcrown_luyu
+		log = "AOH|person|crown_foreign|p=luyu host=[THIS.GetTag]"
+	}
+	log = "AOH|person|crown|p=luyu host=[THIS.GetTag] group=democratic ideology=conservatism"
+}
+aoh_p_luyu_arrive_ruler = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=ruler reason=alive"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=ruler reason=anchor_gone"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_p_luyu_fulfilled }
+		log = "AOH|person|arrive_skip|p=luyu role=ruler reason=fulfilled"
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=ruler reason=not_returnable"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 2
+				compare = equals
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=ruler reason=anchor_shards"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_a_wind_brazier_sealed }
+		log = "AOH|person|arrive_skip|p=luyu role=ruler reason=sealed"
+		clr_global_flag = aoh_p_luyu_called
+	}
+	else = {
+		set_variable = { global.aoh_p_luyu_life = 1 }
+		set_variable = { global.aoh_p_luyu_role = 1 }
+		aoh_p_luyu_host_here = yes
+		set_variable = { global.aoh_p_luyu_months = 0 }
+		set_global_flag = aoh_p_luyu_returned
+		set_variable = { global.aoh_a_wind_brazier_st = 1 }
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_arrive_luyu }
+			}
+			set_global_flag = aoh_rk_arrive_luyu
+			aoh_res_p10 = yes
+		}
+		aoh_anchors_recount = yes
+		aoh_p_luyu_crown = yes
+		log = "AOH|person|arrive|p=luyu role=ruler host=[THIS.GetTag]"
+		aoh_cascade_on_arrive_luyu = yes
+		aoh_notify_arrive_luyu = yes
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_tea_coup }
+			}
+			aoh_se_return_luyu = yes
+		}
+	}
+}
+aoh_p_luyu_arrive_witness = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=witness reason=alive"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 3
+				compare = equals
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=witness reason=anchor_gone"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_p_luyu_fulfilled }
+		log = "AOH|person|arrive_skip|p=luyu role=witness reason=fulfilled"
+	}
+	else_if = {
+		limit = {
+			OR = {
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 2
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=witness reason=not_returnable"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
+				value = 2
+				compare = equals
+			}
+		}
+		log = "AOH|person|arrive_skip|p=luyu role=witness reason=anchor_shards"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_a_wind_brazier_sealed }
+		log = "AOH|person|arrive_skip|p=luyu role=witness reason=sealed"
+		clr_global_flag = aoh_p_luyu_called
+	}
+	else = {
+		set_variable = { global.aoh_p_luyu_life = 1 }
+		set_variable = { global.aoh_p_luyu_role = 2 }
+		aoh_p_luyu_host_here = yes
+		set_variable = { global.aoh_p_luyu_months = 0 }
+		set_global_flag = aoh_p_luyu_returned
+		set_variable = { global.aoh_a_wind_brazier_st = 1 }
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_arrive_luyu }
+			}
+			set_global_flag = aoh_rk_arrive_luyu
+			aoh_res_p10 = yes
+		}
+		aoh_anchors_recount = yes
+		log = "AOH|person|arrive|p=luyu role=witness host=[THIS.GetTag]"
+		aoh_cascade_on_arrive_luyu = yes
+		aoh_notify_arrive_luyu = yes
+		if = {
+			limit = {
+				NOT = { has_country_flag = CHI_tea_coup }
+			}
+			aoh_se_return_luyu = yes
+		}
+	}
+}
+aoh_p_luyu_to_ruler = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|to_ruler_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		log = "AOH|person|to_ruler_skip|p=luyu reason=already"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_p_luyu_captive }
+		log = "AOH|person|to_ruler_skip|p=luyu reason=captive"
+	}
+	else = {
+		set_variable = { global.aoh_pw_hn = 0 }
+		every_possible_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			add_to_variable = { global.aoh_pw_hn = 1 }
+			aoh_p_luyu_crown = yes
+			log = "AOH|person|to_ruler|p=luyu host=[THIS.GetTag]"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_hn
+					value = 0
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_role = 1 }
+			every_country = {
+				limit = { has_country_flag = aoh_hosts_luyu }
+				aoh_notify_role_luyu = yes
+			}
+		}
+		else = { log = "AOH|person|to_ruler_skip|p=luyu reason=no_host" }
+	}
+}
+aoh_p_luyu_to_witness = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|to_witness_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 2
+				compare = equals
+			}
+		}
+		log = "AOH|person|to_witness_skip|p=luyu reason=already"
+	}
+	else = {
+		set_variable = { global.aoh_pw_hn = 0 }
+		every_possible_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			add_to_variable = { global.aoh_pw_hn = 1 }
+			log = "AOH|person|to_witness|p=luyu host=[THIS.GetTag]"
+			if = {
+				limit = {
+					exists = yes
+					check_variable = {
+						var = global.aoh_p_luyu_role
+						value = 1
+						compare = equals
+					}
+				}
+				if = {
+					limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+					remove_country_leader_role = {
+						character = AOH_luyu
+						ideology = conservatism
+					}
+					clr_global_flag = aoh_chr_AOH_luyu_role
+				}
+				if = {
+					limit = { has_country_flag = aoh_fcrown_luyu }
+					kill_country_leader = yes
+					clr_country_flag = aoh_fcrown_luyu
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_hn
+					value = 0
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_role = 2 }
+			every_country = {
+				limit = { has_country_flag = aoh_hosts_luyu }
+				aoh_notify_role_luyu = yes
+			}
+		}
+		else = { log = "AOH|person|to_witness_skip|p=luyu reason=no_host" }
+	}
+}
+aoh_p_luyu_die = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|die_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		set_variable = { global.aoh_pw_hn = 0 }
+		every_possible_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			add_to_variable = { global.aoh_pw_hn = 1 }
+			log = "AOH|person|die|p=luyu host=[THIS.GetTag]"
+			if = {
+				limit = {
+					exists = yes
+					check_variable = {
+						var = global.aoh_p_luyu_role
+						value = 1
+						compare = equals
+					}
+				}
+				if = {
+					limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+					remove_country_leader_role = {
+						character = AOH_luyu
+						ideology = conservatism
+					}
+					clr_global_flag = aoh_chr_AOH_luyu_role
+				}
+				if = {
+					limit = { has_country_flag = aoh_fcrown_luyu }
+					kill_country_leader = yes
+					clr_country_flag = aoh_fcrown_luyu
+				}
+			}
+			clr_country_flag = aoh_hosts_luyu
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_hn
+					value = 0
+					compare = equals
+				}
+			}
+			log = "AOH|person|die|p=luyu host=none"
+		}
+		set_variable = { global.aoh_p_luyu_life = 2 }
+		set_variable = { global.aoh_p_luyu_role = 0 }
+		set_variable = { global.aoh_p_luyu_host = 0 }
+		if = {
+			limit = { has_global_flag = aoh_p_luyu_soft }
+			clr_global_flag = aoh_p_luyu_soft
+			log = "AOH|person|soft|p=luyu on=0"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_a_wind_brazier_st
+					value = 1
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_a_wind_brazier_st = 0 }
+		}
+		aoh_anchors_recount = yes
+		aoh_notify_death_luyu = yes
+	}
+}
+aoh_p_luyu_abdicate = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|abdicate_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		set_variable = { global.aoh_pw_hn = 0 }
+		every_possible_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			add_to_variable = { global.aoh_pw_hn = 1 }
+			log = "AOH|person|abdicate|p=luyu host=[THIS.GetTag]"
+			if = {
+				limit = {
+					exists = yes
+					check_variable = {
+						var = global.aoh_p_luyu_role
+						value = 1
+						compare = equals
+					}
+				}
+				if = {
+					limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+					remove_country_leader_role = {
+						character = AOH_luyu
+						ideology = conservatism
+					}
+					clr_global_flag = aoh_chr_AOH_luyu_role
+				}
+				if = {
+					limit = { has_country_flag = aoh_fcrown_luyu }
+					kill_country_leader = yes
+					clr_country_flag = aoh_fcrown_luyu
+				}
+			}
+			clr_country_flag = aoh_hosts_luyu
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_hn
+					value = 0
+					compare = equals
+				}
+			}
+			log = "AOH|person|abdicate|p=luyu host=none"
+		}
+		set_variable = { global.aoh_p_luyu_life = 3 }
+		set_variable = { global.aoh_p_luyu_role = 0 }
+		set_variable = { global.aoh_p_luyu_host = 0 }
+		if = {
+			limit = { has_global_flag = aoh_p_luyu_soft }
+			clr_global_flag = aoh_p_luyu_soft
+			log = "AOH|person|soft|p=luyu on=0"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_a_wind_brazier_st
+					value = 1
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_a_wind_brazier_st = 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = aoh_rk_abd_luyu }
+			}
+			set_global_flag = aoh_rk_abd_luyu
+			aoh_res_m10 = yes
+		}
+		aoh_anchors_recount = yes
+		aoh_notify_death_luyu = yes
+	}
+}
+aoh_p_luyu_depart = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|depart_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				AND = { has_global_flag = aoh_p_luyu_fulfilled }
+			}
+		}
+		log = "AOH|person|depart_skip|p=luyu reason=not_fulfilled"
+	}
+	else = {
+		set_variable = { global.aoh_pw_hn = 0 }
+		every_possible_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			add_to_variable = { global.aoh_pw_hn = 1 }
+			log = "AOH|person|depart|p=luyu host=[THIS.GetTag]"
+			if = {
+				limit = {
+					exists = yes
+					check_variable = {
+						var = global.aoh_p_luyu_role
+						value = 1
+						compare = equals
+					}
+				}
+				if = {
+					limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+					remove_country_leader_role = {
+						character = AOH_luyu
+						ideology = conservatism
+					}
+					clr_global_flag = aoh_chr_AOH_luyu_role
+				}
+				if = {
+					limit = { has_country_flag = aoh_fcrown_luyu }
+					kill_country_leader = yes
+					clr_country_flag = aoh_fcrown_luyu
+				}
+			}
+			clr_country_flag = aoh_hosts_luyu
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_hn
+					value = 0
+					compare = equals
+				}
+			}
+			log = "AOH|person|depart|p=luyu host=none"
+		}
+		set_variable = { global.aoh_p_luyu_life = 4 }
+		set_variable = { global.aoh_p_luyu_role = 0 }
+		set_variable = { global.aoh_p_luyu_host = 0 }
+		if = {
+			limit = { has_global_flag = aoh_p_luyu_soft }
+			clr_global_flag = aoh_p_luyu_soft
+			log = "AOH|person|soft|p=luyu on=0"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_a_wind_brazier_st
+					value = 1
+					compare = equals
+				}
+			}
+			set_variable = { global.aoh_a_wind_brazier_st = 0 }
+		}
+		aoh_anchors_recount = yes
+		aoh_notify_death_luyu = yes
+	}
+}
+aoh_p_luyu_capture = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|capture_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_p_luyu_captive }
+		log = "AOH|person|capture_skip|p=luyu reason=already"
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_luyu_role
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_p_luyu_to_witness = yes
+		}
+		set_global_flag = aoh_p_luyu_captive
+		log = "AOH|person|capture|p=luyu role=[?global.aoh_p_luyu_role]"
+		every_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			aoh_notify_role_luyu = yes
+		}
+	}
+}
+aoh_p_luyu_release = {
+	if = {
+		limit = { has_global_flag = aoh_p_luyu_captive }
+		clr_global_flag = aoh_p_luyu_captive
+		log = "AOH|person|release|p=luyu"
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 1
+					compare = equals
+				}
+			}
+			every_country = {
+				limit = { has_country_flag = aoh_hosts_luyu }
+				aoh_notify_role_luyu = yes
+			}
+		}
+	}
+	else = { log = "AOH|person|release_skip|p=luyu reason=not_captive" }
+}
+aoh_p_luyu_move_here = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|move_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = { has_country_flag = aoh_hosts_luyu }
+		log = "AOH|person|move_skip|p=luyu reason=same"
+	}
+	else = {
+		set_variable = { global.aoh_pw_hn = 0 }
+		every_possible_country = {
+			limit = { has_country_flag = aoh_hosts_luyu }
+			add_to_variable = { global.aoh_pw_hn = 1 }
+			log = "AOH|person|move|p=luyu from=[THIS.GetTag] to=[PREV.GetTag]"
+			if = {
+				limit = {
+					exists = yes
+					check_variable = {
+						var = global.aoh_p_luyu_role
+						value = 1
+						compare = equals
+					}
+				}
+				if = {
+					limit = { has_global_flag = aoh_chr_AOH_luyu_role }
+					remove_country_leader_role = {
+						character = AOH_luyu
+						ideology = conservatism
+					}
+					clr_global_flag = aoh_chr_AOH_luyu_role
+				}
+				if = {
+					limit = { has_country_flag = aoh_fcrown_luyu }
+					kill_country_leader = yes
+					clr_country_flag = aoh_fcrown_luyu
+				}
+			}
+			clr_country_flag = aoh_hosts_luyu
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_hn
+					value = 0
+					compare = equals
+				}
+			}
+			log = "AOH|person|move|p=luyu from=none to=[THIS.GetTag]"
+		}
+		aoh_p_luyu_host_here = yes
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_luyu_role
+					value = 1
+					compare = equals
+				}
+			}
+			aoh_p_luyu_crown = yes
+		}
+		aoh_notify_role_luyu = yes
+	}
+}
+aoh_p_luyu_soft_on = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|soft_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_p_luyu_soft }
+		log = "AOH|person|soft_skip|p=luyu reason=already"
+	}
+	else = {
+		set_global_flag = aoh_p_luyu_soft
+		if = {
+			limit = {
+				has_global_flag = aoh_p_luyu_soft
+				check_variable = {
+					var = global.aoh_p_luyu_drift
+					value = 49
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_drift = 49 }
+		}
+		log = "AOH|person|soft|p=luyu on=1"
+	}
+}
+aoh_p_luyu_soft_off = {
+	if = {
+		limit = {
+			NOT = {
+				AND = { has_global_flag = aoh_p_luyu_soft }
+			}
+		}
+		log = "AOH|person|soft_skip|p=luyu reason=not_soft"
+	}
+	else = {
+		clr_global_flag = aoh_p_luyu_soft
+		log = "AOH|person|soft|p=luyu on=0"
+	}
+}
+aoh_p_luyu_drift_check = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_drift
+				value = 25
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				AND = { has_global_flag = aoh_p_luyu_ds1 }
+			}
+		}
+		set_global_flag = aoh_p_luyu_ds1
+		log = "AOH|person|drift_step|p=luyu step=1 drift=[?global.aoh_p_luyu_drift]"
+		aoh_notify_drift_luyu_1 = yes
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_drift
+				value = 50
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				AND = { has_global_flag = aoh_p_luyu_ds2 }
+			}
+		}
+		set_global_flag = aoh_p_luyu_ds2
+		log = "AOH|person|drift_step|p=luyu step=2 drift=[?global.aoh_p_luyu_drift]"
+		aoh_notify_drift_luyu_2 = yes
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_drift
+				value = 75
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				AND = { has_global_flag = aoh_p_luyu_ds3 }
+			}
+		}
+		set_global_flag = aoh_p_luyu_ds3
+		log = "AOH|person|drift_step|p=luyu step=3 drift=[?global.aoh_p_luyu_drift]"
+		aoh_notify_drift_luyu_3 = yes
+	}
+}
+aoh_p_luyu_drift_p5 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|drift_p5_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_drift = 5 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_drift
+			min = 0
+			max = 100
+		}
+		if = {
+			limit = {
+				has_global_flag = aoh_p_luyu_soft
+				check_variable = {
+					var = global.aoh_p_luyu_drift
+					value = 49
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_drift = 49 }
+		}
+		log = "AOH|person|drift|p=luyu d=5 value=[?global.aoh_p_luyu_drift]"
+		aoh_p_luyu_drift_check = yes
+	}
+}
+aoh_p_luyu_drift_p10 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|drift_p10_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_drift = 10 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_drift
+			min = 0
+			max = 100
+		}
+		if = {
+			limit = {
+				has_global_flag = aoh_p_luyu_soft
+				check_variable = {
+					var = global.aoh_p_luyu_drift
+					value = 49
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_drift = 49 }
+		}
+		log = "AOH|person|drift|p=luyu d=10 value=[?global.aoh_p_luyu_drift]"
+		aoh_p_luyu_drift_check = yes
+	}
+}
+aoh_p_luyu_drift_p25 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|drift_p25_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_drift = 25 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_drift
+			min = 0
+			max = 100
+		}
+		if = {
+			limit = {
+				has_global_flag = aoh_p_luyu_soft
+				check_variable = {
+					var = global.aoh_p_luyu_drift
+					value = 49
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_drift = 49 }
+		}
+		log = "AOH|person|drift|p=luyu d=25 value=[?global.aoh_p_luyu_drift]"
+		aoh_p_luyu_drift_check = yes
+	}
+}
+aoh_p_luyu_drift_m5 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|drift_m5_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_drift = -5 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_drift
+			min = 0
+			max = 100
+		}
+		if = {
+			limit = {
+				has_global_flag = aoh_p_luyu_soft
+				check_variable = {
+					var = global.aoh_p_luyu_drift
+					value = 49
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_drift = 49 }
+		}
+		log = "AOH|person|drift|p=luyu d=-5 value=[?global.aoh_p_luyu_drift]"
+		aoh_p_luyu_drift_check = yes
+	}
+}
+aoh_p_luyu_drift_next = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|drift_next_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_drift
+				value = 25
+				compare = less_than
+			}
+		}
+		set_variable = { global.aoh_p_luyu_drift = 25 }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_drift
+				value = 50
+				compare = less_than
+			}
+		}
+		set_variable = { global.aoh_p_luyu_drift = 50 }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_drift
+				value = 75
+				compare = less_than
+			}
+		}
+		set_variable = { global.aoh_p_luyu_drift = 75 }
+	}
+	else = { log = "AOH|person|drift_next_skip|p=luyu reason=top drift=[?global.aoh_p_luyu_drift]" }
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = aoh_p_luyu_soft
+				check_variable = {
+					var = global.aoh_p_luyu_drift
+					value = 49
+					compare = greater_than
+				}
+			}
+			set_variable = { global.aoh_p_luyu_drift = 49 }
+		}
+		log = "AOH|person|drift_next|p=luyu value=[?global.aoh_p_luyu_drift]"
+		aoh_p_luyu_drift_check = yes
+	}
+}
+aoh_p_luyu_design_check = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_design
+				value = 100
+				compare = greater_than_or_equals
+			}
+			NOT = {
+				AND = { has_global_flag = aoh_p_luyu_fulfilled }
+			}
+		}
+		set_global_flag = aoh_p_luyu_fulfilled
+		log = "AOH|person|fulfilled|p=luyu"
+		aoh_notify_fulfilled_luyu = yes
+	}
+}
+aoh_p_luyu_design_p2 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p2_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 2 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=2 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_p3 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p3_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 3 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=3 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_p5 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p5_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 5 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=5 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_p10 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p10_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 10 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=10 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_p15 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p15_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 15 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=15 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_p20 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p20_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 20 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=20 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_p25 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p25_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 25 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=25 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_p50 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_p50_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = 50 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=50 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_design_m50 = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|design_m50_skip|p=luyu reason=not_alive"
+	}
+	else = {
+		add_to_variable = { global.aoh_p_luyu_design = -50 }
+		clamp_variable = {
+			var = global.aoh_p_luyu_design
+			min = 0
+			max = 100
+		}
+		log = "AOH|person|design|p=luyu d=-50 value=[?global.aoh_p_luyu_design]"
+		aoh_p_luyu_design_check = yes
+	}
+}
+aoh_p_luyu_legend_accept = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|person|legend_skip|p=luyu reason=not_alive"
+	}
+	else_if = {
+		limit = { has_global_flag = aoh_p_luyu_soft }
+		log = "AOH|person|legend_skip|p=luyu reason=soft"
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_legend_cd
+				value = 0
+				compare = greater_than
+			}
+		}
+		log = "AOH|person|legend_skip|p=luyu reason=cooldown cd=[?global.aoh_p_luyu_legend_cd]"
+	}
+	else = {
+		aoh_res_p2 = yes
+		set_variable = { global.aoh_p_luyu_legend_cd = 6 }
+		log = "AOH|person|legend|p=luyu"
+	}
+}
 aoh_p_all_drift_p10 = {
 	log = "AOH|person|all_drift|d=10"
 	if = {
@@ -22353,6 +24685,16 @@ aoh_p_all_drift_p10 = {
 			}
 		}
 		aoh_p_lincoln_drift_p10 = yes
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		aoh_p_luyu_drift_p10 = yes
 	}
 }
 aoh_p_here_drift_p5 = {
@@ -22476,6 +24818,17 @@ aoh_p_here_drift_p5 = {
 			}
 		}
 		aoh_p_lincoln_drift_p5 = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		aoh_p_luyu_drift_p5 = yes
 	}
 }
 aoh_p_victory = {
@@ -22611,6 +24964,18 @@ aoh_p_victory = {
 		aoh_p_lincoln_drift_p5 = yes
 		log = "AOH|person|fate|p=lincoln tier=win"
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		aoh_p_luyu_drift_p5 = yes
+		log = "AOH|person|fate|p=luyu tier=win"
+	}
 }
 aoh_p_fate_t1 = {
 	if = {
@@ -22744,6 +25109,18 @@ aoh_p_fate_t1 = {
 		}
 		log = "AOH|person|fate|p=lincoln tier=1"
 		aoh_p_lincoln_drift_next = yes
+	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		log = "AOH|person|fate|p=luyu tier=1"
+		aoh_p_luyu_drift_next = yes
 	}
 }
 aoh_p_fate_t2 = {
@@ -22934,6 +25311,23 @@ aoh_p_fate_t2 = {
 		log = "AOH|person|fate|p=lincoln tier=2"
 		aoh_p_lincoln_to_witness = yes
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		log = "AOH|person|fate|p=luyu tier=2"
+		aoh_p_luyu_to_witness = yes
+	}
 }
 aoh_p_fate_t3 = {
 	if = {
@@ -23123,6 +25517,23 @@ aoh_p_fate_t3 = {
 		log = "AOH|person|fate|p=lincoln tier=3"
 		aoh_p_lincoln_capture = yes
 	}
+	if = {
+		limit = {
+			has_country_flag = aoh_hosts_luyu
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_p_luyu_role
+				value = 1
+				compare = equals
+			}
+		}
+		log = "AOH|person|fate|p=luyu tier=3"
+		aoh_p_luyu_capture = yes
+	}
 }
 aoh_role_russia_take = {
 	every_possible_country = {
@@ -23247,6 +25658,13 @@ aoh_persons_init = {
 	set_variable = { global.aoh_p_lincoln_months = 0 }
 	set_variable = { global.aoh_p_lincoln_legend_cd = 0 }
 	set_variable = { global.aoh_p_lincoln_host = 0 }
+	set_variable = { global.aoh_p_luyu_life = 0 }
+	set_variable = { global.aoh_p_luyu_role = 0 }
+	set_variable = { global.aoh_p_luyu_drift = 0 }
+	set_variable = { global.aoh_p_luyu_design = 0 }
+	set_variable = { global.aoh_p_luyu_months = 0 }
+	set_variable = { global.aoh_p_luyu_legend_cd = 0 }
+	set_variable = { global.aoh_p_luyu_host = 0 }
 	set_variable = { global.aoh_a_eagle_st = 0 }
 	set_variable = { global.aoh_a_eagle_keeper = 0 }
 	set_variable = { global.aoh_a_eagle_claimant = 0 }
@@ -23467,6 +25885,26 @@ aoh_persons_init = {
 		}
 	}
 	log = "AOH|anchor|init|a=hat home=USA place=361"
+	set_variable = { global.aoh_a_wind_brazier_st = 0 }
+	set_variable = { global.aoh_a_wind_brazier_keeper = 0 }
+	set_variable = { global.aoh_a_wind_brazier_claimant = 0 }
+	set_variable = { global.aoh_a_wind_brazier_claim_m = 0 }
+	set_variable = { global.aoh_a_wind_brazier_store = 0 }
+	596 = {
+		set_variable = { global.aoh_a_wind_brazier_store = THIS }
+	}
+	if = {
+		limit = {
+			CHI = { exists = yes }
+		}
+		CHI = { aoh_a_wind_brazier_keep_here = yes }
+	}
+	else = {
+		596 = {
+			owner = { aoh_a_wind_brazier_keep_here = yes }
+		}
+	}
+	log = "AOH|anchor|init|a=wind_brazier home=CHI place=596"
 	set_variable = { global.aoh_role_russia = 0 }
 	if = {
 		limit = {
@@ -23490,7 +25928,7 @@ aoh_persons_init = {
 		SOV = { aoh_role_contour_take = yes }
 	}
 	aoh_anchors_recount = yes
-	log = "AOH|person|init|persons=11 anchors=11 roles=4"
+	log = "AOH|person|init|persons=12 anchors=12 roles=4"
 }
 aoh_persons_claims_month = {
 	if = {
@@ -24318,6 +26756,81 @@ aoh_persons_claims_month = {
 			}
 		}
 	}
+	if = {
+		limit = { has_global_flag = aoh_a_wind_brazier_claim }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_a_wind_brazier_st
+					value = 3
+					compare = equals
+				}
+			}
+			log = "AOH|anchor|claim_drop|a=wind_brazier reason=gone"
+			aoh_a_wind_brazier_claim_end = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					AND = {
+						any_country = {
+							exists = yes
+							has_country_flag = aoh_a_wind_brazier_claimant_is
+						}
+					}
+				}
+			}
+			log = "AOH|anchor|claim_drop|a=wind_brazier reason=claimant"
+			aoh_a_wind_brazier_claim_end = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = aoh_keeps_wind_brazier
+					NOT = { has_country_flag = aoh_a_wind_brazier_claim_kept }
+				}
+			}
+			log = "AOH|anchor|claim_drop|a=wind_brazier reason=keeper"
+			aoh_a_wind_brazier_claim_end = yes
+		}
+		else = {
+			every_possible_country = {
+				limit = { has_country_flag = aoh_a_wind_brazier_claimant_is }
+				if = {
+					limit = {
+						var:global.aoh_a_wind_brazier_store = { is_controlled_by = PREV }
+					}
+					add_to_variable = { global.aoh_a_wind_brazier_claim_m = 1 }
+					log = "AOH|anchor|claim_hold|a=wind_brazier by=[THIS.GetTag] m=[?global.aoh_a_wind_brazier_claim_m]"
+				}
+				else = {
+					set_variable = { global.aoh_a_wind_brazier_claim_m = 0 }
+					log = "AOH|anchor|claim_wait|a=wind_brazier by=[THIS.GetTag] m=0"
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_a_wind_brazier_claim_m
+						value = 1
+						compare = greater_than_or_equals
+					}
+				}
+				every_possible_country = {
+					limit = { has_country_flag = aoh_a_wind_brazier_claimant_is }
+					if = {
+						limit = { has_global_flag = aoh_a_wind_brazier_claim_nb }
+						aoh_a_wind_brazier_claim_end = yes
+						aoh_a_wind_brazier_offer_nobreak_pick = yes
+					}
+					else = {
+						aoh_a_wind_brazier_claim_end = yes
+						aoh_a_wind_brazier_offer_pick = yes
+					}
+				}
+			}
+		}
+	}
 }
 aoh_persons_month = {
 	if = {
@@ -24449,6 +26962,17 @@ aoh_persons_month = {
 			}
 			log = "AOH|person|age_purge|p=lincoln"
 			aoh_p_lincoln_die = yes
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_p_luyu_life
+					value = 1
+					compare = equals
+				}
+			}
+			log = "AOH|person|age_purge|p=luyu"
+			aoh_p_luyu_die = yes
 		}
 	}
 	if = {
@@ -24802,6 +27326,38 @@ aoh_persons_month = {
 			}
 		}
 		add_to_variable = { global.aoh_p_lincoln_legend_cd = -1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		add_to_variable = { global.aoh_p_luyu_months = 1 }
+		set_variable = { global.aoh_pw_t = global.aoh_p_luyu_months }
+		modulo_variable = { global.aoh_pw_t = 24 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_t
+					value = 0
+					compare = equals
+				}
+			}
+			aoh_p_luyu_drift_p5 = yes
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_legend_cd
+				value = 0
+				compare = greater_than
+			}
+		}
+		add_to_variable = { global.aoh_p_luyu_legend_cd = -1 }
 	}
 	set_variable = { global.aoh_pw_hn = 0 }
 	every_country = {
@@ -25346,6 +27902,55 @@ aoh_persons_month = {
 	every_country = {
 		limit = {
 			exists = yes
+			has_country_flag = aoh_hosts_luyu
+		}
+		add_to_variable = { global.aoh_pw_hn = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+			check_variable = {
+				var = global.aoh_pw_hn
+				value = 0
+				compare = equals
+			}
+		}
+		set_variable = { global.aoh_pw_ch = 0 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_ch
+					value = 0
+					compare = equals
+				}
+			}
+			1035 = {
+				owner = {
+					aoh_p_luyu_move_here = yes
+					log = "AOH|person|succ|p=luyu to=[THIS.GetTag] via=capital"
+				}
+			}
+			set_variable = { global.aoh_pw_ch = 1 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_ch
+					value = 0
+					compare = equals
+				}
+			}
+			log = "AOH|person|homeless|p=luyu"
+		}
+	}
+	set_variable = { global.aoh_pw_hn = 0 }
+	every_country = {
+		limit = {
+			exists = yes
 			has_country_flag = aoh_role_russia
 		}
 		add_to_variable = { global.aoh_pw_hn = 1 }
@@ -25668,6 +28273,19 @@ aoh_persons_snapshot = {
 		log = "AOH|state|host|p=lincoln host=[THIS.GetTag]"
 	}
 	if = {
+		limit = { has_global_flag = aoh_p_luyu_soft }
+		set_variable = { global.aoh_pw_sf = 1 }
+	}
+	else = {
+		set_variable = { global.aoh_pw_sf = 0 }
+	}
+	set_variable = { global.aoh_pw_dc = 0 }
+	log = "AOH|state|person|p=luyu life=[?global.aoh_p_luyu_life] role=[?global.aoh_p_luyu_role] drift=[?global.aoh_p_luyu_drift] design=[?global.aoh_p_luyu_design] soft=[?global.aoh_pw_sf] declined=[?global.aoh_pw_dc]"
+	every_country = {
+		limit = { has_country_flag = aoh_hosts_luyu }
+		log = "AOH|state|host|p=luyu host=[THIS.GetTag]"
+	}
+	if = {
 		limit = { has_global_flag = aoh_a_eagle_claim }
 		log = "AOH|state|anchor|a=eagle st=[?global.aoh_a_eagle_st] claim=1 claim_m=[?global.aoh_a_eagle_claim_m]"
 	}
@@ -25765,6 +28383,15 @@ aoh_persons_snapshot = {
 	every_country = {
 		limit = { has_country_flag = aoh_keeps_hat }
 		log = "AOH|state|keeper|a=hat keeper=[THIS.GetTag]"
+	}
+	if = {
+		limit = { has_global_flag = aoh_a_wind_brazier_claim }
+		log = "AOH|state|anchor|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] claim=1 claim_m=[?global.aoh_a_wind_brazier_claim_m]"
+	}
+	else = { log = "AOH|state|anchor|a=wind_brazier st=[?global.aoh_a_wind_brazier_st] claim=0 claim_m=[?global.aoh_a_wind_brazier_claim_m]" }
+	every_country = {
+		limit = { has_country_flag = aoh_keeps_wind_brazier }
+		log = "AOH|state|keeper|a=wind_brazier keeper=[THIS.GetTag]"
 	}
 	log = "AOH|state|anchors|n=[?global.AOH_anchors]"
 	every_country = {
@@ -25890,6 +28517,16 @@ aoh_persons_invariants = {
 		limit = {
 			check_variable = {
 				var = global.aoh_a_hat_st
+				value = 1
+				compare = equals
+			}
+		}
+		add_to_variable = { global.aoh_pw_ac = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_a_wind_brazier_st
 				value = 1
 				compare = equals
 			}
@@ -27278,6 +29915,120 @@ aoh_persons_invariants = {
 	every_country = {
 		limit = {
 			exists = yes
+			has_country_flag = aoh_hosts_luyu
+		}
+		add_to_variable = { global.aoh_pw_hn = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_p_luyu_life
+				value = 1
+				compare = equals
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					AND = {
+						check_variable = {
+							var = global.aoh_pw_hn
+							value = 1
+							compare = equals
+						}
+					}
+				}
+			}
+			log = "AOH|inv|fail|what=host p=luyu n=[?global.aoh_pw_hn]"
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_pw_hn
+					value = 0
+					compare = greater_than
+				}
+			}
+			log = "AOH|inv|fail|what=host_dead p=luyu n=[?global.aoh_pw_hn]"
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = aoh_p_luyu_soft
+			NOT = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=soft p=luyu life=[?global.aoh_p_luyu_life]"
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = {
+					var = global.aoh_a_wind_brazier_st
+					value = 0
+					compare = less_than
+				}
+				check_variable = {
+					var = global.aoh_a_wind_brazier_st
+					value = 3
+					compare = greater_than
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=anchor_state a=wind_brazier"
+	}
+	if = {
+		limit = {
+			OR = {
+				AND = {
+					check_variable = {
+						var = global.aoh_p_luyu_life
+						value = 1
+						compare = equals
+					}
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.aoh_a_wind_brazier_st
+								value = 1
+								compare = equals
+							}
+						}
+					}
+				}
+				AND = {
+					check_variable = {
+						var = global.aoh_a_wind_brazier_st
+						value = 1
+						compare = equals
+					}
+					NOT = {
+						AND = {
+							check_variable = {
+								var = global.aoh_p_luyu_life
+								value = 1
+								compare = equals
+							}
+						}
+					}
+				}
+			}
+		}
+		log = "AOH|inv|fail|what=anchor_link p=luyu a=wind_brazier st=[?global.aoh_a_wind_brazier_st]"
+	}
+	set_variable = { global.aoh_pw_hn = 0 }
+	every_country = {
+		limit = {
+			exists = yes
 			has_country_flag = aoh_keeps_eagle
 		}
 		add_to_variable = { global.aoh_pw_hn = 1 }
@@ -27471,6 +30222,24 @@ aoh_persons_invariants = {
 			}
 		}
 		log = "AOH|inv|fail|what=keeper a=hat n=[?global.aoh_pw_hn]"
+	}
+	set_variable = { global.aoh_pw_hn = 0 }
+	every_country = {
+		limit = {
+			exists = yes
+			has_country_flag = aoh_keeps_wind_brazier
+		}
+		add_to_variable = { global.aoh_pw_hn = 1 }
+	}
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_pw_hn
+				value = 1
+				compare = greater_than
+			}
+		}
+		log = "AOH|inv|fail|what=keeper a=wind_brazier n=[?global.aoh_pw_hn]"
 	}
 	set_variable = { global.aoh_pw_hn = 0 }
 	every_country = {

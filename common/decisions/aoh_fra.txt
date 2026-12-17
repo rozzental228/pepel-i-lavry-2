@@ -94,6 +94,13 @@ FRA_cat_republic = {
 			set_country_flag = FRA_dec_colonial
 			add_stability = 0.01
 			add_political_power = 10
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -168,6 +175,26 @@ FRA_cat_republic = {
 		complete_effect = {
 			set_country_flag = FRA_dec_survey
 			add_political_power = 15
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.1
+				uses = 1
+				category = industry
+			}
 		}
 		ai_will_do = { factor = 1 }
 	}
@@ -290,6 +317,43 @@ FRA_cat_republic = {
 		complete_effect = {
 			set_country_flag = FRA_dec_loan
 			add_political_power = 20
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
 			add_stability = -0.01
 		}
 		ai_will_do = { factor = 1 }

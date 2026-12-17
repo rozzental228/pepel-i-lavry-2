@@ -2968,7 +2968,7 @@ country_event = {
 		name = aoh_sov.405.c
 		set_country_flag = SOV_s2b_curzon_demand
 		set_global_flag = SOV_s2b_curzon_demand
-		add_state_claim = 97
+		add_state_claim = 98
 		random_owned_controlled_state = {
 			add_building_construction = {
 				type = infrastructure
@@ -2983,7 +2983,6 @@ country_event = {
 				instant_build = yes
 			}
 		}
-		add_state_claim = 784
 		add_war_support = 0.04
 		add_stability = -0.03
 		add_to_variable = { SOV_nkvd_pressure = 4 }
@@ -7731,7 +7730,7 @@ country_event = {
 		ai_chance = { factor = 0 }
 	}
 	option = {
-		name = aoh_sov.1111.d
+		name = aoh_sov.1111.e
 		trigger = { has_country_flag = SOV_res_dacha }
 		set_country_flag = SOV_s7_succ_stalin
 		SOV_crown_stalin = yes
@@ -8187,7 +8186,7 @@ country_event = {
 		ai_chance = { factor = 2 }
 	}
 	option = {
-		name = aoh_sov.1180.d
+		name = aoh_sov.1180.g
 		trigger = { has_global_flag = aoh_ending_age }
 		set_country_flag = SOV_s7_end_age_forget
 		add_to_variable = { SOV_party_support = 5 }
@@ -8366,10 +8365,16 @@ news_event = {
 	picture = GFX_report_event_generic_funeral
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_sov_1106 }
+	}
 	option = {
 		name = aoh_sov.1106.a
-		set_country_flag = SOV_s7_news_age
+		if = {
+			limit = { tag = SOV }
+			set_country_flag = SOV_s7_news_age
+			set_global_flag = aoh_news_once_aoh_sov_1106
+		}
 		ai_chance = { factor = 1 }
 	}
 }

@@ -602,12 +602,24 @@ country_event = {
 		name = aoh_fra.12.opt_a
 		set_country_flag = FRA_latin_yes
 		add_stability = 0.03
+		if = {
+			limit = {
+				ITA = { exists = yes }
+			}
+			ITA = { country_event = aoh_ita.251 }
+		}
 		ai_chance = { factor = 3 }
 	}
 	option = {
 		name = aoh_fra.12.opt_b
 		set_country_flag = FRA_latin_no
 		add_war_support = 0.03
+		if = {
+			limit = {
+				ITA = { exists = yes }
+			}
+			ITA = { country_event = aoh_ita.250 }
+		}
 		ai_chance = { factor = 1 }
 	}
 	option = {
@@ -615,6 +627,12 @@ country_event = {
 		set_country_flag = FRA_latin_yes
 		add_stability = 0.03
 		add_stability = -0.03
+		if = {
+			limit = {
+				ITA = { exists = yes }
+			}
+			ITA = { country_event = aoh_ita.251 }
+		}
 		ai_chance = { factor = 0.75 }
 	}
 }

@@ -290,6 +290,7 @@ aoh_war_W11iR_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W11iR_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W11iR_hold_A
 								value = 0
@@ -315,6 +316,7 @@ aoh_war_W11iR_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W11iR_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W11iR_ai_one_B
 								value = 2
@@ -15967,6 +15969,645 @@ aoh_war_W11c_GER_ai_answer_offer = {
 	}
 	else = { log = "AOH|ladder|ai|id=W11c_GER tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
 }
+aoh_war_WK_ITA_ai_step = {
+	if = {
+		limit = {
+			OR = {
+				aoh_war_WK_ITA_is_running = yes
+				aoh_war_WK_ITA_is_incident = yes
+			}
+		}
+		set_variable = { global.aoh_war_WK_ITA_ai_acted = 0 }
+		set_variable = { global.aoh_war_WK_ITA_ai_iv = 0 }
+		if = {
+			limit = { aoh_war_WK_ITA_is_running = yes }
+			if = {
+				limit = {
+					NOT = {
+						check_variable = {
+							var = global.aoh_war_WK_ITA_ai_last
+							value = global.aoh_war_WK_ITA_rung
+							compare = equals
+						}
+					}
+				}
+				set_variable = { global.aoh_war_WK_ITA_ai_last = global.aoh_war_WK_ITA_rung }
+				set_variable = { global.aoh_war_WK_ITA_ai_rm = 0 }
+			}
+			else = {
+				add_to_variable = { global.aoh_war_WK_ITA_ai_rm = 1 }
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_WK_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_WK_ITA_rung
+						value = 2
+						compare = less_than_or_equals
+					}
+					any_state = {
+						aoh_war_WK_ITA_disputed_A = yes
+						aoh_war_WK_ITA_A_controls = yes
+					}
+				}
+				add_to_variable = { global.aoh_war_WK_ITA_ai_one_A = 1 }
+			}
+			else = {
+				set_variable = { global.aoh_war_WK_ITA_ai_one_A = 0 }
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_WK_ITA_rung
+						value = 1
+						compare = greater_than_or_equals
+					}
+					check_variable = {
+						var = global.aoh_war_WK_ITA_rung
+						value = 2
+						compare = less_than_or_equals
+					}
+					any_state = {
+						aoh_war_WK_ITA_disputed_B = yes
+						aoh_war_WK_ITA_B_controls = yes
+					}
+				}
+				add_to_variable = { global.aoh_war_WK_ITA_ai_one_B = 1 }
+			}
+			else = {
+				set_variable = { global.aoh_war_WK_ITA_ai_one_B = 0 }
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_war_WK_ITA_ai_cd
+						value = 0
+						compare = greater_than
+					}
+				}
+				add_to_variable = { global.aoh_war_WK_ITA_ai_cd = -1 }
+			}
+		}
+		if = {
+			limit = {
+				aoh_war_WK_ITA_is_running = yes
+				check_variable = {
+					var = global.aoh_war_WK_ITA_rung
+					value = 3
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_war_WK_ITA_ai_cd
+					value = 0
+					compare = equals
+				}
+				check_variable = {
+					var = global.aoh_war_WK_ITA_months
+					value = 12
+					compare = greater_than_or_equals
+				}
+			}
+			set_variable = { global.aoh_m_n = 0 }
+			set_variable = { global.aoh_m_t = 0 }
+			set_variable = { global.aoh_war_WK_ITA_ai_PA = 0 }
+			for_each_scope_loop = {
+				array = global.aoh_war_WK_ITA_L0_UKR
+				add_to_variable = { global.aoh_m_t = 1 }
+				if = {
+					limit = { aoh_war_WK_ITA_A_controls = yes }
+					add_to_variable = { global.aoh_m_n = 1 }
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_m_t
+						value = 0
+						compare = greater_than
+					}
+				}
+				set_variable = { global.aoh_war_WK_ITA_ai_PA = global.aoh_m_n }
+				multiply_variable = { global.aoh_war_WK_ITA_ai_PA = 100 }
+				divide_variable = { global.aoh_war_WK_ITA_ai_PA = global.aoh_m_t }
+			}
+			set_variable = { global.aoh_m_n = 0 }
+			set_variable = { global.aoh_m_t = 0 }
+			set_variable = { global.aoh_war_WK_ITA_ai_PB = 0 }
+			for_each_scope_loop = {
+				array = global.aoh_war_WK_ITA_L0_ITA
+				add_to_variable = { global.aoh_m_t = 1 }
+				if = {
+					limit = { aoh_war_WK_ITA_B_controls = yes }
+					add_to_variable = { global.aoh_m_n = 1 }
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = global.aoh_m_t
+						value = 0
+						compare = greater_than
+					}
+				}
+				set_variable = { global.aoh_war_WK_ITA_ai_PB = global.aoh_m_n }
+				multiply_variable = { global.aoh_war_WK_ITA_ai_PB = 100 }
+				divide_variable = { global.aoh_war_WK_ITA_ai_PB = global.aoh_m_t }
+			}
+		}
+		if = {
+			limit = { country_exists = ITA }
+			ITA = {
+				if = {
+					limit = {
+						is_ai = yes
+						check_variable = {
+							var = global.aoh_war_WK_ITA_ai_acted
+							value = 0
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							aoh_war_WK_ITA_is_incident = yes
+							NOT = { is_major = yes }
+							any_country = {
+								is_major = yes
+								OR = {
+									check_variable = {
+										var = aoh_lad_iv_WK_ITA
+										value = 2
+										compare = equals
+									}
+									has_guaranteed = UKR
+								}
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=backdown why=guarantor"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_backdown = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_incident = yes
+							aoh_war_WK_ITA_can_rung_up = yes
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=incident"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = less_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_hold_B
+								value = 2
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=concede why=hold"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_concede = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = less_than_or_equals
+							}
+							has_stability < 0.3
+							check_variable = {
+								var = global.aoh_war_WK_ITA_months
+								value = 6
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=concede why=stability"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_concede = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = equals
+							}
+							NOT = { has_political_power < 75 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_hold_A
+								value = 0
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_rm
+								value = 3
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=pat"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = equals
+							}
+							NOT = { has_political_power < 75 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_one_B
+								value = 2
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=enemy_holds"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = equals
+							}
+							NOT = { has_political_power < 125 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_hold_A
+								value = 0
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_rm
+								value = 3
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=pat"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = equals
+							}
+							NOT = { has_political_power < 125 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_one_B
+								value = 2
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=enemy_holds"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 3
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_months
+								value = 12
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_cd
+								value = 0
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_PA
+								value = global.aoh_war_WK_ITA_ai_PB
+								compare = less_than
+							}
+							NOT = { has_political_power < 25 }
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=offer why=losing"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						set_variable = { global.aoh_war_WK_ITA_ai_cd = 6 }
+						aoh_war_WK_ITA_rung_down_offer = yes
+					}
+				}
+			}
+		}
+		if = {
+			limit = { country_exists = UKR }
+			UKR = {
+				if = {
+					limit = {
+						is_ai = yes
+						check_variable = {
+							var = global.aoh_war_WK_ITA_ai_acted
+							value = 0
+							compare = equals
+						}
+					}
+					if = {
+						limit = {
+							aoh_war_WK_ITA_is_incident = yes
+							NOT = { is_major = yes }
+							NOT = {
+								any_country = {
+									is_major = yes
+									OR = {
+										check_variable = {
+											var = aoh_lad_iv_WK_ITA
+											value = 2
+											compare = equals
+										}
+										has_guaranteed = UKR
+									}
+								}
+							}
+							ITA = { is_major = yes }
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=concede why=great_power"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_concede = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = less_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_hold_A
+								value = 2
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=concede why=hold"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_concede = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = less_than_or_equals
+							}
+							has_stability < 0.3
+							check_variable = {
+								var = global.aoh_war_WK_ITA_months
+								value = 6
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=concede why=stability"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_concede = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = equals
+							}
+							NOT = { has_political_power < 75 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_hold_B
+								value = 0
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_rm
+								value = 3
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=pat"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 1
+								compare = equals
+							}
+							NOT = { has_political_power < 75 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_one_A
+								value = 2
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=enemy_holds"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = equals
+							}
+							NOT = { has_political_power < 125 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_hold_B
+								value = 0
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_rm
+								value = 3
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=pat"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 2
+								compare = equals
+							}
+							NOT = { has_political_power < 125 }
+							aoh_war_WK_ITA_can_rung_up = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_one_A
+								value = 2
+								compare = greater_than_or_equals
+							}
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=rung_up why=enemy_holds"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						aoh_war_WK_ITA_rung_up = yes
+					}
+					else_if = {
+						limit = {
+							aoh_war_WK_ITA_is_running = yes
+							check_variable = {
+								var = global.aoh_war_WK_ITA_rung
+								value = 3
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_months
+								value = 12
+								compare = greater_than_or_equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_cd
+								value = 0
+								compare = equals
+							}
+							check_variable = {
+								var = global.aoh_war_WK_ITA_ai_PB
+								value = global.aoh_war_WK_ITA_ai_PA
+								compare = less_than
+							}
+							NOT = { has_political_power < 25 }
+						}
+						log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=offer why=losing"
+						set_variable = { global.aoh_war_WK_ITA_ai_acted = 1 }
+						set_variable = { global.aoh_war_WK_ITA_ai_cd = 6 }
+						aoh_war_WK_ITA_rung_down_offer = yes
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_WK_ITA_ai_iv
+					value = 0
+					compare = equals
+				}
+			}
+			random_country = {
+				limit = {
+					is_ai = yes
+					is_major = yes
+					NOT = { has_political_power < 100 }
+					NOT = { has_war_support < 0.25 }
+					OR = {
+						has_opinion = {
+							target = ITA
+							value > 49
+						}
+						is_in_faction_with = ITA
+						has_guaranteed = ITA
+					}
+					aoh_war_WK_ITA_can_intervene_A = yes
+				}
+				random = {
+					chance = 30
+					log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=intervene_A why=great_power"
+					set_variable = { global.aoh_war_WK_ITA_ai_iv = 1 }
+					aoh_war_WK_ITA_intervene_A = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_WK_ITA_ai_iv
+					value = 0
+					compare = equals
+				}
+			}
+			random_country = {
+				limit = {
+					is_ai = yes
+					is_major = yes
+					NOT = { has_political_power < 100 }
+					NOT = { has_war_support < 0.25 }
+					OR = {
+						has_opinion = {
+							target = UKR
+							value > 49
+						}
+						is_in_faction_with = UKR
+						has_guaranteed = UKR
+					}
+					aoh_war_WK_ITA_can_intervene_B = yes
+				}
+				random = {
+					chance = 30
+					log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=intervene_B why=great_power"
+					set_variable = { global.aoh_war_WK_ITA_ai_iv = 1 }
+					aoh_war_WK_ITA_intervene_B = yes
+				}
+			}
+		}
+	}
+}
+aoh_war_WK_ITA_ai_answer_offer = {
+	if = {
+		limit = { has_war_support < 0.3 }
+		log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=answer_accept why=ws"
+		aoh_war_WK_ITA_rung_down = yes
+	}
+	else = { log = "AOH|ladder|ai|id=WK_ITA tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
+}
 aoh_war_W4_ai_step = {
 	if = {
 		limit = {
@@ -21492,6 +22133,7 @@ aoh_war_W8C_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W8C_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W8C_hold_B
 								value = 0
@@ -21517,6 +22159,7 @@ aoh_war_W8C_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W8C_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W8C_ai_one_A
 								value = 2
@@ -22770,6 +23413,7 @@ aoh_war_W11g_CHI_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W11g_CHI_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W11g_CHI_hold_B
 								value = 0
@@ -22795,6 +23439,7 @@ aoh_war_W11g_CHI_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W11g_CHI_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W11g_CHI_ai_one_A
 								value = 2
@@ -24048,6 +24693,7 @@ aoh_war_W11h_CHI_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W11h_CHI_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W11h_CHI_hold_B
 								value = 0
@@ -24073,6 +24719,7 @@ aoh_war_W11h_CHI_ai_step = {
 							}
 							NOT = { has_political_power < 125 }
 							aoh_war_W11h_CHI_can_rung_up = yes
+							NOT = { has_country_flag = CHI_path_tea }
 							check_variable = {
 								var = global.aoh_war_W11h_CHI_ai_one_A
 								value = 2
@@ -30062,7 +30709,7 @@ aoh_war_P6aU_ai_step = {
 			set_variable = { global.aoh_m_t = 0 }
 			set_variable = { global.aoh_war_P6aU_ai_PA = 0 }
 			for_each_scope_loop = {
-				array = global.aoh_war_P6aU_L0_POL
+				array = global.aoh_war_P6aU_L0_TUR
 				add_to_variable = { global.aoh_m_t = 1 }
 				if = {
 					limit = { aoh_war_P6aU_A_controls = yes }
@@ -30129,8 +30776,8 @@ aoh_war_P6aU_ai_step = {
 										value = 2
 										compare = equals
 									}
-									has_guaranteed = POL
-									has_country_flag = aoh_war_P6aU_pre_guar_POL
+									has_guaranteed = TUR
+									has_country_flag = aoh_war_P6aU_pre_guar_TUR
 								}
 							}
 						}
@@ -30318,8 +30965,8 @@ aoh_war_P6aU_ai_step = {
 			}
 		}
 		if = {
-			limit = { country_exists = POL }
-			POL = {
+			limit = { country_exists = TUR }
+			TUR = {
 				if = {
 					limit = {
 						is_ai = yes
@@ -30342,8 +30989,8 @@ aoh_war_P6aU_ai_step = {
 											value = 2
 											compare = equals
 										}
-										has_guaranteed = POL
-										has_country_flag = aoh_war_P6aU_pre_guar_POL
+										has_guaranteed = TUR
+										has_country_flag = aoh_war_P6aU_pre_guar_TUR
 									}
 								}
 							}
@@ -30571,12 +31218,12 @@ aoh_war_P6aU_ai_step = {
 					NOT = { has_war_support < 0.25 }
 					OR = {
 						has_opinion = {
-							target = POL
+							target = TUR
 							value > 49
 						}
-						is_in_faction_with = POL
-						has_guaranteed = POL
-						has_country_flag = aoh_war_P6aU_pre_guar_POL
+						is_in_faction_with = TUR
+						has_guaranteed = TUR
+						has_country_flag = aoh_war_P6aU_pre_guar_TUR
 					}
 					aoh_war_P6aU_can_intervene_B = yes
 				}
@@ -33970,7 +34617,6 @@ aoh_war_W9B_FRA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
-									has_country_flag = aoh_war_W9B_FRA_pre_guar_USA
 								}
 							}
 						}
@@ -34183,7 +34829,6 @@ aoh_war_W9B_FRA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
-										has_country_flag = aoh_war_W9B_FRA_pre_guar_USA
 									}
 								}
 							}
@@ -34416,7 +35061,6 @@ aoh_war_W9B_FRA_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
-						has_country_flag = aoh_war_W9B_FRA_pre_guar_USA
 					}
 					aoh_war_W9B_FRA_can_intervene_B = yes
 				}
@@ -34612,7 +35256,6 @@ aoh_war_W9B_GER_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
-									has_country_flag = aoh_war_W9B_GER_pre_guar_USA
 								}
 							}
 						}
@@ -34825,7 +35468,6 @@ aoh_war_W9B_GER_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
-										has_country_flag = aoh_war_W9B_GER_pre_guar_USA
 									}
 								}
 							}
@@ -35058,7 +35700,6 @@ aoh_war_W9B_GER_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
-						has_country_flag = aoh_war_W9B_GER_pre_guar_USA
 					}
 					aoh_war_W9B_GER_can_intervene_B = yes
 				}
@@ -35254,7 +35895,6 @@ aoh_war_W9B_ITA_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
-									has_country_flag = aoh_war_W9B_ITA_pre_guar_USA
 								}
 							}
 						}
@@ -35467,7 +36107,6 @@ aoh_war_W9B_ITA_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
-										has_country_flag = aoh_war_W9B_ITA_pre_guar_USA
 									}
 								}
 							}
@@ -35700,7 +36339,6 @@ aoh_war_W9B_ITA_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
-						has_country_flag = aoh_war_W9B_ITA_pre_guar_USA
 					}
 					aoh_war_W9B_ITA_can_intervene_B = yes
 				}
@@ -35896,7 +36534,6 @@ aoh_war_W9B_ENG_ai_step = {
 										compare = equals
 									}
 									has_guaranteed = USA
-									has_country_flag = aoh_war_W9B_ENG_pre_guar_USA
 								}
 							}
 						}
@@ -36109,7 +36746,6 @@ aoh_war_W9B_ENG_ai_step = {
 											compare = equals
 										}
 										has_guaranteed = USA
-										has_country_flag = aoh_war_W9B_ENG_pre_guar_USA
 									}
 								}
 							}
@@ -36342,7 +36978,6 @@ aoh_war_W9B_ENG_ai_step = {
 						}
 						is_in_faction_with = USA
 						has_guaranteed = USA
-						has_country_flag = aoh_war_W9B_ENG_pre_guar_USA
 					}
 					aoh_war_W9B_ENG_can_intervene_B = yes
 				}
@@ -38920,3207 +39555,6 @@ aoh_war_W11j_ENG_ai_answer_offer = {
 	}
 	else = { log = "AOH|ladder|ai|id=W11j_ENG tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
 }
-aoh_war_T1_ai_step = {
-	if = {
-		limit = {
-			OR = {
-				aoh_war_T1_is_running = yes
-				aoh_war_T1_is_incident = yes
-			}
-		}
-		set_variable = { global.aoh_war_T1_ai_acted = 0 }
-		set_variable = { global.aoh_war_T1_ai_iv = 0 }
-		if = {
-			limit = { aoh_war_T1_is_running = yes }
-			if = {
-				limit = {
-					NOT = {
-						check_variable = {
-							var = global.aoh_war_T1_ai_last
-							value = global.aoh_war_T1_rung
-							compare = equals
-						}
-					}
-				}
-				set_variable = { global.aoh_war_T1_ai_last = global.aoh_war_T1_rung }
-				set_variable = { global.aoh_war_T1_ai_rm = 0 }
-			}
-			else = {
-				add_to_variable = { global.aoh_war_T1_ai_rm = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T1_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T1_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T1_disputed_A = yes
-						aoh_war_T1_A_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T1_ai_one_A = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T1_ai_one_A = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T1_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T1_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T1_disputed_B = yes
-						aoh_war_T1_B_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T1_ai_one_B = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T1_ai_one_B = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T1_ai_cd
-						value = 0
-						compare = greater_than
-					}
-				}
-				add_to_variable = { global.aoh_war_T1_ai_cd = -1 }
-			}
-		}
-		if = {
-			limit = {
-				aoh_war_T1_is_running = yes
-				check_variable = {
-					var = global.aoh_war_T1_rung
-					value = 3
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T1_ai_cd
-					value = 0
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T1_months
-					value = 12
-					compare = greater_than_or_equals
-				}
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T1_ai_PA = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T1_L0_CZE
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T1_A_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T1_ai_PA = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T1_ai_PA = 100 }
-				divide_variable = { global.aoh_war_T1_ai_PA = global.aoh_m_t }
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T1_ai_PB = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T1_L0_GER
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T1_B_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T1_ai_PB = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T1_ai_PB = 100 }
-				divide_variable = { global.aoh_war_T1_ai_PB = global.aoh_m_t }
-			}
-		}
-		if = {
-			limit = { country_exists = GER }
-			GER = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T1_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T1_is_incident = yes
-							NOT = { is_major = yes }
-							any_country = {
-								is_major = yes
-								OR = {
-									check_variable = {
-										var = aoh_lad_iv_T1
-										value = 2
-										compare = equals
-									}
-									has_guaranteed = CZE
-								}
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=backdown why=guarantor"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_backdown = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_incident = yes
-							aoh_war_T1_can_rung_up = yes
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=incident"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_hold_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T1_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_PA
-								value = global.aoh_war_T1_ai_PB
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						set_variable = { global.aoh_war_T1_ai_cd = 6 }
-						aoh_war_T1_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = { country_exists = CZE }
-			CZE = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T1_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T1_is_incident = yes
-							NOT = { is_major = yes }
-							NOT = {
-								any_country = {
-									is_major = yes
-									OR = {
-										check_variable = {
-											var = aoh_lad_iv_T1
-											value = 2
-											compare = equals
-										}
-										has_guaranteed = CZE
-									}
-								}
-							}
-							GER = { is_major = yes }
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=concede why=great_power"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_hold_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T1_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T1_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T1_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						aoh_war_T1_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T1_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T1_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T1_ai_PB
-								value = global.aoh_war_T1_ai_PA
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T1_ai_acted = 1 }
-						set_variable = { global.aoh_war_T1_ai_cd = 6 }
-						aoh_war_T1_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T1_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = GER
-							value > 49
-						}
-						is_in_faction_with = GER
-						has_guaranteed = GER
-					}
-					aoh_war_T1_can_intervene_A = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=intervene_A why=great_power"
-					set_variable = { global.aoh_war_T1_ai_iv = 1 }
-					aoh_war_T1_intervene_A = yes
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T1_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = CZE
-							value > 49
-						}
-						is_in_faction_with = CZE
-						has_guaranteed = CZE
-					}
-					aoh_war_T1_can_intervene_B = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=intervene_B why=great_power"
-					set_variable = { global.aoh_war_T1_ai_iv = 1 }
-					aoh_war_T1_intervene_B = yes
-				}
-			}
-		}
-	}
-}
-aoh_war_T1_ai_answer_offer = {
-	if = {
-		limit = { has_war_support < 0.3 }
-		log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=answer_accept why=ws"
-		aoh_war_T1_rung_down = yes
-	}
-	else = { log = "AOH|ladder|ai|id=T1 tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
-}
-aoh_war_T2_ai_step = {
-	if = {
-		limit = {
-			OR = {
-				aoh_war_T2_is_running = yes
-				aoh_war_T2_is_incident = yes
-			}
-		}
-		set_variable = { global.aoh_war_T2_ai_acted = 0 }
-		set_variable = { global.aoh_war_T2_ai_iv = 0 }
-		if = {
-			limit = { aoh_war_T2_is_running = yes }
-			if = {
-				limit = {
-					NOT = {
-						check_variable = {
-							var = global.aoh_war_T2_ai_last
-							value = global.aoh_war_T2_rung
-							compare = equals
-						}
-					}
-				}
-				set_variable = { global.aoh_war_T2_ai_last = global.aoh_war_T2_rung }
-				set_variable = { global.aoh_war_T2_ai_rm = 0 }
-			}
-			else = {
-				add_to_variable = { global.aoh_war_T2_ai_rm = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T2_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T2_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T2_disputed_A = yes
-						aoh_war_T2_A_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T2_ai_one_A = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T2_ai_one_A = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T2_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T2_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T2_disputed_B = yes
-						aoh_war_T2_B_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T2_ai_one_B = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T2_ai_one_B = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T2_ai_cd
-						value = 0
-						compare = greater_than
-					}
-				}
-				add_to_variable = { global.aoh_war_T2_ai_cd = -1 }
-			}
-		}
-		if = {
-			limit = {
-				aoh_war_T2_is_running = yes
-				check_variable = {
-					var = global.aoh_war_T2_rung
-					value = 3
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T2_ai_cd
-					value = 0
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T2_months
-					value = 12
-					compare = greater_than_or_equals
-				}
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T2_ai_PA = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T2_L0_LIT
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T2_A_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T2_ai_PA = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T2_ai_PA = 100 }
-				divide_variable = { global.aoh_war_T2_ai_PA = global.aoh_m_t }
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T2_ai_PB = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T2_L0_POL
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T2_B_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T2_ai_PB = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T2_ai_PB = 100 }
-				divide_variable = { global.aoh_war_T2_ai_PB = global.aoh_m_t }
-			}
-		}
-		if = {
-			limit = { country_exists = POL }
-			POL = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T2_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T2_is_incident = yes
-							NOT = { is_major = yes }
-							any_country = {
-								is_major = yes
-								OR = {
-									check_variable = {
-										var = aoh_lad_iv_T2
-										value = 2
-										compare = equals
-									}
-									has_guaranteed = LIT
-								}
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=backdown why=guarantor"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_backdown = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_incident = yes
-							aoh_war_T2_can_rung_up = yes
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=incident"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_hold_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T2_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_PA
-								value = global.aoh_war_T2_ai_PB
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						set_variable = { global.aoh_war_T2_ai_cd = 6 }
-						aoh_war_T2_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = { country_exists = LIT }
-			LIT = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T2_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T2_is_incident = yes
-							NOT = { is_major = yes }
-							NOT = {
-								any_country = {
-									is_major = yes
-									OR = {
-										check_variable = {
-											var = aoh_lad_iv_T2
-											value = 2
-											compare = equals
-										}
-										has_guaranteed = LIT
-									}
-								}
-							}
-							POL = { is_major = yes }
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=concede why=great_power"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_hold_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T2_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T2_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T2_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						aoh_war_T2_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T2_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T2_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T2_ai_PB
-								value = global.aoh_war_T2_ai_PA
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T2_ai_acted = 1 }
-						set_variable = { global.aoh_war_T2_ai_cd = 6 }
-						aoh_war_T2_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T2_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = POL
-							value > 49
-						}
-						is_in_faction_with = POL
-						has_guaranteed = POL
-					}
-					aoh_war_T2_can_intervene_A = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=intervene_A why=great_power"
-					set_variable = { global.aoh_war_T2_ai_iv = 1 }
-					aoh_war_T2_intervene_A = yes
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T2_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = LIT
-							value > 49
-						}
-						is_in_faction_with = LIT
-						has_guaranteed = LIT
-					}
-					aoh_war_T2_can_intervene_B = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=intervene_B why=great_power"
-					set_variable = { global.aoh_war_T2_ai_iv = 1 }
-					aoh_war_T2_intervene_B = yes
-				}
-			}
-		}
-	}
-}
-aoh_war_T2_ai_answer_offer = {
-	if = {
-		limit = { has_war_support < 0.3 }
-		log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=answer_accept why=ws"
-		aoh_war_T2_rung_down = yes
-	}
-	else = { log = "AOH|ladder|ai|id=T2 tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
-}
-aoh_war_T3_ai_step = {
-	if = {
-		limit = {
-			OR = {
-				aoh_war_T3_is_running = yes
-				aoh_war_T3_is_incident = yes
-			}
-		}
-		set_variable = { global.aoh_war_T3_ai_acted = 0 }
-		set_variable = { global.aoh_war_T3_ai_iv = 0 }
-		if = {
-			limit = { aoh_war_T3_is_running = yes }
-			if = {
-				limit = {
-					NOT = {
-						check_variable = {
-							var = global.aoh_war_T3_ai_last
-							value = global.aoh_war_T3_rung
-							compare = equals
-						}
-					}
-				}
-				set_variable = { global.aoh_war_T3_ai_last = global.aoh_war_T3_rung }
-				set_variable = { global.aoh_war_T3_ai_rm = 0 }
-			}
-			else = {
-				add_to_variable = { global.aoh_war_T3_ai_rm = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T3_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T3_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T3_disputed_A = yes
-						aoh_war_T3_A_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T3_ai_one_A = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T3_ai_one_A = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T3_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T3_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T3_disputed_B = yes
-						aoh_war_T3_B_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T3_ai_one_B = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T3_ai_one_B = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T3_ai_cd
-						value = 0
-						compare = greater_than
-					}
-				}
-				add_to_variable = { global.aoh_war_T3_ai_cd = -1 }
-			}
-		}
-		if = {
-			limit = {
-				aoh_war_T3_is_running = yes
-				check_variable = {
-					var = global.aoh_war_T3_rung
-					value = 3
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T3_ai_cd
-					value = 0
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T3_months
-					value = 12
-					compare = greater_than_or_equals
-				}
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T3_ai_PA = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T3_L0_YUG
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T3_A_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T3_ai_PA = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T3_ai_PA = 100 }
-				divide_variable = { global.aoh_war_T3_ai_PA = global.aoh_m_t }
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T3_ai_PB = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T3_L0_ITA
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T3_B_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T3_ai_PB = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T3_ai_PB = 100 }
-				divide_variable = { global.aoh_war_T3_ai_PB = global.aoh_m_t }
-			}
-		}
-		if = {
-			limit = { country_exists = ITA }
-			ITA = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T3_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T3_is_incident = yes
-							NOT = { is_major = yes }
-							any_country = {
-								is_major = yes
-								OR = {
-									check_variable = {
-										var = aoh_lad_iv_T3
-										value = 2
-										compare = equals
-									}
-									has_guaranteed = YUG
-								}
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=backdown why=guarantor"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_backdown = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_incident = yes
-							aoh_war_T3_can_rung_up = yes
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=incident"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_hold_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T3_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_PA
-								value = global.aoh_war_T3_ai_PB
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						set_variable = { global.aoh_war_T3_ai_cd = 6 }
-						aoh_war_T3_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = { country_exists = YUG }
-			YUG = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T3_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T3_is_incident = yes
-							NOT = { is_major = yes }
-							NOT = {
-								any_country = {
-									is_major = yes
-									OR = {
-										check_variable = {
-											var = aoh_lad_iv_T3
-											value = 2
-											compare = equals
-										}
-										has_guaranteed = YUG
-									}
-								}
-							}
-							ITA = { is_major = yes }
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=concede why=great_power"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_hold_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T3_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T3_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T3_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						aoh_war_T3_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T3_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T3_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T3_ai_PB
-								value = global.aoh_war_T3_ai_PA
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T3_ai_acted = 1 }
-						set_variable = { global.aoh_war_T3_ai_cd = 6 }
-						aoh_war_T3_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T3_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = ITA
-							value > 49
-						}
-						is_in_faction_with = ITA
-						has_guaranteed = ITA
-					}
-					aoh_war_T3_can_intervene_A = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=intervene_A why=great_power"
-					set_variable = { global.aoh_war_T3_ai_iv = 1 }
-					aoh_war_T3_intervene_A = yes
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T3_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = YUG
-							value > 49
-						}
-						is_in_faction_with = YUG
-						has_guaranteed = YUG
-					}
-					aoh_war_T3_can_intervene_B = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=intervene_B why=great_power"
-					set_variable = { global.aoh_war_T3_ai_iv = 1 }
-					aoh_war_T3_intervene_B = yes
-				}
-			}
-		}
-	}
-}
-aoh_war_T3_ai_answer_offer = {
-	if = {
-		limit = { has_war_support < 0.3 }
-		log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=answer_accept why=ws"
-		aoh_war_T3_rung_down = yes
-	}
-	else = { log = "AOH|ladder|ai|id=T3 tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
-}
-aoh_war_T5_ai_step = {
-	if = {
-		limit = {
-			OR = {
-				aoh_war_T5_is_running = yes
-				aoh_war_T5_is_incident = yes
-			}
-		}
-		set_variable = { global.aoh_war_T5_ai_acted = 0 }
-		set_variable = { global.aoh_war_T5_ai_iv = 0 }
-		if = {
-			limit = { aoh_war_T5_is_running = yes }
-			if = {
-				limit = {
-					NOT = {
-						check_variable = {
-							var = global.aoh_war_T5_ai_last
-							value = global.aoh_war_T5_rung
-							compare = equals
-						}
-					}
-				}
-				set_variable = { global.aoh_war_T5_ai_last = global.aoh_war_T5_rung }
-				set_variable = { global.aoh_war_T5_ai_rm = 0 }
-			}
-			else = {
-				add_to_variable = { global.aoh_war_T5_ai_rm = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T5_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T5_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T5_disputed_A = yes
-						aoh_war_T5_A_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T5_ai_one_A = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T5_ai_one_A = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T5_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T5_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T5_disputed_B = yes
-						aoh_war_T5_B_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T5_ai_one_B = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T5_ai_one_B = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T5_ai_cd
-						value = 0
-						compare = greater_than
-					}
-				}
-				add_to_variable = { global.aoh_war_T5_ai_cd = -1 }
-			}
-		}
-		if = {
-			limit = {
-				aoh_war_T5_is_running = yes
-				check_variable = {
-					var = global.aoh_war_T5_rung
-					value = 3
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T5_ai_cd
-					value = 0
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T5_months
-					value = 12
-					compare = greater_than_or_equals
-				}
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T5_ai_PA = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T5_L0_IRQ
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T5_A_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T5_ai_PA = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T5_ai_PA = 100 }
-				divide_variable = { global.aoh_war_T5_ai_PA = global.aoh_m_t }
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T5_ai_PB = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T5_L0_PER
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T5_B_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T5_ai_PB = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T5_ai_PB = 100 }
-				divide_variable = { global.aoh_war_T5_ai_PB = global.aoh_m_t }
-			}
-		}
-		if = {
-			limit = { country_exists = PER }
-			PER = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T5_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T5_is_incident = yes
-							NOT = { is_major = yes }
-							any_country = {
-								is_major = yes
-								OR = {
-									check_variable = {
-										var = aoh_lad_iv_T5
-										value = 2
-										compare = equals
-									}
-									has_guaranteed = IRQ
-									has_country_flag = aoh_war_T5_pre_guar_IRQ
-								}
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=backdown why=guarantor"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_backdown = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_incident = yes
-							aoh_war_T5_can_rung_up = yes
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=incident"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_hold_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T5_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_PA
-								value = global.aoh_war_T5_ai_PB
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						set_variable = { global.aoh_war_T5_ai_cd = 6 }
-						aoh_war_T5_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = { country_exists = IRQ }
-			IRQ = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T5_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T5_is_incident = yes
-							NOT = { is_major = yes }
-							NOT = {
-								any_country = {
-									is_major = yes
-									OR = {
-										check_variable = {
-											var = aoh_lad_iv_T5
-											value = 2
-											compare = equals
-										}
-										has_guaranteed = IRQ
-										has_country_flag = aoh_war_T5_pre_guar_IRQ
-									}
-								}
-							}
-							PER = { is_major = yes }
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=concede why=great_power"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_hold_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T5_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T5_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T5_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						aoh_war_T5_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T5_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T5_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T5_ai_PB
-								value = global.aoh_war_T5_ai_PA
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T5_ai_acted = 1 }
-						set_variable = { global.aoh_war_T5_ai_cd = 6 }
-						aoh_war_T5_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T5_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = PER
-							value > 49
-						}
-						is_in_faction_with = PER
-						has_guaranteed = PER
-					}
-					aoh_war_T5_can_intervene_A = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=intervene_A why=great_power"
-					set_variable = { global.aoh_war_T5_ai_iv = 1 }
-					aoh_war_T5_intervene_A = yes
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T5_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = IRQ
-							value > 49
-						}
-						is_in_faction_with = IRQ
-						has_guaranteed = IRQ
-						has_country_flag = aoh_war_T5_pre_guar_IRQ
-					}
-					aoh_war_T5_can_intervene_B = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=intervene_B why=great_power"
-					set_variable = { global.aoh_war_T5_ai_iv = 1 }
-					aoh_war_T5_intervene_B = yes
-				}
-			}
-		}
-	}
-}
-aoh_war_T5_ai_answer_offer = {
-	if = {
-		limit = { has_war_support < 0.3 }
-		log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=answer_accept why=ws"
-		aoh_war_T5_rung_down = yes
-	}
-	else = { log = "AOH|ladder|ai|id=T5 tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
-}
-aoh_war_T6_ai_step = {
-	if = {
-		limit = {
-			OR = {
-				aoh_war_T6_is_running = yes
-				aoh_war_T6_is_incident = yes
-			}
-		}
-		set_variable = { global.aoh_war_T6_ai_acted = 0 }
-		set_variable = { global.aoh_war_T6_ai_iv = 0 }
-		if = {
-			limit = { aoh_war_T6_is_running = yes }
-			if = {
-				limit = {
-					NOT = {
-						check_variable = {
-							var = global.aoh_war_T6_ai_last
-							value = global.aoh_war_T6_rung
-							compare = equals
-						}
-					}
-				}
-				set_variable = { global.aoh_war_T6_ai_last = global.aoh_war_T6_rung }
-				set_variable = { global.aoh_war_T6_ai_rm = 0 }
-			}
-			else = {
-				add_to_variable = { global.aoh_war_T6_ai_rm = 1 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T6_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T6_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T6_disputed_A = yes
-						aoh_war_T6_A_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T6_ai_one_A = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T6_ai_one_A = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T6_rung
-						value = 1
-						compare = greater_than_or_equals
-					}
-					check_variable = {
-						var = global.aoh_war_T6_rung
-						value = 2
-						compare = less_than_or_equals
-					}
-					any_state = {
-						aoh_war_T6_disputed_B = yes
-						aoh_war_T6_B_controls = yes
-					}
-				}
-				add_to_variable = { global.aoh_war_T6_ai_one_B = 1 }
-			}
-			else = {
-				set_variable = { global.aoh_war_T6_ai_one_B = 0 }
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_war_T6_ai_cd
-						value = 0
-						compare = greater_than
-					}
-				}
-				add_to_variable = { global.aoh_war_T6_ai_cd = -1 }
-			}
-		}
-		if = {
-			limit = {
-				aoh_war_T6_is_running = yes
-				check_variable = {
-					var = global.aoh_war_T6_rung
-					value = 3
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T6_ai_cd
-					value = 0
-					compare = equals
-				}
-				check_variable = {
-					var = global.aoh_war_T6_months
-					value = 12
-					compare = greater_than_or_equals
-				}
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T6_ai_PA = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T6_L0_CHL
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T6_A_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T6_ai_PA = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T6_ai_PA = 100 }
-				divide_variable = { global.aoh_war_T6_ai_PA = global.aoh_m_t }
-			}
-			set_variable = { global.aoh_m_n = 0 }
-			set_variable = { global.aoh_m_t = 0 }
-			set_variable = { global.aoh_war_T6_ai_PB = 0 }
-			for_each_scope_loop = {
-				array = global.aoh_war_T6_L0_ARG
-				add_to_variable = { global.aoh_m_t = 1 }
-				if = {
-					limit = { aoh_war_T6_B_controls = yes }
-					add_to_variable = { global.aoh_m_n = 1 }
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = global.aoh_m_t
-						value = 0
-						compare = greater_than
-					}
-				}
-				set_variable = { global.aoh_war_T6_ai_PB = global.aoh_m_n }
-				multiply_variable = { global.aoh_war_T6_ai_PB = 100 }
-				divide_variable = { global.aoh_war_T6_ai_PB = global.aoh_m_t }
-			}
-		}
-		if = {
-			limit = { country_exists = ARG }
-			ARG = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T6_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T6_is_incident = yes
-							NOT = { is_major = yes }
-							any_country = {
-								is_major = yes
-								OR = {
-									check_variable = {
-										var = aoh_lad_iv_T6
-										value = 2
-										compare = equals
-									}
-									has_guaranteed = CHL
-									has_country_flag = aoh_war_T6_pre_guar_CHL
-								}
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=backdown why=guarantor"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_backdown = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_incident = yes
-							aoh_war_T6_can_rung_up = yes
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=incident"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_hold_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T6_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_hold_A
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_ai_one_B
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_PA
-								value = global.aoh_war_T6_ai_PB
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						set_variable = { global.aoh_war_T6_ai_cd = 6 }
-						aoh_war_T6_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = { country_exists = CHL }
-			CHL = {
-				if = {
-					limit = {
-						is_ai = yes
-						check_variable = {
-							var = global.aoh_war_T6_ai_acted
-							value = 0
-							compare = equals
-						}
-					}
-					if = {
-						limit = {
-							aoh_war_T6_is_incident = yes
-							NOT = { is_major = yes }
-							NOT = {
-								any_country = {
-									is_major = yes
-									OR = {
-										check_variable = {
-											var = aoh_lad_iv_T6
-											value = 2
-											compare = equals
-										}
-										has_guaranteed = CHL
-										has_country_flag = aoh_war_T6_pre_guar_CHL
-									}
-								}
-							}
-							ARG = { is_major = yes }
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=concede why=great_power"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_hold_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=concede why=hold"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = less_than_or_equals
-							}
-							has_stability < 0.3
-							check_variable = {
-								var = global.aoh_war_T6_months
-								value = 6
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=concede why=stability"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_concede = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 1
-								compare = equals
-							}
-							NOT = { has_political_power < 75 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_hold_B
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_rm
-								value = 3
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=pat"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 2
-								compare = equals
-							}
-							NOT = { has_political_power < 125 }
-							aoh_war_T6_can_rung_up = yes
-							check_variable = {
-								var = global.aoh_war_T6_ai_one_A
-								value = 2
-								compare = greater_than_or_equals
-							}
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=rung_up why=enemy_holds"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						aoh_war_T6_rung_up = yes
-					}
-					else_if = {
-						limit = {
-							aoh_war_T6_is_running = yes
-							check_variable = {
-								var = global.aoh_war_T6_rung
-								value = 3
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_months
-								value = 12
-								compare = greater_than_or_equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_cd
-								value = 0
-								compare = equals
-							}
-							check_variable = {
-								var = global.aoh_war_T6_ai_PB
-								value = global.aoh_war_T6_ai_PA
-								compare = less_than
-							}
-							NOT = { has_political_power < 25 }
-						}
-						log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=offer why=losing"
-						set_variable = { global.aoh_war_T6_ai_acted = 1 }
-						set_variable = { global.aoh_war_T6_ai_cd = 6 }
-						aoh_war_T6_rung_down_offer = yes
-					}
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T6_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = ARG
-							value > 49
-						}
-						is_in_faction_with = ARG
-						has_guaranteed = ARG
-					}
-					aoh_war_T6_can_intervene_A = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=intervene_A why=great_power"
-					set_variable = { global.aoh_war_T6_ai_iv = 1 }
-					aoh_war_T6_intervene_A = yes
-				}
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T6_ai_iv
-					value = 0
-					compare = equals
-				}
-			}
-			random_country = {
-				limit = {
-					is_ai = yes
-					is_major = yes
-					NOT = { has_political_power < 100 }
-					NOT = { has_war_support < 0.25 }
-					OR = {
-						has_opinion = {
-							target = CHL
-							value > 49
-						}
-						is_in_faction_with = CHL
-						has_guaranteed = CHL
-						has_country_flag = aoh_war_T6_pre_guar_CHL
-					}
-					aoh_war_T6_can_intervene_B = yes
-				}
-				random = {
-					chance = 30
-					log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=intervene_B why=great_power"
-					set_variable = { global.aoh_war_T6_ai_iv = 1 }
-					aoh_war_T6_intervene_B = yes
-				}
-			}
-		}
-	}
-}
-aoh_war_T6_ai_answer_offer = {
-	if = {
-		limit = { has_war_support < 0.3 }
-		log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=answer_accept why=ws"
-		aoh_war_T6_rung_down = yes
-	}
-	else = { log = "AOH|ladder|ai|id=T6 tag=[THIS.GetTag] act=answer_refuse why=no_reason" }
-}
 aoh_ladder_ai_month = {
 	aoh_war_W11iR_ai_step = yes
 	aoh_war_W11e_ai_step = yes
@@ -42149,6 +39583,7 @@ aoh_ladder_ai_month = {
 	aoh_war_W11c_USA_ai_step = yes
 	aoh_war_W11b_GER_ai_step = yes
 	aoh_war_W11c_GER_ai_step = yes
+	aoh_war_WK_ITA_ai_step = yes
 	aoh_war_W4_ai_step = yes
 	aoh_war_W11k_ai_step = yes
 	aoh_war_W11k_USA_ai_step = yes
@@ -42185,9 +39620,4 @@ aoh_ladder_ai_month = {
 	aoh_war_W11j_GER_ai_step = yes
 	aoh_war_W11j_ITA_ai_step = yes
 	aoh_war_W11j_ENG_ai_step = yes
-	aoh_war_T1_ai_step = yes
-	aoh_war_T2_ai_step = yes
-	aoh_war_T3_ai_step = yes
-	aoh_war_T5_ai_step = yes
-	aoh_war_T6_ai_step = yes
 }

@@ -2680,6 +2680,94 @@ aoh_war_W11c_GER_incident_notice = {
 		}
 	}
 }
+aoh_war_WK_ITA_concede = {
+	if = {
+		limit = {
+			NOT = {
+				aoh_war_WK_ITA_is_running = yes
+				aoh_war_WK_ITA_is_incident = yes
+			}
+		}
+		log = "AOH|ladder|deny|id=WK_ITA act=concede by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = { aoh_war_WK_ITA_is_incident = yes }
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_WK_ITA_settled_UKR }
+			}
+			set_variable = { global.aoh_war_WK_ITA_lad_t = 1 }
+			log = "AOH|ladder|concede|id=WK_ITA by=[THIS.GetTag] rung=[?global.aoh_war_WK_ITA_rung]"
+			aoh_war_WK_ITA_settle_A_UKR = yes
+		}
+		else = { log = "AOH|ladder|deny|id=WK_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_rung
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
+		log = "AOH|ladder|deny|id=WK_ITA act=concede by=[THIS.GetTag] reason=rung"
+	}
+	else = {
+		if = {
+			limit = {
+				tag = UKR
+				NOT = { has_global_flag = aoh_war_WK_ITA_settled_UKR }
+			}
+			log = "AOH|ladder|concede|id=WK_ITA by=[THIS.GetTag] rung=[?global.aoh_war_WK_ITA_rung]"
+			aoh_war_WK_ITA_settle_A_UKR = yes
+		}
+		else_if = {
+			limit = { tag = ITA }
+			log = "AOH|ladder|concede|id=WK_ITA by=[THIS.GetTag] rung=[?global.aoh_war_WK_ITA_rung]"
+			aoh_war_WK_ITA_settle_B_ITA = yes
+		}
+		else = { log = "AOH|ladder|deny|id=WK_ITA act=concede by=[THIS.GetTag] reason=role" }
+	}
+}
+aoh_war_WK_ITA_backdown = {
+	if = {
+		limit = { aoh_war_WK_ITA_is_incident = no }
+		log = "AOH|ladder|deny|id=WK_ITA act=backdown by=[THIS.GetTag] reason=state"
+	}
+	else_if = {
+		limit = {
+			NOT = { tag = ITA }
+		}
+		log = "AOH|ladder|deny|id=WK_ITA act=backdown by=[THIS.GetTag] reason=role"
+	}
+	else = {
+		set_variable = { global.aoh_war_WK_ITA_lad_t = 0 }
+		log = "AOH|ladder|backdown|id=WK_ITA"
+		aoh_war_WK_ITA_settle_B_ITA = yes
+	}
+}
+aoh_war_WK_ITA_incident_notice = {
+	log = "AOH|ladder|incident|id=WK_ITA a=ITA b=UKR"
+	ITA = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.55 }
+		}
+	}
+	UKR = {
+		if = {
+			limit = {
+				exists = yes
+				is_ai = no
+			}
+			country_event = { id = aoh_ladder_core.56 }
+		}
+	}
+}
 aoh_war_W4_concede = {
 	if = {
 		limit = {
@@ -2755,7 +2843,7 @@ aoh_war_W4_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.55 }
+			country_event = { id = aoh_ladder_core.57 }
 		}
 	}
 	ENG = {
@@ -2764,7 +2852,7 @@ aoh_war_W4_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.56 }
+			country_event = { id = aoh_ladder_core.58 }
 		}
 	}
 }
@@ -2843,7 +2931,7 @@ aoh_war_W11k_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.57 }
+			country_event = { id = aoh_ladder_core.59 }
 		}
 	}
 	ENG = {
@@ -2852,7 +2940,7 @@ aoh_war_W11k_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.58 }
+			country_event = { id = aoh_ladder_core.60 }
 		}
 	}
 }
@@ -2931,7 +3019,7 @@ aoh_war_W11k_USA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.59 }
+			country_event = { id = aoh_ladder_core.61 }
 		}
 	}
 	USA = {
@@ -2940,7 +3028,7 @@ aoh_war_W11k_USA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.60 }
+			country_event = { id = aoh_ladder_core.62 }
 		}
 	}
 }
@@ -3019,7 +3107,7 @@ aoh_war_W11k_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.61 }
+			country_event = { id = aoh_ladder_core.63 }
 		}
 	}
 	FRA = {
@@ -3028,7 +3116,7 @@ aoh_war_W11k_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.62 }
+			country_event = { id = aoh_ladder_core.64 }
 		}
 	}
 }
@@ -3107,7 +3195,7 @@ aoh_war_W11k_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.63 }
+			country_event = { id = aoh_ladder_core.65 }
 		}
 	}
 	GER = {
@@ -3116,7 +3204,7 @@ aoh_war_W11k_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.64 }
+			country_event = { id = aoh_ladder_core.66 }
 		}
 	}
 }
@@ -3195,7 +3283,7 @@ aoh_war_W11k_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.65 }
+			country_event = { id = aoh_ladder_core.67 }
 		}
 	}
 	ITA = {
@@ -3204,7 +3292,7 @@ aoh_war_W11k_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.66 }
+			country_event = { id = aoh_ladder_core.68 }
 		}
 	}
 }
@@ -3334,7 +3422,7 @@ aoh_war_P8_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.67 }
+			country_event = { id = aoh_ladder_core.69 }
 		}
 	}
 	FIN = {
@@ -3343,7 +3431,7 @@ aoh_war_P8_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.68 }
+			country_event = { id = aoh_ladder_core.70 }
 		}
 	}
 }
@@ -3422,7 +3510,7 @@ aoh_war_W8U_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.69 }
+			country_event = { id = aoh_ladder_core.71 }
 		}
 	}
 	UKR = {
@@ -3431,7 +3519,7 @@ aoh_war_W8U_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.70 }
+			country_event = { id = aoh_ladder_core.72 }
 		}
 	}
 }
@@ -3510,7 +3598,7 @@ aoh_war_W8C_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.71 }
+			country_event = { id = aoh_ladder_core.73 }
 		}
 	}
 	CHI = {
@@ -3519,7 +3607,7 @@ aoh_war_W8C_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.72 }
+			country_event = { id = aoh_ladder_core.74 }
 		}
 	}
 }
@@ -3598,7 +3686,7 @@ aoh_war_W11g_UKR_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.73 }
+			country_event = { id = aoh_ladder_core.75 }
 		}
 	}
 	UKR = {
@@ -3607,7 +3695,7 @@ aoh_war_W11g_UKR_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.74 }
+			country_event = { id = aoh_ladder_core.76 }
 		}
 	}
 }
@@ -3686,7 +3774,7 @@ aoh_war_W11g_CHI_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.75 }
+			country_event = { id = aoh_ladder_core.77 }
 		}
 	}
 	CHI = {
@@ -3695,7 +3783,7 @@ aoh_war_W11g_CHI_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.76 }
+			country_event = { id = aoh_ladder_core.78 }
 		}
 	}
 }
@@ -3774,7 +3862,7 @@ aoh_war_W11h_UKR_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.77 }
+			country_event = { id = aoh_ladder_core.79 }
 		}
 	}
 	UKR = {
@@ -3783,7 +3871,7 @@ aoh_war_W11h_UKR_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.78 }
+			country_event = { id = aoh_ladder_core.80 }
 		}
 	}
 }
@@ -3862,7 +3950,7 @@ aoh_war_W11h_CHI_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.79 }
+			country_event = { id = aoh_ladder_core.81 }
 		}
 	}
 	CHI = {
@@ -3871,7 +3959,7 @@ aoh_war_W11h_CHI_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.80 }
+			country_event = { id = aoh_ladder_core.82 }
 		}
 	}
 }
@@ -3950,7 +4038,7 @@ aoh_war_W11f_SOV_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.81 }
+			country_event = { id = aoh_ladder_core.83 }
 		}
 	}
 	SOV = {
@@ -3959,7 +4047,7 @@ aoh_war_W11f_SOV_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.82 }
+			country_event = { id = aoh_ladder_core.84 }
 		}
 	}
 }
@@ -4038,7 +4126,7 @@ aoh_war_W11f_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.83 }
+			country_event = { id = aoh_ladder_core.85 }
 		}
 	}
 	GER = {
@@ -4047,7 +4135,7 @@ aoh_war_W11f_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.84 }
+			country_event = { id = aoh_ladder_core.86 }
 		}
 	}
 }
@@ -4126,7 +4214,7 @@ aoh_war_W11f_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.85 }
+			country_event = { id = aoh_ladder_core.87 }
 		}
 	}
 	FRA = {
@@ -4135,7 +4223,7 @@ aoh_war_W11f_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.86 }
+			country_event = { id = aoh_ladder_core.88 }
 		}
 	}
 }
@@ -4214,7 +4302,7 @@ aoh_war_W11f_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.87 }
+			country_event = { id = aoh_ladder_core.89 }
 		}
 	}
 	ITA = {
@@ -4223,7 +4311,7 @@ aoh_war_W11f_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.88 }
+			country_event = { id = aoh_ladder_core.90 }
 		}
 	}
 }
@@ -4319,7 +4407,7 @@ aoh_war_P4_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.89 }
+			country_event = { id = aoh_ladder_core.91 }
 		}
 	}
 	ROM = {
@@ -4328,7 +4416,7 @@ aoh_war_P4_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.90 }
+			country_event = { id = aoh_ladder_core.92 }
 		}
 	}
 }
@@ -4407,7 +4495,7 @@ aoh_war_P4C_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.91 }
+			country_event = { id = aoh_ladder_core.93 }
 		}
 	}
 	BUL = {
@@ -4416,7 +4504,7 @@ aoh_war_P4C_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.92 }
+			country_event = { id = aoh_ladder_core.94 }
 		}
 	}
 }
@@ -4495,7 +4583,7 @@ aoh_war_P5_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.93 }
+			country_event = { id = aoh_ladder_core.95 }
 		}
 	}
 	HUN = {
@@ -4504,7 +4592,7 @@ aoh_war_P5_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.94 }
+			country_event = { id = aoh_ladder_core.96 }
 		}
 	}
 }
@@ -4583,7 +4671,7 @@ aoh_war_P5U_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.95 }
+			country_event = { id = aoh_ladder_core.97 }
 		}
 	}
 	HUN = {
@@ -4592,7 +4680,7 @@ aoh_war_P5U_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.96 }
+			country_event = { id = aoh_ladder_core.98 }
 		}
 	}
 }
@@ -4671,7 +4759,7 @@ aoh_war_P6a_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.97 }
+			country_event = { id = aoh_ladder_core.99 }
 		}
 	}
 	POL = {
@@ -4680,7 +4768,7 @@ aoh_war_P6a_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.98 }
+			country_event = { id = aoh_ladder_core.100 }
 		}
 	}
 }
@@ -4698,12 +4786,12 @@ aoh_war_P6aU_concede = {
 		limit = { aoh_war_P6aU_is_incident = yes }
 		if = {
 			limit = {
-				tag = POL
-				NOT = { has_global_flag = aoh_war_P6aU_settled_POL }
+				tag = TUR
+				NOT = { has_global_flag = aoh_war_P6aU_settled_TUR }
 			}
 			set_variable = { global.aoh_war_P6aU_lad_t = 1 }
 			log = "AOH|ladder|concede|id=P6aU by=[THIS.GetTag] rung=[?global.aoh_war_P6aU_rung]"
-			aoh_war_P6aU_settle_A_POL = yes
+			aoh_war_P6aU_settle_A_TUR = yes
 		}
 		else = { log = "AOH|ladder|deny|id=P6aU act=concede by=[THIS.GetTag] reason=role" }
 	}
@@ -4720,11 +4808,11 @@ aoh_war_P6aU_concede = {
 	else = {
 		if = {
 			limit = {
-				tag = POL
-				NOT = { has_global_flag = aoh_war_P6aU_settled_POL }
+				tag = TUR
+				NOT = { has_global_flag = aoh_war_P6aU_settled_TUR }
 			}
 			log = "AOH|ladder|concede|id=P6aU by=[THIS.GetTag] rung=[?global.aoh_war_P6aU_rung]"
-			aoh_war_P6aU_settle_A_POL = yes
+			aoh_war_P6aU_settle_A_TUR = yes
 		}
 		else_if = {
 			limit = { tag = UKR }
@@ -4752,23 +4840,23 @@ aoh_war_P6aU_backdown = {
 	}
 }
 aoh_war_P6aU_incident_notice = {
-	log = "AOH|ladder|incident|id=P6aU a=UKR b=POL"
+	log = "AOH|ladder|incident|id=P6aU a=UKR b=TUR"
 	UKR = {
 		if = {
 			limit = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.99 }
+			country_event = { id = aoh_ladder_core.101 }
 		}
 	}
-	POL = {
+	TUR = {
 		if = {
 			limit = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.100 }
+			country_event = { id = aoh_ladder_core.102 }
 		}
 	}
 }
@@ -4847,7 +4935,7 @@ aoh_war_BALK_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.101 }
+			country_event = { id = aoh_ladder_core.103 }
 		}
 	}
 	ITA = {
@@ -4856,7 +4944,7 @@ aoh_war_BALK_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.102 }
+			country_event = { id = aoh_ladder_core.104 }
 		}
 	}
 }
@@ -4935,7 +5023,7 @@ aoh_war_W7_SOV_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.103 }
+			country_event = { id = aoh_ladder_core.105 }
 		}
 	}
 	SOV = {
@@ -4944,7 +5032,7 @@ aoh_war_W7_SOV_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.104 }
+			country_event = { id = aoh_ladder_core.106 }
 		}
 	}
 }
@@ -5023,7 +5111,7 @@ aoh_war_W9A_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.105 }
+			country_event = { id = aoh_ladder_core.107 }
 		}
 	}
 	UKR = {
@@ -5032,7 +5120,7 @@ aoh_war_W9A_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.106 }
+			country_event = { id = aoh_ladder_core.108 }
 		}
 	}
 }
@@ -5111,7 +5199,7 @@ aoh_war_W9A_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.107 }
+			country_event = { id = aoh_ladder_core.109 }
 		}
 	}
 	UKR = {
@@ -5120,7 +5208,7 @@ aoh_war_W9A_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.108 }
+			country_event = { id = aoh_ladder_core.110 }
 		}
 	}
 }
@@ -5199,7 +5287,7 @@ aoh_war_W9A_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.109 }
+			country_event = { id = aoh_ladder_core.111 }
 		}
 	}
 	UKR = {
@@ -5208,7 +5296,7 @@ aoh_war_W9A_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.110 }
+			country_event = { id = aoh_ladder_core.112 }
 		}
 	}
 }
@@ -5287,7 +5375,7 @@ aoh_war_W9B_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.111 }
+			country_event = { id = aoh_ladder_core.113 }
 		}
 	}
 	USA = {
@@ -5296,7 +5384,7 @@ aoh_war_W9B_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.112 }
+			country_event = { id = aoh_ladder_core.114 }
 		}
 	}
 }
@@ -5375,7 +5463,7 @@ aoh_war_W9B_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.113 }
+			country_event = { id = aoh_ladder_core.115 }
 		}
 	}
 	USA = {
@@ -5384,7 +5472,7 @@ aoh_war_W9B_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.114 }
+			country_event = { id = aoh_ladder_core.116 }
 		}
 	}
 }
@@ -5463,7 +5551,7 @@ aoh_war_W9B_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.115 }
+			country_event = { id = aoh_ladder_core.117 }
 		}
 	}
 	USA = {
@@ -5472,7 +5560,7 @@ aoh_war_W9B_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.116 }
+			country_event = { id = aoh_ladder_core.118 }
 		}
 	}
 }
@@ -5551,7 +5639,7 @@ aoh_war_W9B_ENG_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.117 }
+			country_event = { id = aoh_ladder_core.119 }
 		}
 	}
 	USA = {
@@ -5560,7 +5648,7 @@ aoh_war_W9B_ENG_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.118 }
+			country_event = { id = aoh_ladder_core.120 }
 		}
 	}
 }
@@ -5639,7 +5727,7 @@ aoh_war_W11j_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.119 }
+			country_event = { id = aoh_ladder_core.121 }
 		}
 	}
 	FRA = {
@@ -5648,7 +5736,7 @@ aoh_war_W11j_FRA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.120 }
+			country_event = { id = aoh_ladder_core.122 }
 		}
 	}
 }
@@ -5727,7 +5815,7 @@ aoh_war_W11j_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.121 }
+			country_event = { id = aoh_ladder_core.123 }
 		}
 	}
 	GER = {
@@ -5736,7 +5824,7 @@ aoh_war_W11j_GER_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.122 }
+			country_event = { id = aoh_ladder_core.124 }
 		}
 	}
 }
@@ -5815,7 +5903,7 @@ aoh_war_W11j_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.123 }
+			country_event = { id = aoh_ladder_core.125 }
 		}
 	}
 	ITA = {
@@ -5824,7 +5912,7 @@ aoh_war_W11j_ITA_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.124 }
+			country_event = { id = aoh_ladder_core.126 }
 		}
 	}
 }
@@ -5903,7 +5991,7 @@ aoh_war_W11j_ENG_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.125 }
+			country_event = { id = aoh_ladder_core.127 }
 		}
 	}
 	ENG = {
@@ -5912,464 +6000,7 @@ aoh_war_W11j_ENG_incident_notice = {
 				exists = yes
 				is_ai = no
 			}
-			country_event = { id = aoh_ladder_core.126 }
-		}
-	}
-}
-aoh_war_T1_concede = {
-	if = {
-		limit = {
-			NOT = {
-				aoh_war_T1_is_running = yes
-				aoh_war_T1_is_incident = yes
-			}
-		}
-		log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = { aoh_war_T1_is_incident = yes }
-		if = {
-			limit = {
-				tag = CZE
-				NOT = { has_global_flag = aoh_war_T1_settled_CZE }
-			}
-			set_variable = { global.aoh_war_T1_lad_t = 1 }
-			log = "AOH|ladder|concede|id=T1 by=[THIS.GetTag] rung=[?global.aoh_war_T1_rung]"
-			aoh_war_T1_settle_A_CZE = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=role" }
-	}
-	else_if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T1_rung
-				value = 3
-				compare = greater_than_or_equals
-			}
-		}
-		log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=rung"
-	}
-	else = {
-		if = {
-			limit = {
-				tag = CZE
-				NOT = { has_global_flag = aoh_war_T1_settled_CZE }
-			}
-			log = "AOH|ladder|concede|id=T1 by=[THIS.GetTag] rung=[?global.aoh_war_T1_rung]"
-			aoh_war_T1_settle_A_CZE = yes
-		}
-		else_if = {
-			limit = { tag = GER }
-			log = "AOH|ladder|concede|id=T1 by=[THIS.GetTag] rung=[?global.aoh_war_T1_rung]"
-			aoh_war_T1_settle_B_GER = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T1 act=concede by=[THIS.GetTag] reason=role" }
-	}
-}
-aoh_war_T1_backdown = {
-	if = {
-		limit = { aoh_war_T1_is_incident = no }
-		log = "AOH|ladder|deny|id=T1 act=backdown by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = {
-			NOT = { tag = GER }
-		}
-		log = "AOH|ladder|deny|id=T1 act=backdown by=[THIS.GetTag] reason=role"
-	}
-	else = {
-		set_variable = { global.aoh_war_T1_lad_t = 0 }
-		log = "AOH|ladder|backdown|id=T1"
-		aoh_war_T1_settle_B_GER = yes
-	}
-}
-aoh_war_T1_incident_notice = {
-	log = "AOH|ladder|incident|id=T1 a=GER b=CZE"
-	GER = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.127 }
-		}
-	}
-	CZE = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
 			country_event = { id = aoh_ladder_core.128 }
-		}
-	}
-}
-aoh_war_T2_concede = {
-	if = {
-		limit = {
-			NOT = {
-				aoh_war_T2_is_running = yes
-				aoh_war_T2_is_incident = yes
-			}
-		}
-		log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = { aoh_war_T2_is_incident = yes }
-		if = {
-			limit = {
-				tag = LIT
-				NOT = { has_global_flag = aoh_war_T2_settled_LIT }
-			}
-			set_variable = { global.aoh_war_T2_lad_t = 1 }
-			log = "AOH|ladder|concede|id=T2 by=[THIS.GetTag] rung=[?global.aoh_war_T2_rung]"
-			aoh_war_T2_settle_A_LIT = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=role" }
-	}
-	else_if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T2_rung
-				value = 3
-				compare = greater_than_or_equals
-			}
-		}
-		log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=rung"
-	}
-	else = {
-		if = {
-			limit = {
-				tag = LIT
-				NOT = { has_global_flag = aoh_war_T2_settled_LIT }
-			}
-			log = "AOH|ladder|concede|id=T2 by=[THIS.GetTag] rung=[?global.aoh_war_T2_rung]"
-			aoh_war_T2_settle_A_LIT = yes
-		}
-		else_if = {
-			limit = { tag = POL }
-			log = "AOH|ladder|concede|id=T2 by=[THIS.GetTag] rung=[?global.aoh_war_T2_rung]"
-			aoh_war_T2_settle_B_POL = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T2 act=concede by=[THIS.GetTag] reason=role" }
-	}
-}
-aoh_war_T2_backdown = {
-	if = {
-		limit = { aoh_war_T2_is_incident = no }
-		log = "AOH|ladder|deny|id=T2 act=backdown by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = {
-			NOT = { tag = POL }
-		}
-		log = "AOH|ladder|deny|id=T2 act=backdown by=[THIS.GetTag] reason=role"
-	}
-	else = {
-		set_variable = { global.aoh_war_T2_lad_t = 0 }
-		log = "AOH|ladder|backdown|id=T2"
-		aoh_war_T2_settle_B_POL = yes
-	}
-}
-aoh_war_T2_incident_notice = {
-	log = "AOH|ladder|incident|id=T2 a=POL b=LIT"
-	POL = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.129 }
-		}
-	}
-	LIT = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.130 }
-		}
-	}
-}
-aoh_war_T3_concede = {
-	if = {
-		limit = {
-			NOT = {
-				aoh_war_T3_is_running = yes
-				aoh_war_T3_is_incident = yes
-			}
-		}
-		log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = { aoh_war_T3_is_incident = yes }
-		if = {
-			limit = {
-				tag = YUG
-				NOT = { has_global_flag = aoh_war_T3_settled_YUG }
-			}
-			set_variable = { global.aoh_war_T3_lad_t = 1 }
-			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
-			aoh_war_T3_settle_A_YUG = yes
-		}
-		else_if = {
-			limit = {
-				tag = ALB
-				NOT = { has_global_flag = aoh_war_T3_settled_ALB }
-			}
-			set_variable = { global.aoh_war_T3_lad_t = 1 }
-			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
-			aoh_war_T3_settle_A_ALB = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=role" }
-	}
-	else_if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T3_rung
-				value = 3
-				compare = greater_than_or_equals
-			}
-		}
-		log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=rung"
-	}
-	else = {
-		if = {
-			limit = {
-				tag = YUG
-				NOT = { has_global_flag = aoh_war_T3_settled_YUG }
-			}
-			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
-			aoh_war_T3_settle_A_YUG = yes
-		}
-		else_if = {
-			limit = {
-				tag = ALB
-				NOT = { has_global_flag = aoh_war_T3_settled_ALB }
-			}
-			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
-			aoh_war_T3_settle_A_ALB = yes
-		}
-		else_if = {
-			limit = { tag = ITA }
-			log = "AOH|ladder|concede|id=T3 by=[THIS.GetTag] rung=[?global.aoh_war_T3_rung]"
-			aoh_war_T3_settle_B_ITA = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T3 act=concede by=[THIS.GetTag] reason=role" }
-	}
-}
-aoh_war_T3_backdown = {
-	if = {
-		limit = { aoh_war_T3_is_incident = no }
-		log = "AOH|ladder|deny|id=T3 act=backdown by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = {
-			NOT = { tag = ITA }
-		}
-		log = "AOH|ladder|deny|id=T3 act=backdown by=[THIS.GetTag] reason=role"
-	}
-	else = {
-		set_variable = { global.aoh_war_T3_lad_t = 0 }
-		log = "AOH|ladder|backdown|id=T3"
-		aoh_war_T3_settle_B_ITA = yes
-	}
-}
-aoh_war_T3_incident_notice = {
-	log = "AOH|ladder|incident|id=T3 a=ITA b=YUG"
-	ITA = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.131 }
-		}
-	}
-	YUG = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.132 }
-		}
-	}
-}
-aoh_war_T5_concede = {
-	if = {
-		limit = {
-			NOT = {
-				aoh_war_T5_is_running = yes
-				aoh_war_T5_is_incident = yes
-			}
-		}
-		log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = { aoh_war_T5_is_incident = yes }
-		if = {
-			limit = {
-				tag = IRQ
-				NOT = { has_global_flag = aoh_war_T5_settled_IRQ }
-			}
-			set_variable = { global.aoh_war_T5_lad_t = 1 }
-			log = "AOH|ladder|concede|id=T5 by=[THIS.GetTag] rung=[?global.aoh_war_T5_rung]"
-			aoh_war_T5_settle_A_IRQ = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=role" }
-	}
-	else_if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T5_rung
-				value = 3
-				compare = greater_than_or_equals
-			}
-		}
-		log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=rung"
-	}
-	else = {
-		if = {
-			limit = {
-				tag = IRQ
-				NOT = { has_global_flag = aoh_war_T5_settled_IRQ }
-			}
-			log = "AOH|ladder|concede|id=T5 by=[THIS.GetTag] rung=[?global.aoh_war_T5_rung]"
-			aoh_war_T5_settle_A_IRQ = yes
-		}
-		else_if = {
-			limit = { tag = PER }
-			log = "AOH|ladder|concede|id=T5 by=[THIS.GetTag] rung=[?global.aoh_war_T5_rung]"
-			aoh_war_T5_settle_B_PER = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T5 act=concede by=[THIS.GetTag] reason=role" }
-	}
-}
-aoh_war_T5_backdown = {
-	if = {
-		limit = { aoh_war_T5_is_incident = no }
-		log = "AOH|ladder|deny|id=T5 act=backdown by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = {
-			NOT = { tag = PER }
-		}
-		log = "AOH|ladder|deny|id=T5 act=backdown by=[THIS.GetTag] reason=role"
-	}
-	else = {
-		set_variable = { global.aoh_war_T5_lad_t = 0 }
-		log = "AOH|ladder|backdown|id=T5"
-		aoh_war_T5_settle_B_PER = yes
-	}
-}
-aoh_war_T5_incident_notice = {
-	log = "AOH|ladder|incident|id=T5 a=PER b=IRQ"
-	PER = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.133 }
-		}
-	}
-	IRQ = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.134 }
-		}
-	}
-}
-aoh_war_T6_concede = {
-	if = {
-		limit = {
-			NOT = {
-				aoh_war_T6_is_running = yes
-				aoh_war_T6_is_incident = yes
-			}
-		}
-		log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = { aoh_war_T6_is_incident = yes }
-		if = {
-			limit = {
-				tag = CHL
-				NOT = { has_global_flag = aoh_war_T6_settled_CHL }
-			}
-			set_variable = { global.aoh_war_T6_lad_t = 1 }
-			log = "AOH|ladder|concede|id=T6 by=[THIS.GetTag] rung=[?global.aoh_war_T6_rung]"
-			aoh_war_T6_settle_A_CHL = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=role" }
-	}
-	else_if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T6_rung
-				value = 3
-				compare = greater_than_or_equals
-			}
-		}
-		log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=rung"
-	}
-	else = {
-		if = {
-			limit = {
-				tag = CHL
-				NOT = { has_global_flag = aoh_war_T6_settled_CHL }
-			}
-			log = "AOH|ladder|concede|id=T6 by=[THIS.GetTag] rung=[?global.aoh_war_T6_rung]"
-			aoh_war_T6_settle_A_CHL = yes
-		}
-		else_if = {
-			limit = { tag = ARG }
-			log = "AOH|ladder|concede|id=T6 by=[THIS.GetTag] rung=[?global.aoh_war_T6_rung]"
-			aoh_war_T6_settle_B_ARG = yes
-		}
-		else = { log = "AOH|ladder|deny|id=T6 act=concede by=[THIS.GetTag] reason=role" }
-	}
-}
-aoh_war_T6_backdown = {
-	if = {
-		limit = { aoh_war_T6_is_incident = no }
-		log = "AOH|ladder|deny|id=T6 act=backdown by=[THIS.GetTag] reason=state"
-	}
-	else_if = {
-		limit = {
-			NOT = { tag = ARG }
-		}
-		log = "AOH|ladder|deny|id=T6 act=backdown by=[THIS.GetTag] reason=role"
-	}
-	else = {
-		set_variable = { global.aoh_war_T6_lad_t = 0 }
-		log = "AOH|ladder|backdown|id=T6"
-		aoh_war_T6_settle_B_ARG = yes
-	}
-}
-aoh_war_T6_incident_notice = {
-	log = "AOH|ladder|incident|id=T6 a=ARG b=CHL"
-	ARG = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.135 }
-		}
-	}
-	CHL = {
-		if = {
-			limit = {
-				exists = yes
-				is_ai = no
-			}
-			country_event = { id = aoh_ladder_core.136 }
 		}
 	}
 }

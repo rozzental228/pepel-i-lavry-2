@@ -1432,6 +1432,58 @@ aoh_war_W11c_GER_can_rung_up = {
 		}
 	}
 }
+aoh_war_WK_ITA_can_rung_up = {
+	OR = {
+		tag = ITA
+		tag = UKR
+	}
+	OR = {
+		check_variable = {
+			var = global.aoh_war_WK_ITA_state
+			value = 1
+			compare = equals
+		}
+		check_variable = {
+			var = global.aoh_war_WK_ITA_state
+			value = 2
+			compare = equals
+		}
+	}
+	check_variable = {
+		var = global.aoh_war_WK_ITA_rung
+		value = 3
+		compare = less_than
+	}
+	OR = {
+		AND = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_rung
+				value = 0
+				compare = equals
+			}
+			has_political_power > 24.99
+			has_war_support > 0.1499
+		}
+		AND = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_rung
+				value = 1
+				compare = equals
+			}
+			has_political_power > 49.99
+			has_war_support > 0.2999
+		}
+		AND = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_rung
+				value = 2
+				compare = equals
+			}
+			has_political_power > 99.99
+			has_war_support > 0.4999
+		}
+	}
+}
 aoh_war_W4_can_rung_up = {
 	OR = {
 		tag = PAL
@@ -2591,7 +2643,7 @@ aoh_war_P6a_can_rung_up = {
 aoh_war_P6aU_can_rung_up = {
 	OR = {
 		tag = UKR
-		tag = POL
+		tag = TUR
 	}
 	OR = {
 		check_variable = {
@@ -3107,18 +3159,9 @@ aoh_war_W9B_ITA_can_rung_up = {
 aoh_war_W9B_ENG_can_rung_up = {
 	OR = {
 		tag = ENG
-		AND = {
-			tag = FRA
-			has_global_flag = aoh_war_W9B_ENG_joined_FRA
-		}
-		AND = {
-			tag = GER
-			has_global_flag = aoh_war_W9B_ENG_joined_GER
-		}
-		AND = {
-			tag = ITA
-			has_global_flag = aoh_war_W9B_ENG_joined_ITA
-		}
+		tag = FRA
+		tag = GER
+		tag = ITA
 		tag = USA
 	}
 	OR = {
@@ -3368,268 +3411,6 @@ aoh_war_W11j_ENG_can_rung_up = {
 		AND = {
 			check_variable = {
 				var = global.aoh_war_W11j_ENG_rung
-				value = 2
-				compare = equals
-			}
-			has_political_power > 99.99
-			has_war_support > 0.4999
-		}
-	}
-}
-aoh_war_T1_can_rung_up = {
-	OR = {
-		tag = GER
-		tag = CZE
-	}
-	OR = {
-		check_variable = {
-			var = global.aoh_war_T1_state
-			value = 1
-			compare = equals
-		}
-		check_variable = {
-			var = global.aoh_war_T1_state
-			value = 2
-			compare = equals
-		}
-	}
-	check_variable = {
-		var = global.aoh_war_T1_rung
-		value = 3
-		compare = less_than
-	}
-	OR = {
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T1_rung
-				value = 0
-				compare = equals
-			}
-			has_political_power > 24.99
-			has_war_support > 0.1499
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T1_rung
-				value = 1
-				compare = equals
-			}
-			has_political_power > 49.99
-			has_war_support > 0.2999
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T1_rung
-				value = 2
-				compare = equals
-			}
-			has_political_power > 99.99
-			has_war_support > 0.4999
-		}
-	}
-}
-aoh_war_T2_can_rung_up = {
-	OR = {
-		tag = POL
-		tag = LIT
-	}
-	OR = {
-		check_variable = {
-			var = global.aoh_war_T2_state
-			value = 1
-			compare = equals
-		}
-		check_variable = {
-			var = global.aoh_war_T2_state
-			value = 2
-			compare = equals
-		}
-	}
-	check_variable = {
-		var = global.aoh_war_T2_rung
-		value = 3
-		compare = less_than
-	}
-	OR = {
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T2_rung
-				value = 0
-				compare = equals
-			}
-			has_political_power > 24.99
-			has_war_support > 0.1499
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T2_rung
-				value = 1
-				compare = equals
-			}
-			has_political_power > 49.99
-			has_war_support > 0.2999
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T2_rung
-				value = 2
-				compare = equals
-			}
-			has_political_power > 99.99
-			has_war_support > 0.4999
-		}
-	}
-}
-aoh_war_T3_can_rung_up = {
-	OR = {
-		tag = ITA
-		tag = HUN
-		tag = YUG
-		tag = ALB
-	}
-	OR = {
-		check_variable = {
-			var = global.aoh_war_T3_state
-			value = 1
-			compare = equals
-		}
-		check_variable = {
-			var = global.aoh_war_T3_state
-			value = 2
-			compare = equals
-		}
-	}
-	check_variable = {
-		var = global.aoh_war_T3_rung
-		value = 3
-		compare = less_than
-	}
-	OR = {
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T3_rung
-				value = 0
-				compare = equals
-			}
-			has_political_power > 24.99
-			has_war_support > 0.1499
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T3_rung
-				value = 1
-				compare = equals
-			}
-			has_political_power > 49.99
-			has_war_support > 0.2999
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T3_rung
-				value = 2
-				compare = equals
-			}
-			has_political_power > 99.99
-			has_war_support > 0.4999
-		}
-	}
-}
-aoh_war_T5_can_rung_up = {
-	OR = {
-		tag = PER
-		tag = IRQ
-	}
-	OR = {
-		check_variable = {
-			var = global.aoh_war_T5_state
-			value = 1
-			compare = equals
-		}
-		check_variable = {
-			var = global.aoh_war_T5_state
-			value = 2
-			compare = equals
-		}
-	}
-	check_variable = {
-		var = global.aoh_war_T5_rung
-		value = 3
-		compare = less_than
-	}
-	OR = {
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T5_rung
-				value = 0
-				compare = equals
-			}
-			has_political_power > 24.99
-			has_war_support > 0.1499
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T5_rung
-				value = 1
-				compare = equals
-			}
-			has_political_power > 49.99
-			has_war_support > 0.2999
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T5_rung
-				value = 2
-				compare = equals
-			}
-			has_political_power > 99.99
-			has_war_support > 0.4999
-		}
-	}
-}
-aoh_war_T6_can_rung_up = {
-	OR = {
-		tag = ARG
-		tag = CHL
-	}
-	OR = {
-		check_variable = {
-			var = global.aoh_war_T6_state
-			value = 1
-			compare = equals
-		}
-		check_variable = {
-			var = global.aoh_war_T6_state
-			value = 2
-			compare = equals
-		}
-	}
-	check_variable = {
-		var = global.aoh_war_T6_rung
-		value = 3
-		compare = less_than
-	}
-	OR = {
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T6_rung
-				value = 0
-				compare = equals
-			}
-			has_political_power > 24.99
-			has_war_support > 0.1499
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T6_rung
-				value = 1
-				compare = equals
-			}
-			has_political_power > 49.99
-			has_war_support > 0.2999
-		}
-		AND = {
-			check_variable = {
-				var = global.aoh_war_T6_rung
 				value = 2
 				compare = equals
 			}

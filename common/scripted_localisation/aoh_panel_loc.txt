@@ -1379,6 +1379,652 @@ defined_text = {
 	text = { localization_key = GFX_focus_CHI_clique_free }
 }
 defined_text = {
+	name = aoh_pn_CHI_tea_water_img
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 97.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_20
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 92.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_19
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 87.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_18
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 82.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_17
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 77.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_16
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 72.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_15
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 67.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_14
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 62.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_13
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 57.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_12
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 52.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_11
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 47.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 42.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_09
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 37.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_08
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 32.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_07
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 27.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_06
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 22.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_05
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 17.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_04
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 12.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_03
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 7.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_02
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_water
+				value = 2.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_01
+	}
+	text = { localization_key = GFX_aoh_pn_meter_00 }
+}
+defined_text = {
+	name = aoh_pn_CHI_tea_fire_img
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 97.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_20
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 92.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_19
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 87.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_18
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 82.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_17
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 77.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_16
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 72.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_15
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 67.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_14
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 62.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_13
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 57.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_12
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 52.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_11
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 47.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 42.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_09
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 37.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_08
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 32.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_07
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 27.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_06
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 22.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_05
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 17.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_04
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 12.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_03
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 7.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_02
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_fire
+				value = 2.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_01
+	}
+	text = { localization_key = GFX_aoh_pn_meter_00 }
+}
+defined_text = {
+	name = aoh_pn_CHI_tea_wind_img
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 97.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_20
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 92.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_19
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 87.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_18
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 82.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_17
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 77.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_16
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 72.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_15
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 67.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_14
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 62.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_13
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 57.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_12
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 52.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_11
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 47.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_10
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 42.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_09
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 37.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_08
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 32.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_07
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 27.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_06
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 22.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_05
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 17.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_04
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 12.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_03
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 7.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_02
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_wind
+				value = 2.5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = GFX_aoh_pn_meter_01
+	}
+	text = { localization_key = GFX_aoh_pn_meter_00 }
+}
+defined_text = {
+	name = aoh_pn_CHI_tea_brew_st
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_state
+				value = 0
+				compare = equals
+			}
+		}
+		localization_key = CHI_tea_st_0
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_state
+				value = 1
+				compare = equals
+			}
+		}
+		localization_key = CHI_tea_st_1
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				var = CHI_tea_state
+				value = 2
+				compare = equals
+			}
+		}
+		localization_key = CHI_tea_st_2
+	}
+	text = { localization_key = CHI_tea_st_0 }
+}
+defined_text = {
 	name = aoh_pn_ENG_crown_parl_img
 	text = {
 		trigger = {

@@ -132,6 +132,40 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = CHI_tea_3_1_no_sugar
+		icon = GFX_focus_CHI_tea_3_1_no_sugar
+		x = 29
+		y = 0
+		cost = 6
+		allow_branch = { has_country_flag = CHI_path_tea }
+		available = { has_country_flag = CHI_path_tea }
+		completion_reward = {
+			country_event = aoh_chi.9223
+			add_to_variable = { CHI_tea_water = 3 }
+			clamp_variable = {
+				var = CHI_tea_water
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				NOT = { has_stability < 0.55 }
+			}
+			modifier = {
+				factor = 0.5
+				has_stability < 0.35
+			}
+		}
+	}
+	focus = {
 		id = CHI_3_2a_qin_new_wall
 		icon = GFX_goal_generic_fortify_city
 		x = 4
@@ -302,6 +336,151 @@ focus_tree = {
 			modifier = {
 				factor = 1.2
 				has_war = yes
+			}
+		}
+	}
+	focus = {
+		id = CHI_tea_3_2_bag_capitalism
+		icon = GFX_focus_CHI_tea_3_2_bag_capitalism
+		x = 28
+		y = 1
+		cost = 6
+		prerequisite = { focus = CHI_tea_3_1_no_sugar }
+		mutually_exclusive = { focus = CHI_tea_3_3_tea_cavalry }
+		allow_branch = { has_country_flag = CHI_path_tea }
+		available = { has_country_flag = CHI_path_tea }
+		completion_reward = {
+			set_country_flag = CHI_tea_bag_market
+			add_political_power = 30
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = CHI_tea_fa_bag_economy
+			add_to_variable = { CHI_tea_wind = 10 }
+			clamp_variable = {
+				var = CHI_tea_wind
+				min = 0
+				max = 100
+			}
+			add_to_variable = { CHI_tea_water = -4 }
+			clamp_variable = {
+				var = CHI_tea_water
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+			if = {
+				limit = { has_country_flag = CHI_tea_sugar_secret }
+				add_stability = -0.02
+				add_to_variable = { CHI_tea_fire = -3 }
+				clamp_variable = {
+					var = CHI_tea_fire
+					min = 0
+					max = 100
+				}
+				CHI_tea_panel_recalc = yes
+			}
+			if = {
+				limit = { has_country_flag = CHI_tea_sugar_feast }
+				add_stability = 0.02
+			}
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				NOT = { has_stability < 0.55 }
+			}
+			modifier = {
+				factor = 0.5
+				has_stability < 0.35
+			}
+		}
+	}
+	focus = {
+		id = CHI_tea_3_3_tea_cavalry
+		icon = GFX_focus_CHI_tea_3_3_tea_cavalry
+		x = 30
+		y = 1
+		cost = 6
+		prerequisite = { focus = CHI_tea_3_1_no_sugar }
+		mutually_exclusive = { focus = CHI_tea_3_2_bag_capitalism }
+		allow_branch = { has_country_flag = CHI_path_tea }
+		available = { has_country_flag = CHI_path_tea }
+		completion_reward = {
+			set_country_flag = CHI_tea_cavalry_raised
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_war_support = 0.04
+			add_ideas = CHI_tea_fa_tea_cavalry
+			add_to_variable = { CHI_tea_fire = 10 }
+			clamp_variable = {
+				var = CHI_tea_fire
+				min = 0
+				max = 100
+			}
+			add_to_variable = { CHI_tea_wind = -3 }
+			clamp_variable = {
+				var = CHI_tea_wind
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+			if = {
+				limit = { has_country_flag = CHI_tea_oracle_trust }
+				add_war_support = 0.03
+			}
+			if = {
+				limit = { has_country_flag = CHI_tea_oracle_check }
+				army_experience = 15
+			}
+			if = {
+				limit = { has_country_flag = CHI_tea_sugar_ban }
+				add_stability = 0.02
+			}
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				NOT = { has_stability < 0.55 }
+			}
+			modifier = {
+				factor = 0.5
+				has_stability < 0.35
 			}
 		}
 	}
@@ -945,6 +1124,7 @@ focus_tree = {
 				uses = 1
 				category = industry
 			}
+			remove_ideas = CHI_dv_survey
 			add_ideas = CHI_dv_war_chemistry
 		}
 		ai_will_do = {
@@ -1108,6 +1288,217 @@ focus_tree = {
 			modifier = {
 				factor = 1.5
 				check_variable = { CHI_m_mandate < 40 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_t_kilns
+		icon = GFX_focus_CHI_dvIII_t_kilns
+		x = 0
+		y = 0
+		cost = 7
+		allow_branch = {
+			has_country_flag = CHI_path_tea
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_7_two_measures_choice
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		available = {
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+			OR = {
+				has_country_flag = aoh_fd_CHI_2_7_two_measures_choice
+				has_country_flag = aoh_tskip_3
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_political_power = 15
+			add_to_variable = { CHI_tea_wind = 4 }
+			clamp_variable = {
+				var = CHI_tea_wind
+				min = 0
+				max = 100
+			}
+			remove_ideas = CHI_dv_t_II
+			add_ideas = CHI_dv_t_III
+			CHI_tea_panel_recalc = yes
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_tea
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 60 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_t_canals
+		icon = GFX_focus_CHI_dvIII_t_canals
+		x = 2
+		y = 1
+		cost = 7
+		prerequisite = { focus = CHI_dvIII_t_kilns }
+		allow_branch = { has_country_flag = CHI_path_tea }
+		available = {
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_to_variable = { CHI_tea_water = 5 }
+			clamp_variable = {
+				var = CHI_tea_water
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_tea
+			}
+			modifier = {
+				factor = 1.5
+				has_war = no
+			}
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_political_power < 60 }
+			}
+		}
+	}
+	focus = {
+		id = CHI_dvIII_t_dragoons
+		icon = GFX_focus_CHI_dvIII_t_dragoons
+		x = 14
+		y = 1
+		cost = 6
+		prerequisite = { focus = CHI_dvIII_t_kilns }
+		allow_branch = { has_country_flag = CHI_path_tea }
+		available = {
+			has_country_flag = CHI_path_tea
+			check_variable = {
+				var = global.aoh_step
+				value = 4
+				compare = greater_than_or_equals
+			}
+		}
+		completion_reward = {
+			add_manpower = 30000
+			army_experience = 20
+			add_to_variable = { CHI_tea_fire = 4 }
+			clamp_variable = {
+				var = CHI_tea_fire
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+		}
+		ai_will_do = {
+			factor = 22
+			modifier = {
+				factor = 2
+				has_country_flag = CHI_path_tea
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.3
+				NOT = { has_war_support < 0.5 }
 			}
 		}
 	}

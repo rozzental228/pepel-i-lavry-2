@@ -1622,7 +1622,7 @@ units = {
 	}
 	division = {
 		name = "KOVO Voz.-Desantnye Voyska"
-		location = 3507
+		location = 9288
 		division_template = "Vozdushno-Desantnaya"
 		start_experience_factor = 0.3
 	}
@@ -1631,7 +1631,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 10
 		}
-		location = 3507
+		location = 9288
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = { owner = "SOV" }
@@ -1644,7 +1644,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 13
 		}
-		location = 6556
+		location = 11313
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = { owner = "SOV" }
@@ -1657,7 +1657,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 15
 		}
-		location = 6556
+		location = 11313
 		division_template = "NKVD Pogranichnaya Diviziya"
 		force_equipment_variants = {
 			infantry_equipment_0 = { owner = "SOV" }
@@ -1670,7 +1670,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 7
 		}
-		location = 3507
+		location = 9288
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1680,7 +1680,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 41
 		}
-		location = 3507
+		location = 9288
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1690,14 +1690,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 183
 		}
-		location = 3507
+		location = 9288
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "1ya KOVO Tankovaya Gruppa"
-		location = 3507
+		location = 9288
 		division_template = "Legko-Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1714,7 +1714,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 15
 		}
-		location = 11503
+		location = 11313
 		division_template = "Motostrelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1724,7 +1724,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 124
 		}
-		location = 11503
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1734,7 +1734,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 131
 		}
-		location = 11503
+		location = 11313
 		division_template = "Motostrelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1744,7 +1744,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 140
 		}
-		location = 6556
+		location = 11649
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1754,7 +1754,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 146
 		}
-		location = 6556
+		location = 11649
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1764,7 +1764,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 31
 		}
-		location = 6556
+		location = 11649
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1774,7 +1774,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 62
 		}
-		location = 6556
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1784,7 +1784,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 141
 		}
-		location = 6556
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1794,7 +1794,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 187
 		}
-		location = 6556
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1804,7 +1804,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 58
 		}
-		location = 11503
+		location = 11313
 		division_template = "Gornostrelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1814,7 +1814,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 95
 		}
-		location = 11503
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1824,7 +1824,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 197
 		}
-		location = 11503
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1834,7 +1834,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 44
 		}
-		location = 215
+		location = 304
 		division_template = "Gornostrelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1844,14 +1844,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 81
 		}
-		location = 215
+		location = 304
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "2ya KOVO Tankovaya Gruppa"
-		location = 9554
+		location = 11313
 		division_template = "Legko-Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1868,7 +1868,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 45
 		}
-		location = 9554
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1878,7 +1878,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 60
 		}
-		location = 9554
+		location = 11313
 		division_template = "Gornostrelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1888,7 +1888,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 87
 		}
-		location = 9554
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1898,7 +1898,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 96
 		}
-		location = 535
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1908,14 +1908,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 97
 		}
-		location = 535
+		location = 11313
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "3ya KOVO Tankovaya Gruppa"
-		location = 535
+		location = 11313
 		division_template = "Tyazolaya-Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1939,7 +1939,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 3
 		}
-		location = 535
+		location = 11313
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1949,7 +1949,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 5
 		}
-		location = 11503
+		location = 11313
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1959,14 +1959,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 14
 		}
-		location = 11503
+		location = 11313
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "25ya Tankovaya Korpus"
-		location = 6556
+		location = 11313
 		division_template = "Tankovaya Korpus"
 		start_experience_factor = 0.3
 		force_equipment_variants = {
@@ -1982,7 +1982,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 72
 		}
-		location = 6556
+		location = 9288
 		division_template = "Gornostrelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -1992,7 +1992,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 99
 		}
-		location = 6556
+		location = 9288
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2002,7 +2002,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 32
 		}
-		location = 6556
+		location = 11313
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2012,14 +2012,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 34
 		}
-		location = 6556
+		location = 11313
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "4ya KOVO Tankovaya Gruppa"
-		location = 6556
+		location = 11313
 		division_template = "Legko-Tankovaya Brigada"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2036,7 +2036,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 9
 		}
-		location = 6556
+		location = 9288
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2046,7 +2046,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 16
 		}
-		location = 6556
+		location = 9288
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2056,7 +2056,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 23
 		}
-		location = 11453
+		location = 11649
 		division_template = "Gornostrelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2066,7 +2066,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 80
 		}
-		location = 11453
+		location = 11649
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2076,7 +2076,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 116
 		}
-		location = 11453
+		location = 11649
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2086,7 +2086,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 147
 		}
-		location = 3507
+		location = 11649
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
@@ -2096,14 +2096,14 @@ units = {
 			is_name_ordered = yes
 			name_order = 156
 		}
-		location = 3507
+		location = 11649
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.7
 	}
 	division = {
 		name = "OdVO Voz.-Desantnye Voyska"
-		location = 6741
+		location = 3686
 		division_template = "Vozdushno-Desantnaya"
 		start_experience_factor = 0.3
 	}
@@ -2256,7 +2256,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 10
 		}
-		location = 6741
+		location = 9680
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.7

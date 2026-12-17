@@ -106,6 +106,7 @@ country_event = {
 					check_variable = {
 						var = ENG_cm_seat_fleet
 						value = 0
+						compare = equals
 					}
 				}
 				set_variable = { ENG_cm_mod_chan = ENG_cm_sea }
@@ -116,6 +117,7 @@ country_event = {
 					check_variable = {
 						var = ENG_cm_seat_fleet
 						value = 1
+						compare = equals
 					}
 				}
 				set_variable = { ENG_cm_mod_med = ENG_cm_sea }
@@ -126,6 +128,7 @@ country_event = {
 					check_variable = {
 						var = ENG_cm_seat_fleet
 						value = 2
+						compare = equals
 					}
 				}
 				set_variable = { ENG_cm_mod_north = ENG_cm_sea }
@@ -136,6 +139,7 @@ country_event = {
 					check_variable = {
 						var = ENG_cm_seat_fleet
 						value = 3
+						compare = equals
 					}
 				}
 				set_variable = { ENG_cm_mod_atl = ENG_cm_sea }
@@ -428,6 +432,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.613.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		add_to_variable = { ENG_cm_sea = 10 }
 		navy_experience = 10
 		country_event = aoh_eng.601
@@ -690,6 +697,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.5.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p1_v1_sealed
 		if = {
 			limit = {
@@ -737,6 +747,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.103.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p1_v1_sealed
 		if = {
 			limit = {
@@ -982,6 +995,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.4.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p1_david_ally
 		add_stability = 0.02
 		add_war_support = -0.03
@@ -1125,6 +1141,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.109.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p1_civil_check
 		add_stability = 0.02
 		if = {
@@ -1203,6 +1222,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.108.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p1_jor_eval_open
 		add_stability = 0.01
 		if = {
@@ -1434,6 +1456,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.123.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p1_charter_clause_open
 		add_stability = 0.02
 		add_to_variable = { ENG_cm_parl = 8 }
@@ -1715,6 +1740,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.134.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p1_list_full
 		add_stability = 0.02
 		add_to_variable = { ENG_cm_parl = 6 }
@@ -1903,6 +1931,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.204.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_share_noted
 		add_stability = 0.01
 		if = {
@@ -2097,6 +2128,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.207.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_staff_lone
 		add_war_support = 0.02
 		if = {
@@ -2251,6 +2285,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.208.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_staff_lone
 		set_country_flag = ENG_p2_staff_early
 		add_war_support = 0.02
@@ -2495,6 +2532,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.205.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_limits_public
 		add_stability = 0.02
 		if = {
@@ -2560,6 +2600,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.206.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_report_public
 		add_stability = 0.02
 		if = {
@@ -2621,6 +2664,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.14.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_map_checked
 		aoh_p_arthur_drift_m5 = yes
 		if = {
@@ -2711,6 +2757,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.211.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_step1_checked
 		aoh_p_arthur_drift_m5 = yes
 		if = {
@@ -2773,6 +2822,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.212.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_step2_checked
 		aoh_p_arthur_drift_m5 = yes
 		add_stability = 0.01
@@ -3013,6 +3065,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.224.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_command_report
 		add_stability = -0.01
 		add_to_variable = { ENG_cm_parl = 4 }
@@ -3071,6 +3126,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.225.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_inventory_signed
 		add_stability = 0.01
 		add_to_variable = { ENG_cm_far = 4 }
@@ -3128,6 +3186,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.226.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_failure_public
 		add_stability = -0.01
 		add_to_variable = { ENG_cm_parl = 6 }
@@ -3187,6 +3248,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.230.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_channel_open
 		add_war_support = 0.02
 		add_stability = -0.01
@@ -3243,6 +3307,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.231.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_ultimatum_answered
 		add_war_support = 0.03
 		add_stability = -0.01
@@ -3293,6 +3360,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.232.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_island_sovereign
 		add_stability = 0.01
 		if = {
@@ -3350,6 +3420,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.233.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p2_cabinet_dependent
 		add_stability = -0.02
 		add_war_support = -0.03
@@ -3638,6 +3711,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.374.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p3_challenge_open
 		add_to_variable = { ENG_cm_parl = 5 }
 		country_event = aoh_eng.601
@@ -3688,6 +3764,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.376.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p3_courier_taken
 		add_to_variable = { ENG_cm_dom = 5 }
 		country_event = aoh_eng.601
@@ -3737,6 +3816,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.377.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p3_clues_requested
 		add_to_variable = { ENG_cm_parl = 3 }
 		country_event = aoh_eng.601
@@ -3894,6 +3976,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.381.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p3_dir_recorded
 		add_stability = -0.01
 		country_event = aoh_eng.601
@@ -3975,6 +4060,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.383.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p3_protest_settled
 		add_to_variable = { ENG_cm_parl = -3 }
 		country_event = aoh_eng.601
@@ -4205,6 +4293,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.17.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p3_v2_open
 		if = {
 			limit = { has_country_flag = ENG_f046 }
@@ -5423,6 +5514,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.405.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p4_council_message
 		add_stability = 0.01
 		if = {
@@ -5673,6 +5767,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.407.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p4_rebuild_civil
 		random_owned_controlled_state = {
 			limit = {
@@ -5949,6 +6046,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_eng.427.c
+		trigger = {
+			NOT = { has_country_flag = ENG_b2_d2 }
+		}
 		set_country_flag = ENG_p4_speak_local
 		add_stability = 0.02
 		if = {

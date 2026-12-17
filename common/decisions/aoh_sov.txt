@@ -7,14 +7,50 @@ SOV_contour_cat = {
 		available = {
 			has_country_flag = SOV_hyp_battle_open
 			OR = {
-				aoh_war_W8U_is_running = yes
-				aoh_war_W8C_is_running = yes
-				aoh_war_W11g_UKR_is_running = yes
-				aoh_war_W11g_CHI_is_running = yes
-				aoh_war_W11h_UKR_is_running = yes
-				aoh_war_W11h_CHI_is_running = yes
-				has_country_flag = SOV_br_w7_running
+				NOT = {
+					OR = {
+						NOT = { aoh_war_W8U_is_running = yes }
+						has_country_flag = SOV_contour_used_W8U
+					}
+				}
+				NOT = {
+					OR = {
+						NOT = { aoh_war_W8C_is_running = yes }
+						has_country_flag = SOV_contour_used_W8C
+					}
+				}
+				NOT = {
+					OR = {
+						NOT = { aoh_war_W11g_UKR_is_running = yes }
+						has_country_flag = SOV_contour_used_W11g_UKR
+					}
+				}
+				NOT = {
+					OR = {
+						NOT = { aoh_war_W11g_CHI_is_running = yes }
+						has_country_flag = SOV_contour_used_W11g_CHI
+					}
+				}
+				NOT = {
+					OR = {
+						NOT = { aoh_war_W11h_UKR_is_running = yes }
+						has_country_flag = SOV_contour_used_W11h_UKR
+					}
+				}
+				NOT = {
+					OR = {
+						NOT = { aoh_war_W11h_CHI_is_running = yes }
+						has_country_flag = SOV_contour_used_W11h_CHI
+					}
+				}
+				NOT = {
+					OR = {
+						NOT = { has_country_flag = SOV_br_w7_running }
+						has_country_flag = SOV_contour_used_W7_SOV
+					}
+				}
 			}
+			check_variable = { SOV_contour_cd < global.num_days }
 		}
 		complete_effect = {
 			if = {
@@ -27,6 +63,7 @@ SOV_contour_cat = {
 					aoh_res_p8 = yes
 					aoh_p_here_drift_p5 = yes
 				}
+				set_country_flag = SOV_contour_used_W8U
 			}
 			if = {
 				limit = { aoh_war_W8C_is_running = yes }
@@ -38,6 +75,7 @@ SOV_contour_cat = {
 					aoh_res_p8 = yes
 					aoh_p_here_drift_p5 = yes
 				}
+				set_country_flag = SOV_contour_used_W8C
 			}
 			if = {
 				limit = { aoh_war_W11g_UKR_is_running = yes }
@@ -49,6 +87,7 @@ SOV_contour_cat = {
 					aoh_res_p8 = yes
 					aoh_p_here_drift_p5 = yes
 				}
+				set_country_flag = SOV_contour_used_W11g_UKR
 			}
 			if = {
 				limit = { aoh_war_W11g_CHI_is_running = yes }
@@ -60,6 +99,7 @@ SOV_contour_cat = {
 					aoh_res_p8 = yes
 					aoh_p_here_drift_p5 = yes
 				}
+				set_country_flag = SOV_contour_used_W11g_CHI
 			}
 			if = {
 				limit = { aoh_war_W11h_UKR_is_running = yes }
@@ -71,6 +111,7 @@ SOV_contour_cat = {
 					aoh_res_p8 = yes
 					aoh_p_here_drift_p5 = yes
 				}
+				set_country_flag = SOV_contour_used_W11h_UKR
 			}
 			if = {
 				limit = { aoh_war_W11h_CHI_is_running = yes }
@@ -82,6 +123,7 @@ SOV_contour_cat = {
 					aoh_res_p8 = yes
 					aoh_p_here_drift_p5 = yes
 				}
+				set_country_flag = SOV_contour_used_W11h_CHI
 			}
 			if = {
 				limit = { has_country_flag = SOV_br_w7_running }
@@ -93,7 +135,10 @@ SOV_contour_cat = {
 					aoh_res_p8 = yes
 					aoh_p_here_drift_p5 = yes
 				}
+				set_country_flag = SOV_contour_used_W7_SOV
 			}
+			set_variable = { SOV_contour_cd = global.num_days }
+			add_to_variable = { SOV_contour_cd = 30 }
 			if = {
 				limit = {
 					OR = {
@@ -114,6 +159,10 @@ SOV_contour_cat = {
 			modifier = {
 				factor = 2
 				has_war = yes
+			}
+			modifier = {
+				factor = 0
+				has_political_power < 80
 			}
 		}
 	}

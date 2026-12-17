@@ -213,6 +213,18 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			if = {
+				limit = { has_idea = UKR_dvi_I_ind }
+				remove_ideas = UKR_dvi_I_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_II_ind }
+				remove_ideas = UKR_dvi_II_ind
+			}
+			if = {
+				limit = { has_idea = UKR_dvi_IIb_ind }
+				remove_ideas = UKR_dvi_IIb_ind
+			}
 			add_ideas = UKR_dvi_III_ind
 		}
 		ai_will_do = {
@@ -284,7 +296,11 @@ focus_tree = {
 				uses = 1
 				category = industry
 			}
-			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = electronics
+			}
 		}
 		ai_will_do = {
 			factor = 10
@@ -640,6 +656,10 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 30
 			add_stability = 0.02
+			if = {
+				limit = { has_idea = UKR_dvi_I_pol }
+				remove_ideas = UKR_dvi_I_pol
+			}
 			add_ideas = UKR_dvi_III_pol
 		}
 		ai_will_do = {
@@ -780,7 +800,6 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_state_claim = 241
-			add_state_claim = 194
 			add_state_claim = 204
 			add_state_claim = 206
 			add_state_claim = 207
@@ -1010,7 +1029,6 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_state_claim = 241
-			add_state_claim = 194
 			add_state_claim = 204
 			add_state_claim = 206
 			add_state_claim = 207

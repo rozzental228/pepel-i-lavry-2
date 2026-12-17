@@ -266,7 +266,7 @@ aoh_war_W11iR_guarantors_join = {
 					}
 					country_exists = CHI
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = CHI }
 				}
 				add_to_war = {
 					targeted_alliance = CHI
@@ -284,7 +284,7 @@ aoh_war_W11iR_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = CHI
-					NOT = { has_war_with = CHI }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -604,7 +604,7 @@ aoh_war_W11e_guarantors_join = {
 					}
 					country_exists = ENG
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = ENG
@@ -622,7 +622,7 @@ aoh_war_W11e_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = ENG
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -948,8 +948,7 @@ aoh_war_P1_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = SPR
-					NOT = { has_war_with = SPR }
-					NOT = { has_war_with = POR }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -967,7 +966,8 @@ aoh_war_P1_guarantors_join = {
 					}
 					country_exists = SPR
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = SPR }
+					NOT = { has_war_with = POR }
 				}
 				add_to_war = {
 					targeted_alliance = SPR
@@ -1309,10 +1309,7 @@ aoh_war_P2_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = BEL
-					NOT = { has_war_with = BEL }
-					NOT = { has_war_with = HOL }
-					NOT = { has_war_with = LUX }
-					NOT = { has_war_with = SWI }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -1330,7 +1327,10 @@ aoh_war_P2_guarantors_join = {
 					}
 					country_exists = BEL
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = BEL }
+					NOT = { has_war_with = HOL }
+					NOT = { has_war_with = LUX }
+					NOT = { has_war_with = SWI }
 				}
 				add_to_war = {
 					targeted_alliance = BEL
@@ -1674,8 +1674,8 @@ aoh_war_W6_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = GER
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -1693,8 +1693,8 @@ aoh_war_W6_FRA_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -2022,7 +2022,7 @@ aoh_war_W11a_GER_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -2040,7 +2040,7 @@ aoh_war_W11a_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -2360,7 +2360,7 @@ aoh_war_W11a_ITA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -2378,7 +2378,7 @@ aoh_war_W11a_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -2710,9 +2710,7 @@ aoh_war_P6_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = AUS
-					NOT = { has_war_with = AUS }
-					NOT = { has_war_with = CZE }
-					NOT = { has_war_with = POL }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -2730,7 +2728,9 @@ aoh_war_P6_guarantors_join = {
 					}
 					country_exists = AUS
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = AUS }
+					NOT = { has_war_with = CZE }
+					NOT = { has_war_with = POL }
 				}
 				add_to_war = {
 					targeted_alliance = AUS
@@ -3088,11 +3088,8 @@ aoh_war_P7_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = DEN
-					NOT = { has_war_with = DEN }
-					NOT = { has_war_with = SWE }
-					NOT = { has_war_with = NOR }
-					NOT = { has_war_with = ICE }
-					NOT = { has_war_with = IRE }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -3110,8 +3107,11 @@ aoh_war_P7_guarantors_join = {
 					}
 					country_exists = DEN
 					country_exists = GER
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = DEN }
+					NOT = { has_war_with = SWE }
+					NOT = { has_war_with = NOR }
+					NOT = { has_war_with = ICE }
+					NOT = { has_war_with = IRE }
 				}
 				add_to_war = {
 					targeted_alliance = DEN
@@ -3463,9 +3463,7 @@ aoh_war_W6G_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ENG
-					NOT = { has_war_with = ENG }
-					NOT = { has_war_with = FRA }
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -3483,7 +3481,9 @@ aoh_war_W6G_guarantors_join = {
 					}
 					country_exists = ENG
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ENG
@@ -3811,7 +3811,7 @@ aoh_war_W11d_FRA_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -3829,7 +3829,7 @@ aoh_war_W11d_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -4149,7 +4149,7 @@ aoh_war_W11d_ITA_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -4167,7 +4167,7 @@ aoh_war_W11d_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -4487,7 +4487,7 @@ aoh_war_W11d_ENG_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ENG
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -4505,7 +4505,7 @@ aoh_war_W11d_ENG_guarantors_join = {
 					}
 					country_exists = ENG
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = ENG
@@ -4837,9 +4837,7 @@ aoh_war_P3_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = YUG
-					NOT = { has_war_with = YUG }
-					NOT = { has_war_with = ALB }
-					NOT = { has_war_with = GRE }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -4857,7 +4855,9 @@ aoh_war_P3_guarantors_join = {
 					}
 					country_exists = YUG
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = YUG }
+					NOT = { has_war_with = ALB }
+					NOT = { has_war_with = GRE }
 				}
 				add_to_war = {
 					targeted_alliance = YUG
@@ -5185,7 +5185,7 @@ aoh_war_P5a_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = ROM
-					NOT = { has_war_with = ROM }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -5203,7 +5203,7 @@ aoh_war_P5a_guarantors_join = {
 					}
 					country_exists = ROM
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ROM }
 				}
 				add_to_war = {
 					targeted_alliance = ROM
@@ -5523,7 +5523,7 @@ aoh_war_W5_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -5541,7 +5541,7 @@ aoh_war_W5_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -5873,8 +5873,8 @@ aoh_war_W6_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = GER
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -5892,8 +5892,8 @@ aoh_war_W6_ITA_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -6221,7 +6221,7 @@ aoh_war_W11b_FRA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -6239,7 +6239,7 @@ aoh_war_W11b_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -6565,8 +6565,7 @@ aoh_war_W11b_EQ_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = GER
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -6584,7 +6583,8 @@ aoh_war_W11b_EQ_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -6908,7 +6908,7 @@ aoh_war_W11b_UKR_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -6926,7 +6926,7 @@ aoh_war_W11b_UKR_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -7246,7 +7246,7 @@ aoh_war_W11b_USA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -7264,7 +7264,7 @@ aoh_war_W11b_USA_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -7584,7 +7584,7 @@ aoh_war_W11c_FRA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -7602,7 +7602,7 @@ aoh_war_W11c_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -7928,8 +7928,7 @@ aoh_war_W11c_EQ_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = GER
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -7947,7 +7946,8 @@ aoh_war_W11c_EQ_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -8271,7 +8271,7 @@ aoh_war_W11c_UKR_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -8289,7 +8289,7 @@ aoh_war_W11c_UKR_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -8609,7 +8609,7 @@ aoh_war_W11c_USA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -8627,7 +8627,7 @@ aoh_war_W11c_USA_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -8947,7 +8947,7 @@ aoh_war_W11b_GER_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -8965,7 +8965,7 @@ aoh_war_W11b_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -9285,7 +9285,7 @@ aoh_war_W11c_GER_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -9303,7 +9303,7 @@ aoh_war_W11c_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -9353,6 +9353,344 @@ aoh_war_W11c_GER_iv_peace = {
 			log = "AOH|ladder|iv_peace|id=W11c_GER tag=[THIS.GetTag] side=B"
 		}
 		clear_variable = aoh_lad_iv_W11c_GER
+	}
+}
+aoh_war_WK_ITA_intervene_A = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_state
+				value = 1
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_war_WK_ITA_state
+				value = 2
+				compare = less_than_or_equals
+			}
+			country_exists = ITA
+			country_exists = UKR
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = UKR
+				}
+			}
+			check_variable = {
+				var = aoh_lad_iv_WK_ITA
+				value = 0
+				compare = equals
+			}
+			NOT = { has_war_with = ITA }
+			OR = {
+				is_major = yes
+				any_neighbor_country = {
+					OR = {
+						tag = ITA
+						tag = UKR
+					}
+				}
+			}
+			NOT = { has_political_power < 50 }
+		}
+		add_political_power = -50
+		add_stability = -0.02
+		UKR = {
+			add_opinion_modifier = {
+				target = PREV
+				modifier = aoh_ladder_intervene_opinion
+			}
+		}
+		set_variable = { aoh_lad_iv_WK_ITA = 1 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_WK_ITA_state
+					value = 2
+					compare = equals
+				}
+			}
+			add_to_war = {
+				targeted_alliance = ITA
+				enemy = UKR
+				hostility_reason = ally
+			}
+		}
+		log = "AOH|ladder|intervene|id=WK_ITA tag=[THIS.GetTag] side=A rung=[?global.aoh_war_WK_ITA_rung]"
+		aoh_ladder_nocap_refresh = yes
+	}
+	else = {
+		if = {
+			limit = {
+				NOT = {
+					AND = {
+						check_variable = {
+							var = global.aoh_war_WK_ITA_state
+							value = 1
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_WK_ITA_state
+							value = 2
+							compare = less_than_or_equals
+						}
+					}
+				}
+			}
+			log = "AOH|ladder|deny|id=WK_ITA act=intervene_A by=[THIS.GetTag] reason=state"
+		}
+		else = {
+			if = {
+				limit = {
+					NOT = {
+						AND = {
+							country_exists = ITA
+							country_exists = UKR
+							NOT = {
+								OR = {
+									tag = ITA
+									tag = UKR
+								}
+							}
+							check_variable = {
+								var = aoh_lad_iv_WK_ITA
+								value = 0
+								compare = equals
+							}
+							NOT = { has_war_with = ITA }
+							OR = {
+								is_major = yes
+								any_neighbor_country = {
+									OR = {
+										tag = ITA
+										tag = UKR
+									}
+								}
+							}
+						}
+					}
+				}
+				log = "AOH|ladder|deny|id=WK_ITA act=intervene_A by=[THIS.GetTag] reason=role"
+			}
+			else = { log = "AOH|ladder|deny|id=WK_ITA act=intervene_A by=[THIS.GetTag] reason=cost" }
+		}
+	}
+}
+aoh_war_WK_ITA_intervene_B = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_state
+				value = 1
+				compare = greater_than_or_equals
+			}
+			check_variable = {
+				var = global.aoh_war_WK_ITA_state
+				value = 2
+				compare = less_than_or_equals
+			}
+			country_exists = UKR
+			country_exists = ITA
+			NOT = {
+				OR = {
+					tag = ITA
+					tag = UKR
+				}
+			}
+			check_variable = {
+				var = aoh_lad_iv_WK_ITA
+				value = 0
+				compare = equals
+			}
+			NOT = { has_war_with = UKR }
+			OR = {
+				is_major = yes
+				any_neighbor_country = {
+					OR = {
+						tag = ITA
+						tag = UKR
+					}
+				}
+			}
+			NOT = { has_political_power < 50 }
+		}
+		add_political_power = -50
+		add_stability = -0.02
+		ITA = {
+			add_opinion_modifier = {
+				target = PREV
+				modifier = aoh_ladder_intervene_opinion
+			}
+		}
+		set_variable = { aoh_lad_iv_WK_ITA = 2 }
+		if = {
+			limit = {
+				check_variable = {
+					var = global.aoh_war_WK_ITA_state
+					value = 2
+					compare = equals
+				}
+			}
+			add_to_war = {
+				targeted_alliance = UKR
+				enemy = ITA
+				hostility_reason = ally
+			}
+		}
+		log = "AOH|ladder|intervene|id=WK_ITA tag=[THIS.GetTag] side=B rung=[?global.aoh_war_WK_ITA_rung]"
+		aoh_ladder_nocap_refresh = yes
+	}
+	else = {
+		if = {
+			limit = {
+				NOT = {
+					AND = {
+						check_variable = {
+							var = global.aoh_war_WK_ITA_state
+							value = 1
+							compare = greater_than_or_equals
+						}
+						check_variable = {
+							var = global.aoh_war_WK_ITA_state
+							value = 2
+							compare = less_than_or_equals
+						}
+					}
+				}
+			}
+			log = "AOH|ladder|deny|id=WK_ITA act=intervene_B by=[THIS.GetTag] reason=state"
+		}
+		else = {
+			if = {
+				limit = {
+					NOT = {
+						AND = {
+							country_exists = UKR
+							country_exists = ITA
+							NOT = {
+								OR = {
+									tag = ITA
+									tag = UKR
+								}
+							}
+							check_variable = {
+								var = aoh_lad_iv_WK_ITA
+								value = 0
+								compare = equals
+							}
+							NOT = { has_war_with = UKR }
+							OR = {
+								is_major = yes
+								any_neighbor_country = {
+									OR = {
+										tag = ITA
+										tag = UKR
+									}
+								}
+							}
+						}
+					}
+				}
+				log = "AOH|ladder|deny|id=WK_ITA act=intervene_B by=[THIS.GetTag] reason=role"
+			}
+			else = { log = "AOH|ladder|deny|id=WK_ITA act=intervene_B by=[THIS.GetTag] reason=cost" }
+		}
+	}
+}
+aoh_war_WK_ITA_guarantors_join = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_WK_ITA_state
+				value = 2
+				compare = equals
+			}
+		}
+		every_country = {
+			limit = {
+				check_variable = {
+					var = aoh_lad_iv_WK_ITA
+					value = 0
+					compare = greater_than
+				}
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = aoh_lad_iv_WK_ITA
+						value = 1
+						compare = equals
+					}
+					country_exists = ITA
+					country_exists = UKR
+					NOT = { has_war_with = ITA }
+				}
+				add_to_war = {
+					targeted_alliance = ITA
+					enemy = UKR
+					hostility_reason = ally
+				}
+				log = "AOH|ladder|guarantor_joins|id=WK_ITA tag=[THIS.GetTag] side=A"
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = aoh_lad_iv_WK_ITA
+						value = 2
+						compare = equals
+					}
+					country_exists = UKR
+					country_exists = ITA
+					NOT = { has_war_with = UKR }
+				}
+				add_to_war = {
+					targeted_alliance = UKR
+					enemy = ITA
+					hostility_reason = ally
+				}
+				log = "AOH|ladder|guarantor_joins|id=WK_ITA tag=[THIS.GetTag] side=B"
+			}
+		}
+	}
+}
+aoh_war_WK_ITA_iv_peace = {
+	every_country = {
+		limit = {
+			check_variable = {
+				var = aoh_lad_iv_WK_ITA
+				value = 0
+				compare = greater_than
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = aoh_lad_iv_WK_ITA
+					value = 1
+					compare = equals
+				}
+			}
+			if = {
+				limit = { has_war_with = UKR }
+				white_peace = { tag = UKR }
+			}
+			log = "AOH|ladder|iv_peace|id=WK_ITA tag=[THIS.GetTag] side=A"
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = aoh_lad_iv_WK_ITA
+					value = 2
+					compare = equals
+				}
+			}
+			if = {
+				limit = { has_war_with = ITA }
+				white_peace = { tag = ITA }
+			}
+			log = "AOH|ladder|iv_peace|id=WK_ITA tag=[THIS.GetTag] side=B"
+		}
+		clear_variable = aoh_lad_iv_WK_ITA
 	}
 }
 aoh_war_W4_intervene_A = {
@@ -9623,7 +9961,7 @@ aoh_war_W4_guarantors_join = {
 					}
 					country_exists = PAL
 					country_exists = ENG
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = PAL }
 				}
 				add_to_war = {
 					targeted_alliance = PAL
@@ -9641,7 +9979,7 @@ aoh_war_W4_guarantors_join = {
 					}
 					country_exists = ENG
 					country_exists = PAL
-					NOT = { has_war_with = PAL }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = ENG
@@ -9961,7 +10299,7 @@ aoh_war_W11k_guarantors_join = {
 					}
 					country_exists = PAL
 					country_exists = ENG
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = PAL }
 				}
 				add_to_war = {
 					targeted_alliance = PAL
@@ -9979,7 +10317,7 @@ aoh_war_W11k_guarantors_join = {
 					}
 					country_exists = ENG
 					country_exists = PAL
-					NOT = { has_war_with = PAL }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = ENG
@@ -10299,7 +10637,7 @@ aoh_war_W11k_USA_guarantors_join = {
 					}
 					country_exists = PAL
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = PAL }
 				}
 				add_to_war = {
 					targeted_alliance = PAL
@@ -10317,7 +10655,7 @@ aoh_war_W11k_USA_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = PAL
-					NOT = { has_war_with = PAL }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -10637,7 +10975,7 @@ aoh_war_W11k_FRA_guarantors_join = {
 					}
 					country_exists = PAL
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = PAL }
 				}
 				add_to_war = {
 					targeted_alliance = PAL
@@ -10655,7 +10993,7 @@ aoh_war_W11k_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = PAL
-					NOT = { has_war_with = PAL }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -10975,7 +11313,7 @@ aoh_war_W11k_GER_guarantors_join = {
 					}
 					country_exists = PAL
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = PAL }
 				}
 				add_to_war = {
 					targeted_alliance = PAL
@@ -10993,7 +11331,7 @@ aoh_war_W11k_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = PAL
-					NOT = { has_war_with = PAL }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -11313,7 +11651,7 @@ aoh_war_W11k_ITA_guarantors_join = {
 					}
 					country_exists = PAL
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = PAL }
 				}
 				add_to_war = {
 					targeted_alliance = PAL
@@ -11331,7 +11669,7 @@ aoh_war_W11k_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = PAL
-					NOT = { has_war_with = PAL }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -11669,10 +12007,7 @@ aoh_war_P8_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = FIN
-					NOT = { has_war_with = FIN }
-					NOT = { has_war_with = EST }
-					NOT = { has_war_with = LAT }
-					NOT = { has_war_with = LIT }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -11690,7 +12025,10 @@ aoh_war_P8_guarantors_join = {
 					}
 					country_exists = FIN
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = FIN }
+					NOT = { has_war_with = EST }
+					NOT = { has_war_with = LAT }
+					NOT = { has_war_with = LIT }
 				}
 				add_to_war = {
 					targeted_alliance = FIN
@@ -12022,7 +12360,7 @@ aoh_war_W8U_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -12040,7 +12378,7 @@ aoh_war_W8U_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -12360,7 +12698,7 @@ aoh_war_W8C_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = CHI
-					NOT = { has_war_with = CHI }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -12378,7 +12716,7 @@ aoh_war_W8C_guarantors_join = {
 					}
 					country_exists = CHI
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = CHI }
 				}
 				add_to_war = {
 					targeted_alliance = CHI
@@ -12698,7 +13036,7 @@ aoh_war_W11g_UKR_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -12716,7 +13054,7 @@ aoh_war_W11g_UKR_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -13036,7 +13374,7 @@ aoh_war_W11g_CHI_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = CHI
-					NOT = { has_war_with = CHI }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -13054,7 +13392,7 @@ aoh_war_W11g_CHI_guarantors_join = {
 					}
 					country_exists = CHI
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = CHI }
 				}
 				add_to_war = {
 					targeted_alliance = CHI
@@ -13374,7 +13712,7 @@ aoh_war_W11h_UKR_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -13392,7 +13730,7 @@ aoh_war_W11h_UKR_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -13712,7 +14050,7 @@ aoh_war_W11h_CHI_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = CHI
-					NOT = { has_war_with = CHI }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -13730,7 +14068,7 @@ aoh_war_W11h_CHI_guarantors_join = {
 					}
 					country_exists = CHI
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = CHI }
 				}
 				add_to_war = {
 					targeted_alliance = CHI
@@ -14050,7 +14388,7 @@ aoh_war_W11f_SOV_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -14068,7 +14406,7 @@ aoh_war_W11f_SOV_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -14388,7 +14726,7 @@ aoh_war_W11f_GER_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -14406,7 +14744,7 @@ aoh_war_W11f_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -14726,7 +15064,7 @@ aoh_war_W11f_FRA_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -14744,7 +15082,7 @@ aoh_war_W11f_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -15064,7 +15402,7 @@ aoh_war_W11f_ITA_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -15082,7 +15420,7 @@ aoh_war_W11f_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -15408,8 +15746,7 @@ aoh_war_P4_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = ROM
-					NOT = { has_war_with = ROM }
-					NOT = { has_war_with = BUL }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -15427,7 +15764,8 @@ aoh_war_P4_guarantors_join = {
 					}
 					country_exists = ROM
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = ROM }
+					NOT = { has_war_with = BUL }
 				}
 				add_to_war = {
 					targeted_alliance = ROM
@@ -15751,7 +16089,7 @@ aoh_war_P4C_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = BUL
-					NOT = { has_war_with = BUL }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -15769,7 +16107,7 @@ aoh_war_P4C_guarantors_join = {
 					}
 					country_exists = BUL
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = BUL }
 				}
 				add_to_war = {
 					targeted_alliance = BUL
@@ -16095,7 +16433,8 @@ aoh_war_P5_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = HUN
-					NOT = { has_war_with = HUN }
+					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -16113,8 +16452,7 @@ aoh_war_P5_guarantors_join = {
 					}
 					country_exists = HUN
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = HUN }
 				}
 				add_to_war = {
 					targeted_alliance = HUN
@@ -16438,7 +16776,7 @@ aoh_war_P5U_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = HUN
-					NOT = { has_war_with = HUN }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -16456,7 +16794,7 @@ aoh_war_P5U_guarantors_join = {
 					}
 					country_exists = HUN
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = HUN }
 				}
 				add_to_war = {
 					targeted_alliance = HUN
@@ -16782,7 +17120,8 @@ aoh_war_P6a_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = POL
-					NOT = { has_war_with = POL }
+					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -16800,8 +17139,7 @@ aoh_war_P6a_guarantors_join = {
 					}
 					country_exists = POL
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = POL }
 				}
 				add_to_war = {
 					targeted_alliance = POL
@@ -16871,11 +17209,11 @@ aoh_war_P6aU_intervene_A = {
 				compare = less_than_or_equals
 			}
 			country_exists = UKR
-			country_exists = POL
+			country_exists = TUR
 			NOT = {
 				OR = {
 					tag = UKR
-					tag = POL
+					tag = TUR
 				}
 			}
 			check_variable = {
@@ -16889,7 +17227,7 @@ aoh_war_P6aU_intervene_A = {
 				any_neighbor_country = {
 					OR = {
 						tag = UKR
-						tag = POL
+						tag = TUR
 					}
 				}
 			}
@@ -16897,7 +17235,7 @@ aoh_war_P6aU_intervene_A = {
 		}
 		add_political_power = -50
 		add_stability = -0.02
-		POL = {
+		TUR = {
 			add_opinion_modifier = {
 				target = PREV
 				modifier = aoh_ladder_intervene_opinion
@@ -16914,7 +17252,7 @@ aoh_war_P6aU_intervene_A = {
 			}
 			add_to_war = {
 				targeted_alliance = UKR
-				enemy = POL
+				enemy = TUR
 				hostility_reason = ally
 			}
 		}
@@ -16947,11 +17285,11 @@ aoh_war_P6aU_intervene_A = {
 					NOT = {
 						AND = {
 							country_exists = UKR
-							country_exists = POL
+							country_exists = TUR
 							NOT = {
 								OR = {
 									tag = UKR
-									tag = POL
+									tag = TUR
 								}
 							}
 							check_variable = {
@@ -16965,7 +17303,7 @@ aoh_war_P6aU_intervene_A = {
 								any_neighbor_country = {
 									OR = {
 										tag = UKR
-										tag = POL
+										tag = TUR
 									}
 								}
 							}
@@ -16991,12 +17329,12 @@ aoh_war_P6aU_intervene_B = {
 				value = 2
 				compare = less_than_or_equals
 			}
-			country_exists = POL
+			country_exists = TUR
 			country_exists = UKR
 			NOT = {
 				OR = {
 					tag = UKR
-					tag = POL
+					tag = TUR
 				}
 			}
 			check_variable = {
@@ -17004,13 +17342,13 @@ aoh_war_P6aU_intervene_B = {
 				value = 0
 				compare = equals
 			}
-			NOT = { has_war_with = POL }
+			NOT = { has_war_with = TUR }
 			OR = {
 				is_major = yes
 				any_neighbor_country = {
 					OR = {
 						tag = UKR
-						tag = POL
+						tag = TUR
 					}
 				}
 			}
@@ -17034,7 +17372,7 @@ aoh_war_P6aU_intervene_B = {
 				}
 			}
 			add_to_war = {
-				targeted_alliance = POL
+				targeted_alliance = TUR
 				enemy = UKR
 				hostility_reason = ally
 			}
@@ -17067,12 +17405,12 @@ aoh_war_P6aU_intervene_B = {
 				limit = {
 					NOT = {
 						AND = {
-							country_exists = POL
+							country_exists = TUR
 							country_exists = UKR
 							NOT = {
 								OR = {
 									tag = UKR
-									tag = POL
+									tag = TUR
 								}
 							}
 							check_variable = {
@@ -17080,13 +17418,13 @@ aoh_war_P6aU_intervene_B = {
 								value = 0
 								compare = equals
 							}
-							NOT = { has_war_with = POL }
+							NOT = { has_war_with = TUR }
 							OR = {
 								is_major = yes
 								any_neighbor_country = {
 									OR = {
 										tag = UKR
-										tag = POL
+										tag = TUR
 									}
 								}
 							}
@@ -17124,12 +17462,12 @@ aoh_war_P6aU_guarantors_join = {
 						compare = equals
 					}
 					country_exists = UKR
-					country_exists = POL
-					NOT = { has_war_with = POL }
+					country_exists = TUR
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
-					enemy = POL
+					enemy = TUR
 					hostility_reason = ally
 				}
 				log = "AOH|ladder|guarantor_joins|id=P6aU tag=[THIS.GetTag] side=A"
@@ -17141,12 +17479,12 @@ aoh_war_P6aU_guarantors_join = {
 						value = 2
 						compare = equals
 					}
-					country_exists = POL
+					country_exists = TUR
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = TUR }
 				}
 				add_to_war = {
-					targeted_alliance = POL
+					targeted_alliance = TUR
 					enemy = UKR
 					hostility_reason = ally
 				}
@@ -17173,8 +17511,8 @@ aoh_war_P6aU_iv_peace = {
 				}
 			}
 			if = {
-				limit = { has_war_with = POL }
-				white_peace = { tag = POL }
+				limit = { has_war_with = TUR }
+				white_peace = { tag = TUR }
 			}
 			log = "AOH|ladder|iv_peace|id=P6aU tag=[THIS.GetTag] side=A"
 		}
@@ -17463,7 +17801,7 @@ aoh_war_BALK_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -17481,7 +17819,7 @@ aoh_war_BALK_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -17801,7 +18139,7 @@ aoh_war_W7_SOV_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = SOV
-					NOT = { has_war_with = SOV }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -17819,7 +18157,7 @@ aoh_war_W7_SOV_guarantors_join = {
 					}
 					country_exists = SOV
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = SOV }
 				}
 				add_to_war = {
 					targeted_alliance = SOV
@@ -18145,7 +18483,8 @@ aoh_war_W9A_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -18163,8 +18502,7 @@ aoh_war_W9A_GER_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = GER
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -18494,7 +18832,8 @@ aoh_war_W9A_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -18512,8 +18851,7 @@ aoh_war_W9A_FRA_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -18843,7 +19181,8 @@ aoh_war_W9A_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = UKR
-					NOT = { has_war_with = UKR }
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -18861,8 +19200,7 @@ aoh_war_W9A_ITA_guarantors_join = {
 					}
 					country_exists = UKR
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = UKR }
 				}
 				add_to_war = {
 					targeted_alliance = UKR
@@ -19204,7 +19542,10 @@ aoh_war_W9B_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -19222,10 +19563,7 @@ aoh_war_W9B_FRA_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ITA }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -19575,7 +19913,10 @@ aoh_war_W9B_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -19593,10 +19934,7 @@ aoh_war_W9B_GER_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = GER
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = FRA }
-					NOT = { has_war_with = ITA }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -19946,7 +20284,10 @@ aoh_war_W9B_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -19964,10 +20305,7 @@ aoh_war_W9B_ITA_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
-					NOT = { has_war_with = FRA }
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -20317,7 +20655,10 @@ aoh_war_W9B_ENG_guarantors_join = {
 					}
 					country_exists = ENG
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = GER }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ENG
@@ -20335,10 +20676,7 @@ aoh_war_W9B_ENG_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = ENG
-					NOT = { has_war_with = ENG }
-					NOT = { has_war_with = FRA }
-					NOT = { has_war_with = GER }
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -20670,7 +21008,7 @@ aoh_war_W11j_FRA_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = FRA
-					NOT = { has_war_with = FRA }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -20688,7 +21026,7 @@ aoh_war_W11j_FRA_guarantors_join = {
 					}
 					country_exists = FRA
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = FRA }
 				}
 				add_to_war = {
 					targeted_alliance = FRA
@@ -21008,7 +21346,7 @@ aoh_war_W11j_GER_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = GER
-					NOT = { has_war_with = GER }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -21026,7 +21364,7 @@ aoh_war_W11j_GER_guarantors_join = {
 					}
 					country_exists = GER
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = GER }
 				}
 				add_to_war = {
 					targeted_alliance = GER
@@ -21346,7 +21684,7 @@ aoh_war_W11j_ITA_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = ITA
-					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -21364,7 +21702,7 @@ aoh_war_W11j_ITA_guarantors_join = {
 					}
 					country_exists = ITA
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = ITA }
 				}
 				add_to_war = {
 					targeted_alliance = ITA
@@ -21684,7 +22022,7 @@ aoh_war_W11j_ENG_guarantors_join = {
 					}
 					country_exists = USA
 					country_exists = ENG
-					NOT = { has_war_with = ENG }
+					NOT = { has_war_with = USA }
 				}
 				add_to_war = {
 					targeted_alliance = USA
@@ -21702,7 +22040,7 @@ aoh_war_W11j_ENG_guarantors_join = {
 					}
 					country_exists = ENG
 					country_exists = USA
-					NOT = { has_war_with = USA }
+					NOT = { has_war_with = ENG }
 				}
 				add_to_war = {
 					targeted_alliance = ENG
@@ -21752,1717 +22090,5 @@ aoh_war_W11j_ENG_iv_peace = {
 			log = "AOH|ladder|iv_peace|id=W11j_ENG tag=[THIS.GetTag] side=B"
 		}
 		clear_variable = aoh_lad_iv_W11j_ENG
-	}
-}
-aoh_war_T1_intervene_A = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T1_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T1_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = GER
-			country_exists = CZE
-			NOT = {
-				OR = {
-					tag = GER
-					tag = CZE
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T1
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = GER }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = GER
-						tag = CZE
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		CZE = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T1 = 1 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T1_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = GER
-				enemy = CZE
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T1 tag=[THIS.GetTag] side=A rung=[?global.aoh_war_T1_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T1_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T1_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T1 act=intervene_A by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = GER
-							country_exists = CZE
-							NOT = {
-								OR = {
-									tag = GER
-									tag = CZE
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T1
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = GER }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = GER
-										tag = CZE
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T1 act=intervene_A by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T1 act=intervene_A by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T1_intervene_B = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T1_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T1_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = CZE
-			country_exists = GER
-			NOT = {
-				OR = {
-					tag = GER
-					tag = CZE
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T1
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = CZE }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = GER
-						tag = CZE
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		GER = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T1 = 2 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T1_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = CZE
-				enemy = GER
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T1 tag=[THIS.GetTag] side=B rung=[?global.aoh_war_T1_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T1_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T1_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T1 act=intervene_B by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = CZE
-							country_exists = GER
-							NOT = {
-								OR = {
-									tag = GER
-									tag = CZE
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T1
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = CZE }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = GER
-										tag = CZE
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T1 act=intervene_B by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T1 act=intervene_B by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T1_guarantors_join = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T1_state
-				value = 2
-				compare = equals
-			}
-		}
-		every_country = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T1
-					value = 0
-					compare = greater_than
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T1
-						value = 1
-						compare = equals
-					}
-					country_exists = GER
-					country_exists = CZE
-					NOT = { has_war_with = CZE }
-				}
-				add_to_war = {
-					targeted_alliance = GER
-					enemy = CZE
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T1 tag=[THIS.GetTag] side=A"
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T1
-						value = 2
-						compare = equals
-					}
-					country_exists = CZE
-					country_exists = GER
-					NOT = { has_war_with = GER }
-				}
-				add_to_war = {
-					targeted_alliance = CZE
-					enemy = GER
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T1 tag=[THIS.GetTag] side=B"
-			}
-		}
-	}
-}
-aoh_war_T1_iv_peace = {
-	every_country = {
-		limit = {
-			check_variable = {
-				var = aoh_lad_iv_T1
-				value = 0
-				compare = greater_than
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T1
-					value = 1
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = CZE }
-				white_peace = { tag = CZE }
-			}
-			log = "AOH|ladder|iv_peace|id=T1 tag=[THIS.GetTag] side=A"
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T1
-					value = 2
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = GER }
-				white_peace = { tag = GER }
-			}
-			log = "AOH|ladder|iv_peace|id=T1 tag=[THIS.GetTag] side=B"
-		}
-		clear_variable = aoh_lad_iv_T1
-	}
-}
-aoh_war_T2_intervene_A = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T2_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T2_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = POL
-			country_exists = LIT
-			NOT = {
-				OR = {
-					tag = POL
-					tag = LIT
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T2
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = POL }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = POL
-						tag = LIT
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		LIT = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T2 = 1 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T2_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = POL
-				enemy = LIT
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T2 tag=[THIS.GetTag] side=A rung=[?global.aoh_war_T2_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T2_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T2_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T2 act=intervene_A by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = POL
-							country_exists = LIT
-							NOT = {
-								OR = {
-									tag = POL
-									tag = LIT
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T2
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = POL }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = POL
-										tag = LIT
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T2 act=intervene_A by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T2 act=intervene_A by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T2_intervene_B = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T2_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T2_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = LIT
-			country_exists = POL
-			NOT = {
-				OR = {
-					tag = POL
-					tag = LIT
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T2
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = LIT }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = POL
-						tag = LIT
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		POL = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T2 = 2 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T2_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = LIT
-				enemy = POL
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T2 tag=[THIS.GetTag] side=B rung=[?global.aoh_war_T2_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T2_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T2_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T2 act=intervene_B by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = LIT
-							country_exists = POL
-							NOT = {
-								OR = {
-									tag = POL
-									tag = LIT
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T2
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = LIT }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = POL
-										tag = LIT
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T2 act=intervene_B by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T2 act=intervene_B by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T2_guarantors_join = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T2_state
-				value = 2
-				compare = equals
-			}
-		}
-		every_country = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T2
-					value = 0
-					compare = greater_than
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T2
-						value = 1
-						compare = equals
-					}
-					country_exists = POL
-					country_exists = LIT
-					NOT = { has_war_with = LIT }
-				}
-				add_to_war = {
-					targeted_alliance = POL
-					enemy = LIT
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T2 tag=[THIS.GetTag] side=A"
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T2
-						value = 2
-						compare = equals
-					}
-					country_exists = LIT
-					country_exists = POL
-					NOT = { has_war_with = POL }
-				}
-				add_to_war = {
-					targeted_alliance = LIT
-					enemy = POL
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T2 tag=[THIS.GetTag] side=B"
-			}
-		}
-	}
-}
-aoh_war_T2_iv_peace = {
-	every_country = {
-		limit = {
-			check_variable = {
-				var = aoh_lad_iv_T2
-				value = 0
-				compare = greater_than
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T2
-					value = 1
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = LIT }
-				white_peace = { tag = LIT }
-			}
-			log = "AOH|ladder|iv_peace|id=T2 tag=[THIS.GetTag] side=A"
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T2
-					value = 2
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = POL }
-				white_peace = { tag = POL }
-			}
-			log = "AOH|ladder|iv_peace|id=T2 tag=[THIS.GetTag] side=B"
-		}
-		clear_variable = aoh_lad_iv_T2
-	}
-}
-aoh_war_T3_intervene_A = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T3_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T3_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = ITA
-			country_exists = YUG
-			NOT = {
-				OR = {
-					tag = ITA
-					tag = HUN
-					tag = YUG
-					tag = ALB
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T3
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = ITA }
-			NOT = { has_war_with = HUN }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = ITA
-						tag = YUG
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		YUG = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T3 = 1 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T3_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = ITA
-				enemy = YUG
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T3 tag=[THIS.GetTag] side=A rung=[?global.aoh_war_T3_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T3_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T3_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T3 act=intervene_A by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = ITA
-							country_exists = YUG
-							NOT = {
-								OR = {
-									tag = ITA
-									tag = HUN
-									tag = YUG
-									tag = ALB
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T3
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = ITA }
-							NOT = { has_war_with = HUN }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = ITA
-										tag = YUG
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T3 act=intervene_A by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T3 act=intervene_A by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T3_intervene_B = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T3_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T3_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = YUG
-			country_exists = ITA
-			NOT = {
-				OR = {
-					tag = ITA
-					tag = HUN
-					tag = YUG
-					tag = ALB
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T3
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = YUG }
-			NOT = { has_war_with = ALB }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = ITA
-						tag = YUG
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		ITA = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T3 = 2 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T3_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = YUG
-				enemy = ITA
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T3 tag=[THIS.GetTag] side=B rung=[?global.aoh_war_T3_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T3_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T3_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T3 act=intervene_B by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = YUG
-							country_exists = ITA
-							NOT = {
-								OR = {
-									tag = ITA
-									tag = HUN
-									tag = YUG
-									tag = ALB
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T3
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = YUG }
-							NOT = { has_war_with = ALB }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = ITA
-										tag = YUG
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T3 act=intervene_B by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T3 act=intervene_B by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T3_guarantors_join = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T3_state
-				value = 2
-				compare = equals
-			}
-		}
-		every_country = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T3
-					value = 0
-					compare = greater_than
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T3
-						value = 1
-						compare = equals
-					}
-					country_exists = ITA
-					country_exists = YUG
-					NOT = { has_war_with = YUG }
-					NOT = { has_war_with = ALB }
-				}
-				add_to_war = {
-					targeted_alliance = ITA
-					enemy = YUG
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T3 tag=[THIS.GetTag] side=A"
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T3
-						value = 2
-						compare = equals
-					}
-					country_exists = YUG
-					country_exists = ITA
-					NOT = { has_war_with = ITA }
-					NOT = { has_war_with = HUN }
-				}
-				add_to_war = {
-					targeted_alliance = YUG
-					enemy = ITA
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T3 tag=[THIS.GetTag] side=B"
-			}
-		}
-	}
-}
-aoh_war_T3_iv_peace = {
-	every_country = {
-		limit = {
-			check_variable = {
-				var = aoh_lad_iv_T3
-				value = 0
-				compare = greater_than
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T3
-					value = 1
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = YUG }
-				white_peace = { tag = YUG }
-			}
-			if = {
-				limit = { has_war_with = ALB }
-				white_peace = { tag = ALB }
-			}
-			log = "AOH|ladder|iv_peace|id=T3 tag=[THIS.GetTag] side=A"
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T3
-					value = 2
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = ITA }
-				white_peace = { tag = ITA }
-			}
-			if = {
-				limit = { has_war_with = HUN }
-				white_peace = { tag = HUN }
-			}
-			log = "AOH|ladder|iv_peace|id=T3 tag=[THIS.GetTag] side=B"
-		}
-		clear_variable = aoh_lad_iv_T3
-	}
-}
-aoh_war_T5_intervene_A = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T5_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T5_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = PER
-			country_exists = IRQ
-			NOT = {
-				OR = {
-					tag = PER
-					tag = IRQ
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T5
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = PER }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = PER
-						tag = IRQ
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		IRQ = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T5 = 1 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T5_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = PER
-				enemy = IRQ
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T5 tag=[THIS.GetTag] side=A rung=[?global.aoh_war_T5_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T5_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T5_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T5 act=intervene_A by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = PER
-							country_exists = IRQ
-							NOT = {
-								OR = {
-									tag = PER
-									tag = IRQ
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T5
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = PER }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = PER
-										tag = IRQ
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T5 act=intervene_A by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T5 act=intervene_A by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T5_intervene_B = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T5_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T5_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = IRQ
-			country_exists = PER
-			NOT = {
-				OR = {
-					tag = PER
-					tag = IRQ
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T5
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = IRQ }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = PER
-						tag = IRQ
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		PER = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T5 = 2 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T5_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = IRQ
-				enemy = PER
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T5 tag=[THIS.GetTag] side=B rung=[?global.aoh_war_T5_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T5_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T5_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T5 act=intervene_B by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = IRQ
-							country_exists = PER
-							NOT = {
-								OR = {
-									tag = PER
-									tag = IRQ
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T5
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = IRQ }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = PER
-										tag = IRQ
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T5 act=intervene_B by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T5 act=intervene_B by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T5_guarantors_join = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T5_state
-				value = 2
-				compare = equals
-			}
-		}
-		every_country = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T5
-					value = 0
-					compare = greater_than
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T5
-						value = 1
-						compare = equals
-					}
-					country_exists = PER
-					country_exists = IRQ
-					NOT = { has_war_with = IRQ }
-				}
-				add_to_war = {
-					targeted_alliance = PER
-					enemy = IRQ
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T5 tag=[THIS.GetTag] side=A"
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T5
-						value = 2
-						compare = equals
-					}
-					country_exists = IRQ
-					country_exists = PER
-					NOT = { has_war_with = PER }
-				}
-				add_to_war = {
-					targeted_alliance = IRQ
-					enemy = PER
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T5 tag=[THIS.GetTag] side=B"
-			}
-		}
-	}
-}
-aoh_war_T5_iv_peace = {
-	every_country = {
-		limit = {
-			check_variable = {
-				var = aoh_lad_iv_T5
-				value = 0
-				compare = greater_than
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T5
-					value = 1
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = IRQ }
-				white_peace = { tag = IRQ }
-			}
-			log = "AOH|ladder|iv_peace|id=T5 tag=[THIS.GetTag] side=A"
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T5
-					value = 2
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = PER }
-				white_peace = { tag = PER }
-			}
-			log = "AOH|ladder|iv_peace|id=T5 tag=[THIS.GetTag] side=B"
-		}
-		clear_variable = aoh_lad_iv_T5
-	}
-}
-aoh_war_T6_intervene_A = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T6_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T6_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = ARG
-			country_exists = CHL
-			NOT = {
-				OR = {
-					tag = ARG
-					tag = CHL
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T6
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = ARG }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = ARG
-						tag = CHL
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		CHL = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T6 = 1 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T6_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = ARG
-				enemy = CHL
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T6 tag=[THIS.GetTag] side=A rung=[?global.aoh_war_T6_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T6_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T6_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T6 act=intervene_A by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = ARG
-							country_exists = CHL
-							NOT = {
-								OR = {
-									tag = ARG
-									tag = CHL
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T6
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = ARG }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = ARG
-										tag = CHL
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T6 act=intervene_A by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T6 act=intervene_A by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T6_intervene_B = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T6_state
-				value = 1
-				compare = greater_than_or_equals
-			}
-			check_variable = {
-				var = global.aoh_war_T6_state
-				value = 2
-				compare = less_than_or_equals
-			}
-			country_exists = CHL
-			country_exists = ARG
-			NOT = {
-				OR = {
-					tag = ARG
-					tag = CHL
-				}
-			}
-			check_variable = {
-				var = aoh_lad_iv_T6
-				value = 0
-				compare = equals
-			}
-			NOT = { has_war_with = CHL }
-			OR = {
-				is_major = yes
-				any_neighbor_country = {
-					OR = {
-						tag = ARG
-						tag = CHL
-					}
-				}
-			}
-			NOT = { has_political_power < 50 }
-		}
-		add_political_power = -50
-		add_stability = -0.02
-		ARG = {
-			add_opinion_modifier = {
-				target = PREV
-				modifier = aoh_ladder_intervene_opinion
-			}
-		}
-		set_variable = { aoh_lad_iv_T6 = 2 }
-		if = {
-			limit = {
-				check_variable = {
-					var = global.aoh_war_T6_state
-					value = 2
-					compare = equals
-				}
-			}
-			add_to_war = {
-				targeted_alliance = CHL
-				enemy = ARG
-				hostility_reason = ally
-			}
-		}
-		log = "AOH|ladder|intervene|id=T6 tag=[THIS.GetTag] side=B rung=[?global.aoh_war_T6_rung]"
-		aoh_ladder_nocap_refresh = yes
-	}
-	else = {
-		if = {
-			limit = {
-				NOT = {
-					AND = {
-						check_variable = {
-							var = global.aoh_war_T6_state
-							value = 1
-							compare = greater_than_or_equals
-						}
-						check_variable = {
-							var = global.aoh_war_T6_state
-							value = 2
-							compare = less_than_or_equals
-						}
-					}
-				}
-			}
-			log = "AOH|ladder|deny|id=T6 act=intervene_B by=[THIS.GetTag] reason=state"
-		}
-		else = {
-			if = {
-				limit = {
-					NOT = {
-						AND = {
-							country_exists = CHL
-							country_exists = ARG
-							NOT = {
-								OR = {
-									tag = ARG
-									tag = CHL
-								}
-							}
-							check_variable = {
-								var = aoh_lad_iv_T6
-								value = 0
-								compare = equals
-							}
-							NOT = { has_war_with = CHL }
-							OR = {
-								is_major = yes
-								any_neighbor_country = {
-									OR = {
-										tag = ARG
-										tag = CHL
-									}
-								}
-							}
-						}
-					}
-				}
-				log = "AOH|ladder|deny|id=T6 act=intervene_B by=[THIS.GetTag] reason=role"
-			}
-			else = { log = "AOH|ladder|deny|id=T6 act=intervene_B by=[THIS.GetTag] reason=cost" }
-		}
-	}
-}
-aoh_war_T6_guarantors_join = {
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T6_state
-				value = 2
-				compare = equals
-			}
-		}
-		every_country = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T6
-					value = 0
-					compare = greater_than
-				}
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T6
-						value = 1
-						compare = equals
-					}
-					country_exists = ARG
-					country_exists = CHL
-					NOT = { has_war_with = CHL }
-				}
-				add_to_war = {
-					targeted_alliance = ARG
-					enemy = CHL
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T6 tag=[THIS.GetTag] side=A"
-			}
-			if = {
-				limit = {
-					check_variable = {
-						var = aoh_lad_iv_T6
-						value = 2
-						compare = equals
-					}
-					country_exists = CHL
-					country_exists = ARG
-					NOT = { has_war_with = ARG }
-				}
-				add_to_war = {
-					targeted_alliance = CHL
-					enemy = ARG
-					hostility_reason = ally
-				}
-				log = "AOH|ladder|guarantor_joins|id=T6 tag=[THIS.GetTag] side=B"
-			}
-		}
-	}
-}
-aoh_war_T6_iv_peace = {
-	every_country = {
-		limit = {
-			check_variable = {
-				var = aoh_lad_iv_T6
-				value = 0
-				compare = greater_than
-			}
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T6
-					value = 1
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = CHL }
-				white_peace = { tag = CHL }
-			}
-			log = "AOH|ladder|iv_peace|id=T6 tag=[THIS.GetTag] side=A"
-		}
-		if = {
-			limit = {
-				check_variable = {
-					var = aoh_lad_iv_T6
-					value = 2
-					compare = equals
-				}
-			}
-			if = {
-				limit = { has_war_with = ARG }
-				white_peace = { tag = ARG }
-			}
-			log = "AOH|ladder|iv_peace|id=T6 tag=[THIS.GetTag] side=B"
-		}
-		clear_variable = aoh_lad_iv_T6
 	}
 }

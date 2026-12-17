@@ -4,6 +4,7 @@ SOV_ret_cat = {
 		days_mission_timeout = 140
 		is_good = yes
 		activation = { always = no }
+		available = { always = no }
 		timeout_effect = { SOV_ret_g_outcome = yes }
 	}
 	SOV_mis_ret_marx = {
@@ -11,6 +12,7 @@ SOV_ret_cat = {
 		days_mission_timeout = 140
 		is_good = yes
 		activation = { always = no }
+		available = { always = no }
 		timeout_effect = { SOV_ret_h_outcome = yes }
 	}
 }

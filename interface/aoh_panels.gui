@@ -479,6 +479,329 @@ guiTypes = {
 		}
 	}
 	containerWindowType = {
+		name = "aoh_pn_CHI_tea_window"
+		position = {
+			x = 0
+			y = 0
+		}
+		size = {
+			width = 560
+			height = 378
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_bg"
+			spriteType = "GFX_aoh_pn_CHI_tea_bg"
+			position = {
+				x = 0
+				y = 0
+			}
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_title"
+			position = {
+				x = 16
+				y = 12
+			}
+			font = "hoi_24header"
+			text = "CHI_tea"
+			maxWidth = 528
+			maxHeight = 30
+			format = centre
+			pdx_tooltip = "CHI_tea_desc"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_water_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_water_t"
+			position = {
+				x = 14
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "CHI_tea_t_water"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "CHI_tea_t_water_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_water_v"
+			position = {
+				x = 208
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_CHI_tea_water_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "CHI_tea_t_water_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_water_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 78
+			}
+			pdx_tooltip = "CHI_tea_t_water_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_fire_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 46
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_fire_t"
+			position = {
+				x = 292
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "CHI_tea_t_fire"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "CHI_tea_t_fire_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_fire_v"
+			position = {
+				x = 486
+				y = 52
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_CHI_tea_fire_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "CHI_tea_t_fire_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_fire_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 304
+				y = 78
+			}
+			pdx_tooltip = "CHI_tea_t_fire_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_wind_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_wind_t"
+			position = {
+				x = 14
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "CHI_tea_t_wind"
+			maxWidth = 190
+			maxHeight = 20
+			format = left
+			pdx_tooltip = "CHI_tea_t_wind_tip"
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_wind_v"
+			position = {
+				x = 208
+				y = 116
+			}
+			font = "hoi_16mbs"
+			text = "aoh_pn_CHI_tea_wind_val"
+			maxWidth = 60
+			maxHeight = 20
+			format = right
+			pdx_tooltip = "CHI_tea_t_wind_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_wind_bar"
+			spriteType = "GFX_aoh_pn_meter_00"
+			position = {
+				x = 26
+				y = 142
+			}
+			pdx_tooltip = "CHI_tea_t_wind_tip"
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_brew_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 110
+			}
+			frame = 1
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_brew_t"
+			position = {
+				x = 292
+				y = 120
+			}
+			font = "hoi_16mbs"
+			text = "CHI_tea_t_brew"
+			maxWidth = 254
+			maxHeight = 20
+			format = left
+		}
+		instantTextBoxType = {
+			name = "aoh_pn_CHI_tea_brew_s"
+			position = {
+				x = 292
+				y = 142
+			}
+			font = "hoi_18mbs"
+			text = "aoh_pn_CHI_tea_brew_stx"
+			maxWidth = 254
+			maxHeight = 24
+			format = left
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_boil_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 174
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_tea_boil"
+			position = {
+				x = 30
+				y = 190
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_tea_b_boil"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_tea_b_boil_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_ladle_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 174
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_tea_ladle"
+			position = {
+				x = 308
+				y = 190
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_tea_b_ladle"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_tea_b_ladle_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_fan_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 238
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_tea_fan"
+			position = {
+				x = 30
+				y = 254
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_tea_b_fan"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_tea_b_fan_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_lid_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 238
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_tea_lid"
+			position = {
+				x = 308
+				y = 254
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_tea_b_lid"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_tea_b_lid_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_blow_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 14
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_tea_blow"
+			position = {
+				x = 30
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_tea_b_blow"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_tea_b_blow_tip"
+			clicksound = click_default
+		}
+		iconType = {
+			name = "aoh_pn_CHI_tea_stir_plate"
+			spriteType = "GFX_aoh_pn_plate"
+			position = {
+				x = 292
+				y = 302
+			}
+			frame = 1
+		}
+		buttonType = {
+			name = "aoh_pn_CHI_tea_stir"
+			position = {
+				x = 308
+				y = 318
+			}
+			spriteType = "GFX_button_221x34"
+			buttonText = "CHI_tea_b_stir"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "CHI_tea_b_stir_tip"
+			clicksound = click_default
+		}
+	}
+	containerWindowType = {
 		name = "aoh_pn_ENG_crown_window"
 		position = {
 			x = 0

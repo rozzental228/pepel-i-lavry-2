@@ -1,0 +1,161 @@
+division_template = {
+	name = "Divisione di Fanteria (Costantinopoli)"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+		infantry = {
+			x = 1
+			y = 2
+		}
+		artillery_brigade = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		location = 3780
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6788
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 819
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11584
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 10074
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 773
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6780
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 819
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 3604
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 4159
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 3780
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6788
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 819
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 603
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 4014
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 773
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 6780
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 819
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11584
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 13256
+		division_template = "Divisione di Fanteria (Costantinopoli)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}

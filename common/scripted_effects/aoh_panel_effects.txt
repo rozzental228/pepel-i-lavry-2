@@ -53,6 +53,61 @@ aoh_pn_CHI_mandate_refresh = {
 		log = "AOH|panel|modifier_off|mech=CHI_mandate tag=[ROOT.GetTag]"
 	}
 }
+aoh_pn_CHI_tea_refresh = {
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_tea_water }
+		}
+		set_variable = { CHI_tea_water = 50 }
+	}
+	clamp_variable = {
+		var = CHI_tea_water
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_tea_fire }
+		}
+		set_variable = { CHI_tea_fire = 50 }
+	}
+	clamp_variable = {
+		var = CHI_tea_fire
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			NOT = { has_variable = CHI_tea_wind }
+		}
+		set_variable = { CHI_tea_wind = 50 }
+	}
+	clamp_variable = {
+		var = CHI_tea_wind
+		min = 0
+		max = 100
+	}
+	if = {
+		limit = {
+			has_country_flag = CHI_path_tea
+			NOT = {
+				has_dynamic_modifier = { modifier = aoh_pn_CHI_tea }
+			}
+		}
+		add_dynamic_modifier = { modifier = aoh_pn_CHI_tea }
+		log = "AOH|panel|modifier_on|mech=CHI_tea tag=[ROOT.GetTag]"
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = aoh_pn_CHI_tea }
+			NOT = {
+				AND = { has_country_flag = CHI_path_tea }
+			}
+		}
+		remove_dynamic_modifier = { modifier = aoh_pn_CHI_tea }
+		log = "AOH|panel|modifier_off|mech=CHI_tea tag=[ROOT.GetTag]"
+	}
+}
 aoh_pn_ENG_crown_refresh = {
 	if = {
 		limit = {
@@ -637,6 +692,10 @@ aoh_pn_refresh_all = {
 		CHI = { aoh_pn_CHI_mandate_refresh = yes }
 	}
 	if = {
+		limit = { country_exists = CHI }
+		CHI = { aoh_pn_CHI_tea_refresh = yes }
+	}
+	if = {
 		limit = { country_exists = ENG }
 		ENG = { aoh_pn_ENG_crown_refresh = yes }
 	}
@@ -678,10 +737,14 @@ aoh_pn_refresh_all = {
 	}
 }
 aoh_pn_snapshot = {
-	log = "AOH|state|panels|count=11"
+	log = "AOH|state|panels|count=12"
 	if = {
 		limit = { country_exists = CHI }
 		CHI = { log = "AOH|state|panel|mech=CHI_mandate mandate=[?CHI_m_mandate] measure=[?CHI_m_measure] shadow=[?CHI_m_shadow]" }
+	}
+	if = {
+		limit = { country_exists = CHI }
+		CHI = { log = "AOH|state|panel|mech=CHI_tea water=[?CHI_tea_water] fire=[?CHI_tea_fire] wind=[?CHI_tea_wind]" }
 	}
 	if = {
 		limit = { country_exists = ENG }

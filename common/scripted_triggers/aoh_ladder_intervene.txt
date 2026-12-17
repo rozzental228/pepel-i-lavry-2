@@ -2005,6 +2005,78 @@ aoh_war_W11c_GER_can_intervene_B = {
 	}
 	NOT = { has_political_power < 50 }
 }
+aoh_war_WK_ITA_can_intervene_A = {
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	country_exists = ITA
+	country_exists = UKR
+	NOT = {
+		OR = {
+			tag = ITA
+			tag = UKR
+		}
+	}
+	check_variable = {
+		var = aoh_lad_iv_WK_ITA
+		value = 0
+		compare = equals
+	}
+	NOT = { has_war_with = ITA }
+	OR = {
+		is_major = yes
+		any_neighbor_country = {
+			OR = {
+				tag = ITA
+				tag = UKR
+			}
+		}
+	}
+	NOT = { has_political_power < 50 }
+}
+aoh_war_WK_ITA_can_intervene_B = {
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 1
+		compare = greater_than_or_equals
+	}
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 2
+		compare = less_than_or_equals
+	}
+	country_exists = UKR
+	country_exists = ITA
+	NOT = {
+		OR = {
+			tag = ITA
+			tag = UKR
+		}
+	}
+	check_variable = {
+		var = aoh_lad_iv_WK_ITA
+		value = 0
+		compare = equals
+	}
+	NOT = { has_war_with = UKR }
+	OR = {
+		is_major = yes
+		any_neighbor_country = {
+			OR = {
+				tag = ITA
+				tag = UKR
+			}
+		}
+	}
+	NOT = { has_political_power < 50 }
+}
 aoh_war_W4_can_intervene_A = {
 	check_variable = {
 		var = global.aoh_war_W4_state
@@ -3619,11 +3691,11 @@ aoh_war_P6aU_can_intervene_A = {
 		compare = less_than_or_equals
 	}
 	country_exists = UKR
-	country_exists = POL
+	country_exists = TUR
 	NOT = {
 		OR = {
 			tag = UKR
-			tag = POL
+			tag = TUR
 		}
 	}
 	check_variable = {
@@ -3637,7 +3709,7 @@ aoh_war_P6aU_can_intervene_A = {
 		any_neighbor_country = {
 			OR = {
 				tag = UKR
-				tag = POL
+				tag = TUR
 			}
 		}
 	}
@@ -3654,12 +3726,12 @@ aoh_war_P6aU_can_intervene_B = {
 		value = 2
 		compare = less_than_or_equals
 	}
-	country_exists = POL
+	country_exists = TUR
 	country_exists = UKR
 	NOT = {
 		OR = {
 			tag = UKR
-			tag = POL
+			tag = TUR
 		}
 	}
 	check_variable = {
@@ -3667,13 +3739,13 @@ aoh_war_P6aU_can_intervene_B = {
 		value = 0
 		compare = equals
 	}
-	NOT = { has_war_with = POL }
+	NOT = { has_war_with = TUR }
 	OR = {
 		is_major = yes
 		any_neighbor_country = {
 			OR = {
 				tag = UKR
-				tag = POL
+				tag = TUR
 			}
 		}
 	}
@@ -4655,372 +4727,6 @@ aoh_war_W11j_ENG_can_intervene_B = {
 			OR = {
 				tag = USA
 				tag = ENG
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T1_can_intervene_A = {
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = GER
-	country_exists = CZE
-	NOT = {
-		OR = {
-			tag = GER
-			tag = CZE
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T1
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = GER }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = GER
-				tag = CZE
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T1_can_intervene_B = {
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = CZE
-	country_exists = GER
-	NOT = {
-		OR = {
-			tag = GER
-			tag = CZE
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T1
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = CZE }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = GER
-				tag = CZE
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T2_can_intervene_A = {
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = POL
-	country_exists = LIT
-	NOT = {
-		OR = {
-			tag = POL
-			tag = LIT
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T2
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = POL }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = POL
-				tag = LIT
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T2_can_intervene_B = {
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = LIT
-	country_exists = POL
-	NOT = {
-		OR = {
-			tag = POL
-			tag = LIT
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T2
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = LIT }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = POL
-				tag = LIT
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T3_can_intervene_A = {
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = ITA
-	country_exists = YUG
-	NOT = {
-		OR = {
-			tag = ITA
-			tag = HUN
-			tag = YUG
-			tag = ALB
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T3
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = ITA }
-	NOT = { has_war_with = HUN }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = ITA
-				tag = YUG
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T3_can_intervene_B = {
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = YUG
-	country_exists = ITA
-	NOT = {
-		OR = {
-			tag = ITA
-			tag = HUN
-			tag = YUG
-			tag = ALB
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T3
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = YUG }
-	NOT = { has_war_with = ALB }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = ITA
-				tag = YUG
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T5_can_intervene_A = {
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = PER
-	country_exists = IRQ
-	NOT = {
-		OR = {
-			tag = PER
-			tag = IRQ
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T5
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = PER }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = PER
-				tag = IRQ
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T5_can_intervene_B = {
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = IRQ
-	country_exists = PER
-	NOT = {
-		OR = {
-			tag = PER
-			tag = IRQ
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T5
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = IRQ }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = PER
-				tag = IRQ
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T6_can_intervene_A = {
-	check_variable = {
-		var = global.aoh_war_T6_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T6_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = ARG
-	country_exists = CHL
-	NOT = {
-		OR = {
-			tag = ARG
-			tag = CHL
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T6
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = ARG }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = ARG
-				tag = CHL
-			}
-		}
-	}
-	NOT = { has_political_power < 50 }
-}
-aoh_war_T6_can_intervene_B = {
-	check_variable = {
-		var = global.aoh_war_T6_state
-		value = 1
-		compare = greater_than_or_equals
-	}
-	check_variable = {
-		var = global.aoh_war_T6_state
-		value = 2
-		compare = less_than_or_equals
-	}
-	country_exists = CHL
-	country_exists = ARG
-	NOT = {
-		OR = {
-			tag = ARG
-			tag = CHL
-		}
-	}
-	check_variable = {
-		var = aoh_lad_iv_T6
-		value = 0
-		compare = equals
-	}
-	NOT = { has_war_with = CHL }
-	OR = {
-		is_major = yes
-		any_neighbor_country = {
-			OR = {
-				tag = ARG
-				tag = CHL
 			}
 		}
 	}

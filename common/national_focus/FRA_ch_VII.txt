@@ -160,6 +160,10 @@ focus_tree = {
 				}
 			}
 			add_political_power = 15
+			if = {
+				limit = { has_idea = FRA_dv_ind_7 }
+				remove_ideas = FRA_dv_ind_7
+			}
 			add_ideas = FRA_dv_ind_8
 		}
 		ai_will_do = {

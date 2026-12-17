@@ -39,31 +39,25 @@ division_template = {
 }
 units = {
 	division = {
-		location = 11506
+		location = 575
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 4075
+		location = 11420
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 7376
+		location = 9490
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 5128
-		division_template = "Division d'infanterie (mobilisation)"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.8
-	}
-	division = {
-		location = 7069
+		location = 678
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
@@ -75,25 +69,25 @@ units = {
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 9948
+		location = 11483
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 7432
+		location = 11420
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 5128
+		location = 13011
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 10070
+		location = 9503
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8
@@ -105,7 +99,13 @@ units = {
 		start_equipment_factor = 0.8
 	}
 	division = {
-		location = 12065
+		location = 11548
+		division_template = "Division d'infanterie (mobilisation)"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		location = 11420
 		division_template = "Division d'infanterie (mobilisation)"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.8

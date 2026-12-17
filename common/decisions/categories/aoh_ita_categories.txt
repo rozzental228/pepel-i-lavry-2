@@ -18,3 +18,13 @@ ITA_senate_cat = {
 		NOT = { has_country_flag = ITA_mech_closed }
 	}
 }
+ITA_cat_debt = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		OR = { original_tag = ITA }
+	}
+	visible = {
+		tag = ITA
+		has_country_flag = ITA_b2_d1
+	}
+}

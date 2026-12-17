@@ -2,6 +2,8 @@ CHI_s6_cat_return = {
 	CHI_mis_ret_second_emperor = {
 		icon = GFX_decision_generic_research
 		days_mission_timeout = 147
+		activation = { always = no }
+		available = { always = no }
 		timeout_effect = { CHI_s6_return_outcome = yes }
 	}
 }

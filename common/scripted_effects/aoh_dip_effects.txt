@@ -1,5 +1,5 @@
 aoh_dip_init = {
-	log = "AOH|dip|init|wars=37"
+	log = "AOH|dip|init|wars=31"
 	set_variable = { global.aoh_dip_next = 7 }
 	every_country = {
 		limit = {
@@ -3640,13 +3640,13 @@ aoh_dip_init = {
 	}
 	every_country = {
 		limit = {
-			has_guaranteed = POL
+			has_guaranteed = TUR
 			NOT = {
 				OR = {
 					tag = UKR
-					tag = POL
+					tag = TUR
 					is_subject_of = UKR
-					is_subject_of = POL
+					is_subject_of = TUR
 				}
 			}
 			NOT = {
@@ -3657,27 +3657,27 @@ aoh_dip_init = {
 				}
 			}
 		}
-		set_country_flag = aoh_war_P6aU_pre_guar_POL
-		log = "AOH|dip|init|war=P6aU|from=[THIS.GetTag]|to=POL"
+		set_country_flag = aoh_war_P6aU_pre_guar_TUR
+		log = "AOH|dip|init|war=P6aU|from=[THIS.GetTag]|to=TUR"
 		diplomatic_relation = {
-			country = POL
+			country = TUR
 			relation = guarantee
 			active = no
 		}
 	}
 	every_country = {
 		limit = {
-			is_in_faction_with = POL
+			is_in_faction_with = TUR
 			NOT = {
 				OR = {
 					tag = UKR
-					tag = POL
+					tag = TUR
 					is_subject_of = UKR
-					is_subject_of = POL
+					is_subject_of = TUR
 				}
 			}
 		}
-		log = "AOH|dip|init|faction=[THIS.GetTag] with=POL war=P6aU"
+		log = "AOH|dip|init|faction=[THIS.GetTag] with=TUR war=P6aU"
 	}
 	if = {
 		limit = {
@@ -3690,20 +3690,20 @@ aoh_dip_init = {
 				NOT = {
 					OR = {
 						tag = UKR
-						tag = POL
+						tag = TUR
 						is_subject_of = UKR
-						is_subject_of = POL
+						is_subject_of = TUR
 					}
 				}
 				OR = {
 					is_major = yes
-					is_neighbor_of = POL
-					has_guaranteed = POL
+					is_neighbor_of = TUR
+					has_guaranteed = TUR
 				}
 			}
 			add_ai_strategy = {
 				type = protect
-				id = POL
+				id = TUR
 				value = -200
 			}
 		}
@@ -3780,509 +3780,16 @@ aoh_dip_init = {
 		}
 		log = "AOH|dip|strat|war=BALK|set=protect-200"
 	}
-	every_country = {
-		limit = {
-			has_guaranteed = USA
-			NOT = {
-				OR = {
-					tag = FRA
-					tag = GER
-					tag = ITA
-					tag = ENG
-					tag = USA
-					is_subject_of = FRA
-					is_subject_of = GER
-					is_subject_of = ITA
-					is_subject_of = ENG
-					is_subject_of = USA
-				}
-			}
-			NOT = {
-				check_variable = {
-					var = aoh_lad_iv_W9B_FRA
-					value = 0
-					compare = greater_than
-				}
-			}
-		}
-		set_country_flag = aoh_war_W9B_FRA_pre_guar_USA
-		log = "AOH|dip|init|war=W9B_FRA|from=[THIS.GetTag]|to=USA"
-		diplomatic_relation = {
-			country = USA
-			relation = guarantee
-			active = no
-		}
-	}
-	every_country = {
-		limit = {
-			is_in_faction_with = USA
-			NOT = {
-				OR = {
-					tag = FRA
-					tag = GER
-					tag = ITA
-					tag = ENG
-					tag = USA
-					is_subject_of = FRA
-					is_subject_of = GER
-					is_subject_of = ITA
-					is_subject_of = ENG
-					is_subject_of = USA
-				}
-			}
-		}
-		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_FRA"
-	}
-	if = {
-		limit = {
-			NOT = { has_global_flag = aoh_dip_W9B_FRA_strat }
-		}
-		set_global_flag = aoh_dip_W9B_FRA_strat
-		every_country = {
-			limit = {
-				is_ai = yes
-				NOT = {
-					OR = {
-						tag = FRA
-						tag = GER
-						tag = ITA
-						tag = ENG
-						tag = USA
-						is_subject_of = FRA
-						is_subject_of = GER
-						is_subject_of = ITA
-						is_subject_of = ENG
-						is_subject_of = USA
-					}
-				}
-				OR = {
-					is_major = yes
-					is_neighbor_of = USA
-					has_guaranteed = USA
-				}
-			}
-			add_ai_strategy = {
-				type = protect
-				id = USA
-				value = -200
-			}
-		}
-		log = "AOH|dip|strat|war=W9B_FRA|set=protect-200"
-	}
-	every_country = {
-		limit = {
-			has_guaranteed = USA
-			NOT = {
-				OR = {
-					tag = GER
-					tag = FRA
-					tag = ITA
-					tag = ENG
-					tag = USA
-					is_subject_of = GER
-					is_subject_of = FRA
-					is_subject_of = ITA
-					is_subject_of = ENG
-					is_subject_of = USA
-				}
-			}
-			NOT = {
-				check_variable = {
-					var = aoh_lad_iv_W9B_GER
-					value = 0
-					compare = greater_than
-				}
-			}
-		}
-		set_country_flag = aoh_war_W9B_GER_pre_guar_USA
-		log = "AOH|dip|init|war=W9B_GER|from=[THIS.GetTag]|to=USA"
-		diplomatic_relation = {
-			country = USA
-			relation = guarantee
-			active = no
-		}
-	}
-	every_country = {
-		limit = {
-			is_in_faction_with = USA
-			NOT = {
-				OR = {
-					tag = GER
-					tag = FRA
-					tag = ITA
-					tag = ENG
-					tag = USA
-					is_subject_of = GER
-					is_subject_of = FRA
-					is_subject_of = ITA
-					is_subject_of = ENG
-					is_subject_of = USA
-				}
-			}
-		}
-		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_GER"
-	}
-	if = {
-		limit = {
-			NOT = { has_global_flag = aoh_dip_W9B_GER_strat }
-		}
-		set_global_flag = aoh_dip_W9B_GER_strat
-		every_country = {
-			limit = {
-				is_ai = yes
-				NOT = {
-					OR = {
-						tag = GER
-						tag = FRA
-						tag = ITA
-						tag = ENG
-						tag = USA
-						is_subject_of = GER
-						is_subject_of = FRA
-						is_subject_of = ITA
-						is_subject_of = ENG
-						is_subject_of = USA
-					}
-				}
-				OR = {
-					is_major = yes
-					is_neighbor_of = USA
-					has_guaranteed = USA
-				}
-			}
-			add_ai_strategy = {
-				type = protect
-				id = USA
-				value = -200
-			}
-		}
-		log = "AOH|dip|strat|war=W9B_GER|set=protect-200"
-	}
-	every_country = {
-		limit = {
-			has_guaranteed = USA
-			NOT = {
-				OR = {
-					tag = ITA
-					tag = FRA
-					tag = GER
-					tag = ENG
-					tag = USA
-					is_subject_of = ITA
-					is_subject_of = FRA
-					is_subject_of = GER
-					is_subject_of = ENG
-					is_subject_of = USA
-				}
-			}
-			NOT = {
-				check_variable = {
-					var = aoh_lad_iv_W9B_ITA
-					value = 0
-					compare = greater_than
-				}
-			}
-		}
-		set_country_flag = aoh_war_W9B_ITA_pre_guar_USA
-		log = "AOH|dip|init|war=W9B_ITA|from=[THIS.GetTag]|to=USA"
-		diplomatic_relation = {
-			country = USA
-			relation = guarantee
-			active = no
-		}
-	}
-	every_country = {
-		limit = {
-			is_in_faction_with = USA
-			NOT = {
-				OR = {
-					tag = ITA
-					tag = FRA
-					tag = GER
-					tag = ENG
-					tag = USA
-					is_subject_of = ITA
-					is_subject_of = FRA
-					is_subject_of = GER
-					is_subject_of = ENG
-					is_subject_of = USA
-				}
-			}
-		}
-		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_ITA"
-	}
-	if = {
-		limit = {
-			NOT = { has_global_flag = aoh_dip_W9B_ITA_strat }
-		}
-		set_global_flag = aoh_dip_W9B_ITA_strat
-		every_country = {
-			limit = {
-				is_ai = yes
-				NOT = {
-					OR = {
-						tag = ITA
-						tag = FRA
-						tag = GER
-						tag = ENG
-						tag = USA
-						is_subject_of = ITA
-						is_subject_of = FRA
-						is_subject_of = GER
-						is_subject_of = ENG
-						is_subject_of = USA
-					}
-				}
-				OR = {
-					is_major = yes
-					is_neighbor_of = USA
-					has_guaranteed = USA
-				}
-			}
-			add_ai_strategy = {
-				type = protect
-				id = USA
-				value = -200
-			}
-		}
-		log = "AOH|dip|strat|war=W9B_ITA|set=protect-200"
-	}
-	every_country = {
-		limit = {
-			has_guaranteed = USA
-			NOT = {
-				OR = {
-					tag = ENG
-					tag = FRA
-					tag = GER
-					tag = ITA
-					tag = USA
-					is_subject_of = ENG
-					is_subject_of = FRA
-					is_subject_of = GER
-					is_subject_of = ITA
-					is_subject_of = USA
-				}
-			}
-			NOT = {
-				check_variable = {
-					var = aoh_lad_iv_W9B_ENG
-					value = 0
-					compare = greater_than
-				}
-			}
-		}
-		set_country_flag = aoh_war_W9B_ENG_pre_guar_USA
-		log = "AOH|dip|init|war=W9B_ENG|from=[THIS.GetTag]|to=USA"
-		diplomatic_relation = {
-			country = USA
-			relation = guarantee
-			active = no
-		}
-	}
-	every_country = {
-		limit = {
-			is_in_faction_with = USA
-			NOT = {
-				OR = {
-					tag = ENG
-					tag = FRA
-					tag = GER
-					tag = ITA
-					tag = USA
-					is_subject_of = ENG
-					is_subject_of = FRA
-					is_subject_of = GER
-					is_subject_of = ITA
-					is_subject_of = USA
-				}
-			}
-		}
-		log = "AOH|dip|init|faction=[THIS.GetTag] with=USA war=W9B_ENG"
-	}
-	if = {
-		limit = {
-			NOT = { has_global_flag = aoh_dip_W9B_ENG_strat }
-		}
-		set_global_flag = aoh_dip_W9B_ENG_strat
-		every_country = {
-			limit = {
-				is_ai = yes
-				NOT = {
-					OR = {
-						tag = ENG
-						tag = FRA
-						tag = GER
-						tag = ITA
-						tag = USA
-						is_subject_of = ENG
-						is_subject_of = FRA
-						is_subject_of = GER
-						is_subject_of = ITA
-						is_subject_of = USA
-					}
-				}
-				OR = {
-					is_major = yes
-					is_neighbor_of = USA
-					has_guaranteed = USA
-				}
-			}
-			add_ai_strategy = {
-				type = protect
-				id = USA
-				value = -200
-			}
-		}
-		log = "AOH|dip|strat|war=W9B_ENG|set=protect-200"
-	}
-	every_country = {
-		limit = {
-			has_guaranteed = IRQ
-			NOT = {
-				OR = {
-					tag = PER
-					tag = IRQ
-					is_subject_of = PER
-					is_subject_of = IRQ
-				}
-			}
-			NOT = {
-				check_variable = {
-					var = aoh_lad_iv_T5
-					value = 0
-					compare = greater_than
-				}
-			}
-		}
-		set_country_flag = aoh_war_T5_pre_guar_IRQ
-		log = "AOH|dip|init|war=T5|from=[THIS.GetTag]|to=IRQ"
-		diplomatic_relation = {
-			country = IRQ
-			relation = guarantee
-			active = no
-		}
-	}
-	every_country = {
-		limit = {
-			is_in_faction_with = IRQ
-			NOT = {
-				OR = {
-					tag = PER
-					tag = IRQ
-					is_subject_of = PER
-					is_subject_of = IRQ
-				}
-			}
-		}
-		log = "AOH|dip|init|faction=[THIS.GetTag] with=IRQ war=T5"
-	}
-	if = {
-		limit = {
-			NOT = { has_global_flag = aoh_dip_T5_strat }
-		}
-		set_global_flag = aoh_dip_T5_strat
-		every_country = {
-			limit = {
-				is_ai = yes
-				NOT = {
-					OR = {
-						tag = PER
-						tag = IRQ
-						is_subject_of = PER
-						is_subject_of = IRQ
-					}
-				}
-				OR = {
-					is_major = yes
-					is_neighbor_of = IRQ
-					has_guaranteed = IRQ
-				}
-			}
-			add_ai_strategy = {
-				type = protect
-				id = IRQ
-				value = -200
-			}
-		}
-		log = "AOH|dip|strat|war=T5|set=protect-200"
-	}
-	every_country = {
-		limit = {
-			has_guaranteed = CHL
-			NOT = {
-				OR = {
-					tag = ARG
-					tag = CHL
-					is_subject_of = ARG
-					is_subject_of = CHL
-				}
-			}
-			NOT = {
-				check_variable = {
-					var = aoh_lad_iv_T6
-					value = 0
-					compare = greater_than
-				}
-			}
-		}
-		set_country_flag = aoh_war_T6_pre_guar_CHL
-		log = "AOH|dip|init|war=T6|from=[THIS.GetTag]|to=CHL"
-		diplomatic_relation = {
-			country = CHL
-			relation = guarantee
-			active = no
-		}
-	}
-	every_country = {
-		limit = {
-			is_in_faction_with = CHL
-			NOT = {
-				OR = {
-					tag = ARG
-					tag = CHL
-					is_subject_of = ARG
-					is_subject_of = CHL
-				}
-			}
-		}
-		log = "AOH|dip|init|faction=[THIS.GetTag] with=CHL war=T6"
-	}
-	if = {
-		limit = {
-			NOT = { has_global_flag = aoh_dip_T6_strat }
-		}
-		set_global_flag = aoh_dip_T6_strat
-		every_country = {
-			limit = {
-				is_ai = yes
-				NOT = {
-					OR = {
-						tag = ARG
-						tag = CHL
-						is_subject_of = ARG
-						is_subject_of = CHL
-					}
-				}
-				OR = {
-					is_major = yes
-					is_neighbor_of = CHL
-					has_guaranteed = CHL
-				}
-			}
-			add_ai_strategy = {
-				type = protect
-				id = CHL
-				value = -200
-			}
-		}
-		log = "AOH|dip|strat|war=T6|set=protect-200"
-	}
 }
 aoh_dip_guard_week = {
-	log = "AOH|dip|guard_week|day=[?global.num_days] wars=37"
+	log = "AOH|dip|guard_week|day=[?global.num_days] wars=31"
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11e_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11e_state
 				value = 3
@@ -4348,7 +3855,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11e|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11e_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11e_strat }
 			clr_global_flag = aoh_dip_W11e_strat
@@ -4380,6 +3894,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P1_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P1_state
 				value = 3
@@ -4504,7 +4023,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P1|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P1_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P1_strat }
 			clr_global_flag = aoh_dip_P1_strat
@@ -4563,6 +4089,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P2_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P2_state
 				value = 3
@@ -4829,7 +4360,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P2|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P2_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P2_strat }
 			clr_global_flag = aoh_dip_P2_strat
@@ -4956,6 +4494,11 @@ aoh_dip_guard_week = {
 		limit = {
 			check_variable = {
 				var = global.aoh_war_W11a_GER_state
+				value = 0
+				compare = greater_than
+			}
+			check_variable = {
+				var = global.aoh_war_W11a_GER_state
 				value = 3
 				compare = less_than
 			}
@@ -5019,7 +4562,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11a_GER|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_GER_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11a_GER_strat }
 			clr_global_flag = aoh_dip_W11a_GER_strat
@@ -5051,6 +4601,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11a_ITA_state
 				value = 3
@@ -5116,7 +4671,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11a_ITA|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11a_ITA_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11a_ITA_strat }
 			clr_global_flag = aoh_dip_W11a_ITA_strat
@@ -5148,6 +4710,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P6_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P6_state
 				value = 3
@@ -5339,7 +4906,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P6|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P6_strat }
 			clr_global_flag = aoh_dip_P6_strat
@@ -5429,6 +5003,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P7_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P7_state
 				value = 3
@@ -5798,7 +5377,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P7|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P7_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P7_strat }
 			clr_global_flag = aoh_dip_P7_strat
@@ -5974,6 +5560,11 @@ aoh_dip_guard_week = {
 		limit = {
 			check_variable = {
 				var = global.aoh_war_W11d_FRA_state
+				value = 0
+				compare = greater_than
+			}
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_state
 				value = 3
 				compare = less_than
 			}
@@ -6037,7 +5628,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11d_FRA|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_FRA_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11d_FRA_strat }
 			clr_global_flag = aoh_dip_W11d_FRA_strat
@@ -6069,6 +5667,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11d_ITA_state
 				value = 3
@@ -6134,7 +5737,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11d_ITA|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ITA_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11d_ITA_strat }
 			clr_global_flag = aoh_dip_W11d_ITA_strat
@@ -6166,6 +5776,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11d_ENG_state
 				value = 3
@@ -6231,7 +5846,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11d_ENG|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11d_ENG_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11d_ENG_strat }
 			clr_global_flag = aoh_dip_W11d_ENG_strat
@@ -6263,6 +5885,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P3_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P3_state
 				value = 3
@@ -6454,7 +6081,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P3|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P3_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P3_strat }
 			clr_global_flag = aoh_dip_P3_strat
@@ -6546,6 +6180,11 @@ aoh_dip_guard_week = {
 		limit = {
 			check_variable = {
 				var = global.aoh_war_P5a_state
+				value = 0
+				compare = greater_than
+			}
+			check_variable = {
+				var = global.aoh_war_P5a_state
 				value = 3
 				compare = less_than
 			}
@@ -6609,7 +6248,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P5a|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5a_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P5a_strat }
 			clr_global_flag = aoh_dip_P5a_strat
@@ -6641,6 +6287,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11b_FRA_state
 				value = 3
@@ -6706,7 +6357,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11b_FRA|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_FRA_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11b_FRA_strat }
 			clr_global_flag = aoh_dip_W11b_FRA_strat
@@ -6738,6 +6396,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11b_EQ_state
 				value = 3
@@ -6862,7 +6525,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11b_EQ|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_EQ_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11b_EQ_strat }
 			clr_global_flag = aoh_dip_W11b_EQ_strat
@@ -6921,6 +6591,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11b_UKR_state
 				value = 3
@@ -6986,7 +6661,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11b_UKR|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_UKR_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11b_UKR_strat }
 			clr_global_flag = aoh_dip_W11b_UKR_strat
@@ -7018,6 +6700,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11b_USA_state
 				value = 3
@@ -7083,7 +6770,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11b_USA|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_USA_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11b_USA_strat }
 			clr_global_flag = aoh_dip_W11b_USA_strat
@@ -7115,6 +6809,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11c_FRA_state
 				value = 3
@@ -7180,7 +6879,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11c_FRA|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_FRA_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11c_FRA_strat }
 			clr_global_flag = aoh_dip_W11c_FRA_strat
@@ -7212,6 +6918,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11c_EQ_state
 				value = 3
@@ -7336,7 +7047,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11c_EQ|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_EQ_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11c_EQ_strat }
 			clr_global_flag = aoh_dip_W11c_EQ_strat
@@ -7395,6 +7113,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11c_UKR_state
 				value = 3
@@ -7460,7 +7183,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11c_UKR|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_UKR_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11c_UKR_strat }
 			clr_global_flag = aoh_dip_W11c_UKR_strat
@@ -7492,6 +7222,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11c_USA_state
 				value = 3
@@ -7557,7 +7292,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11c_USA|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_USA_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11c_USA_strat }
 			clr_global_flag = aoh_dip_W11c_USA_strat
@@ -7589,6 +7331,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11b_GER_state
 				value = 3
@@ -7654,7 +7401,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11b_GER|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11b_GER_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11b_GER_strat }
 			clr_global_flag = aoh_dip_W11b_GER_strat
@@ -7686,6 +7440,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W11c_GER_state
 				value = 3
@@ -7751,7 +7510,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W11c_GER|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W11c_GER_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W11c_GER_strat }
 			clr_global_flag = aoh_dip_W11c_GER_strat
@@ -7783,6 +7549,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_W4_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_W4_state
 				value = 3
@@ -7848,7 +7619,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=W4|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_W4_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_W4_strat }
 			clr_global_flag = aoh_dip_W4_strat
@@ -7880,6 +7658,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P8_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P8_state
 				value = 3
@@ -8146,7 +7929,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P8|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P8_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P8_strat }
 			clr_global_flag = aoh_dip_P8_strat
@@ -8273,6 +8063,11 @@ aoh_dip_guard_week = {
 		limit = {
 			check_variable = {
 				var = global.aoh_war_P4_state
+				value = 0
+				compare = greater_than
+			}
+			check_variable = {
+				var = global.aoh_war_P4_state
 				value = 3
 				compare = less_than
 			}
@@ -8395,7 +8190,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P4|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P4_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P4_strat }
 			clr_global_flag = aoh_dip_P4_strat
@@ -8454,6 +8256,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P4C_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P4C_state
 				value = 3
@@ -8519,7 +8326,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P4C|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P4C_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P4C_strat }
 			clr_global_flag = aoh_dip_P4C_strat
@@ -8551,6 +8365,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P5_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P5_state
 				value = 3
@@ -8620,7 +8439,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P5|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P5_strat }
 			clr_global_flag = aoh_dip_P5_strat
@@ -8654,6 +8480,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P5U_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P5U_state
 				value = 3
@@ -8719,7 +8550,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P5U|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P5U_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P5U_strat }
 			clr_global_flag = aoh_dip_P5U_strat
@@ -8751,6 +8589,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_P6a_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_P6a_state
 				value = 3
@@ -8820,7 +8663,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=P6a|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6a_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P6a_strat }
 			clr_global_flag = aoh_dip_P6a_strat
@@ -8856,19 +8706,24 @@ aoh_dip_guard_week = {
 		limit = {
 			check_variable = {
 				var = global.aoh_war_P6aU_state
+				value = 0
+				compare = greater_than
+			}
+			check_variable = {
+				var = global.aoh_war_P6aU_state
 				value = 3
 				compare = less_than
 			}
 		}
 		every_country = {
 			limit = {
-				has_guaranteed = POL
+				has_guaranteed = TUR
 				NOT = {
 					OR = {
 						tag = UKR
-						tag = POL
+						tag = TUR
 						is_subject_of = UKR
-						is_subject_of = POL
+						is_subject_of = TUR
 					}
 				}
 				is_ai = yes
@@ -8880,10 +8735,10 @@ aoh_dip_guard_week = {
 					}
 				}
 			}
-			set_country_flag = aoh_war_P6aU_pre_guar_POL
-			log = "AOH|dip|guard|war=P6aU|from=[THIS.GetTag]|to=POL"
+			set_country_flag = aoh_war_P6aU_pre_guar_TUR
+			log = "AOH|dip|guard|war=P6aU|from=[THIS.GetTag]|to=TUR"
 			diplomatic_relation = {
-				country = POL
+				country = TUR
 				relation = guarantee
 				active = no
 			}
@@ -8899,27 +8754,34 @@ aoh_dip_guard_week = {
 					NOT = {
 						OR = {
 							tag = UKR
-							tag = POL
+							tag = TUR
 							is_subject_of = UKR
-							is_subject_of = POL
+							is_subject_of = TUR
 						}
 					}
 					OR = {
 						is_major = yes
-						is_neighbor_of = POL
-						has_guaranteed = POL
+						is_neighbor_of = TUR
+						has_guaranteed = TUR
 					}
 				}
 				add_ai_strategy = {
 					type = protect
-					id = POL
+					id = TUR
 					value = -200
 				}
 			}
 			log = "AOH|dip|strat|war=P6aU|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_P6aU_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_P6aU_strat }
 			clr_global_flag = aoh_dip_P6aU_strat
@@ -8929,20 +8791,20 @@ aoh_dip_guard_week = {
 					NOT = {
 						OR = {
 							tag = UKR
-							tag = POL
+							tag = TUR
 							is_subject_of = UKR
-							is_subject_of = POL
+							is_subject_of = TUR
 						}
 					}
 					OR = {
 						is_major = yes
-						is_neighbor_of = POL
-						has_guaranteed = POL
+						is_neighbor_of = TUR
+						has_guaranteed = TUR
 					}
 				}
 				add_ai_strategy = {
 					type = protect
-					id = POL
+					id = TUR
 					value = 200
 				}
 			}
@@ -8951,6 +8813,11 @@ aoh_dip_guard_week = {
 	}
 	if = {
 		limit = {
+			check_variable = {
+				var = global.aoh_war_BALK_state
+				value = 0
+				compare = greater_than
+			}
 			check_variable = {
 				var = global.aoh_war_BALK_state
 				value = 3
@@ -9016,7 +8883,14 @@ aoh_dip_guard_week = {
 			log = "AOH|dip|strat|war=BALK|set=protect-200"
 		}
 	}
-	else = {
+	if = {
+		limit = {
+			check_variable = {
+				var = global.aoh_war_BALK_state
+				value = 3
+				compare = greater_than_or_equals
+			}
+		}
 		if = {
 			limit = { has_global_flag = aoh_dip_BALK_strat }
 			clr_global_flag = aoh_dip_BALK_strat
@@ -9044,660 +8918,6 @@ aoh_dip_guard_week = {
 				}
 			}
 			log = "AOH|dip|strat|war=BALK|release=protect"
-		}
-	}
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_W9B_FRA_state
-				value = 3
-				compare = less_than
-			}
-		}
-		every_country = {
-			limit = {
-				has_guaranteed = USA
-				NOT = {
-					OR = {
-						tag = FRA
-						tag = GER
-						tag = ITA
-						tag = ENG
-						tag = USA
-						is_subject_of = FRA
-						is_subject_of = GER
-						is_subject_of = ITA
-						is_subject_of = ENG
-						is_subject_of = USA
-					}
-				}
-				is_ai = yes
-				NOT = {
-					check_variable = {
-						var = aoh_lad_iv_W9B_FRA
-						value = 0
-						compare = greater_than
-					}
-				}
-			}
-			set_country_flag = aoh_war_W9B_FRA_pre_guar_USA
-			log = "AOH|dip|guard|war=W9B_FRA|from=[THIS.GetTag]|to=USA"
-			diplomatic_relation = {
-				country = USA
-				relation = guarantee
-				active = no
-			}
-		}
-		if = {
-			limit = {
-				NOT = { has_global_flag = aoh_dip_W9B_FRA_strat }
-			}
-			set_global_flag = aoh_dip_W9B_FRA_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = FRA
-							tag = GER
-							tag = ITA
-							tag = ENG
-							tag = USA
-							is_subject_of = FRA
-							is_subject_of = GER
-							is_subject_of = ITA
-							is_subject_of = ENG
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = -200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_FRA|set=protect-200"
-		}
-	}
-	else = {
-		if = {
-			limit = { has_global_flag = aoh_dip_W9B_FRA_strat }
-			clr_global_flag = aoh_dip_W9B_FRA_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = FRA
-							tag = GER
-							tag = ITA
-							tag = ENG
-							tag = USA
-							is_subject_of = FRA
-							is_subject_of = GER
-							is_subject_of = ITA
-							is_subject_of = ENG
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = 200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_FRA|release=protect"
-		}
-	}
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_W9B_GER_state
-				value = 3
-				compare = less_than
-			}
-		}
-		every_country = {
-			limit = {
-				has_guaranteed = USA
-				NOT = {
-					OR = {
-						tag = GER
-						tag = FRA
-						tag = ITA
-						tag = ENG
-						tag = USA
-						is_subject_of = GER
-						is_subject_of = FRA
-						is_subject_of = ITA
-						is_subject_of = ENG
-						is_subject_of = USA
-					}
-				}
-				is_ai = yes
-				NOT = {
-					check_variable = {
-						var = aoh_lad_iv_W9B_GER
-						value = 0
-						compare = greater_than
-					}
-				}
-			}
-			set_country_flag = aoh_war_W9B_GER_pre_guar_USA
-			log = "AOH|dip|guard|war=W9B_GER|from=[THIS.GetTag]|to=USA"
-			diplomatic_relation = {
-				country = USA
-				relation = guarantee
-				active = no
-			}
-		}
-		if = {
-			limit = {
-				NOT = { has_global_flag = aoh_dip_W9B_GER_strat }
-			}
-			set_global_flag = aoh_dip_W9B_GER_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = GER
-							tag = FRA
-							tag = ITA
-							tag = ENG
-							tag = USA
-							is_subject_of = GER
-							is_subject_of = FRA
-							is_subject_of = ITA
-							is_subject_of = ENG
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = -200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_GER|set=protect-200"
-		}
-	}
-	else = {
-		if = {
-			limit = { has_global_flag = aoh_dip_W9B_GER_strat }
-			clr_global_flag = aoh_dip_W9B_GER_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = GER
-							tag = FRA
-							tag = ITA
-							tag = ENG
-							tag = USA
-							is_subject_of = GER
-							is_subject_of = FRA
-							is_subject_of = ITA
-							is_subject_of = ENG
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = 200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_GER|release=protect"
-		}
-	}
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_W9B_ITA_state
-				value = 3
-				compare = less_than
-			}
-		}
-		every_country = {
-			limit = {
-				has_guaranteed = USA
-				NOT = {
-					OR = {
-						tag = ITA
-						tag = FRA
-						tag = GER
-						tag = ENG
-						tag = USA
-						is_subject_of = ITA
-						is_subject_of = FRA
-						is_subject_of = GER
-						is_subject_of = ENG
-						is_subject_of = USA
-					}
-				}
-				is_ai = yes
-				NOT = {
-					check_variable = {
-						var = aoh_lad_iv_W9B_ITA
-						value = 0
-						compare = greater_than
-					}
-				}
-			}
-			set_country_flag = aoh_war_W9B_ITA_pre_guar_USA
-			log = "AOH|dip|guard|war=W9B_ITA|from=[THIS.GetTag]|to=USA"
-			diplomatic_relation = {
-				country = USA
-				relation = guarantee
-				active = no
-			}
-		}
-		if = {
-			limit = {
-				NOT = { has_global_flag = aoh_dip_W9B_ITA_strat }
-			}
-			set_global_flag = aoh_dip_W9B_ITA_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = ITA
-							tag = FRA
-							tag = GER
-							tag = ENG
-							tag = USA
-							is_subject_of = ITA
-							is_subject_of = FRA
-							is_subject_of = GER
-							is_subject_of = ENG
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = -200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_ITA|set=protect-200"
-		}
-	}
-	else = {
-		if = {
-			limit = { has_global_flag = aoh_dip_W9B_ITA_strat }
-			clr_global_flag = aoh_dip_W9B_ITA_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = ITA
-							tag = FRA
-							tag = GER
-							tag = ENG
-							tag = USA
-							is_subject_of = ITA
-							is_subject_of = FRA
-							is_subject_of = GER
-							is_subject_of = ENG
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = 200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_ITA|release=protect"
-		}
-	}
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_W9B_ENG_state
-				value = 3
-				compare = less_than
-			}
-		}
-		every_country = {
-			limit = {
-				has_guaranteed = USA
-				NOT = {
-					OR = {
-						tag = ENG
-						tag = FRA
-						tag = GER
-						tag = ITA
-						tag = USA
-						is_subject_of = ENG
-						is_subject_of = FRA
-						is_subject_of = GER
-						is_subject_of = ITA
-						is_subject_of = USA
-					}
-				}
-				is_ai = yes
-				NOT = {
-					check_variable = {
-						var = aoh_lad_iv_W9B_ENG
-						value = 0
-						compare = greater_than
-					}
-				}
-			}
-			set_country_flag = aoh_war_W9B_ENG_pre_guar_USA
-			log = "AOH|dip|guard|war=W9B_ENG|from=[THIS.GetTag]|to=USA"
-			diplomatic_relation = {
-				country = USA
-				relation = guarantee
-				active = no
-			}
-		}
-		if = {
-			limit = {
-				NOT = { has_global_flag = aoh_dip_W9B_ENG_strat }
-			}
-			set_global_flag = aoh_dip_W9B_ENG_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = ENG
-							tag = FRA
-							tag = GER
-							tag = ITA
-							tag = USA
-							is_subject_of = ENG
-							is_subject_of = FRA
-							is_subject_of = GER
-							is_subject_of = ITA
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = -200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_ENG|set=protect-200"
-		}
-	}
-	else = {
-		if = {
-			limit = { has_global_flag = aoh_dip_W9B_ENG_strat }
-			clr_global_flag = aoh_dip_W9B_ENG_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = ENG
-							tag = FRA
-							tag = GER
-							tag = ITA
-							tag = USA
-							is_subject_of = ENG
-							is_subject_of = FRA
-							is_subject_of = GER
-							is_subject_of = ITA
-							is_subject_of = USA
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = USA
-						has_guaranteed = USA
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = USA
-					value = 200
-				}
-			}
-			log = "AOH|dip|strat|war=W9B_ENG|release=protect"
-		}
-	}
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T5_state
-				value = 3
-				compare = less_than
-			}
-		}
-		every_country = {
-			limit = {
-				has_guaranteed = IRQ
-				NOT = {
-					OR = {
-						tag = PER
-						tag = IRQ
-						is_subject_of = PER
-						is_subject_of = IRQ
-					}
-				}
-				is_ai = yes
-				NOT = {
-					check_variable = {
-						var = aoh_lad_iv_T5
-						value = 0
-						compare = greater_than
-					}
-				}
-			}
-			set_country_flag = aoh_war_T5_pre_guar_IRQ
-			log = "AOH|dip|guard|war=T5|from=[THIS.GetTag]|to=IRQ"
-			diplomatic_relation = {
-				country = IRQ
-				relation = guarantee
-				active = no
-			}
-		}
-		if = {
-			limit = {
-				NOT = { has_global_flag = aoh_dip_T5_strat }
-			}
-			set_global_flag = aoh_dip_T5_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = PER
-							tag = IRQ
-							is_subject_of = PER
-							is_subject_of = IRQ
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = IRQ
-						has_guaranteed = IRQ
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = IRQ
-					value = -200
-				}
-			}
-			log = "AOH|dip|strat|war=T5|set=protect-200"
-		}
-	}
-	else = {
-		if = {
-			limit = { has_global_flag = aoh_dip_T5_strat }
-			clr_global_flag = aoh_dip_T5_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = PER
-							tag = IRQ
-							is_subject_of = PER
-							is_subject_of = IRQ
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = IRQ
-						has_guaranteed = IRQ
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = IRQ
-					value = 200
-				}
-			}
-			log = "AOH|dip|strat|war=T5|release=protect"
-		}
-	}
-	if = {
-		limit = {
-			check_variable = {
-				var = global.aoh_war_T6_state
-				value = 3
-				compare = less_than
-			}
-		}
-		every_country = {
-			limit = {
-				has_guaranteed = CHL
-				NOT = {
-					OR = {
-						tag = ARG
-						tag = CHL
-						is_subject_of = ARG
-						is_subject_of = CHL
-					}
-				}
-				is_ai = yes
-				NOT = {
-					check_variable = {
-						var = aoh_lad_iv_T6
-						value = 0
-						compare = greater_than
-					}
-				}
-			}
-			set_country_flag = aoh_war_T6_pre_guar_CHL
-			log = "AOH|dip|guard|war=T6|from=[THIS.GetTag]|to=CHL"
-			diplomatic_relation = {
-				country = CHL
-				relation = guarantee
-				active = no
-			}
-		}
-		if = {
-			limit = {
-				NOT = { has_global_flag = aoh_dip_T6_strat }
-			}
-			set_global_flag = aoh_dip_T6_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = ARG
-							tag = CHL
-							is_subject_of = ARG
-							is_subject_of = CHL
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = CHL
-						has_guaranteed = CHL
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = CHL
-					value = -200
-				}
-			}
-			log = "AOH|dip|strat|war=T6|set=protect-200"
-		}
-	}
-	else = {
-		if = {
-			limit = { has_global_flag = aoh_dip_T6_strat }
-			clr_global_flag = aoh_dip_T6_strat
-			every_country = {
-				limit = {
-					is_ai = yes
-					NOT = {
-						OR = {
-							tag = ARG
-							tag = CHL
-							is_subject_of = ARG
-							is_subject_of = CHL
-						}
-					}
-					OR = {
-						is_major = yes
-						is_neighbor_of = CHL
-						has_guaranteed = CHL
-					}
-				}
-				add_ai_strategy = {
-					type = protect
-					id = CHL
-					value = 200
-				}
-			}
-			log = "AOH|dip|strat|war=T6|release=protect"
 		}
 	}
 }

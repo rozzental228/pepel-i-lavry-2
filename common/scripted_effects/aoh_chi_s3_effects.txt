@@ -24,9 +24,6 @@ CHI_s3_start_border_war = {
 			defender = {
 				state = 609
 				num_provinces = 2
-				on_win = aoh_chi.166
-				on_lose = aoh_chi.165
-				on_cancel = aoh_chi.166
 			}
 		}
 	}

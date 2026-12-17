@@ -809,7 +809,10 @@ focus_tree = {
 			focus = GER_006
 			focus = GER_007
 		}
-		mutually_exclusive = { focus = GER_009 }
+		mutually_exclusive = {
+			focus = GER_009
+			focus = GER_077
+		}
 		available = {
 			NOT = { has_country_flag = GER_path_one_order }
 		}

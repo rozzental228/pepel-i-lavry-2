@@ -187,6 +187,13 @@ aoh_war_W11c_GER_is_incident = {
 		compare = equals
 	}
 }
+aoh_war_WK_ITA_is_incident = {
+	check_variable = {
+		var = global.aoh_war_WK_ITA_state
+		value = 1
+		compare = equals
+	}
+}
 aoh_war_W4_is_incident = {
 	check_variable = {
 		var = global.aoh_war_W4_state
@@ -435,41 +442,6 @@ aoh_war_W11j_ITA_is_incident = {
 aoh_war_W11j_ENG_is_incident = {
 	check_variable = {
 		var = global.aoh_war_W11j_ENG_state
-		value = 1
-		compare = equals
-	}
-}
-aoh_war_T1_is_incident = {
-	check_variable = {
-		var = global.aoh_war_T1_state
-		value = 1
-		compare = equals
-	}
-}
-aoh_war_T2_is_incident = {
-	check_variable = {
-		var = global.aoh_war_T2_state
-		value = 1
-		compare = equals
-	}
-}
-aoh_war_T3_is_incident = {
-	check_variable = {
-		var = global.aoh_war_T3_state
-		value = 1
-		compare = equals
-	}
-}
-aoh_war_T5_is_incident = {
-	check_variable = {
-		var = global.aoh_war_T5_state
-		value = 1
-		compare = equals
-	}
-}
-aoh_war_T6_is_incident = {
-	check_variable = {
-		var = global.aoh_war_T6_state
 		value = 1
 		compare = equals
 	}

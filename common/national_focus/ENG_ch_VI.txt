@@ -817,6 +817,30 @@ focus_tree = {
 				amount = 30
 			}
 			navy_experience = 20
+			if = {
+				limit = { has_idea = ENG_idea_dvI_escort }
+				remove_ideas = ENG_idea_dvI_escort
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvII_alexandria }
+				remove_ideas = ENG_idea_dvII_alexandria
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIIb_scapa }
+				remove_ideas = ENG_idea_dvIIb_scapa
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIII_dover }
+				remove_ideas = ENG_idea_dvIII_dover
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_refit }
+				remove_ideas = ENG_idea_dvIV_refit
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvV_far_station }
+				remove_ideas = ENG_idea_dvV_far_station
+			}
 			add_ideas = ENG_idea_dvVI_convoy_wall
 		}
 		ai_will_do = {
@@ -1016,6 +1040,18 @@ focus_tree = {
 				}
 			}
 			add_stability = -0.02
+			if = {
+				limit = { has_idea = ENG_idea_dvI_shadow }
+				remove_ideas = ENG_idea_dvI_shadow
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIII_spitfire }
+				remove_ideas = ENG_idea_dvIII_spitfire
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_export }
+				remove_ideas = ENG_idea_dvIV_export
+			}
 			add_ideas = ENG_idea_dvVI_munitions
 		}
 		ai_will_do = {
@@ -1187,7 +1223,11 @@ focus_tree = {
 				uses = 1
 				category = ss_tech
 			}
-			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 1
+				category = industry
+			}
 			add_political_power = -15
 		}
 		ai_will_do = {
@@ -1234,6 +1274,22 @@ focus_tree = {
 			add_war_support = 0.04
 			add_stability = -0.03
 			add_political_power = 15
+			if = {
+				limit = { has_idea = ENG_idea_dvII_conference }
+				remove_ideas = ENG_idea_dvII_conference
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIIb_commands }
+				remove_ideas = ENG_idea_dvIIb_commands
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvIV_closed_hall }
+				remove_ideas = ENG_idea_dvIV_closed_hall
+			}
+			if = {
+				limit = { has_idea = ENG_idea_dvV_far_charter }
+				remove_ideas = ENG_idea_dvV_far_charter
+			}
 			add_ideas = ENG_idea_dvVI_watch_order
 		}
 		ai_will_do = {

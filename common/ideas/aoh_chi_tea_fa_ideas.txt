@@ -1,0 +1,28 @@
+ideas = {
+	country = {
+		CHI_tea_fa_ministry_steam = {
+			picture = generic_central_management
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				consumer_goods_factor = -0.02
+			}
+		}
+		CHI_tea_fa_bag_economy = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.08
+				stability_factor = -0.03
+			}
+		}
+		CHI_tea_fa_tea_cavalry = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_org_factor = 0.04
+				land_reinforce_rate = 0.05
+			}
+		}
+	}
+}

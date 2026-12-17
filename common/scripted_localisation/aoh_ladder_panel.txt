@@ -278,7 +278,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = PAL_war_W4
+		localization_key = ITA_war_WK_ITA
 	}
 	text = {
 		trigger = {
@@ -288,7 +288,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = PAL_war_W11k
+		localization_key = PAL_war_W4
 	}
 	text = {
 		trigger = {
@@ -298,7 +298,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = PAL_war_W11k_USA
+		localization_key = PAL_war_W11k
 	}
 	text = {
 		trigger = {
@@ -308,7 +308,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = PAL_war_W11k_FRA
+		localization_key = PAL_war_W11k_USA
 	}
 	text = {
 		trigger = {
@@ -318,7 +318,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = PAL_war_W11k_GER
+		localization_key = PAL_war_W11k_FRA
 	}
 	text = {
 		trigger = {
@@ -328,7 +328,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = PAL_war_W11k_ITA
+		localization_key = PAL_war_W11k_GER
 	}
 	text = {
 		trigger = {
@@ -338,7 +338,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = SOV_war_P8
+		localization_key = PAL_war_W11k_ITA
 	}
 	text = {
 		trigger = {
@@ -348,7 +348,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = SOV_war_W8U
+		localization_key = SOV_war_P8
 	}
 	text = {
 		trigger = {
@@ -358,17 +358,17 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = SOV_war_W8C
+		localization_key = SOV_war_W8U
 	}
 	text = {
 		trigger = {
 			check_variable = {
 				var = aoh_lad_sel
-				value = 51
+				value = 42
 				compare = equals
 			}
 		}
-		localization_key = SOV_war_W11g_UKR
+		localization_key = SOV_war_W8C
 	}
 	text = {
 		trigger = {
@@ -378,7 +378,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = SOV_war_W11g_CHI
+		localization_key = SOV_war_W11g_UKR
 	}
 	text = {
 		trigger = {
@@ -388,7 +388,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = SOV_war_W11h_UKR
+		localization_key = SOV_war_W11g_CHI
 	}
 	text = {
 		trigger = {
@@ -398,7 +398,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = SOV_war_W11h_CHI
+		localization_key = SOV_war_W11h_UKR
 	}
 	text = {
 		trigger = {
@@ -408,7 +408,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W11f_SOV
+		localization_key = SOV_war_W11h_CHI
 	}
 	text = {
 		trigger = {
@@ -418,7 +418,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W11f_GER
+		localization_key = UKR_war_W11f_SOV
 	}
 	text = {
 		trigger = {
@@ -428,7 +428,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W11f_FRA
+		localization_key = UKR_war_W11f_GER
 	}
 	text = {
 		trigger = {
@@ -438,7 +438,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W11f_ITA
+		localization_key = UKR_war_W11f_FRA
 	}
 	text = {
 		trigger = {
@@ -448,7 +448,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_P4
+		localization_key = UKR_war_W11f_ITA
 	}
 	text = {
 		trigger = {
@@ -458,7 +458,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_P4C
+		localization_key = UKR_war_P4
 	}
 	text = {
 		trigger = {
@@ -468,7 +468,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_P5
+		localization_key = UKR_war_P4C
 	}
 	text = {
 		trigger = {
@@ -478,7 +478,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_P5U
+		localization_key = UKR_war_P5
 	}
 	text = {
 		trigger = {
@@ -488,7 +488,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_P6a
+		localization_key = UKR_war_P5U
 	}
 	text = {
 		trigger = {
@@ -498,7 +498,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_P6aU
+		localization_key = UKR_war_P6a
 	}
 	text = {
 		trigger = {
@@ -508,7 +508,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_BALK
+		localization_key = UKR_war_P6aU
 	}
 	text = {
 		trigger = {
@@ -518,7 +518,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W7_SOV
+		localization_key = UKR_war_BALK
 	}
 	text = {
 		trigger = {
@@ -528,7 +528,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W9A_GER
+		localization_key = UKR_war_W7_SOV
 	}
 	text = {
 		trigger = {
@@ -538,7 +538,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W9A_FRA
+		localization_key = UKR_war_W9A_GER
 	}
 	text = {
 		trigger = {
@@ -548,7 +548,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = UKR_war_W9A_ITA
+		localization_key = UKR_war_W9A_FRA
 	}
 	text = {
 		trigger = {
@@ -558,7 +558,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W9B_FRA
+		localization_key = UKR_war_W9A_ITA
 	}
 	text = {
 		trigger = {
@@ -568,7 +568,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W9B_GER
+		localization_key = USA_war_W9B_FRA
 	}
 	text = {
 		trigger = {
@@ -578,7 +578,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W9B_ITA
+		localization_key = USA_war_W9B_GER
 	}
 	text = {
 		trigger = {
@@ -588,7 +588,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W9B_ENG
+		localization_key = USA_war_W9B_ITA
 	}
 	text = {
 		trigger = {
@@ -598,7 +598,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W11j_FRA
+		localization_key = USA_war_W9B_ENG
 	}
 	text = {
 		trigger = {
@@ -608,7 +608,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W11j_GER
+		localization_key = USA_war_W11j_FRA
 	}
 	text = {
 		trigger = {
@@ -618,7 +618,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W11j_ITA
+		localization_key = USA_war_W11j_GER
 	}
 	text = {
 		trigger = {
@@ -628,7 +628,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = USA_war_W11j_ENG
+		localization_key = USA_war_W11j_ITA
 	}
 	text = {
 		trigger = {
@@ -638,47 +638,7 @@ defined_text = {
 				compare = equals
 			}
 		}
-		localization_key = aoh_war_T1
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = aoh_lad_sel
-				value = 79
-				compare = equals
-			}
-		}
-		localization_key = aoh_war_T2
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = aoh_lad_sel
-				value = 80
-				compare = equals
-			}
-		}
-		localization_key = aoh_war_T3
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = aoh_lad_sel
-				value = 82
-				compare = equals
-			}
-		}
-		localization_key = aoh_war_T5
-	}
-	text = {
-		trigger = {
-			check_variable = {
-				var = aoh_lad_sel
-				value = 83
-				compare = equals
-			}
-		}
-		localization_key = aoh_war_T6
+		localization_key = USA_war_W11j_ENG
 	}
 	text = { localization_key = aoh_ladder_panel_none }
 }

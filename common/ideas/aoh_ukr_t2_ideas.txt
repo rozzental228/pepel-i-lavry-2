@@ -127,5 +127,13 @@ ideas = {
 				research_speed_factor = -0.03
 			}
 		}
+		UKR_s6_tsargrad_ring = {
+			picture = generic_fortify_the_borders
+			allowed_civil_war = { always = no }
+			modifier = {
+				army_defence_factor = 0.06
+				army_morale_factor = 0.04
+			}
+		}
 	}
 }

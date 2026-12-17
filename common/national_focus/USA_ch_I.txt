@@ -216,6 +216,7 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			USA_dv_clear_ind = yes
 			add_ideas = USA_dv_tva_grid
 		}
 		ai_will_do = {
@@ -437,6 +438,7 @@ focus_tree = {
 				}
 			}
 			navy_experience = 10
+			USA_dv_clear_navy = yes
 			add_ideas = USA_dv_navy_yards
 		}
 		ai_will_do = {
@@ -514,6 +516,7 @@ focus_tree = {
 		prerequisite = { focus = USA_s1_neutrality_wall }
 		completion_reward = {
 			add_stability = 0.03
+			USA_dv_clear_pol = yes
 			add_ideas = USA_dv_safety_net
 		}
 		ai_will_do = {

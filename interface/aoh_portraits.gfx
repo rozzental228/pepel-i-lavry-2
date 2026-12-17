@@ -56,6 +56,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/aoh/AOH_lincoln_small.dds"
 	}
 	spriteType = {
+		name = "GFX_aoh_portrait_AOH_luyu"
+		texturefile = "gfx/leaders/aoh/AOH_luyu.dds"
+	}
+	spriteType = {
+		name = "GFX_aoh_portrait_AOH_luyu_small"
+		texturefile = "gfx/interface/ideas/aoh/AOH_luyu_small.dds"
+	}
+	spriteType = {
 		name = "GFX_aoh_portrait_AOH_marx"
 		texturefile = "gfx/leaders/aoh/AOH_marx.dds"
 	}

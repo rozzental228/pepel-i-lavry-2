@@ -86,6 +86,41 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = CHI_tea_2b_1_five_brews
+		icon = GFX_focus_CHI_tea_2b_1_five_brews
+		x = 18
+		y = 1
+		cost = 6
+		prerequisite = { focus = CHI_2_6_echo_of_partition_IIb }
+		allow_branch = { has_country_flag = CHI_path_tea }
+		available = { has_country_flag = CHI_path_tea }
+		completion_reward = {
+			country_event = aoh_chi.9221
+			add_to_variable = { CHI_tea_fire = 3 }
+			clamp_variable = {
+				var = CHI_tea_fire
+				min = 0
+				max = 100
+			}
+			CHI_tea_panel_recalc = yes
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				NOT = { has_stability < 0.55 }
+			}
+			modifier = {
+				factor = 0.5
+				has_stability < 0.35
+			}
+		}
+	}
+	focus = {
 		id = CHI_2_7_two_measures_choice
 		icon = GFX_goal_generic_dangerous_deal
 		x = 12
@@ -113,6 +148,46 @@ focus_tree = {
 			modifier = {
 				factor = 1.2
 				has_war = no
+			}
+		}
+	}
+	focus = {
+		id = CHI_tea_2b_2_leaf_staff
+		icon = GFX_focus_CHI_tea_2b_2_leaf_staff
+		x = 18
+		y = 2
+		cost = 5
+		prerequisite = { focus = CHI_tea_2b_1_five_brews }
+		allow_branch = { has_country_flag = CHI_path_tea }
+		available = { has_country_flag = CHI_path_tea }
+		completion_reward = {
+			country_event = aoh_chi.9222
+			if = {
+				limit = { has_country_flag = CHI_tea_plan_industry }
+				add_war_support = 0.03
+			}
+			if = {
+				limit = { has_country_flag = CHI_tea_plan_village }
+				add_stability = 0.02
+			}
+			if = {
+				limit = { has_country_flag = CHI_tea_plan_rush }
+				add_political_power = -10
+			}
+		}
+		ai_will_do = {
+			factor = 8
+			modifier = {
+				factor = 0.6
+				has_war = yes
+			}
+			modifier = {
+				factor = 1.4
+				NOT = { has_stability < 0.55 }
+			}
+			modifier = {
+				factor = 0.5
+				has_stability < 0.35
 			}
 		}
 	}
@@ -372,12 +447,17 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			CHI_clear_rulers = yes
 			if = {
-				limit = { has_global_flag = aoh_war_W3M_won_B }
-				aoh_p_qin_move_here = yes
+				limit = {
+					NOT = { has_country_flag = CHI_path_tea }
+				}
+				CHI_clear_rulers = yes
+				if = {
+					limit = { has_global_flag = aoh_war_W3M_won_B }
+					aoh_p_qin_move_here = yes
+				}
+				aoh_p_qin_to_ruler = yes
 			}
-			aoh_p_qin_to_ruler = yes
 			set_country_flag = CHI_w3_winner_qin
 			if = {
 				limit = {
@@ -447,12 +527,17 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			aoh_p_qin_to_witness = yes
 			if = {
-				limit = { has_global_flag = aoh_war_W3M_won_A }
-				aoh_p_qin_move_here = yes
+				limit = {
+					NOT = { has_country_flag = CHI_path_tea }
+				}
+				aoh_p_qin_to_witness = yes
+				if = {
+					limit = { has_global_flag = aoh_war_W3M_won_A }
+					aoh_p_qin_move_here = yes
+				}
+				CHI_install_mao = yes
 			}
-			CHI_install_mao = yes
 			set_country_flag = CHI_w3_winner_mao
 			set_country_flag = CHI_s2b_emperor_path_closed
 			add_ideas = CHI_s2b_republic_without_emperor

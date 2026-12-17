@@ -1,0 +1,42 @@
+opinion_modifiers = {
+	aoh_wd_op_p5 = {
+		value = 5
+		decay = 1
+	}
+	aoh_wd_op_p10 = {
+		value = 10
+		decay = 1
+	}
+	aoh_wd_op_p15 = {
+		value = 15
+		decay = 1
+	}
+	aoh_wd_op_p20 = {
+		value = 20
+		decay = 1
+	}
+	aoh_wd_op_p30 = {
+		value = 30
+		decay = 1
+	}
+	aoh_wd_op_m5 = {
+		value = -5
+		decay = 1
+	}
+	aoh_wd_op_m10 = {
+		value = -10
+		decay = 1
+	}
+	aoh_wd_op_m15 = {
+		value = -15
+		decay = 1
+	}
+	aoh_wd_op_m20 = {
+		value = -20
+		decay = 1
+	}
+	aoh_wd_op_m30 = {
+		value = -30
+		decay = 1
+	}
+}

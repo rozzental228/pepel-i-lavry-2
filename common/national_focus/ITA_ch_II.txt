@@ -592,6 +592,12 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = ITA_latin_offered
 			country_event = aoh_ita.252
+			if = {
+				limit = {
+					FRA = { exists = yes }
+				}
+				FRA = { country_event = aoh_fra.101 }
+			}
 		}
 		ai_will_do = {
 			factor = 10
@@ -643,6 +649,12 @@ focus_tree = {
 			add_state_claim = 32
 			add_state_claim = 458
 			country_event = aoh_ita.253
+			if = {
+				limit = {
+					FRA = { exists = yes }
+				}
+				FRA = { country_event = aoh_fra.102 }
+			}
 		}
 		ai_will_do = {
 			factor = 10
@@ -716,6 +728,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_country_flag = ITA_latin_withdrawn
+			set_global_flag = ITA_s2_passed
 			set_country_flag = ITA_w5_required
 			add_state_claim = 1
 			add_state_claim = 735
@@ -766,6 +779,7 @@ focus_tree = {
 		completion_reward = {
 			aoh_chapter_2_close = yes
 			set_country_flag = ITA_s2_done
+			set_global_flag = ITA_s2_passed
 			country_event = aoh_ita.257
 		}
 		ai_will_do = {

@@ -683,10 +683,16 @@ news_event = {
 	picture = GFX_news_event_generic_riot
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_pal_134 }
+	}
 	option = {
 		name = aoh_pal.134.a
-		set_country_flag = PAL_x_rumour_read
+		if = {
+			limit = { tag = PAL }
+			set_country_flag = PAL_x_rumour_read
+			set_global_flag = aoh_news_once_aoh_pal_134
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -1380,10 +1386,16 @@ news_event = {
 	picture = GFX_news_event_generic_arab_revolt
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_pal_233 }
+	}
 	option = {
 		name = aoh_pal.233.a
-		set_country_flag = PAL_x_w4_news
+		if = {
+			limit = { tag = PAL }
+			set_country_flag = PAL_x_w4_news
+			set_global_flag = aoh_news_once_aoh_pal_233
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -2185,7 +2197,7 @@ country_event = {
 		ai_chance = { factor = 2 }
 	}
 	option = {
-		name = aoh_pal.330.d
+		name = aoh_pal.330.e
 		trigger = { has_global_flag = aoh_war_W4_won_B }
 		set_country_flag = PAL_x_inventory_hidden
 		add_political_power = 5
@@ -2276,10 +2288,16 @@ news_event = {
 	picture = GFX_news_event_generic_rally
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_pal_333 }
+	}
 	option = {
 		name = aoh_pal.333.a
-		set_country_flag = PAL_x_flag_news
+		if = {
+			limit = { tag = PAL }
+			set_country_flag = PAL_x_flag_news
+			set_global_flag = aoh_news_once_aoh_pal_333
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -2380,7 +2398,7 @@ country_event = {
 		ai_chance = { factor = 1 }
 	}
 	option = {
-		name = aoh_pal.336.d
+		name = aoh_pal.336.e
 		trigger = {
 			NOT = { has_country_flag = PAL_sinai_treaty }
 			NOT = { has_country_flag = PAL_sinai_owned }
@@ -3138,7 +3156,7 @@ country_event = {
 		ai_chance = { factor = 2 }
 	}
 	option = {
-		name = aoh_pal.461.d
+		name = aoh_pal.461.e
 		trigger = {
 			NOT = { has_country_flag = PAL_law_all }
 			NOT = { has_country_flag = PAL_law_oath }
@@ -3185,7 +3203,7 @@ country_event = {
 		ai_chance = { factor = 1 }
 	}
 	option = {
-		name = aoh_pal.462.d
+		name = aoh_pal.462.e
 		trigger = {
 			NOT = { has_country_flag = PAL_moriah_status }
 			NOT = { has_country_flag = PAL_moriah_council }
@@ -3203,10 +3221,16 @@ news_event = {
 	picture = GFX_news_event_generic_parliament
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_pal_463 }
+	}
 	option = {
 		name = aoh_pal.463.a
-		set_country_flag = PAL_x_law_news
+		if = {
+			limit = { tag = PAL }
+			set_country_flag = PAL_x_law_news
+			set_global_flag = aoh_news_once_aoh_pal_463
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -3313,10 +3337,16 @@ news_event = {
 	picture = GFX_news_event_generic_read_write
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_pal_503 }
+	}
 	option = {
 		name = aoh_pal.503.a
-		set_country_flag = PAL_x_census_news
+		if = {
+			limit = { tag = PAL }
+			set_country_flag = PAL_x_census_news
+			set_global_flag = aoh_news_once_aoh_pal_503
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -4302,10 +4332,16 @@ news_event = {
 	picture = GFX_news_event_generic_rally2
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_pal_664 }
+	}
 	option = {
 		name = aoh_pal.664.a
-		set_country_flag = PAL_x_road_news
+		if = {
+			limit = { tag = PAL }
+			set_country_flag = PAL_x_road_news
+			set_global_flag = aoh_news_once_aoh_pal_664
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -4412,10 +4448,16 @@ news_event = {
 	picture = GFX_news_event_generic_ruins
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = aoh_news_once_aoh_pal_683 }
+	}
 	option = {
 		name = aoh_pal.683.a
-		set_country_flag = PAL_x_end_news
+		if = {
+			limit = { tag = PAL }
+			set_country_flag = PAL_x_end_news
+			set_global_flag = aoh_news_once_aoh_pal_683
+		}
 		ai_chance = { factor = 1 }
 	}
 }

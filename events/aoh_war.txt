@@ -789,12 +789,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1033.a
-		log = "AOH|war|exh_choice|id=W4 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W4_arbitrate = yes
+		log = "AOH|war|exh_choice|id=WK_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_WK_ITA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1033.b
-		log = "AOH|war|exh_choice|id=W4 choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=WK_ITA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -813,12 +813,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1034.a
-		log = "AOH|war|exh_choice|id=W11k choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11k_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W4 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W4_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1034.b
-		log = "AOH|war|exh_choice|id=W11k choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W4 choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -837,12 +837,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1035.a
-		log = "AOH|war|exh_choice|id=W11k_USA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11k_USA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11k choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1035.b
-		log = "AOH|war|exh_choice|id=W11k_USA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11k choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -861,12 +861,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1036.a
-		log = "AOH|war|exh_choice|id=W11k_FRA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11k_FRA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11k_USA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_USA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1036.b
-		log = "AOH|war|exh_choice|id=W11k_FRA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11k_USA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -885,12 +885,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1037.a
-		log = "AOH|war|exh_choice|id=W11k_GER choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11k_GER_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11k_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_FRA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1037.b
-		log = "AOH|war|exh_choice|id=W11k_GER choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11k_FRA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -909,12 +909,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1038.a
-		log = "AOH|war|exh_choice|id=W11k_ITA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11k_ITA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11k_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_GER_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1038.b
-		log = "AOH|war|exh_choice|id=W11k_ITA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11k_GER choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -933,12 +933,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1039.a
-		log = "AOH|war|exh_choice|id=P8 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_P8_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11k_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11k_ITA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1039.b
-		log = "AOH|war|exh_choice|id=P8 choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11k_ITA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -957,12 +957,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1040.a
-		log = "AOH|war|exh_choice|id=W8U choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W8U_arbitrate = yes
+		log = "AOH|war|exh_choice|id=P8 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P8_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1040.b
-		log = "AOH|war|exh_choice|id=W8U choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=P8 choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -981,12 +981,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1041.a
-		log = "AOH|war|exh_choice|id=W8C choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W8C_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W8U choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W8U_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1041.b
-		log = "AOH|war|exh_choice|id=W8C choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W8U choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1005,12 +1005,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1042.a
-		log = "AOH|war|exh_choice|id=W1_S_LEN choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_S_LEN_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W8C choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W8C_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1042.b
-		log = "AOH|war|exh_choice|id=W1_S_LEN choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W8C choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1029,12 +1029,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1043.a
-		log = "AOH|war|exh_choice|id=W1_S_MRX choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_S_MRX_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_S_LEN choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_S_LEN_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1043.b
-		log = "AOH|war|exh_choice|id=W1_S_MRX choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_S_LEN choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1053,12 +1053,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1044.a
-		log = "AOH|war|exh_choice|id=W1_S_LM choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_S_LM_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_S_MRX choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_S_MRX_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1044.b
-		log = "AOH|war|exh_choice|id=W1_S_LM choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_S_MRX choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1077,12 +1077,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1045.a
-		log = "AOH|war|exh_choice|id=W1_L_STL choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_L_STL_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_S_LM choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_S_LM_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1045.b
-		log = "AOH|war|exh_choice|id=W1_L_STL choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_S_LM choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1101,12 +1101,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1046.a
-		log = "AOH|war|exh_choice|id=W1_L_MRX choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_L_MRX_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_L_STL choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_L_STL_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1046.b
-		log = "AOH|war|exh_choice|id=W1_L_MRX choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_L_STL choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1125,12 +1125,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1047.a
-		log = "AOH|war|exh_choice|id=W1_L_SM choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_L_SM_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_L_MRX choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_L_MRX_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1047.b
-		log = "AOH|war|exh_choice|id=W1_L_SM choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_L_MRX choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1149,12 +1149,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1048.a
-		log = "AOH|war|exh_choice|id=W1_M_STL choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_M_STL_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_L_SM choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_L_SM_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1048.b
-		log = "AOH|war|exh_choice|id=W1_M_STL choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_L_SM choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1173,12 +1173,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1049.a
-		log = "AOH|war|exh_choice|id=W1_M_LEN choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_M_LEN_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_M_STL choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_M_STL_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1049.b
-		log = "AOH|war|exh_choice|id=W1_M_LEN choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_M_STL choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1197,12 +1197,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1050.a
-		log = "AOH|war|exh_choice|id=W1_M_SL choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W1_M_SL_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_M_LEN choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_M_LEN_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1050.b
-		log = "AOH|war|exh_choice|id=W1_M_SL choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_M_LEN choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1221,12 +1221,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1051.a
-		log = "AOH|war|exh_choice|id=W11g_UKR choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11g_UKR_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W1_M_SL choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W1_M_SL_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1051.b
-		log = "AOH|war|exh_choice|id=W11g_UKR choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W1_M_SL choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1245,12 +1245,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1052.a
-		log = "AOH|war|exh_choice|id=W11g_CHI choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11g_CHI_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11g_UKR choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11g_UKR_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1052.b
-		log = "AOH|war|exh_choice|id=W11g_CHI choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11g_UKR choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1269,12 +1269,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1053.a
-		log = "AOH|war|exh_choice|id=W11h_UKR choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11h_UKR_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11g_CHI choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11g_CHI_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1053.b
-		log = "AOH|war|exh_choice|id=W11h_UKR choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11g_CHI choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1293,12 +1293,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1054.a
-		log = "AOH|war|exh_choice|id=W11h_CHI choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11h_CHI_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11h_UKR choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11h_UKR_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1054.b
-		log = "AOH|war|exh_choice|id=W11h_CHI choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11h_UKR choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1317,12 +1317,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1055.a
-		log = "AOH|war|exh_choice|id=W11f_SOV choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11f_SOV_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11h_CHI choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11h_CHI_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1055.b
-		log = "AOH|war|exh_choice|id=W11f_SOV choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11h_CHI choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1341,12 +1341,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1056.a
-		log = "AOH|war|exh_choice|id=W11f_GER choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11f_GER_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11f_SOV choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_SOV_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1056.b
-		log = "AOH|war|exh_choice|id=W11f_GER choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11f_SOV choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1365,12 +1365,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1057.a
-		log = "AOH|war|exh_choice|id=W11f_FRA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11f_FRA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11f_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_GER_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1057.b
-		log = "AOH|war|exh_choice|id=W11f_FRA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11f_GER choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1389,12 +1389,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1058.a
-		log = "AOH|war|exh_choice|id=W11f_ITA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11f_ITA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11f_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_FRA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1058.b
-		log = "AOH|war|exh_choice|id=W11f_ITA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11f_FRA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1413,12 +1413,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1059.a
-		log = "AOH|war|exh_choice|id=P4 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_P4_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11f_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11f_ITA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1059.b
-		log = "AOH|war|exh_choice|id=P4 choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11f_ITA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1437,12 +1437,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1060.a
-		log = "AOH|war|exh_choice|id=P4C choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_P4C_arbitrate = yes
+		log = "AOH|war|exh_choice|id=P4 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P4_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1060.b
-		log = "AOH|war|exh_choice|id=P4C choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=P4 choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1461,12 +1461,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1061.a
-		log = "AOH|war|exh_choice|id=P5 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_P5_arbitrate = yes
+		log = "AOH|war|exh_choice|id=P4C choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P4C_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1061.b
-		log = "AOH|war|exh_choice|id=P5 choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=P4C choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1485,12 +1485,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1062.a
-		log = "AOH|war|exh_choice|id=P5U choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_P5U_arbitrate = yes
+		log = "AOH|war|exh_choice|id=P5 choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P5_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1062.b
-		log = "AOH|war|exh_choice|id=P5U choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=P5 choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1509,12 +1509,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1063.a
-		log = "AOH|war|exh_choice|id=P6a choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_P6a_arbitrate = yes
+		log = "AOH|war|exh_choice|id=P5U choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P5U_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1063.b
-		log = "AOH|war|exh_choice|id=P6a choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=P5U choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1533,12 +1533,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1064.a
-		log = "AOH|war|exh_choice|id=P6aU choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_P6aU_arbitrate = yes
+		log = "AOH|war|exh_choice|id=P6a choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P6a_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1064.b
-		log = "AOH|war|exh_choice|id=P6aU choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=P6a choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1557,12 +1557,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1065.a
-		log = "AOH|war|exh_choice|id=BALK choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_BALK_arbitrate = yes
+		log = "AOH|war|exh_choice|id=P6aU choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_P6aU_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1065.b
-		log = "AOH|war|exh_choice|id=BALK choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=P6aU choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1581,12 +1581,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1066.a
-		log = "AOH|war|exh_choice|id=W7_SOV choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W7_SOV_arbitrate = yes
+		log = "AOH|war|exh_choice|id=BALK choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_BALK_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1066.b
-		log = "AOH|war|exh_choice|id=W7_SOV choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=BALK choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1605,12 +1605,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1067.a
-		log = "AOH|war|exh_choice|id=W9A_GER choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W9A_GER_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W7_SOV choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W7_SOV_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1067.b
-		log = "AOH|war|exh_choice|id=W9A_GER choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W7_SOV choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1629,12 +1629,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1068.a
-		log = "AOH|war|exh_choice|id=W9A_FRA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W9A_FRA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W9A_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9A_GER_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1068.b
-		log = "AOH|war|exh_choice|id=W9A_FRA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W9A_GER choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1653,12 +1653,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1069.a
-		log = "AOH|war|exh_choice|id=W9A_ITA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W9A_ITA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W9A_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9A_FRA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1069.b
-		log = "AOH|war|exh_choice|id=W9A_ITA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W9A_FRA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1677,12 +1677,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1070.a
-		log = "AOH|war|exh_choice|id=W9B_FRA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W9B_FRA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W9A_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9A_ITA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1070.b
-		log = "AOH|war|exh_choice|id=W9B_FRA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W9A_ITA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1701,12 +1701,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1071.a
-		log = "AOH|war|exh_choice|id=W9B_GER choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W9B_GER_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W9B_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_FRA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1071.b
-		log = "AOH|war|exh_choice|id=W9B_GER choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W9B_FRA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1725,12 +1725,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1072.a
-		log = "AOH|war|exh_choice|id=W9B_ITA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W9B_ITA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W9B_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_GER_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1072.b
-		log = "AOH|war|exh_choice|id=W9B_ITA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W9B_GER choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1749,12 +1749,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1073.a
-		log = "AOH|war|exh_choice|id=W9B_ENG choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W9B_ENG_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W9B_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_ITA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1073.b
-		log = "AOH|war|exh_choice|id=W9B_ENG choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W9B_ITA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1773,12 +1773,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1074.a
-		log = "AOH|war|exh_choice|id=W11j_FRA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11j_FRA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W9B_ENG choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W9B_ENG_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1074.b
-		log = "AOH|war|exh_choice|id=W11j_FRA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W9B_ENG choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1797,12 +1797,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1075.a
-		log = "AOH|war|exh_choice|id=W11j_GER choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11j_GER_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11j_FRA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_FRA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1075.b
-		log = "AOH|war|exh_choice|id=W11j_GER choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11j_FRA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1821,12 +1821,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1076.a
-		log = "AOH|war|exh_choice|id=W11j_ITA choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11j_ITA_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11j_GER choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_GER_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1076.b
-		log = "AOH|war|exh_choice|id=W11j_ITA choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11j_GER choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1845,12 +1845,12 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1077.a
-		log = "AOH|war|exh_choice|id=W11j_ENG choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_W11j_ENG_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11j_ITA choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_ITA_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1077.b
-		log = "AOH|war|exh_choice|id=W11j_ENG choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11j_ITA choice=fight tag=[ROOT.GetTag]"
 	}
 }
 country_event = {
@@ -1869,131 +1869,11 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = aoh_war.1078.a
-		log = "AOH|war|exh_choice|id=T1 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_T1_arbitrate = yes
+		log = "AOH|war|exh_choice|id=W11j_ENG choice=arbitrate tag=[ROOT.GetTag]"
+		aoh_war_W11j_ENG_arbitrate = yes
 	}
 	option = {
 		name = aoh_war.1078.b
-		log = "AOH|war|exh_choice|id=T1 choice=fight tag=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_war.89
-	title = aoh_war.89.t
-	desc = aoh_war.89.d
-	picture = GFX_report_event_generic_sign_treaty1
-	is_triggered_only = yes
-	option = { name = aoh_war.89.a }
-}
-country_event = {
-	id = aoh_war.1079
-	title = aoh_war.1079.t
-	desc = aoh_war.1079.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_war.1079.a
-		log = "AOH|war|exh_choice|id=T2 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_T2_arbitrate = yes
-	}
-	option = {
-		name = aoh_war.1079.b
-		log = "AOH|war|exh_choice|id=T2 choice=fight tag=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_war.90
-	title = aoh_war.90.t
-	desc = aoh_war.90.d
-	picture = GFX_report_event_generic_sign_treaty1
-	is_triggered_only = yes
-	option = { name = aoh_war.90.a }
-}
-country_event = {
-	id = aoh_war.1080
-	title = aoh_war.1080.t
-	desc = aoh_war.1080.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_war.1080.a
-		log = "AOH|war|exh_choice|id=T3 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_T3_arbitrate = yes
-	}
-	option = {
-		name = aoh_war.1080.b
-		log = "AOH|war|exh_choice|id=T3 choice=fight tag=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_war.91
-	title = aoh_war.91.t
-	desc = aoh_war.91.d
-	picture = GFX_report_event_generic_sign_treaty1
-	is_triggered_only = yes
-	option = { name = aoh_war.91.a }
-}
-country_event = {
-	id = aoh_war.1081
-	title = aoh_war.1081.t
-	desc = aoh_war.1081.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_war.1081.a
-		log = "AOH|war|exh_choice|id=T4 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_T4_arbitrate = yes
-	}
-	option = {
-		name = aoh_war.1081.b
-		log = "AOH|war|exh_choice|id=T4 choice=fight tag=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_war.92
-	title = aoh_war.92.t
-	desc = aoh_war.92.d
-	picture = GFX_report_event_generic_sign_treaty1
-	is_triggered_only = yes
-	option = { name = aoh_war.92.a }
-}
-country_event = {
-	id = aoh_war.1082
-	title = aoh_war.1082.t
-	desc = aoh_war.1082.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_war.1082.a
-		log = "AOH|war|exh_choice|id=T5 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_T5_arbitrate = yes
-	}
-	option = {
-		name = aoh_war.1082.b
-		log = "AOH|war|exh_choice|id=T5 choice=fight tag=[ROOT.GetTag]"
-	}
-}
-country_event = {
-	id = aoh_war.93
-	title = aoh_war.93.t
-	desc = aoh_war.93.d
-	picture = GFX_report_event_generic_sign_treaty1
-	is_triggered_only = yes
-	option = { name = aoh_war.93.a }
-}
-country_event = {
-	id = aoh_war.1083
-	title = aoh_war.1083.t
-	desc = aoh_war.1083.d
-	picture = GFX_report_event_generic_read_write
-	is_triggered_only = yes
-	option = {
-		name = aoh_war.1083.a
-		log = "AOH|war|exh_choice|id=T6 choice=arbitrate tag=[ROOT.GetTag]"
-		aoh_war_T6_arbitrate = yes
-	}
-	option = {
-		name = aoh_war.1083.b
-		log = "AOH|war|exh_choice|id=T6 choice=fight tag=[ROOT.GetTag]"
+		log = "AOH|war|exh_choice|id=W11j_ENG choice=fight tag=[ROOT.GetTag]"
 	}
 }

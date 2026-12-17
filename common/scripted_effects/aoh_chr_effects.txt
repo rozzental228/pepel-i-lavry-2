@@ -102,6 +102,24 @@ aoh_chr_on_ENG_sword_archivist = {
 		log = "AOH|chr|on|c=ENG_sword_archivist home=ENG tag=[ROOT.GetTag]"
 	}
 }
+aoh_chr_on_GER_char_kaiser = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = aoh_chr_GER_char_kaiser }
+		}
+		set_global_flag = aoh_chr_GER_char_kaiser
+		add_country_leader_role = {
+			character = GER_char_kaiser
+			promote_leader = no
+			country_leader = {
+				ideology = conservatism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		log = "AOH|chr|on|c=GER_char_kaiser home=GER tag=[ROOT.GetTag]"
+	}
+}
 aoh_chr_on_ITA_char_king_counsel = {
 	if = {
 		limit = {

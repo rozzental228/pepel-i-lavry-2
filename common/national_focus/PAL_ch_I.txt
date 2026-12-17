@@ -734,6 +734,12 @@ focus_tree = {
 		completion_reward = {
 			country_event = aoh_pal.107
 			aoh_chapter_1_close = yes
+			if = {
+				limit = {
+					FRA = { exists = yes }
+				}
+				FRA = { country_event = aoh_fra.103 }
+			}
 		}
 		ai_will_do = {
 			factor = 100

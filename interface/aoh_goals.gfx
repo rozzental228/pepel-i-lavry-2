@@ -8,6 +8,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/aoh/CHI_1_5_jade_seal_verdict.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_CHI_1_6d_tea_blanket_roll"
+		texturefile = "gfx/interface/goals/aoh/CHI_1_6d_tea_blanket_roll.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_CHI_1_7a_qin_legalist_censorate"
 		texturefile = "gfx/interface/goals/aoh/CHI_1_7a_qin_legalist_censorate.dds"
 	}
@@ -18,6 +22,10 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_CHI_1_7c_kmt_nanjing_balance"
 		texturefile = "gfx/interface/goals/aoh/CHI_1_7c_kmt_nanjing_balance.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_1_7d_tea_steeped_agenda"
+		texturefile = "gfx/interface/goals/aoh/CHI_1_7d_tea_steeped_agenda.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_CHI_2_13_china_united_seal"
@@ -136,6 +144,18 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/aoh/CHI_dvIII_rail_trunks.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_CHI_dvIII_t_canals"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvIII_t_canals.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvIII_t_dragoons"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvIII_t_dragoons.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvIII_t_kilns"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvIII_t_kilns.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_CHI_dvIII_tax_reform"
 		texturefile = "gfx/interface/goals/aoh/CHI_dvIII_tax_reform.dds"
 	}
@@ -182,6 +202,22 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_CHI_dvII_rail_xian"
 		texturefile = "gfx/interface/goals/aoh/CHI_dvII_rail_xian.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvII_t_brewers_school"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvII_t_brewers_school.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvII_t_kettle_state"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvII_t_kettle_state.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvII_t_plantations"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvII_t_plantations.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvII_t_pony_stud"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvII_t_pony_stud.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_CHI_dvII_telegraph_net"
@@ -272,6 +308,18 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/aoh/CHI_dvIV_rail_north.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_CHI_dvIV_t_leaf_staff"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvIV_t_leaf_staff.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvIV_t_samovar_works"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvIV_t_samovar_works.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvIV_t_steam_ministry"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvIV_t_steam_ministry.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_CHI_dvIV_winter_stores"
 		texturefile = "gfx/interface/goals/aoh/CHI_dvIV_winter_stores.dds"
 	}
@@ -360,6 +408,18 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/aoh/CHI_dvVII_sky_watch.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_CHI_dvVII_t_graduation"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvVII_t_graduation.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvVII_t_last_drop"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvVII_t_last_drop.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvVII_t_third_infusion"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvVII_t_third_infusion.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_CHI_dvVI_air_defence_net"
 		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_air_defence_net.dds"
 	}
@@ -408,12 +468,40 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_silence_order.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_CHI_dvVI_t_battle_samovar"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_t_battle_samovar.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvVI_t_grand_canal"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_t_grand_canal.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvVI_t_no_coffee"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_t_no_coffee.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvVI_t_steam_lab"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_t_steam_lab.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_CHI_dvVI_war_plants"
 		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_war_plants.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_CHI_dvVI_wartime_science"
 		texturefile = "gfx/interface/goals/aoh/CHI_dvVI_wartime_science.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvV_t_brewers_academy"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvV_t_brewers_academy.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvV_t_puer_strike"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvV_t_puer_strike.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_dvV_t_tea_standard"
+		texturefile = "gfx/interface/goals/aoh/CHI_dvV_t_tea_standard.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_CHI_seal_barrow"
@@ -438,6 +526,82 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_CHI_seal_vault"
 		texturefile = "gfx/interface/goals/aoh/CHI_seal_vault.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_2_1_boil_state"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_2_1_boil_state.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_2_2_ministry_steam"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_2_2_ministry_steam.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_2b_1_five_brews"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_2b_1_five_brews.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_2b_2_leaf_staff"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_2b_2_leaf_staff.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_3_1_no_sugar"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_3_1_no_sugar.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_3_2_bag_capitalism"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_3_2_bag_capitalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_3_3_tea_cavalry"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_3_3_tea_cavalry.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_4_1_coffee_outlaw"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_4_1_coffee_outlaw.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_4_2_water_pilgrimage"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_4_2_water_pilgrimage.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_5_1_eurasia"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_5_1_eurasia.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_5b_steep_day"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_5b_steep_day.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_5b_temperature_law"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_5b_temperature_law.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_5b_vertical"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_5b_vertical.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_6_1_second_steep"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_6_1_second_steep.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_6_3_canon_print"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_6_3_canon_print.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_6b_steam_weapon"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_6b_steam_weapon.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_7_1_last_leaf"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_7_1_last_leaf.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_7_2a_universal_cup"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_7_2a_universal_cup.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_CHI_tea_7_2b_last_drop"
+		texturefile = "gfx/interface/goals/aoh/CHI_tea_7_2b_last_drop.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_ENG_avalon"

@@ -239,46 +239,6 @@ country_event = {
 	}
 }
 country_event = {
-	id = aoh_ukr.306
-	title = aoh_ukr.306.t
-	desc = aoh_ukr.306.d
-	picture = GFX_report_event_generic_conference
-	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = UKR }
-	option = {
-		name = aoh_ukr.306.a
-		set_country_flag = UKR_civ_minor_autonomy
-		add_ideas = UKR_civ_i_communes
-		ai_chance = {
-			factor = 2
-			modifier = {
-				factor = 3
-				has_country_flag = UKR_civ_federal
-			}
-		}
-	}
-	option = {
-		name = aoh_ukr.306.b
-		set_country_flag = UKR_civ_minor_union
-		add_ideas = UKR_civ_i_one_gubernia
-		ai_chance = {
-			factor = 2
-			modifier = {
-				factor = 3
-				has_country_flag = UKR_civ_urban
-			}
-		}
-	}
-	option = {
-		name = aoh_ukr.306.c
-		set_country_flag = UKR_civ_minor_autonomy
-		add_ideas = UKR_civ_i_communes
-		add_political_power = -8
-		ai_chance = { factor = 0.5 }
-	}
-}
-country_event = {
 	id = aoh_ukr.307
 	title = aoh_ukr.307.t
 	desc = aoh_ukr.307.d
@@ -579,10 +539,6 @@ country_event = {
 		if = {
 			limit = { owns_state = 766 }
 			UKR = { transfer_state = 766 }
-		}
-		if = {
-			limit = { owns_state = 80 }
-			UKR = { transfer_state = 80 }
 		}
 		ai_chance = { factor = 1 }
 	}
@@ -1076,7 +1032,7 @@ country_event = {
 	option = {
 		name = aoh_ukr.356.a
 		set_country_flag = UKR_cos_claims_both
-		add_state_claim = 218
+		add_war_support = 0.02
 		add_state_claim = 238
 		add_state_claim = 245
 		add_state_claim = 234
@@ -1688,7 +1644,7 @@ country_event = {
 	option = {
 		name = aoh_ukr.404.a
 		set_country_flag = UKR_het_polissia_gub
-		add_state_claim = 92
+		add_war_support = 0.02
 		add_ideas = UKR_het_pristavy
 		ai_chance = {
 			factor = 1
@@ -1701,7 +1657,6 @@ country_event = {
 	option = {
 		name = aoh_ukr.404.b
 		set_country_flag = UKR_het_polissia_starosty
-		add_state_claim = 92
 		add_stability = 0.03
 		country_event = aoh_ukr.419
 		ai_chance = { factor = 2 }
@@ -1709,7 +1664,6 @@ country_event = {
 	option = {
 		name = aoh_ukr.404.c
 		set_country_flag = UKR_het_polissia_starosty
-		add_state_claim = 92
 		add_stability = 0.03
 		country_event = aoh_ukr.419
 		add_stability = -0.02
@@ -2512,6 +2466,11 @@ country_event = {
 	}
 	option = {
 		name = aoh_ukr.500.c
+		trigger = {
+			NOT = { has_country_flag = UKR_regime_civic }
+			NOT = { has_country_flag = UKR_regime_cossack }
+			NOT = { has_country_flag = UKR_regime_hetman }
+		}
 		aoh_se_UKR_se_guest = yes
 		set_country_flag = UKR_mono_form_coup
 		add_to_variable = { UKR_cap = 6 }
@@ -4103,6 +4062,12 @@ country_event = {
 		set_country_flag = UKR_trophy_lenin
 		set_global_flag = UKR_trophy_lenin
 		aoh_p_monomakh_drift_p5 = yes
+		if = {
+			limit = {
+				SOV = { exists = yes }
+			}
+			SOV = { country_event = aoh_sov.810 }
+		}
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -4117,6 +4082,12 @@ country_event = {
 		set_country_flag = UKR_sealed_lenin
 		set_global_flag = UKR_sealed_lenin
 		aoh_p_monomakh_drift_p5 = yes
+		if = {
+			limit = {
+				SOV = { exists = yes }
+			}
+			SOV = { country_event = aoh_sov.810 }
+		}
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -4130,6 +4101,12 @@ country_event = {
 		aoh_a_body_break = yes
 		set_country_flag = UKR_shattered_lenin
 		set_global_flag = UKR_shattered_lenin
+		if = {
+			limit = {
+				SOV = { exists = yes }
+			}
+			SOV = { country_event = aoh_sov.810 }
+		}
 		ai_chance = { factor = 0 }
 	}
 }
@@ -4163,6 +4140,12 @@ country_event = {
 		set_country_flag = UKR_trophy_marx
 		set_global_flag = UKR_trophy_marx
 		aoh_p_monomakh_drift_p5 = yes
+		if = {
+			limit = {
+				SOV = { exists = yes }
+			}
+			SOV = { country_event = aoh_sov.810 }
+		}
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -4177,6 +4160,12 @@ country_event = {
 		set_country_flag = UKR_sealed_marx
 		set_global_flag = UKR_sealed_marx
 		aoh_p_monomakh_drift_p5 = yes
+		if = {
+			limit = {
+				SOV = { exists = yes }
+			}
+			SOV = { country_event = aoh_sov.810 }
+		}
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -4190,6 +4179,12 @@ country_event = {
 		aoh_a_manuscripts_break = yes
 		set_country_flag = UKR_shattered_marx
 		set_global_flag = UKR_shattered_marx
+		if = {
+			limit = {
+				SOV = { exists = yes }
+			}
+			SOV = { country_event = aoh_sov.810 }
+		}
 		ai_chance = { factor = 0 }
 	}
 }
@@ -4650,7 +4645,7 @@ country_event = {
 	option = {
 		name = aoh_ukr.104.b
 		set_country_flag = UKR_dispute_pol_open
-		add_state_claim = 92
+		add_state_claim = 97
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -4696,7 +4691,6 @@ country_event = {
 		set_country_flag = UKR_dispute_rom_open
 		add_state_claim = 78
 		add_state_claim = 766
-		add_state_claim = 80
 		country_event = aoh_ukr.114
 		ai_chance = {
 			factor = 1
@@ -4741,6 +4735,7 @@ country_event = {
 	option = {
 		name = aoh_ukr.106.b
 		set_country_flag = UKR_dispute_crim_open
+		add_state_claim = 137
 		add_political_power = 10
 		country_event = aoh_ukr.113
 		ai_chance = {
@@ -4866,12 +4861,18 @@ news_event = {
 	picture = GFX_report_event_generic_ruins
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = UKR }
+	trigger = {
+		tag = UKR
+		NOT = { has_global_flag = aoh_news_once_aoh_ukr_108 }
+	}
 	option = {
 		name = aoh_ukr.108.a
-		set_country_flag = UKR_lavra_rumour
-		add_stability = -0.01
+		if = {
+			limit = { tag = UKR }
+			set_country_flag = UKR_lavra_rumour
+			add_stability = -0.01
+			set_global_flag = aoh_news_once_aoh_ukr_108
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -5316,7 +5317,6 @@ country_event = {
 		set_country_flag = UKR_p4_ultimatum
 		add_state_claim = 78
 		add_state_claim = 766
-		add_state_claim = 80
 		add_state_claim = 801
 		ai_chance = {
 			factor = 4
@@ -5343,7 +5343,6 @@ country_event = {
 		set_country_flag = UKR_p4_principalities
 		add_state_claim = 78
 		add_state_claim = 766
-		add_state_claim = 80
 		add_state_claim = 801
 		ai_chance = { factor = 10 }
 	}
@@ -5589,6 +5588,9 @@ country_event = {
 	}
 	option = {
 		name = aoh_ukr.209.b
+		trigger = {
+			TUR = { exists = yes }
+		}
 		set_country_flag = UKR_p6a_alone
 		set_global_flag = UKR_p6a_alone
 		ai_chance = {
@@ -5602,8 +5604,6 @@ country_event = {
 	}
 	option = {
 		name = aoh_ukr.209.c
-		set_country_flag = UKR_p6a_berlin
-		set_global_flag = UKR_p6a_berlin
 		if = {
 			limit = {
 				OR = {
@@ -5634,16 +5634,16 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		tag = UKR
-		73 = { is_owned_by = GER }
+		73 = { is_owned_by = UKR }
+		GER = { exists = yes }
 		has_global_flag = aoh_war_P6_settled_CZE
-		NOT = { has_country_flag = UKR_carpathia_asked }
-		NOT = { has_country_flag = UKR_carpathia_silent }
+		NOT = { has_country_flag = UKR_carpathia_held }
+		NOT = { has_country_flag = UKR_carpathia_yield }
 	}
 	option = {
 		name = aoh_ukr.210.a
-		set_country_flag = UKR_carpathia_asked
-		set_global_flag = UKR_carpathia_asked
-		add_state_claim = 73
+		set_country_flag = UKR_carpathia_held
+		set_global_flag = UKR_carpathia_held
 		country_event = aoh_ukr.217
 		ai_chance = {
 			factor = 5
@@ -5655,14 +5655,20 @@ country_event = {
 	}
 	option = {
 		name = aoh_ukr.210.b
-		set_country_flag = UKR_carpathia_silent
-		ai_chance = { factor = 2 }
+		set_country_flag = UKR_carpathia_yield
+		set_global_flag = UKR_carpathia_yield
+		if = {
+			limit = { owns_state = 73 }
+			GER = { transfer_state = 73 }
+		}
+		add_stability = -0.03
+		add_political_power = 15
+		ai_chance = { factor = 0.3 }
 	}
 	option = {
 		name = aoh_ukr.210.c
-		set_country_flag = UKR_carpathia_asked
-		set_global_flag = UKR_carpathia_asked
-		add_state_claim = 73
+		set_country_flag = UKR_carpathia_held
+		set_global_flag = UKR_carpathia_held
 		country_event = aoh_ukr.217
 		add_political_power = -12
 		ai_chance = { factor = 1.25 }
@@ -5834,7 +5840,7 @@ country_event = {
 			factor = 3
 			modifier = {
 				factor = 3
-				has_country_flag = UKR_carpathia_asked
+				has_country_flag = UKR_carpathia_held
 			}
 		}
 	}
@@ -6000,6 +6006,58 @@ country_event = {
 	}
 	option = {
 		name = aoh_ukr.222.c
+		add_stability = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
+}
+country_event = {
+	id = aoh_ukr.223
+	title = aoh_ukr.223.t
+	desc = aoh_ukr.223.d
+	picture = GFX_report_event_generic_train
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = UKR }
+	option = {
+		name = aoh_ukr.223.a
+		add_war_support = 0.03
+		add_stability = -0.01
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.223.b
+		add_political_power = 10
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.223.c
+		add_war_support = 0.02
+		add_political_power = -6
+		ai_chance = { factor = 0.5 }
+	}
+}
+country_event = {
+	id = aoh_ukr.224
+	title = aoh_ukr.224.t
+	desc = aoh_ukr.224.d
+	picture = GFX_report_event_generic_rally
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = UKR }
+	option = {
+		name = aoh_ukr.224.a
+		add_stability = 0.03
+		add_war_support = 0.02
+		ai_chance = { factor = 2 }
+	}
+	option = {
+		name = aoh_ukr.224.b
+		add_political_power = 15
+		ai_chance = { factor = 1 }
+	}
+	option = {
+		name = aoh_ukr.224.c
 		add_stability = 0.02
 		add_political_power = -6
 		ai_chance = { factor = 0.5 }
@@ -7085,13 +7143,19 @@ news_event = {
 	picture = GFX_report_event_generic_read_write
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = UKR }
+	trigger = {
+		tag = UKR
+		NOT = { has_global_flag = aoh_news_once_aoh_ukr_628 }
+	}
 	option = {
 		name = aoh_ukr.628.a
-		set_country_flag = UKR_note_public
-		add_stability = -0.01
-		add_war_support = 0.03
+		if = {
+			limit = { tag = UKR }
+			set_country_flag = UKR_note_public
+			add_stability = -0.01
+			add_war_support = 0.03
+			set_global_flag = aoh_news_once_aoh_ukr_628
+		}
 		ai_chance = {
 			factor = 1
 			modifier = {
@@ -7102,9 +7166,13 @@ news_event = {
 	}
 	option = {
 		name = aoh_ukr.628.b
-		set_country_flag = UKR_note_short
-		add_stability = 0.01
-		add_political_power = 5
+		if = {
+			limit = { tag = UKR }
+			set_country_flag = UKR_note_short
+			add_stability = 0.01
+			add_political_power = 5
+			set_global_flag = aoh_news_once_aoh_ukr_628
+		}
 		ai_chance = {
 			factor = 2
 			modifier = {
@@ -8966,12 +9034,18 @@ news_event = {
 	picture = GFX_report_event_german_troops
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = UKR }
+	trigger = {
+		tag = UKR
+		NOT = { has_global_flag = aoh_news_once_aoh_ukr_755 }
+	}
 	option = {
 		name = aoh_ukr.755.a
-		set_country_flag = UKR_arc_ger_seen
-		add_war_support = -0.02
+		if = {
+			limit = { tag = UKR }
+			set_country_flag = UKR_arc_ger_seen
+			add_war_support = -0.02
+			set_global_flag = aoh_news_once_aoh_ukr_755
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -8982,12 +9056,18 @@ news_event = {
 	picture = GFX_report_event_generic_battle
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = UKR }
+	trigger = {
+		tag = UKR
+		NOT = { has_global_flag = aoh_news_once_aoh_ukr_756 }
+	}
 	option = {
 		name = aoh_ukr.756.a
-		set_country_flag = UKR_arc_fra_seen
-		add_stability = -0.01
+		if = {
+			limit = { tag = UKR }
+			set_country_flag = UKR_arc_fra_seen
+			add_stability = -0.01
+			set_global_flag = aoh_news_once_aoh_ukr_756
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -8998,12 +9078,18 @@ news_event = {
 	picture = GFX_report_event_gre_italian_troops
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = UKR }
+	trigger = {
+		tag = UKR
+		NOT = { has_global_flag = aoh_news_once_aoh_ukr_757 }
+	}
 	option = {
 		name = aoh_ukr.757.a
-		set_country_flag = UKR_arc_ita_seen
-		add_political_power = -5
+		if = {
+			limit = { tag = UKR }
+			set_country_flag = UKR_arc_ita_seen
+			add_political_power = -5
+			set_global_flag = aoh_news_once_aoh_ukr_757
+		}
 		ai_chance = { factor = 1 }
 	}
 }
@@ -9029,12 +9115,18 @@ news_event = {
 	picture = GFX_report_event_generic_research_lab
 	major = yes
 	is_triggered_only = yes
-	fire_only_once = yes
-	trigger = { tag = UKR }
+	trigger = {
+		tag = UKR
+		NOT = { has_global_flag = aoh_news_once_aoh_ukr_759 }
+	}
 	option = {
 		name = aoh_ukr.759.a
-		set_country_flag = UKR_resonance_seen
-		add_war_support = -0.01
+		if = {
+			limit = { tag = UKR }
+			set_country_flag = UKR_resonance_seen
+			add_war_support = -0.01
+			set_global_flag = aoh_news_once_aoh_ukr_759
+		}
 		ai_chance = { factor = 1 }
 	}
 }

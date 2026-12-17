@@ -1,0 +1,28 @@
+ideas = {
+	country = {
+		CHI_luyu_infusion = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+		CHI_luyu_steam_ear = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				war_support_factor = -0.04
+				stability_factor = 0.03
+			}
+		}
+		CHI_luyu_full_cup = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				production_factory_efficiency_gain_factor = -0.05
+			}
+		}
+	}
+}

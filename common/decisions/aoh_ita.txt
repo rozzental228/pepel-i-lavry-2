@@ -60,3 +60,25 @@ ITA_cat_return = {
 		ai_will_do = { factor = 0 }
 	}
 }
+ITA_cat_debt = {
+	ITA_dec_pay_debt = {
+		icon = GFX_decision_generic_political_rally
+		cost = 40
+		fire_only_once = yes
+		visible = { has_country_flag = ITA_b2_d1 }
+		available = { has_country_flag = ITA_b2_d1 }
+		complete_effect = {
+			remove_ideas = ITA_b2_debt_1
+			remove_ideas = ITA_b2_debt_2
+			clr_country_flag = ITA_b2_d1
+			clr_country_flag = ITA_b2_d2
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 3
+				has_country_flag = ITA_b2_d2
+			}
+		}
+	}
+}

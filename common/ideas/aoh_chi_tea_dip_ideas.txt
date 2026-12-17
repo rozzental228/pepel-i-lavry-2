@@ -1,0 +1,20 @@
+ideas = {
+	country = {
+		CHI_tea_dip_corridor = {
+			picture = generic_improved_industries
+			allowed_civil_war = { always = no }
+			modifier = {
+				trade_opinion_factor = 0.15
+				consumer_goods_factor = -0.02
+			}
+		}
+		CHI_tea_dip_boycott = {
+			picture = generic_research_bonus
+			allowed_civil_war = { always = no }
+			modifier = {
+				trade_opinion_factor = -0.1
+				stability_factor = 0.02
+			}
+		}
+	}
+}
